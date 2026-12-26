@@ -6,8 +6,9 @@ import http.server
 import json
 import threading
 import zlib
+from urllib.parse import urlsplit
 
-from conftest import Servitore
+from conftest import RADICE, Servitore
 
 OSTILE = '<img src=x onerror="window.colpito=1"><svg onload="window.colpito=1"><script>window.colpito=1</script>'
 
@@ -102,6 +103,22 @@ def test_dentro_un_altro_sito_rimane_inattivo(visita, tmp_path):
     visita.p.wait_for_timeout(500)
     assert dentro.locator('body[data-pronto]').count() == 0
     altro.shutdown()
+
+
+def test_nella_finestra_del_sito_dell_autore_si_avvia(visita):
+    portale = 'https://www.mdctopologicalmanifolds.it/'
+    # From the page of another site the browser does not let a frame reach this computer: the files are served as public.
+    pubblicato = 'https://vinyasa.invalid/'
+    pagina = f'''<!doctype html><iframe src="{pubblicato}index.html#componi" width=900 height=600></iframe><script>
+      addEventListener('message', e => {{
+        if (e.data === 'mdc:module') e.source.postMessage('mdc:portal', e.origin);
+      }});
+    </script>'''
+    visita.solo_interne = False
+    visita.p.route(portale, lambda r: r.fulfill(content_type='text/html', body=pagina))
+    visita.p.route(pubblicato + '**', lambda r: r.fulfill(path=RADICE / urlsplit(r.request.url).path.lstrip('/')))
+    visita.p.goto(portale)
+    visita.p.frame_locator('iframe').locator('body[data-pronto]').wait_for()
 
 
 def test_un_archivio_rovinato_non_impedisce_l_avvio(visita):

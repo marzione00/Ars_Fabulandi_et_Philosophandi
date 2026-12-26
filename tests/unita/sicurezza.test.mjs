@@ -170,7 +170,9 @@ test('il codice del sito non usa strumenti pericolosi', () => {
   );
   for (const f of readdirSync(new URL('js/', RADICE), {recursive: true})) {
     if (!/\.m?js$/.test(f)) continue;
-    const testo = leggi(`js/${f}`);
+    // One module may ask the page around this one who it is: docs/LINEE_GUIDA.md, 8.2, point 5.
+    const domanda = f === 'nucleo/portale.mjs' ? 'finestra.parent.postMessage(' : undefined;
+    const testo = leggi(`js/${f}`).replace(domanda, '');
     assert.ok(!VIETATI.test(testo), `${f}: ${VIETATI.exec(testo)?.[0]}`);
     // The only modules loaded by name are those of the ideas, whose names come from js/idee/indice.mjs.
     for (const [, x] of testo.matchAll(/\bimport\((?!'..\/tipi'|'.\/tipi')([^)]*)\)/g)) {
