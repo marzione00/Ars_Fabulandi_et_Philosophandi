@@ -29,5 +29,6 @@
   "In Sūrya Namaskāra A le prime quattro posizioni ritornano al termine in ordine inverso, e l’esecuzione a memoria del ritorno impiega la mente come una pila, poiché l’ultima posizione incontrata nella discesa è la prima della risalita.": "In Sūrya Namaskāra A the first four postures return at the end in reverse order, and performing the return from memory uses the mind as a stack, since the last posture met in the descent is the first of the ascent.",
   "Per quattro posizioni sarebbe peraltro sufficiente un automa con un numero adeguato di stati, mentre la pila diviene necessaria per un saluto di profondità arbitraria.": "For four postures, however, an automaton with an adequate number of states would be sufficient, while the stack becomes necessary for a salutation of arbitrary depth.",
   "Nonregular Languages, CS103, Stanford University": true,
-  "D. Evans, Notes: Pushdown Automata, University of Virginia": true
+  "D. Evans, Notes: Pushdown Automata, University of Virginia": true,
+  "M. Sipser, Introduction to the Theory of Computation, terza edizione, 2013, paragrafi 1.4 e 2.2": "M. Sipser, Introduction to the Theory of Computation, third edition, 2013, sections 1.4 and 2.2"
 }

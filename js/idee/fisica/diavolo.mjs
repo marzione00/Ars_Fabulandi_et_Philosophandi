@@ -22,7 +22,7 @@ export const testo = traduci([
     conclusione:
       'Il costo minimo della cancellazione di un bit è perciò kT · ln 2 e uguaglia il guadagno del motore, cosicché, quando si tiene conto dell’intero sistema, il bilancio del diavoletto è nullo.',
   },
-  'Il limite fu enunciato nel 1961 da Rolf Landauer, e Charles Bennett lo applicò al diavoletto, mostrando che l’osservazione può avvenire, in linea di principio, senza alcun costo, il quale interviene soltanto all’atto della cancellazione. Occorre rilevare che la dimostrazione presuppone il secondo principio, cosicché servirsene per difenderlo costituirebbe un circolo vizioso, e su questo punto il dibattito fra gli specialisti è tuttora aperto.',
+  'Il limite fu enunciato nel 1961 da Rolf Landauer, e Charles Bennett lo applicò al diavoletto, mostrando che l’osservazione può avvenire, in linea di principio, senza alcun costo, il quale interviene soltanto all’atto della cancellazione, ossia, come precisano Li e Vitányi, nel passaggio da uno stato ignoto a uno stato noto. Occorre rilevare che la dimostrazione presuppone il secondo principio, cosicché servirsene per difenderlo costituirebbe un circolo vizioso, e su questo punto il dibattito fra gli specialisti è tuttora aperto.',
   {titolo: 'La verifica sperimentale'},
   'Nel 2012 un gruppo di ricerca di Lione utilizzò come memoria una particella microscopica sospesa in un liquido e confinata in una di due buche di potenziale create dalla luce, e riportandola sempre nella stessa buca osservò che, al crescere della durata della cancellazione, il calore ceduto tende a kT · ln 2.',
   'I calcolatori in commercio dissipano per ogni operazione una quantità di energia molto superiore. Il limite riguarda inoltre le sole operazioni che comportano una perdita di informazione, e un calcolo interamente reversibile ne sarebbe, in teoria, esente.',
@@ -45,6 +45,10 @@ export const fonti = traduci([
   [
     'Y. Jun, M. Gavrilov, J. Bechhoefer, High-precision test of Landauer’s principle in a feedback trap',
     'https://arxiv.org/pdf/1408.5089',
+  ],
+  [
+    'M. Li, P. Vitányi, An Introduction to Kolmogorov Complexity and Its Applications, quarta edizione, 2019, paragrafi 8.2 e 8.7',
+    'https://link.springer.com/book/9783030112981',
   ],
 ]);
 

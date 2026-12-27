@@ -25,6 +25,10 @@ const F = {
     'Gheraṇḍasaṃhitā, traduzione di S. C. Vasu, 1895, Biblioteca universitaria di Heidelberg',
     'https://digi.ub.uni-heidelberg.de/diglit/vasu1895',
   ],
+  roots: [
+    'J. Mallinson, M. Singleton, Roots of Yoga, Penguin, 2017',
+    'https://www.penguin.co.uk/books/254332/roots-of-yoga-by-james-mallinson-mark-singleton/9780241253045',
+  ],
   makaranda: ['T. Krishnamacharya, Yoga Makaranda', 'https://terebess.hu/english/Yoga-Makaranda.pdf'],
   bihar: [
     'I dodici passi del Sūrya Namaskāra, studio in PubMed Central',
@@ -63,7 +67,7 @@ export const LEZIONI = traduci([
       'Ogni accostamento è accompagnato da un giudizio, che è esatto quando la struttura risulta effettivamente presente nella sequenza, come si verifica mediante un conteggio, parziale quando coincide una sola relazione o una sola grandezza, e si riduce a un’immagine quando la somiglianza ha funzione puramente mnemonica. Se per una determinata sequenza una lettura risulta vuota, la pagina ne indica la ragione e omette il disegno.',
       {titolo: 'Moto'},
       'Per ogni figura sono note le posizioni delle articolazioni nello spazio, e a ciascun segmento del corpo si attribuisce la frazione di massa indicata dalla tabella di Winter, ossia il 49,7 per cento del totale al tronco, l’8,1 a testa e collo, il 10 a ciascuna coscia, il 4,65 a ciascuna gamba. La media delle posizioni, ponderata con tali masse, è il baricentro, la cui altezza nella stazione eretta è pari al 57 per cento della statura, valore prossimo a quelli misurati, e in posizione distesa al 6.',
-      'Il prodotto dell’altezza del baricentro per il peso fornisce l’energia potenziale. Il lavoro indicato è la somma delle sole risalite fra una posizione e la successiva, e costituisce un limite inferiore, poiché ne sono esclusi i movimenti intermedi, le tenute e l’attività muscolare che non produce un innalzamento del corpo: da quel valore non è pertanto possibile ricavare il consumo calorico.',
+      'Il prodotto dell’altezza del baricentro per il peso fornisce l’energia potenziale. Il lavoro indicato è la somma delle sole risalite fra una posizione e la successiva, e costituisce un limite inferiore, poiché ne sono esclusi i movimenti intermedi, gli spostamenti opposti degli arti, che lasciano immobile il baricentro pur richiedendo energia, le tenute e l’attività muscolare che non produce un innalzamento del corpo: da quel valore non è pertanto possibile ricavare il consumo calorico.',
       {titolo: 'Molecola'},
       'Due ripetizioni della stessa āsana formano una coppia quando sono separate da almeno tre posizioni, come accade alle basi dell’RNA, e l’algoritmo di Nussinov, esposto nella pagina [[piega|Il ripiegamento di una catena]], determina il massimo numero di coppie che possono essere disposte senza intersezioni.',
       'Accanto al disegno è riportato il numero degli isomeri, ossia degli ordini diversi in cui le stesse āsana potrebbero essere disposte. Se la sequenza comprende N passi e le singole āsana compaiono n₁, n₂, … volte, gli ordini sono N! / (n₁! · n₂! · …), secondo lo stesso conteggio con cui Boltzmann definì l’entropia di un gas.',
@@ -79,8 +83,8 @@ export const LEZIONI = traduci([
     sequenza: 'surya-a',
     fonti: [
       [
-        'D. A. Winter, masse dei segmenti corporei, tabella riportata nella documentazione di Visual3D',
-        'https://wiki.has-motion.com/Segment_Mass',
+        'D. A. Winter, Biomechanics and Motor Control of Human Movement, quarta edizione, 2009, paragrafo 4.1 e capitolo 6',
+        'https://onlinelibrary.wiley.com/book/10.1002/9780470549148',
       ],
       [
         'Regole per le anse a forcina, Nearest Neighbor Database, Università di Rochester',
@@ -111,6 +115,7 @@ export const LEZIONI = traduci([
     ],
     testo: [
       'Il termine vinyāsa unisce il prefisso vi, «in modo ordinato», e nyāsa, «il collocare», e in una pratica dinamica designa un movimento associato a una fase del respiro, secondo una corrispondenza per la quale all’inspirazione appartengono l’apertura e il sollevamento del corpo, all’espirazione la flessione, la chiusura e la discesa.',
+      'Quest’accezione risale all’insegnamento novecentesco di Krishnamacharya, poiché nei testi premoderni sullo yoga il termine non indica mai la tappa di una sequenza, mentre nei Tantra designa per lo più la collocazione dei mantra sul corpo.',
       'Nella scuola di Mysore a ogni āsana è associato un conteggio, descritto da due numeri, il totale dei movimenti, dalla stazione eretta fino al ritorno, e il movimento nel quale la posizione è compiuta: Paścimottānāsana comprende sedici vinyāsa e si raggiunge al nono, mentre Jānu Śīrṣāsana ne comprende ventidue, con la posizione all’ottavo per un lato e al quindicesimo per l’altro.',
       {titolo: 'Due unità di misura del tempo'},
       {
@@ -119,10 +124,10 @@ export const LEZIONI = traduci([
           'Nei passaggi e nei saluti al sole ogni figura vale mezzo respiro, cioè un’inspirazione oppure un’espirazione.',
         ],
       },
-      'Il compositore adotta la stessa distinzione, cosicché, con un ritmo di cinque secondi per respiro, cinque respiri durano venticinque secondi; il valore può essere modificato nella scheda Testi, e tutte le durate vengono aggiornate di conseguenza.',
+      'Il compositore adotta la stessa distinzione, cosicché, con un ritmo di cinque secondi per respiro, cinque respiri durano venticinque secondi; il valore può essere modificato nella scheda Testi, e tutte le durate vengono aggiornate di conseguenza. La Gheraṇḍasaṃhitā assegna a un giorno e a una notte 21.600 respiri, ossia uno ogni quattro secondi, mentre il ritmo del compositore ne prevede 17.280.',
       'Il respiro costituisce anche un indicatore dell’intensità, poiché, quando diviene irregolare, accelera o si arresta involontariamente, la posizione deve essere alleggerita o abbreviata.',
     ],
-    fonti: [F.prima, F.ashtanga],
+    fonti: [F.roots, F.prima, F.ashtanga],
   },
   {
     id: 'drishti',
@@ -151,10 +156,10 @@ export const LEZIONI = traduci([
           ['pādayoragre', 'dita dei piedi', 'Paścimottānāsana, Jānu Śīrṣāsana'],
         ],
       },
-      'Il numero tradizionale è nove, poiché lo sguardo laterale è conteggiato a destra e a sinistra. La più antica indicazione relativa allo sguardo in un contesto di yoga si trova nella Bhagavadgītā, VI, 13, che prescrive di fissare la punta del naso mantenendo allineati corpo, testa e collo, mentre gli Yogasūtra non ne trattano e la Joga Pradīpikā, del 1737, ne prescrive due per le āsana che descrive; l’assegnazione sistematica di un punto a ciascuna posizione appartiene all’insegnamento moderno di Mysore.',
+      'Il numero tradizionale è nove, poiché lo sguardo laterale è conteggiato a destra e a sinistra. La più antica indicazione relativa allo sguardo in un contesto di yoga si trova nella Bhagavadgītā, VI, 13, che prescrive di fissare la punta del naso mantenendo allineati corpo, testa e collo, mentre gli Yogasūtra non ne trattano. Indicazioni relative a singole posizioni compaiono già nella Vimānārcanākalpa, nella Haṭhapradīpikā, che per Siddhāsana dirige lo sguardo fra le sopracciglia (1.35), e nella Jogpradīpakā, del 1737, che ricorre a due soli punti, le sopracciglia e la punta del naso; l’assegnazione sistematica di nove punti appartiene invece all’insegnamento moderno di Mysore.',
       'Le schede del repertorio riportano il dṛṣṭi della serie quando la posizione ne fa parte; negli altri casi indicano quello in uso per la forma più affine.',
     ],
-    fonti: [F.drishti, F.prima],
+    fonti: [F.roots, F.drishti, F.prima],
   },
   {
     id: 'bandha',
@@ -170,11 +175,11 @@ export const LEZIONI = traduci([
           'Jālandharabandha: la gola si contrae e il mento si avvicina allo sterno.',
         ],
       },
-      'Nel testo si tratta di tecniche da eseguire in posizione seduta, associate alla ritenzione del respiro, dalle quali l’Ashtanga moderno ha tratto un sostegno continuo del movimento, ossia un tono lieve del pavimento pelvico e della parte inferiore dell’addome, mantenuto durante la respirazione; l’uḍḍīyāna completo, che impedisce di inspirare, rimane un esercizio distinto.',
+      'Nel testo si tratta di tecniche da eseguire in posizione seduta, associate alla ritenzione del respiro e già insegnate, nel XIII secolo, dal Dattātreyayogaśāstra e dal Gorakṣaśataka, dalle quali l’Ashtanga moderno ha tratto un sostegno continuo del movimento, ossia un tono lieve del pavimento pelvico e della parte inferiore dell’addome, mantenuto durante la respirazione; l’uḍḍīyāna completo, che impedisce di inspirare, rimane un esercizio distinto.',
       'Per i principianti è sufficiente un riferimento elementare, che consiste nell’osservare come al termine dell’espirazione la parete addominale sotto l’ombelico rientri spontaneamente, e nel conservare tale tono, senza sforzo, nell’inspirazione successiva.',
       'La ritenzione del respiro e la contrazione intensa dell’addome si apprendono con un insegnante e devono essere evitate in gravidanza, dopo interventi addominali e in presenza di ipertensione o malattie cardiache.',
     ],
-    fonti: [F.hyp, F.ashtanga],
+    fonti: [F.hyp, F.roots, F.ashtanga],
   },
   {
     id: 'serie',
@@ -239,8 +244,10 @@ export const LEZIONI = traduci([
         ],
       },
       'La tabella è una proposta di questo sito, da adattare al gruppo. La scheda Equilibrio del compositore mostra la distribuzione del tempo fra le famiglie e segnala le preparazioni o le compensazioni eventualmente mancanti, sulla base delle schede delle āsana, mentre la decisione finale spetta a chi insegna.',
+      {titolo: 'Una premessa storica'},
+      'La sequenza articolata di āsana è una forma recente: secondo Mallinson e Singleton nessun testo indiano premoderno ne insegna, e per lo yogin tradizionale era di norma sufficiente adottare una sola posizione e mantenerla a lungo. Movimenti ripetuti compaiono nei trattati soltanto dal XVIII secolo, dapprima come preparazione al respiro, cosicché i criteri qui esposti appartengono alla didattica contemporanea e su di essa devono essere valutati.',
     ],
-    fonti: [F.liste],
+    fonti: [F.roots, F.liste],
   },
   {
     id: 'saluti',
@@ -257,7 +264,7 @@ export const LEZIONI = traduci([
     ],
     sequenza: 'bihar',
     testo: [
-      'Il gesto di rivolgersi al sole all’alba è antico, mentre la sequenza ginnica che ne porta il nome risale all’inizio del Novecento, quando fu diffusa dal rājā di Aundh, per essere in seguito accolta nell’insegnamento di Krishnamacharya a Mysore.',
+      'Il gesto di rivolgersi al sole all’alba è antico, mentre la sequenza ginnica che ne porta il nome risale all’inizio del Novecento, quando fu diffusa dal rājā di Aundh, per essere in seguito accolta nell’insegnamento di Krishnamacharya a Mysore. Secondo Mallinson e Singleton l’unica menzione anteriore al Novecento in un testo di yoga si trova nel commento di Brahmānanda alla Haṭhapradīpikā, dell’inizio dell’Ottocento, che annovera la ripetizione eccessiva del saluto fra gli sforzi dannosi per il corpo.',
       {
         elenco: [
           'Sūrya Namaskāra A dell’Ashtanga comprende nove vinyāsa, nei quali le gambe sono portate indietro simultaneamente e la sequenza passa per Caturaṅga Daṇḍāsana.',
@@ -268,7 +275,7 @@ export const LEZIONI = traduci([
       'Nella forma di Bihar l’inspirazione accompagna Hasta Uttānāsana, Aśva Sañcalanāsana e Bhujaṅgāsana, l’espirazione Pādahastāsana e la montagna, che in questa scuola designa il cane a testa in giù, mentre in Aṣṭāṅga Namaskāra il respiro rimane sospeso a polmoni vuoti.',
       'Candra Namaskāra, il saluto alla luna, risale alla fine del Novecento e ne esistono versioni diverse. Quella di Bihar deriva dal saluto in dodici passi e se ne distingue perché a ciascun affondo segue Ardha Candrāsana, che in questo contesto è un affondo con le braccia in alto, cosicché le posizioni divengono quattordici, quante le tappe della luna crescente o calante.',
     ],
-    fonti: [F.bihar, F.elenco, F.ashtanga],
+    fonti: [F.roots, F.bihar, F.elenco, F.ashtanga],
   },
   {
     id: 'nomi',
@@ -323,14 +330,14 @@ export const LEZIONI = traduci([
     figure: ['siddhasana', 'padmasana', 'mayurasana', 'kukkutasana', 'vrksasana', 'trikonasana'],
     sequenza: 'hatha',
     testo: [
-      'Negli Yogasūtra di Patañjali l’āsana è definita in tre parole, sthira-sukham āsanam, la posizione è stabile e comoda (II, 46), con riferimento alla seduta per la meditazione, alla quale i commenti e le Upaniṣad dello yoga aggiungono un numero ridotto di altre posizioni sedute, fra cui Padmāsana, Svastikāsana e Vīrāsana.',
-      'Con lo haṭhayoga medievale compaiono posizioni diverse dalla seduta, fra le più antiche delle quali è Mayūrāsana, il pavone, attestata nella Vimānārcanākalpa, del X secolo. La Haṭhapradīpikā, composta intorno al 1400, ne descrive quindici; la Gheraṇḍasaṃhitā, del XVII secolo, trentadue; la Haṭharatnāvalī riporta un elenco di ottantaquattro nomi, numero di valore simbolico.',
-      'La maggior parte delle posizioni in piedi è priva di attestazioni nello haṭhayoga anteriore al Novecento, con l’eccezione di Vṛkṣāsana, descritta nella Gheraṇḍasaṃhitā. Il repertorio attuale si costituisce fra Ottocento e Novecento, nell’incontro fra testi come la Śrītattvanidhi, compilata alla corte di Mysore, la ginnastica internazionale e la didattica di maestri quali Krishnamacharya, e Light on Yoga di B. K. S. Iyengar, del 1966, ne stabilisce nomi e forme per il pubblico internazionale.',
+      'Negli Yogasūtra di Patañjali l’āsana è definita in tre parole, sthira-sukham āsanam, la posizione è stabile e comoda (II, 46), con riferimento alla seduta per la meditazione. Il commento che accompagna i sūtra nomina dodici sedute, fra cui Padmāsana, Vīrāsana, Bhadrāsana, Svastikāsana e Daṇḍāsana, descritte poi nel Vivaraṇa dell’VIII secolo. Interpreti moderni come B. K. S. Iyengar estendono la definizione a ogni posizione, lettura che appartiene alla storia della pratica più che a quella del testo.',
+      'La più antica posizione diversa dalla seduta finora individuata fra le āsana dello yoga è Mayūrāsana, il pavone, attestata nella Vimānārcanākalpa, del X secolo, mentre lo Yogaśāstra di Hemacandra, dell’XI o del XII, descrive una verticale sulla testa sotto il nome di Duryodhanāsana. Lo haṭhayoga comincia con un repertorio minimo, poiché il Vivekamārtaṇḍa, del XIII secolo, insegna due sole āsana; la Haṭhapradīpikā, del XV, ne descrive quindici, otto delle quali diverse dalla seduta; la Haṭharatnāvalī, del XVII, riporta un elenco di ottantaquattro nomi, numero di valore simbolico; la Gheraṇḍasaṃhitā, del XVIII, si limita a trentadue, e la Haṭhābhyāsapaddhati ne raccoglie centododici.',
+      'La maggior parte delle posizioni in piedi è priva di attestazioni nello haṭhayoga anteriore al Novecento, con l’eccezione di Vṛkṣāsana, descritta nella Gheraṇḍasaṃhitā, e della semplice stazione eretta dell’ascesi jaina, detta kāyotsarga. Il repertorio attuale si costituisce fra Ottocento e Novecento, nell’incontro fra testi come la Śrītattvanidhi, compilata alla corte di Mysore, la ginnastica internazionale e la didattica di maestri quali Krishnamacharya, e Light on Yoga di B. K. S. Iyengar, del 1966, ne stabilisce nomi e forme per il pubblico internazionale.',
       {titolo: 'Sigle usate nelle schede'},
       {sigle: true},
-      'La riga «Attestazione» indica la più antica fonte registrata negli elenchi consultati, e quando un’āsana ne è assente la sigla LoY segnala soltanto la sua presenza nel libro di Iyengar. Un nome antico può designare una forma diversa da quella attuale, circostanza che le schede riportano quando è indicata dalla fonte; la numerazione delle strofe segue le edizioni correnti e può differire di qualche unità da quella dell’edizione critica.',
+      'La riga «Attestazione» indica le più antiche fonti registrate negli elenchi consultati, riviste sull’antologia di Mallinson e Singleton, dalla quale provengono anche le datazioni, e quando un’āsana ne è assente la sigla LoY segnala soltanto la sua presenza nel libro di Iyengar. Un nome antico può designare una forma diversa da quella attuale, circostanza che le schede riportano quando è indicata dalla fonte; la numerazione delle strofe segue le edizioni correnti e può differire di qualche unità da quella dell’edizione critica.',
     ],
-    fonti: [F.hyp, F.ghs, F.hyproj, F.singleton, F.makaranda, F.elenco],
+    fonti: [F.roots, F.hyp, F.ghs, F.hyproj, F.singleton, F.makaranda, F.elenco],
   },
   {
     id: 'pranayama',
@@ -339,7 +346,7 @@ export const LEZIONI = traduci([
     figure: ['ujjayi', 'nadi-shodhana', 'bhramari', 'dhyana'],
     sequenza: 'respiro',
     testo: [
-      'Prāṇāyāma è la disciplina del respiro, che negli Yogasūtra segue l’āsana e precede il ritiro dei sensi. Il secondo capitolo della Haṭhapradīpikā tratta dapprima della respirazione a narici alterne ed elenca poi otto ritenzioni: Sūryabhedana, Ujjāyī, Sītkārī, Śītalī, Bhastrikā, Bhrāmarī, Mūrcchā, Plāvinī.',
+      'Prāṇāyāma è la disciplina del respiro, che negli Yogasūtra segue l’āsana, della quale presuppone il conseguimento (II, 49), e precede il ritiro dei sensi. Il secondo capitolo della Haṭhapradīpikā tratta dapprima della respirazione a narici alterne ed elenca poi otto ritenzioni: Sūryabhedana, Ujjāyī, Sītkārī, Śītalī, Bhastrikā, Bhrāmarī, Mūrcchā, Plāvinī.',
       {
         elenco: [
           'Ujjāyī. L’aria passa dal naso producendo un lieve suono nella gola, che nella pratica dinamica accompagna l’intera sequenza.',
@@ -351,7 +358,7 @@ export const LEZIONI = traduci([
       'Un ordine elementare comprende alcuni minuti di respiro spontaneo, Ujjāyī, Nāḍī Śodhana, Bhrāmarī, una seduta silenziosa e Śavāsana; la seduta risulta più stabile quando il bacino è più alto delle ginocchia.',
       'Le tecniche rapide e forzate, come Kapālabhāti e Bhastrikā, e le ritenzioni prolungate compaiono fra le pratiche associate a eventi avversi nella letteratura medica, e poiché il loro apprendimento richiede la presenza di un insegnante il sito non le include nei blocchi pronti.',
     ],
-    fonti: [F.hyp, F.cramer],
+    fonti: [F.hyp, F.roots, F.cramer],
   },
   {
     id: 'prudenza',
@@ -386,16 +393,20 @@ export const LEZIONI = traduci([
 ]);
 export const SIGLE = traduci({
   DU: 'Darśana Upaniṣad',
+  PYŚ: 'Pātañjalayogaśāstra, gli Yogasūtra con il commento, a II, 46',
   PŚV: 'Pātañjalayogaśāstravivaraṇa, VIII secolo',
-  AS: 'Ahirbudhnya Saṃhitā, VII secolo',
+  AS: 'Ahirbudhnya Saṃhitā, di datazione discussa',
   V: 'Vimānārcanākalpa, X secolo',
-  GŚ: 'Gorakṣaśataka, X secolo circa',
+  YŚ: 'Yogaśāstra di Hemacandra, XI o XII secolo',
+  VS: 'Vasiṣṭhasaṃhitā, XIII secolo',
+  GŚ: 'Gorakṣaśataka, XIII secolo',
   VM: 'Vivekamārtaṇḍa, XIII secolo',
   ŚS: 'Śivasaṃhitā, XIV secolo',
-  HYP: 'Haṭhapradīpikā, 1400 circa',
-  GhS: 'Gheraṇḍasaṃhitā, XVII secolo',
+  HYP: 'Haṭhapradīpikā, XV secolo',
+  GhS: 'Gheraṇḍasaṃhitā, XVIII secolo',
   HR: 'Haṭharatnāvalī, XVII secolo',
-  BH: 'Baḥr al-ḥayāt, XVII secolo',
+  ḤH: 'Ḥawż al-ḥayāt, XV secolo',
+  BH: 'Baḥr al-ḥayāt, XVI secolo',
   HAP: 'Haṭhābhyāsapaddhati, XVIII secolo',
   ŚT: 'Śrītattvanidhi, XIX secolo',
   YS: 'Yogasūtra di Patañjali',

@@ -10,20 +10,33 @@ export const FONTI = traduci([
       [
         'Yogasūtra di Patañjali',
         'primi secoli d.C.',
-        'Definisce l’āsana come posizione stabile e comoda (II, 46), senza nominarne alcuna.',
+        'Definisce l’āsana come posizione stabile e comoda (II, 46), senza nominarne alcuna; il commento che accompagna i sūtra elenca dodici sedute.',
         null,
       ],
+      [
+        'Yogaśāstra di Hemacandra',
+        'XI o XII secolo',
+        'Il trattato jaina che descrive l’accosciata, il mezzo loto e una verticale sulla testa.',
+        null,
+      ],
+      ['Vasiṣṭhasaṃhitā', 'XIII secolo', 'Dieci āsana, fra cui il pavone e il gallo.', null],
       ['Vivekamārtaṇḍa', 'XIII secolo', 'Fra le più antiche attestazioni di Viparīta Karaṇī.', null],
       [
+        'Śivasaṃhitā',
+        'XIV secolo',
+        'Quattro āsana e dieci mudrā. Edizione critica e traduzione inglese di J. Mallinson, YogaVidya, 2007.',
+        null,
+      ],
+      [
         'Haṭhapradīpikā',
-        '1400 circa',
+        'XV secolo',
         'Quindici āsana nel primo capitolo, i bandha nel terzo. L’edizione critica in rete delle università di Oxford e Marburgo si fonda su oltre duecento manoscritti e comprende la traduzione inglese.',
         'https://yoga.ames.ox.ac.uk/hp/',
       ],
       ['Haṭharatnāvalī', 'XVII secolo', 'Elenco di ottantaquattro āsana.', null],
       [
         'Gheraṇḍasaṃhitā',
-        'XVII secolo',
+        'XVIII secolo',
         'Trentadue āsana. Traduzione di S. C. Vasu, 1895, nella Biblioteca universitaria di Heidelberg.',
         'https://digi.ub.uni-heidelberg.de/diglit/vasu1895',
       ],
@@ -60,8 +73,8 @@ export const FONTI = traduci([
       [
         'J. Mallinson, M. Singleton, Roots of Yoga',
         '2017',
-        'Antologia di testi tradotti e commentati, ordinata per temi.',
-        null,
+        'Antologia di testi tradotti e commentati, ordinata per temi. Il terzo capitolo, dedicato all’āsana, è la fonte principale delle attestazioni e delle datazioni riportate nelle schede.',
+        'https://www.penguin.co.uk/books/254332/roots-of-yoga-by-james-mallinson-mark-singleton/9780241253045',
       ],
       [
         'M. Singleton, Yoga Body',
@@ -86,6 +99,12 @@ export const FONTI = traduci([
         'B. K. S. Iyengar, Light on Yoga',
         '1966',
         'Il repertorio illustrato che ha stabilito nomi e forme per il pubblico internazionale.',
+        null,
+      ],
+      [
+        'B. K. S. Iyengar, Light on the Yoga Sūtras of Patañjali',
+        '1993',
+        'Commento agli Yogasūtra, che estende la definizione dell’āsana all’intero repertorio.',
         null,
       ],
       [
@@ -115,7 +134,7 @@ export const FONTI = traduci([
       [
         'Voce «List of asanas», Wikipedia',
         'elenco',
-        'Fonte della maggior parte delle attestazioni riportate nelle schede, alcune delle quali sono state corrette sulla base della Gheraṇḍasaṃhitā e della Haṭhapradīpikā.',
+        'Primo repertorio delle attestazioni riportate nelle schede, in seguito corrette e integrate sulla base di Roots of Yoga, della Gheraṇḍasaṃhitā e della Haṭhapradīpikā.',
         'https://en.wikipedia.org/wiki/List_of_asanas',
       ],
       [
@@ -132,10 +151,16 @@ export const FONTI = traduci([
       'Le opere da cui sono tratti i dati e i metodi delle quattro letture, il cui accostamento con le āsana è una scelta di questo sito.',
     opere: [
       [
-        'D. A. Winter, masse dei segmenti corporei',
-        'tabella',
-        'Le frazioni di massa usate per il baricentro, nella documentazione di Visual3D.',
-        'https://wiki.has-motion.com/Segment_Mass',
+        'D. A. Winter, Biomechanics and Motor Control of Human Movement',
+        '2009',
+        'Le masse e i baricentri dei segmenti corporei, il pendolo inverso, il lavoro e l’energia nel movimento.',
+        'https://onlinelibrary.wiley.com/book/10.1002/9780470549148',
+      ],
+      [
+        'M. L. Latash, V. M. Zatsiorsky, Biomechanics and Motor Control',
+        '2016',
+        'Il significato di termini quali rigidezza, lavoro, tono e postura, con i limiti dei modelli meccanici del corpo.',
+        'https://shop.elsevier.com/books/biomechanics-and-motor-control/latash/978-0-12-800384-8',
       ],
       [
         'Regole per le anse a forcina',

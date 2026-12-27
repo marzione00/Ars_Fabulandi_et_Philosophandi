@@ -38,6 +38,10 @@ export const fonti = traduci([
     'Euclide, Elementi, libro VII, proposizione 2, edizione di D. E. Joyce',
     'https://mathcs.clarku.edu/~djoyce/elements/bookVII/propVII2.html',
   ],
+  [
+    'M. Sipser, Introduction to the Theory of Computation, terza edizione, 2013, paragrafo 7.2',
+    'https://math.mit.edu/~sipser/book.html',
+  ],
 ]);
 
 /* ---------- Euclid ---------- */

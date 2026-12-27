@@ -51,6 +51,10 @@ export const fonti = traduci([
     'Traveling salesman problem, Cornell University Computational Optimization Open Textbook',
     'https://optimization.cbe.cornell.edu/index.php/Traveling_salesman_problem',
   ],
+  [
+    'M. Sipser, Introduction to the Theory of Computation, terza edizione, 2013, paragrafi 7.4 e 7.5',
+    'https://math.mit.edu/~sipser/book.html',
+  ],
 ]);
 
 /* ---------- the shortest order ---------- */

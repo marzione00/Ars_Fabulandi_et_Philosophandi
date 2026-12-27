@@ -42,6 +42,10 @@ export const fonti = traduci([
     'H. R. Brown, W. Myrvold, Boltzmann’s H-theorem, its limitations, and the birth of (fully) statistical mechanics',
     'https://arxiv.org/pdf/0809.1304',
   ],
+  [
+    'M. Li, P. Vitányi, An Introduction to Kolmogorov Complexity and Its Applications, quarta edizione, 2019, paragrafo 8.6',
+    'https://link.springer.com/book/9783030112981',
+  ],
 ]);
 
 /* ---------- collisions, and collisions played backwards ---------- */

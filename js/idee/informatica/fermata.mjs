@@ -41,6 +41,10 @@ export const fonti = traduci([
     'V. Angeltveit, An improved algorithm for checking the Collatz Conjecture, 2026',
     'https://arxiv.org/html/2602.10466v1',
   ],
+  [
+    'M. Sipser, Introduction to the Theory of Computation, terza edizione, 2013, paragrafi 4.2 e 5.1',
+    'https://math.mit.edu/~sipser/book.html',
+  ],
 ]);
 
 /* ---------- does it stop? ---------- */

@@ -548,7 +548,7 @@ savasana 5m`,
     figura: 'mayurasana',
     uso: 'Quattordici posizioni del primo capitolo.',
     testo:
-      'L’ordine segue quello del testo, composto intorno al 1400, che descrive quindici posizioni, delle quali è omessa Uttāna Kūrmāsana, e prescinde pertanto dai criteri con cui si compone una pratica. Le figure rappresentano le forme moderne, che in alcuni casi, come Vīrāsana, Kūrmāsana e Dhanurāsana, differiscono da quelle descritte.',
+      'L’ordine segue quello del testo, composto nel XV secolo, che descrive quindici posizioni, delle quali è omessa Uttāna Kūrmāsana, e prescinde pertanto dai criteri con cui si compone una pratica. Le figure rappresentano le forme moderne, che in alcuni casi, come Vīrāsana, Kūrmāsana e Dhanurāsana, differiscono da quelle descritte.',
     sezioni: [
       sezione(
         'Haṭhapradīpikā, capitolo I',

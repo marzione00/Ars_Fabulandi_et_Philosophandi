@@ -52,6 +52,10 @@ export const fonti = traduci([
   ],
   ['C. S. Calude, M. A. Stay, From Heisenberg to Gödel via Chaitin', 'https://arxiv.org/pdf/quant-ph/0402197'],
   ['Successione A232711, la regola 5x + 1, OEIS', 'https://oeis.org/A232711'],
+  [
+    'M. Li, P. Vitányi, An Introduction to Kolmogorov Complexity and Its Applications, quarta edizione, 2019, paragrafo 3.5.2',
+    'https://link.springer.com/book/9783030112981',
+  ],
 ]);
 
 /* ---------- the halting probability of a toy language ---------- */

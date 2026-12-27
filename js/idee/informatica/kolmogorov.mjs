@@ -47,6 +47,14 @@ export const fonti = traduci([
   ['M. Ferbus-Zanda, S. Grigorieff, Kolmogorov complexity in perspective', 'https://arxiv.org/pdf/0801.0354'],
   ['P. Grünwald, P. Vitányi, Algorithmic information theory', 'https://arxiv.org/pdf/0809.2754'],
   ['Voce «Berry paradox», Wikipedia', 'https://en.wikipedia.org/wiki/Berry_paradox'],
+  [
+    'M. Sipser, Introduction to the Theory of Computation, terza edizione, 2013, paragrafo 6.4',
+    'https://math.mit.edu/~sipser/book.html',
+  ],
+  [
+    'M. Li, P. Vitányi, An Introduction to Kolmogorov Complexity and Its Applications, quarta edizione, 2019, paragrafi 2.1 e 2.3',
+    'https://link.springer.com/book/9783030112981',
+  ],
 ]);
 
 /* ---------- the shortest program for a thousand digits ---------- */

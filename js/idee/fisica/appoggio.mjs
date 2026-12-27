@@ -23,6 +23,10 @@ export const testo = traduci([
   'e, moltiplicato per il peso, fornisce il lavoro che una spinta deve compiere. Per una persona di 70 chilogrammi in equilibrio su un solo piede, con una base di 10 centimetri, l’innalzamento è di un millimetro e il lavoro inferiore a un joule; con le gambe divaricate, i piedi a 110 centimetri di distanza e il busto flesso, il baricentro deve innalzarsi di 27 centimetri, per un lavoro di 184 joule, e l’angolo critico passa da 2,6 a 52 gradi.',
   {titolo: 'I limiti del modello rigido'},
   'Una persona mantiene l’equilibrio su un piede solo anche per alcuni minuti, sebbene il margine sia di appena due gradi e mezzo e un armadio dotato dello stesso margine si rovescerebbe alla minima vibrazione del pavimento. La differenza è dovuta alle correzioni continue, in quanto la caviglia sposta il centro di pressione sotto il piede, mentre il bacino e le braccia riconducono il baricentro sopra la base, e il calcolo determina l’ampiezza entro la quale tali correzioni devono risultare efficaci.',
+  {titolo: 'Il centro di pressione e il baricentro'},
+  'Il meccanismo delle correzioni si ricava dallo stesso bilancio dei momenti. Nella stazione eretta il corpo ruota attorno alle caviglie, dalle quali il baricentro dista in orizzontale x e in verticale h; il peso W tende a farlo cadere in avanti con un momento W · x, mentre la reazione del pavimento, che nella stazione quieta è pari al peso ed è applicata nel centro di pressione, a distanza p, vi si oppone con un momento W · p. La differenza dei due momenti uguaglia il prodotto dell’inerzia I per l’accelerazione angolare, la quale, per piccole oscillazioni, vale x″/h:',
+  {formula: 'I · x″/h = W (x − p),   da cui   p − x = −(I/Wh) · x″'},
+  'Per arrestare una caduta in avanti, che richiede un’accelerazione diretta all’indietro, il centro di pressione deve dunque oltrepassare il baricentro, e l’equilibrio di una persona ferma consiste in un inseguimento continuo, nel quale il primo oscilla attorno al secondo con ampiezza maggiore. Latash e Zatsiorsky ricordano che il pendolo inverso è una semplificazione, poiché il corpo dispone di molte articolazioni e il punto attorno al quale oscilla migra a sua volta nel tempo.',
 ]);
 
 export const nesso = traduci([
@@ -35,6 +39,14 @@ export const fonti = traduci([
   [
     'Stability and Critical Angle of a Box, Wolfram Demonstrations Project',
     'https://demonstrations.wolfram.com/StabilityAndCriticalAngleOfABox/',
+  ],
+  [
+    'D. A. Winter, Biomechanics and Motor Control of Human Movement, quarta edizione, 2009, paragrafi 5.2.8 e 5.2.9',
+    'https://onlinelibrary.wiley.com/book/10.1002/9780470549148',
+  ],
+  [
+    'M. L. Latash, V. M. Zatsiorsky, Biomechanics and Motor Control, 2016, paragrafo 14.3',
+    'https://shop.elsevier.com/books/biomechanics-and-motor-control/latash/978-0-12-800384-8',
   ],
 ]);
 

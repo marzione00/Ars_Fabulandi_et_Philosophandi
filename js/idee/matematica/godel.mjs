@@ -51,6 +51,10 @@ export const fonti = traduci([
   ],
   ['Y. Cheng, Current research on Gödel’s incompleteness theorems', 'https://arxiv.org/pdf/2009.04887'],
   ['Voce «Presburger arithmetic», Wikipedia', 'https://en.wikipedia.org/wiki/Presburger_arithmetic'],
+  [
+    'M. Sipser, Introduction to the Theory of Computation, terza edizione, 2013, paragrafo 6.2',
+    'https://math.mit.edu/~sipser/book.html',
+  ],
 ]);
 
 /* ---------- formulas as numbers ---------- */

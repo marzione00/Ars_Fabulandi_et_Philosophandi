@@ -167,7 +167,7 @@ export const CORRISPONDENZE = traduci({
     regge:
       'La curvatura all’indietro aumenta fino ai 111 gradi di Uṣṭrāsana, si mantiene elevata negli archi successivi e si annulla in Bālāsana, che presenta una flessione di 54 gradi, analogamente a quanto accade in una molla che si avvolge, dove l’energia accumulata cresce con il quadrato dell’angolo e viene infine restituita.',
     limite:
-      'La schiena è una catena di vertebre mossa da muscoli, e nessuna costante elastica può descriverla nel suo insieme.',
+      'La schiena è una catena di vertebre mossa da muscoli, la cui attivazione modifica la resistenza delle articolazioni anche a parità di angolo, cosicché nessuna costante elastica può descriverla nel suo insieme.',
     grado: 'immagine',
     pratica: 'Dopo l’arco più profondo è opportuno prolungare Bālāsana, che corrisponde alla fase di scarico.',
   },

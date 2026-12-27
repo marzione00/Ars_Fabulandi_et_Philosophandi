@@ -34,6 +34,10 @@ export const fonti = traduci([
     'D. Evans, Notes: Pushdown Automata, University of Virginia',
     'https://www.cs.virginia.edu/evans/cs302/classes/notes-pda.pdf',
   ],
+  [
+    'M. Sipser, Introduction to the Theory of Computation, terza edizione, 2013, paragrafi 1.4 e 2.2',
+    'https://math.mit.edu/~sipser/book.html',
+  ],
 ]);
 
 /* ---------- out and back: a counter with k states and a stack ---------- */

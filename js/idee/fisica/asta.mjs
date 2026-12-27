@@ -6,7 +6,7 @@ import {tr, traduci} from '../../nucleo/lingua.mjs';
 
 export const testo = traduci([
   'Con un poco di esercizio quasi chiunque riesce a mantenere una scopa in equilibrio verticale sul palmo della mano, mentre con una matita la prova fallisce sistematicamente; e sebbene si sia portati ad attribuire la differenza al peso, dal momento che la scopa è il più pesante dei due oggetti, il calcolo dimostra che la massa è ininfluente e che la durata della caduta dipende dalla sola lunghezza.',
-  'Un’asta appoggiata sul palmo è in equilibrio soltanto nella posizione esattamente verticale, poiché a ogni minima inclinazione il peso tende ad accrescerla e la mano deve spostarsi per ricondurre l’appoggio sotto il baricentro. Fra la percezione visiva dell’inclinazione e l’inizio del movimento trascorrono circa due decimi di secondo, durante i quali la caduta prosegue senza correzione, cosicché il controllo riesce soltanto se in tale intervallo l’inclinazione rimane contenuta.',
+  'Un’asta appoggiata sul palmo è in equilibrio soltanto nella posizione esattamente verticale, poiché a ogni minima inclinazione il peso tende ad accrescerla e la mano deve spostarsi per ricondurre l’appoggio sotto il baricentro. Fra la percezione visiva dell’inclinazione e l’inizio di una correzione volontaria trascorrono circa due decimi di secondo, durante i quali la caduta prosegue senza correzione, cosicché il controllo riesce soltanto se in tale intervallo l’inclinazione rimane contenuta.',
   {esperimento: true},
   {titolo: 'L’equazione della caduta'},
   'Si consideri un’asta uniforme di massa m e lunghezza L, inclinata di un angolo θ rispetto alla verticale e libera di ruotare attorno all’estremo appoggiato: il peso mg, applicato nel punto medio, a distanza L/2 dall’appoggio, esercita un momento pari a mg(L/2) sin θ, nullo quando l’asta è verticale e massimo quando è orizzontale.',
@@ -28,7 +28,7 @@ export const testo = traduci([
 
 export const nesso = traduci([
   'Negli appoggi sulle mani il corpo si trova nella condizione dell’asta corta, poiché in Bakāsana l’altezza del baricentro è pari al 30 per cento della statura, contro il 57 della stazione eretta; supponendo l’intera massa concentrata nel baricentro, il tempo di caduta si riduce al 72 per cento, e la correzione deve intervenire con maggiore prontezza.',
-  'Il modello trascura la larghezza dell’appoggio, esaminata in un’[[appoggio|altra pagina]], e l’azione delle dita, che spostano di continuo il centro di pressione.',
+  'Il modello trascura la larghezza dell’appoggio, esaminata in un’[[appoggio|altra pagina]], l’azione delle dita, che spostano di continuo il centro di pressione, e le risposte automatiche dei muscoli, che nella postura intervengono dopo un tempo compreso fra 50 e 100 millisecondi, in anticipo sulla correzione volontaria, per la quale ne occorrono da 150 a 200.',
 ]);
 
 export const fonti = traduci([
@@ -40,6 +40,10 @@ export const fonti = traduci([
   [
     'T. Insperger, J. Milton, ritardo di reazione negli esperti, 2017',
     'https://hbrg.mm.bme.hu/publications/2017_Insperger-Milton_jerk-limitation_IUTAM.pdf',
+  ],
+  [
+    'M. L. Latash, V. M. Zatsiorsky, Biomechanics and Motor Control, 2016, paragrafi 6.5 e 14.7',
+    'https://shop.elsevier.com/books/biomechanics-and-motor-control/latash/978-0-12-800384-8',
   ],
 ]);
 

@@ -37,6 +37,14 @@ export const fonti = traduci([
     'https://www.cse.iitk.ac.in/users/satyadev/au17/intro.pdf',
   ],
   ['Voce «Pigeonhole principle», Wikipedia', 'https://en.wikipedia.org/wiki/Pigeonhole_principle'],
+  [
+    'M. Sipser, Introduction to the Theory of Computation, terza edizione, 2013, paragrafo 6.4',
+    'https://math.mit.edu/~sipser/book.html',
+  ],
+  [
+    'M. Li, P. Vitányi, An Introduction to Kolmogorov Complexity and Its Applications, quarta edizione, 2019, paragrafo 2.2',
+    'https://link.springer.com/book/9783030112981',
+  ],
 ]);
 
 /* ---------- messages and drawers ---------- */
