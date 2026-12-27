@@ -12,10 +12,10 @@ export const testo = traduci([
   {esperimento: true},
   'Le cifre di pi greco offrono l’esempio più istruttivo, poiché un programma di compressione non vi individua alcuna regolarità, e l’aspetto è quello di una successione casuale; le genera tuttavia un programma di due righe, e la loro complessità è di conseguenza bassa.',
   {titolo: 'L’indipendenza dal linguaggio'},
-  'La definizione sembra dipendere dal linguaggio prescelto. Se ne considerino due: nel secondo è possibile scrivere un interprete del primo, ossia un programma che ne legga i programmi e li esegua, la cui lunghezza si indicherà con c.',
+  'La definizione sembra dipendere dal linguaggio prescelto, e per valutarne l’effetto se ne considerino due, nel secondo dei quali sia possibile scrivere un interprete del primo, ossia un programma che ne legga i programmi e li esegua, la cui lunghezza si indicherà con c.',
   {
     conclusione:
-      'Ogni programma del primo linguaggio, preceduto dall’interprete, diviene un programma del secondo, cosicché la complessità misurata nel secondo supera quella misurata nel primo al massimo di c, e scambiando i ruoli si ottiene il limite opposto. Le due misure differiscono pertanto per una quantità limitata, trascurabile quando i messaggi sono molto lunghi.',
+      'Ogni programma del primo linguaggio, preceduto dall’interprete, diviene un programma del secondo, cosicché la complessità misurata nel secondo supera quella misurata nel primo al massimo di c, e scambiando i ruoli si ottiene il limite opposto: le due misure differiscono pertanto per una quantità limitata, trascurabile quando i messaggi sono molto lunghi.',
   },
   {titolo: 'Il paradosso di Berry'},
   'L’espressione «il più piccolo numero che non si può definire con meno di venti parole» definisce un numero, benché le parole che la compongono siano quattordici. Il paradosso, che prende il nome da G. G. Berry, bibliotecario di Oxford, si risolve osservando che il verbo «definire» è troppo vago; quando lo si sostituisce con «calcolare mediante un programma» la vaghezza scompare, e il paradosso si trasforma in una dimostrazione.',
@@ -31,7 +31,7 @@ export const testo = traduci([
   'Il programma B trova sempre il messaggio cercato, poiché i programmi di lunghezza non superiore a n sono in numero finito, mentre i messaggi sono infiniti. Se ne esamini ora la lunghezza: B contiene il programma che calcola K, poche altre istruzioni e il numero n, e mentre le prime due parti hanno una lunghezza fissa, la scrittura di n occupa uno spazio ridottissimo, sette cifre per un milione, dieci per un miliardo.',
   {
     conclusione:
-      'Per n sufficientemente grande, B è più breve di n, e scrive tuttavia un messaggio di complessità maggiore di n, che per definizione nessun programma di lunghezza non superiore a n può scrivere. La contraddizione dimostra la falsità dell’unica ipotesi formulata: nessun programma calcola K.',
+      'Per n sufficientemente grande, B è più breve di n, e scrive tuttavia un messaggio di complessità maggiore di n, che per definizione nessun programma di lunghezza non superiore a n può scrivere, e la contraddizione dimostra la falsità dell’unica ipotesi formulata: nessun programma calcola K.',
   },
   {titolo: 'Le stime per eccesso'},
   'Un limite superiore è sempre disponibile, giacché lo fornisce qualunque programma che scriva x, e tale è appunto la funzione dei programmi di compressione; manca invece un criterio generale per riconoscere il valore minimo. Si potrebbero esaminare tutti i programmi più brevi, se fosse possibile stabilire quali non si arrestino mai, ma lo impedisce il [[fermata|problema della fermata]].',
@@ -40,7 +40,7 @@ export const testo = traduci([
 
 export const nesso = traduci([
   'Le posizioni sedute della prima serie sono descritte da ventisette voci e da una regola, che prescrive lo stesso passaggio fra un lato e l’altro e fra una posizione e la successiva; applicandola alla lettera si ottengono centoquarantanove passi. Il testo della serie è dunque un programma che la genera, e la sua lunghezza costituisce un limite superiore alla complessità.',
-  'L’esistenza di un testo più breve può essere accertata soltanto esibendolo; occorre inoltre ricordare che la misura prescinde dalla difficoltà di esecuzione, poiché il primo saluto, breve da descrivere, richiede mesi di apprendimento.',
+  'L’esistenza di un testo più breve può essere accertata soltanto esibendolo; occorre inoltre ricordare che la misura prescinde dalla difficoltà di esecuzione, poiché una sequenza breve da descrivere può essere difficile da eseguire.',
 ]);
 
 export const fonti = traduci([

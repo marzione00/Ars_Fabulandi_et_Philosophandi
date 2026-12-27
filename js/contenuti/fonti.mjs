@@ -3,14 +3,20 @@ import {traduci} from '../nucleo/lingua.mjs';
 
 export const FONTI = traduci([
   {
-    titolo: 'Testi sanscriti',
+    titolo: 'Testi premoderni',
     presentazione:
-      'Le opere in cui le āsana sono nominate o descritte, con il rinvio, quando esiste, a un’edizione o a una traduzione consultabile.',
+      'Le opere in cui le āsana sono nominate o descritte, in sanscrito salvo diversa indicazione, con il rinvio, quando esiste, a un’edizione o a una traduzione consultabile.',
     opere: [
       [
         'Yogasūtra di Patañjali',
         'primi secoli d.C.',
         'Definisce l’āsana come posizione stabile e comoda (II, 46), senza nominarne alcuna; il commento che accompagna i sūtra elenca dodici sedute.',
+        null,
+      ],
+      [
+        'Vimānārcanākalpa',
+        'X secolo',
+        'La più antica attestazione finora individuata di una posizione diversa dalla seduta, Mayūrāsana.',
         null,
       ],
       [
@@ -20,6 +26,12 @@ export const FONTI = traduci([
         null,
       ],
       ['Vasiṣṭhasaṃhitā', 'XIII secolo', 'Dieci āsana, fra cui il pavone e il gallo.', null],
+      [
+        'Gorakṣaśataka',
+        'XIII secolo',
+        'La più antica fonte registrata per Siddhāsana, e una delle prime che insegnano i tre bandha.',
+        null,
+      ],
       ['Vivekamārtaṇḍa', 'XIII secolo', 'Fra le più antiche attestazioni di Viparīta Karaṇī.', null],
       [
         'Śivasaṃhitā',
@@ -32,6 +44,18 @@ export const FONTI = traduci([
         'XV secolo',
         'Quindici āsana nel primo capitolo, i bandha nel terzo. L’edizione critica in rete delle università di Oxford e Marburgo si fonda su oltre duecento manoscritti e comprende la traduzione inglese.',
         'https://yoga.ames.ox.ac.uk/hp/',
+      ],
+      [
+        'Ḥawż al-ḥayāt',
+        'XV secolo',
+        'Versione araba di un’opera indiana perduta, l’Amṛtakuṇḍa, dalla quale deriva il Baḥr al-ḥayāt.',
+        null,
+      ],
+      [
+        'Baḥr al-ḥayāt',
+        'XVI secolo',
+        'Trattato persiano di Muḥammad Ghawth, maestro sufi, composto intorno al 1550, che dedica alle posizioni il quarto capitolo. Traduzione inglese di C. W. Ernst, Smithsonian Institution.',
+        'https://asia.si.edu/?p=8389',
       ],
       ['Haṭharatnāvalī', 'XVII secolo', 'Elenco di ottantaquattro āsana.', null],
       [
@@ -94,6 +118,12 @@ export const FONTI = traduci([
         'anni Trenta',
         'Il manuale della scuola di Mysore da cui discendono Ashtanga e Iyengar.',
         'https://terebess.hu/english/Yoga-Makaranda.pdf',
+      ],
+      [
+        'Theos Bernard, Hatha Yoga',
+        '1944',
+        'Il resoconto illustrato di un praticante occidentale, più antica fonte registrata per Karṇapīḍāsana.',
+        null,
       ],
       [
         'B. K. S. Iyengar, Light on Yoga',

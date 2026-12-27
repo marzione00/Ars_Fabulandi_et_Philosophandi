@@ -1,7 +1,7 @@
 # Provenienza e licenze
 
 - **Testi, codice, figure:** © 2026 Marzio De Corato, [CC BY-NC-SA 4.0](LICENSE).
-- **Aspetto:** da [Ars Programmandi](https://github.com/marzione00/R_Lab) di Marzio De Corato, che segue SistemiLab di Marzio De Corato e Danilo Bruschi, CC BY-NC-SA 4.0. `css/tema.css` e `css/firma.css` sono copie con i soli caratteri cambiati; `css/pagine.css` e `css/compositore.css` sono adattamenti.
+- **Aspetto:** da [Ars Programmandi](https://github.com/marzione00/Ars_Programmandi) di Marzio De Corato, che segue SistemiLab di Marzio De Corato e Danilo Bruschi, CC BY-NC-SA 4.0. `css/tema.css` e `css/firma.css` sono copie con i soli caratteri cambiati; `css/pagine.css` e `css/compositore.css` sono adattamenti.
 - **Sfondo:** `js/sfondo.js` è un adattamento dell’«alveare» di SistemiLab, © 2026 Marzio De Corato e Danilo Bruschi, CC BY-NC-SA 4.0. Esagoni sostituiti da cerchi intrecciati, nodi da fiori di loto, onde da un respiro.
 - **Repertorio:** l’elenco di partenza e le chiavi vengono da [YogaAsanaLaTex](https://github.com/marzione00/YogaAsanaLaTex), dello stesso autore. Le figure di questa repository sono tutte nuove.
 - **Schede e lezioni:** testi originali. Attestazioni, conteggi dei vinyāsa, elenchi delle serie e dati sulla sicurezza vengono dalle opere citate in fondo a ogni lezione.

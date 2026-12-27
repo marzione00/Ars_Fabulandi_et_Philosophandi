@@ -384,11 +384,11 @@ export const LEZIONI = traduci([
     sommario: 'La più antica fonte registrata per ciascuna posizione, dal commento agli Yogasūtra al Novecento.',
     figure: ['padmasana', 'mayurasana', 'sirsasana', 'paschimottanasana', 'vrksasana', 'trikonasana'],
     testo: [
-      'La cronologia ordina le duecentotredici posizioni del repertorio, escluse le tecniche del respiro e i saluti, secondo la più antica fonte che gli elenchi consultati registrano per ciascuna. Una data così ottenuta è un limite superiore: la posizione esisteva al più tardi in quel momento, e può essere più antica del testo che la nomina.',
+      'La cronologia ordina le duecentotredici posizioni del repertorio, escluse le tecniche del respiro e i saluti, secondo la più antica fonte che gli elenchi consultati registrano per ciascuna. Una data così ottenuta è un limite superiore, poiché la posizione, purché il nome designi la stessa forma, esisteva al più tardi in quel momento e può essere più antica del testo che la nomina.',
       {cronologia: 'barre'},
       'Centocinquantuno posizioni hanno una fonte collocabile in un periodo, e fra queste cinquantatré ne hanno una anteriore al Novecento, il cui inizio è segnato nel disegno dalla linea tratteggiata. Sukhāsana compare per la prima volta in un testo di datazione discussa, e per le rimanenti sessantuno gli elenchi non indicano alcuna fonte.',
       {titolo: 'Dalla seduta al repertorio'},
-      'Le cinque posizioni più antiche, enumerate nel commento agli Yogasūtra, sono tutte sedute, in quanto destinate alla meditazione. Fra il X e il XIV secolo si aggiungono altre sedute, i primi appoggi sulle mani, Mayūrāsana e Kukkuṭāsana, la verticale sulla testa, Viparīta Karaṇī e Paścimottānāsana. In seguito il numero delle āsana tende a crescere, pur con differenze notevoli da un testo all’altro, come risulta dal confronto fra le opere.',
+      'Il commento agli Yogasūtra enumera dodici sedute, destinate alla meditazione, cinque delle quali sono comprese nel repertorio e ne costituiscono le posizioni più antiche. Fra il X e il XIV secolo si aggiungono altre sedute, i primi appoggi sulle mani, Mayūrāsana e Kukkuṭāsana, la verticale sulla testa, Viparīta Karaṇī e Paścimottānāsana, mentre in seguito il numero delle āsana tende a crescere, pur con differenze notevoli da un testo all’altro, come risulta dal confronto fra le opere.',
       {
         tabella: [
           ['Opera', 'Secolo', 'Āsana'],
@@ -401,7 +401,7 @@ export const LEZIONI = traduci([
           ['Haṭhābhyāsapaddhati', 'XVIII', '112'],
         ],
       },
-      'I conteggi sono quelli proposti da Jason Birch, mentre i secoli seguono Mallinson e Singleton. Le due cronologie divergono in alcuni casi, poiché Birch assegna al XV secolo la Śivasaṃhitā, qui collocata nel XIV.',
+      'I conteggi sono quelli proposti da Jason Birch, mentre i secoli seguono Mallinson e Singleton; le due cronologie divergono in alcuni casi, poiché Birch assegna al XV secolo la Śivasaṃhitā, qui collocata nel XIV.',
       {titolo: 'Le posizioni in piedi'},
       'Delle quarantotto posizioni in piedi e in equilibrio soltanto sette possiedono una fonte anteriore al Novecento, in alcuni casi con riserva: Tāḍāsana, come kāyotsarga, la stazione immobile dell’ascesi jaina; Utkaṭāsana, come accosciata; Adho Mukha Śvānāsana, con il nome di Gajāsana; Vṛkṣāsana e Garuḍāsana, nella Gheraṇḍasaṃhitā; Durvāsāsana e Trivikramāsana, nella Haṭhābhyāsapaddhati, la seconda in altra forma. Venti compaiono negli elenchi con la scuola di Mysore, a partire dagli anni Trenta, fra cui i triangoli e i guerrieri, in accordo con la tesi di Mark Singleton, che attribuisce al Novecento l’origine della maggior parte di esse.',
       {titolo: 'Come leggere le date'},
@@ -483,7 +483,7 @@ export const LEZIONI = traduci([
   },
 ]);
 export const SIGLE = traduci({
-  DU: 'Darśana Upaniṣad',
+  DU: 'Darśana Upaniṣad, di datazione discussa',
   PYŚ: 'Pātañjalayogaśāstra, gli Yogasūtra con il commento, a II, 46',
   PŚV: 'Pātañjalayogaśāstravivaraṇa, VIII secolo',
   AS: 'Ahirbudhnya Saṃhitā, di datazione discussa',
@@ -501,7 +501,7 @@ export const SIGLE = traduci({
   HAP: 'Haṭhābhyāsapaddhati, XVIII secolo',
   ŚT: 'Śrītattvanidhi, XIX secolo',
   YS: 'Yogasūtra di Patañjali',
-  TK: 'scuola di T. Krishnamacharya, XX secolo',
-  TB: 'Theos Bernard, Hatha Yoga',
+  TK: 'scuola di T. Krishnamacharya, dagli anni Trenta',
+  TB: 'Theos Bernard, Hatha Yoga, 1944',
   LoY: 'B. K. S. Iyengar, Light on Yoga, 1966',
 });

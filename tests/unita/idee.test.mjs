@@ -110,6 +110,41 @@ test('piega: la tabella e la lettura trovano le stesse coppie', async () => {
   assert.equal(tabella(5, (i, j) => i === 0 && j === 4).forme, 2);
 });
 
+test('catena: le curvature citate sono quelle delle figure', async () => {
+  const {nesso} = await chimica('catena');
+  const c = ['shalabhasana', 'kapotasana', 'supta-vajrasana'].map(k => L.MECC[k][1]);
+  for (const x of c) assert.match(nesso[0], new RegExp(`(?<!\\d)${x}(?!\\d)`), String(x));
+  const v = blocco('estensioni').sezioni[0].a.map(a => L.MECC[a.k][1]);
+  const cali = v.slice(0, v.indexOf(c[1])).filter((x, i) => i && x < v[i - 1]);
+  assert.equal(cali.length, 2, 'le due interruzioni della crescita');
+});
+
+test('scacchiera: le disposizioni di trenta tessere sono quelle citate', async () => {
+  // Matchings counted square by square; stato: which of the next eight squares are already covered.
+  let stati = new Map([[0, [1]]]);
+  const tolta = n => n === 0 || n === 63;
+  for (let n = 0; n < 64; n++) {
+    const nuovi = new Map();
+    const somma = (stato, p, tessere) => {
+      const q = nuovi.get(stato) ?? [];
+      p.forEach((x, i) => (q[i + tessere] = (q[i + tessere] ?? 0) + (x ?? 0)));
+      nuovi.set(stato, q);
+    };
+    for (const [stato, p] of stati) {
+      const resto = stato >> 1;
+      somma(resto, p, 0);
+      if (stato & 1 || tolta(n)) continue;
+      if (n % 8 < 7 && !(resto & 1) && !tolta(n + 1)) somma(resto | 1, p, 1);
+      if (n < 56 && !tolta(n + 8)) somma(resto | 128, p, 1);
+    }
+    stati = nuovi;
+  }
+  const p = stati.get(0);
+  assert.equal(p[31] ?? 0, 0);
+  assert.equal(p[30], 355644584);
+  const {testo} = await matematica('scacchiera');
+  assert.ok(JSON.stringify(testo).includes('più di 355 milioni'));
+});
 test('primi: il prodotto dei primi sei, più uno', async () => {
   const {scomponi} = await matematica('primi');
   assert.deepEqual(scomponi(30031), [59, 509]);
@@ -199,6 +234,17 @@ test('commesso: il metodo esatto non è mai peggiore dello scambio', async () =>
   assert.ok(lungo(D, heldKarp(D)) <= lungo(D, dueOpt(D, base)) + 1e-9);
   assert.ok(lungo(D, dueOpt(D, base)) < lungo(D, base));
   for (const x of [lungo(D, heldKarp(D)), lungo(D, base)]) assert.ok(nesso[0].includes(` ${Math.round(x)}`), String(x));
+});
+test('commesso: il disegno ingrandito rimane nel riquadro e conserva le proporzioni', async () => {
+  const {ingrandito, piano} = await informatica('commesso');
+  for (const id of ['estensioni', 'in-piedi', 'serie-2']) {
+    const {P} = piano(id);
+    const {Q} = ingrandito(P, 25);
+    for (const [x, y] of Q) assert.ok(x > 14 && x < 246 && y > 14 && y < 134, `${id}: ${x}, ${y}`);
+    const d = (v, i) => Math.hypot(v[i][0] - v[0][0], v[i][1] - v[0][1]);
+    const f = d(Q, 1) / d(P, 1);
+    for (let i = 2; i < P.length; i++) vicino(d(Q, i), f * d(P, i), 1e-6);
+  }
 });
 test('ricorsione: il programma scrive sé stesso, e con altri comandi dispone del proprio testo', async () => {
   const {COMANDI, D, esegui, programma, testo} = await informatica('ricorsione');

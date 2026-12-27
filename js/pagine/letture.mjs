@@ -75,7 +75,7 @@ const TACE = {
   informatica: q =>
     L.motivo(L.distesa(q).map(a => a.k))
       ? ''
-      : tr`Messaggio: nessun passaggio si ripete, e non è possibile alcuna abbreviazione.`,
+      : tr`Messaggio: nessun passaggio si ripete, e manca una ripetizione da cui ricavare un’abbreviazione.`,
 };
 
 const quarto = (campo, titolo, testo, corpo, dati) => ({campo, titolo, testo, corpo, dati});

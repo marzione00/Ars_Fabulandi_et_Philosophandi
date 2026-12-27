@@ -25,8 +25,8 @@ export const testo = traduci([
 ]);
 
 export const nesso = traduci([
-  'Nelle estensioni della serie intermedia la curvatura della schiena cresce fino a Kapotāsana, diminuisce in Supta Vajrāsana e scompare nella posizione seguente, che flette la schiena, con un andamento complessivo simile a quello della sostanza B, che si accumula e viene poi consumata.',
-  'L’analogia è limitata alla forma della curva, poiché fra le posizioni non opera alcuna legge di velocità e i tempi sono stabiliti dalla scuola.',
+  'Nelle estensioni della serie intermedia la curvatura della schiena passa dai 26 gradi di Śalabhāsana al massimo di 140 in Kapotāsana, pur diminuendo due volte lungo il percorso, scende a 103 in Supta Vajrāsana e scompare nella posizione seguente, che flette la schiena, con un andamento complessivo simile a quello della sostanza B, che si accumula e viene poi consumata.',
+  'L’analogia è limitata alla forma complessiva della curva, poiché fra le posizioni non opera alcuna legge di velocità e i tempi sono stabiliti dalla scuola.',
 ]);
 
 export const fonti = traduci([

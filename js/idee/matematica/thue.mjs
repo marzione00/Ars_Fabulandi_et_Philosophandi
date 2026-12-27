@@ -57,6 +57,7 @@ export function esperimento() {
     'aria-label': tr`Qualità di ogni turno, per lato`,
   });
   const nota = h('p', {class: 'reading-line', role: 'status'});
+  const LETTERE = [tr`destra`, tr`sinistra`].map(x => x[0].toUpperCase());
   const scelta = h('div', {class: 'chips', role: 'group', 'aria-label': tr`Ordine dei turni`});
   let modo = 'alterna';
   const mostra = () => {
@@ -77,7 +78,7 @@ export function esperimento() {
           fill: x ? 'var(--campo)' : 'var(--gold)',
           'fill-opacity': 0.85,
         }),
-        scritta(8 + i * w + w / 2, 90, x ? 'S' : 'D', {fill: x ? 'var(--campo)' : 'var(--gold)'}),
+        scritta(8 + i * w + w / 2, 90, LETTERE[x], {fill: x ? 'var(--campo)' : 'var(--gold)'}),
       ]),
     );
     scelta.replaceChildren(

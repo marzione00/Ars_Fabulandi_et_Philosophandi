@@ -41,6 +41,14 @@ def test_ogni_pagina_e_in_inglese(inglese):
     assert p.title().endswith('Vinyāsa Vidyā')
 
 
+def test_iniziali_dei_lati_e_nomi_ripetuti(inglese):
+    p = inglese.vai('idea-thue')
+    lettere = p.locator('.trial svg text').all_text_contents()
+    assert set(lettere) == {'R', 'L'}
+    inglese.vai('asana-vrksasana')
+    assert 'Other names' not in p.inner_text('main:visible')
+
+
 def test_comporre_e_stampare_in_inglese(inglese):
     p = inglese.vai('sequenze')
     p.locator('#sequenza-sedute').get_by_role('link', name='Open a copy in the composer').click()

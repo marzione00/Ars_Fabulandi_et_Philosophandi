@@ -119,6 +119,7 @@ function conteggio([, quanti, posizione]) {
   return tr`${quanti} in tutto; la posizione si raggiunge al numero ${numeri}`;
 }
 function fatti(a, s) {
+  const altri = (a.e ?? '').split(', ').filter(x => x && !a.i.split(', ').includes(x)); // in English some repeat the name
   const righe = [
     [tr`Nome`, s.s],
     s.d && ['Dṛṣṭi', [...s.d].map(x => `${DRSTI[x][0]}, ${DRSTI[x][1]}`).join('; ')],
@@ -127,7 +128,7 @@ function fatti(a, s) {
     s.o && [tr`Attestazione`, ...sigle(s.o)],
     [tr`Livello`, LIVELLI[a.g]],
     [tr`Lati`, a.d ? tr`si esegue a destra e a sinistra` : tr`simmetrica`],
-    a.e && [tr`Altri nomi`, a.e],
+    altri.length && [tr`Altri nomi`, altri.join(', ')],
   ];
   return h(
     'dl',

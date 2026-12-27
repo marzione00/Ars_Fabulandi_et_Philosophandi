@@ -5,7 +5,7 @@ import {tr, traduci} from '../../nucleo/lingua.mjs';
 
 export const testo = traduci([
   'Una scacchiera di 64 caselle può essere ricoperta con 32 tessere del domino, ciascuna delle quali occupa due caselle adiacenti. Eliminando due angoli opposti rimangono 62 caselle, lo spazio esatto per 31 tessere, e nel 1946 il filosofo Max Black propose il problema di stabilire se il ricoprimento sia ancora possibile.',
-  'È opportuno compiere qualche tentativo prima di proseguire: di norma si collocano 30 tessere e rimangono scoperte due caselle lontane fra loro, e poiché la ripetizione della prova conduce allo stesso esito, nasce il sospetto che il ricoprimento sia impossibile, sospetto che non esclude tuttavia la riuscita di un tentativo più accorto, essendo le disposizioni possibili nell’ordine dei milioni.',
+  'È opportuno compiere qualche tentativo prima di proseguire: di norma si collocano 30 tessere e rimangono scoperte due caselle lontane fra loro, e poiché la ripetizione della prova conduce allo stesso esito, nasce il sospetto che il ricoprimento sia impossibile, sospetto che non esclude tuttavia la riuscita di un tentativo più accorto, essendo le disposizioni di 30 tessere più di 355 milioni.',
   {esperimento: true},
   {titolo: 'Il ruolo dei colori'},
   'La soluzione dipende da un elemento che l’enunciato del problema omette, poiché in apparenza ornamentale, ossia l’alternanza dei due colori delle caselle: due caselle adiacenti hanno sempre colori diversi, e una tessera, comunque collocata e orientata, ne copre dunque una chiara e una scura.',
@@ -26,7 +26,7 @@ export const testo = traduci([
 ]);
 
 export const nesso = traduci([
-  'Nella sequenza dei saluti completi si conserva la parità dei lati, poiché ogni posizione eseguita a destra è seguita dalla corrispondente a sinistra e la differenza fra i due conteggi ritorna a zero al termine di ciascun giro; quando la pratica si interrompe a metà, la differenza è uguale a uno, e nessuna aggiunta di posizioni simmetriche può annullarla.',
+  'Nella sequenza dei saluti completi si conserva l’equilibrio fra i lati, poiché ogni posizione eseguita a destra è seguita dalla corrispondente a sinistra e la differenza fra i due conteggi ritorna a zero al termine di ciascun giro; quando la pratica si interrompe a metà, la differenza è uguale a uno, e nessuna aggiunta di posizioni simmetriche può annullarla.',
   'Ricercare che cosa rimanga costante nel passaggio da una posizione all’altra è comunque un utile esercizio di osservazione, nel quale la costanza sarà soltanto approssimativa e proprio lo scarto offrirà le informazioni più significative.',
 ]);
 

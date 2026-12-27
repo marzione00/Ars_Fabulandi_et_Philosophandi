@@ -1,8 +1,6 @@
 {
   "Passo irrazionale": "Irrational step",
-  "Lo spazio è indecomponibile e la traiettoria lo ricopre per intero.": "The space is indecomposable, and the trajectory covers it entirely.",
   "Dilata e ripiega": "Stretch and fold",
-  "A ogni passo il quadrato viene dilatato e ripiegato. La traiettoria ha un aspetto casuale e ricopre l’intero spazio.": "At every step the square is stretched and folded. The trajectory looks random and covers the entire space.",
   "Passo razionale": "Rational step",
   "La traiettoria si richiude dopo cinque passi. Lo spazio si decompone in infinite parti, e il risultato dipende dal punto iniziale.": "The trajectory closes after five steps. The space decomposes into infinitely many parts, and the result depends on the initial point.",
   "I punti toccati da una traiettoria in un quadrato e la frazione di tempo trascorsa nel cerchio": "The points touched by a trajectory in a square and the fraction of time spent in the circle",
@@ -34,5 +32,7 @@
   "L’ipotesi essenziale è che tutti eseguano la medesima serie, poiché in una sala nella quale metà dei presenti pratichi la prima e metà l’intermedia lo spazio è decomponibile, e l’osservazione di una sola persona fornisce un’immagine distorta dell’insieme; lo stesso errore si commette quando dall’esperienza di un singolo praticante si traggono conclusioni valide per chiunque.": "The essential hypothesis is that all perform the same series, since in a room in which half of those present practise the primary and half the intermediate the space is decomposable, and the observation of a single person provides a distorted image of the whole; the same error is committed when from the experience of one practitioner conclusions are drawn that are held valid for anyone.",
   "C. C. Moore, Ergodic theorem, ergodic theory, and statistical mechanics, 2015": true,
   "Y. Katznelson, B. Weiss, A simple proof of some ergodic theorems, 1982": true,
-  "P. Duarte, Birkhoff and Kingman’s Theorems, Università di Lisbona": "P. Duarte, Birkhoff and Kingman’s Theorems, University of Lisbon"
+  "P. Duarte, Birkhoff and Kingman’s Theorems, Università di Lisbona": "P. Duarte, Birkhoff and Kingman’s Theorems, University of Lisbon",
+  "Lo spazio è indecomponibile e la traiettoria ne visita ogni regione.": "The space is indecomposable, and the trajectory visits every region of it.",
+  "A ogni passo il quadrato viene dilatato e ripiegato. La traiettoria ha un aspetto casuale e visita ogni regione dello spazio.": "At every step the square is stretched and folded. The trajectory looks random and visits every region of the space."
 }

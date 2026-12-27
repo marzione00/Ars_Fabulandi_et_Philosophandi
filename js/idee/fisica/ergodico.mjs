@@ -52,7 +52,7 @@ export const REGOLE = {
   deriva: {
     t: tr`Passo irrazionale`,
     f: ([x, y]) => [(x + Math.SQRT2 - 1) % 1, (y + Math.sqrt(3) - 1) % 1],
-    dice: tr`Lo spazio è indecomponibile e la traiettoria lo ricopre per intero.`,
+    dice: tr`Lo spazio è indecomponibile e la traiettoria ne visita ogni regione.`,
   },
   gatto: {
     t: tr`Dilata e ripiega`,
@@ -61,7 +61,7 @@ export const REGOLE = {
       const b = Math.round(y * GRANDE);
       return [((2 * a + b) % GRANDE) / GRANDE, ((a + b) % GRANDE) / GRANDE];
     },
-    dice: tr`A ogni passo il quadrato viene dilatato e ripiegato. La traiettoria ha un aspetto casuale e ricopre l’intero spazio.`,
+    dice: tr`A ogni passo il quadrato viene dilatato e ripiegato. La traiettoria ha un aspetto casuale e visita ogni regione dello spazio.`,
   },
   razionale: {
     t: tr`Passo razionale`,

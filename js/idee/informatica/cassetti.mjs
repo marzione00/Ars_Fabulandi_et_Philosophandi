@@ -23,7 +23,7 @@ export const testo = traduci([
 ]);
 
 export const nesso = traduci([
-  'L’elenco della Haṭhapradīpikā comprende quattordici posizioni, tutte diverse, e per comunicarlo, come per impararlo, è necessario enumerarle una per una.',
+  'L’elenco tratto dalla Haṭhapradīpikā, che il sito limita a quattordici delle quindici posizioni descritte nel testo, è composto di āsana tutte diverse, e per comunicarlo, come per impararlo, è necessario enumerarle una per una.',
   'Cinque giri di Sūrya Namaskāra A comprendono quasi il quadruplo dei passi e possono essere descritti in una riga, undici posizioni da ripetere cinque volte: fra le due sequenze sussiste la stessa differenza che separa un file comprimibile da uno che non lo è.',
 ]);
 

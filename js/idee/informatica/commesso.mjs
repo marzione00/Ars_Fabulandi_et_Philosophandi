@@ -7,7 +7,7 @@ import {tasto, scritta, pannello, figurina} from '../strumenti.mjs';
 import {tr, traduci} from '../../nucleo/lingua.mjs';
 
 export const testo = traduci([
-  'Un commesso viaggiatore deve visitare un insieme di città, una sola volta ciascuna, lungo il percorso più breve possibile, e il problema si presenta, in forma identica, nella consegna dei pacchi e nella programmazione di un trapano che debba forare un circuito in mille punti. In questa pagina le città sono le posizioni di una sequenza, rappresentate su un piano secondo la curvatura della schiena e l’altezza del baricentro, e la lunghezza del percorso è misurata sul disegno.',
+  'Un commesso viaggiatore deve visitare un insieme di città, una sola volta ciascuna, lungo il percorso più breve possibile, e il problema si presenta, in forma identica, nella consegna dei pacchi e nella programmazione di un trapano che debba forare un circuito in mille punti. In questa pagina le città sono le posizioni di una sequenza, rappresentate su un piano secondo la curvatura della schiena e l’altezza del baricentro, e la lunghezza del percorso è misurata su tale piano.',
   {esperimento: true},
   {titolo: 'L’enumerazione completa'},
   'Con dieci posizioni la prima può essere scelta in dieci modi, la seconda in nove, e così di seguito, per un prodotto di 3.628.800; poiché un percorso e il suo inverso hanno la stessa lunghezza, è sufficiente esaminarne la metà, 1.814.400, operazione che un calcolatore esegue in un tempo trascurabile. Con ventotto posizioni, quante ne comprende la serie intermedia, il numero ha trenta cifre, e se dall’inizio dell’universo se ne fosse esaminato un miliardo al secondo il lavoro sarebbe stato completato finora per meno dell’uno per cento.',
@@ -38,8 +38,8 @@ export const testo = traduci([
 ]);
 
 export const nesso = traduci([
-  'Per le otto estensioni della serie intermedia il percorso più breve misura 154 unità del disegno, quello della serie 241, poiché la successione ritorna su curvature già raggiunte, verosimilmente per ragioni di preparazione.',
-  'La distanza sul disegno non tiene conto di queste ragioni: il confronto ne misura il costo, e il giudizio sulla sua opportunità compete all’insegnamento.',
+  'Per le otto estensioni della serie intermedia il percorso più breve misura 154 unità, quello della serie 241, poiché la successione ritorna su curvature già raggiunte, verosimilmente per ragioni di preparazione.',
+  'La distanza sul piano non tiene conto di queste ragioni: il confronto ne misura il costo, e il giudizio sulla sua opportunità compete all’insegnamento.',
 ]);
 
 export const fonti = traduci([
@@ -114,10 +114,18 @@ export function dueOpt(D, o) {
   }
   return o;
 }
+const ZERO = 22 + (90 / 240) * 230; // where the back is straight
 export function piano(id) {
   const k = [...new Set(una({sezioni: blocco(id).sezioni}).map(e => e.a.k))];
   const P = k.map(q => [22 + ((MECC[q][1] + 90) / 240) * 230, 134 - (MECC[q][0] / 66) * 118]);
   return {k, P, D: P.map(a => P.map(b => Math.hypot(a[0] - b[0], a[1] - b[1])))};
+}
+/** The same points enlarged, by one factor in both directions, until they fill the frame. */
+export function ingrandito(P, margine) {
+  const [x0, x1, y0, y1] = [0, 1].flatMap(c => [Math.min(...P.map(p => p[c])), Math.max(...P.map(p => p[c]))]);
+  const f = Math.min((232 - margine) / (x1 - x0 || 1), (116 - margine) / (y1 - y0 || 1), 2.4);
+  const punto = ([x, y]) => [130 + (x - (x0 + x1) / 2) * f, 74 + (y - (y0 + y1) / 2) * f];
+  return {Q: P.map(punto), zero: punto([ZERO, 0])[0]};
 }
 export function esperimento() {
   const SEQ = ['estensioni', 'in-piedi', 'serie-2'];
@@ -137,8 +145,10 @@ export function esperimento() {
   let modo = 'base';
   let S;
   const mostra = () => {
-    const {k, P, D} = S;
+    const {k, D} = S;
     const n = k.length;
+    const lato = n > 20 ? 17 : n > 12 ? 24 : 40; // of the frame of a figure, which the lying ones fill only in part
+    const {Q: P, zero} = ingrandito(S.P, lato * 0.7);
     const base = k.map((_, i) => i);
     const o = modo === 'base' ? base : modo === 'opt' ? dueOpt(D, base) : heldKarp(D);
     const l0 = lungo(D, base);
@@ -154,22 +164,24 @@ export function esperimento() {
     for (let i = 3; i <= n; i++) f *= i;
     const ordini = n <= 12 ? inCifre(f) : tr`circa 10 alla ${Math.round(Math.log10(f))}`;
     svg.replaceChildren(
-      el('line', {
-        x1: 22 + (90 / 240) * 230,
-        x2: 22 + (90 / 240) * 230,
-        y1: 10,
-        y2: 136,
-        stroke: 'var(--line-2)',
-        'stroke-width': 0.3,
-        'stroke-dasharray': '1 2',
-      }),
+      zero > 20 && zero < 254
+        ? el('line', {
+            x1: zero,
+            x2: zero,
+            y1: 14,
+            y2: 136,
+            stroke: 'var(--line-2)',
+            'stroke-width': 0.3,
+            'stroke-dasharray': '1 2',
+          })
+        : '',
       el('line', {x1: 20, x2: 254, y1: 136, y2: 136, stroke: 'var(--edge)', 'stroke-width': 0.5}),
       scritta(22, 146, tr`flessione`, {'text-anchor': 'start'}),
       scritta(252, 146, tr`estensione`, {'text-anchor': 'end'}),
       scritta(4, 9, tr`altezza del baricentro`, {'text-anchor': 'start'}),
       modo === 'base' ? '' : via(base, {stroke: 'var(--muted)', 'stroke-width': 0.4, 'stroke-dasharray': '1.5 1.5'}),
       via(o, {stroke: 'var(--campo)', 'stroke-width': 1.1}),
-      ...k.map((q, i) => figurina(q, P[i][0], P[i][1], n > 20 ? 11 : 15)),
+      ...k.map((q, i) => figurina(q, P[i][0], P[i][1], lato)),
       ...[o[0], o.at(-1)].map(i => el('circle', {cx: P[i][0], cy: P[i][1], r: 1.6, fill: 'var(--bright)'})),
     );
     scelta.replaceChildren(
@@ -180,7 +192,7 @@ export function esperimento() {
     esatto.disabled = n > 12;
     nota.textContent =
       modo === 'base'
-        ? tr`${n} posizioni nell’ordine della sequenza: la lunghezza del percorso è di ${inCifre(l0)} unità del disegno. Gli ordini possibili sono ${ordini}.${n > 12 ? tr` Il loro numero eccede le possibilità della tabella esatta; rimane applicabile l’eliminazione degli incroci.` : ''}`
+        ? tr`${n} posizioni nell’ordine della sequenza: la lunghezza del percorso è di ${inCifre(l0)} unità. Gli ordini possibili sono ${ordini}.${n > 12 ? tr` Il loro numero eccede le possibilità della tabella esatta; rimane applicabile l’eliminazione degli incroci.` : ''}`
         : modo === 'opt'
           ? tr`Eliminati gli incroci, la lunghezza del percorso è ${inCifre(l)}, con una riduzione ${conArticolo('del', (1 - l / l0) * 100)} per cento. Nessuna inversione lo abbrevia ulteriormente, sebbene possa esistere un ordine migliore.`
           : tr`La lunghezza minima fra tutti gli ordini è ${inCifre(l)}, inferiore ${conArticolo('del', (1 - l / l0) * 100)} per cento a quella della sequenza. Il risultato è garantito dalla tabella di Held e Karp, con ${inCifre(n * n * 2 ** n)} operazioni in luogo di ${ordini} tentativi.`;
@@ -215,7 +227,7 @@ export function esperimento() {
       h(
         'p',
         {class: 'note'},
-        tr`In ascissa la curvatura della schiena, in ordinata l’altezza del baricentro, secondo il modello del corpo. I punti chiari sono gli estremi del percorso; la linea tratteggiata rappresenta l’ordine della sequenza.`,
+        tr`In ascissa la curvatura della schiena, in ordinata l’altezza del baricentro, secondo il modello del corpo. Il disegno è ingrandito fino a occupare il riquadro, mentre le lunghezze sono misurate in una scala comune alle tre sequenze. I due punti segnano gli estremi del percorso; la linea tratteggiata rappresenta l’ordine della sequenza.`,
       ),
     ],
   );

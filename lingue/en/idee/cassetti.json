@@ -4,7 +4,7 @@
   "messaggi di {0} bit: {1}": "messages of {0} bits: {1}",
   "più brevi: {0}": "shorter: {0}",
   "nessun sostituto disponibile": "no substitute available",
-  "Anche nell’assegnazione più favorevole, a {0} messaggi corrispondono soltanto {1} {2}. Con 100 bit la situazione è analoga: ne manca uno su 2¹⁰⁰.": "Even in the most favourable assignment, to {0} messages there correspond only {1} {2}. With 100 bits the situation is similar: one in 2¹⁰⁰ is missing.",
+  "Anche nell’assegnazione più favorevole, a {0} messaggi corrispondono soltanto {1} {2}. Con 100 bit la situazione è analoga: ne manca uno su 2¹⁰⁰.": "Even in the most favourable assignment, {0} messages have only {1} {2} at their disposal. With 100 bits the situation is similar: one in 2¹⁰⁰ is missing.",
   "sostituto": "substitute",
   "sostituti": "substitutes",
   "Lunghezza": "Length",
@@ -28,5 +28,5 @@
   "Voce «Pigeonhole principle», Wikipedia": "Entry “Pigeonhole principle”, Wikipedia",
   "M. Sipser, Introduction to the Theory of Computation, terza edizione, 2013, paragrafo 6.4": "M. Sipser, Introduction to the Theory of Computation, third edition, 2013, section 6.4",
   "M. Li, P. Vitányi, An Introduction to Kolmogorov Complexity and Its Applications, quarta edizione, 2019, paragrafo 2.2": "M. Li, P. Vitányi, An Introduction to Kolmogorov Complexity and Its Applications, fourth edition, 2019, section 2.2",
-  "L’elenco della Haṭhapradīpikā comprende quattordici posizioni, tutte diverse, e per comunicarlo, come per impararlo, è necessario enumerarle una per una.": "The list of the Haṭhapradīpikā comprises fourteen postures, all different, and to communicate it, as to learn it, it is necessary to enumerate them one by one."
+  "L’elenco tratto dalla Haṭhapradīpikā, che il sito limita a quattordici delle quindici posizioni descritte nel testo, è composto di āsana tutte diverse, e per comunicarlo, come per impararlo, è necessario enumerarle una per una.": "The list drawn from the Haṭhapradīpikā, which the site limits to fourteen of the fifteen postures described in the text, is made up of āsanas that are all different, and to communicate it, as to learn it, it is necessary to enumerate them one by one."
 }
