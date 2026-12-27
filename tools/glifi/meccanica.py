@@ -11,6 +11,7 @@ from pathlib import Path
 import numpy as np
 from body import *
 import pose as C
+from shapely.geometry import MultiPoint, Point
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from percorsi import DATI, scrivi_json
@@ -56,6 +57,32 @@ def baricentro(b, solo=None):
 
 def suolo(b):
     return min(p[1] - r for part in b.parts.values() for h in part.hulls for p, r in h)
+
+
+# Poses to which the balance of a body held still does not apply, with the reason.
+SENZA_EQUILIBRIO = {
+    'nakrasana': 'the body leaps from the hands',
+    'parsva-dhanurasana': 'drawn as seen from above: the body lies on its side',
+    'supta-kurmasana': 'the back that bears the body is above the head, by the inclination of the view',
+}
+APPOGGIO, PIANTA, ORLO = (
+    4,
+    1.6,
+    1,
+)  # how near the ground a part and its points must be to bear weight; half width of the edge
+
+
+def fuori_appoggio(b):
+    """Distance of the vertical of the centre of mass from the area enclosed by the points of support; 0 when inside."""
+    parti = [[(q, q[1] - r) for h in p.hulls for q, r in h] for p in b.parts.values()]
+    terra = max(-3, min(t for v in parti for _, t in v))
+    punti = []
+    for v in parti:
+        y = min(t for _, t in v)
+        if y < terra + APPOGGIO:
+            punti += [(q[0], q[2]) for q, t in v if t < max(y, terra) + PIANTA]
+    x, _, z = baricentro(b)
+    return MultiPoint(punti).convex_hull.buffer(ORLO).distance(Point(x, z))
 
 
 def misure(b):

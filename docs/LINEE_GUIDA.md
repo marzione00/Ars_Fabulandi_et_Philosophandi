@@ -187,6 +187,8 @@ python3 tools/glifi/movimento.py                        # saluto in movimento de
 
 I programmi sono riproducibili: senza modifiche alle pose i file generati restano identici. Dopo la correzione di una posa `git diff --stat dati/` deve quindi indicare soltanto ciò che ne dipende. La figura si esamina grande, a 60 pixel e accanto alle altre della stessa famiglia.
 
+**Equilibrio.** La verticale del baricentro cade entro l'area racchiusa dai punti di appoggio, e gli appoggi toccano la linea di terra. `costruisci.py` lo verifica per ogni āsana e si arresta quando la condizione manca: si corregge la posa, mai la soglia. Il controllo considera anche la profondità, invisibile nel disegno di profilo. Le eccezioni sono elencate con il motivo in `SENZA_EQUILIBRIO` (`meccanica.py`) e riguardano i movimenti e le vedute nelle quali il suolo non è orizzontale. Dopo una correzione si rileggono i valori citati in `js/contenuti/corrispondenze.mjs`.
+
 **Forze.** `forze.py` calcola in condizioni statiche le āsana elencate in `POSE`, con le masse di Winter e le sole forze verticali, e scrive `dati/forze.json`.
 
 1. Gli appoggi si dichiarano per ogni āsana: il riconoscimento automatico dei contatti è inaffidabile.

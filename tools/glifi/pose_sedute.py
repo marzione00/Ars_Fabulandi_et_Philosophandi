@@ -76,10 +76,10 @@ def f():
 
 @pose('gorakshasana', 'Gorakṣāsana')
 def f():
-    b = Figure((0, 27, -3), Y, Y, left0=X, el=8, face=Z)
+    b = Figure((0, 27.5, 3), Y, Y, left0=X, el=8, face=Z)
     for s, k in LR:
-        b.leg(s, (-3 * k, 21 + 2 * k, 8), (0.8 * k, -0.75, 0.3), (-0.95 * k, 0.15, -0.2), (0, 0.5, 0.86))
-        b.arm(s, (1.7 * k, 46, 10), (k, -0.5, 0.3), (0, 1, 0), wide=Z)
+        b.leg(s, (-3 * k, 21 + 2 * k, 11), (0.8 * k, -0.8, -0.25), (-0.95 * k, 0.15, -0.2), (0, 0.5, 0.86))
+        b.arm(s, (1.7 * k, 46.5, 14), (k, -0.5, 0.3), (0, 1, 0), wide=Z)
     return b, ['head', 'torso', 'thighR', 'thighL', 'shankR', 'shankL', 'uparmL', 'uparmR', 'farmL', 'farmR'], ()
 
 
@@ -216,16 +216,16 @@ def f():
 
 @pose('kukkutasana', 'Kukkuṭāsana')
 def f():
-    b = lifted(14, lambda b: lotus(b, y=8.5, z=1), hz=8, hx=7.5, sh=-8)
+    b = lifted(14, lambda b: lotus(b, y=8.5, z=1), hz=2.5, hx=7.5, sh=-8)
     return b, ['head', 'torso', 'uparmL', 'uparmR', 'thighR', 'thighL', 'farmL', 'farmR', 'shankR', 'shankL'], ()
 
 
 @pose('garbha-pindasana', 'Garbha Piṇḍāsana')
 def f():
-    b = Figure((0, 8, -4), (0, 1, 0.1), (0, 1, 0.3), left0=X, el=4, face=Z)
-    lotus(b, y=13, z=-1)
+    b = Figure((0, 8, -4), (0, 1, -0.2), (0, 1, 0.1), left0=X, el=4, face=Z)
+    lotus(b, y=13, z=-2)
     for s, k in LR:
-        b.arm(s, (12 * k, 33, 15), (0.9 * k, -1, 0.5), (-0.55 * k, 0.8, -0.2), wide=X)
+        b.arm(s, (12 * k, 33, 11), (0.9 * k, -1, 0.5), (-0.55 * k, 0.8, -0.2), wide=X)
     return b, ['torso', 'uparmL', 'uparmR', 'head', 'thighR', 'thighL', 'shankR', 'shankL', 'farmL', 'farmR'], ()
 
 
@@ -293,7 +293,7 @@ def bend(near, far=((48.8, 4.8, -3), (0, 1, 0), (0.1, 1, 0), (1, 0, 0)), w=(50, 
 @pose('janu-sirsasana-b', 'Jānu Śīrṣāsana B')
 def f():
     return (
-        bend(((6, 3.4, -1), (0.8, -0.1, 0.8), (0.8, -0.2, -0.5), (0.3, -0.9, 0)), p=11, w=(48.5, 14)),
+        bend(((6, 3.4, 3.2), (0.8, -0.1, 1.1), (0.8, -0.2, -0.5), (0.3, -0.9, 0)), p=11, w=(48.5, 14)),
         ['farmL', 'uparmL', 'shankL', 'thighL', 'shankR', 'torso', 'head', 'uparmR', 'farmR', 'thighR'],
         ('farmL', 'uparmL'),
     )
@@ -458,17 +458,17 @@ def f():
 def f():
     b = Figure(
         (0, 7, 0),
-        (0.05, 1, 0),
-        (0.42, 0.9, 0),
-        neck=(0.42, 0.9, 0),
-        head=(0.42, 0.9, 0),
-        face=(0.9, -0.42, 0),
+        (-0.36, 0.93, 0),
+        (0.03, 1, 0),
+        neck=(0.05, 1, 0),
+        head=(0.12, 1, 0),
+        face=(0.98, -0.17, 0),
         bulge=0.6,
     )
     both(
         b,
-        lambda z: ((26, 48.5, z), (0, 1, 0), (0.3, 0.95, 0), (0.95, -0.3, 0)),
-        lambda z: A((30.5, 49, 6 * z), (-0.6, 0.6, 0.8 * z), (0.3, 0.95, 0)),
+        lambda z: ((16, 53, z), (0, 1, 0), (0.1, 1, 0), (1, -0.1, 0)),
+        lambda z: A((20, 53, 6 * z), (-0.6, 0.6, 0.8 * z), (0.1, 1, 0)),
     )
     return b, ['farmL', 'uparmL', 'shankL', 'thighL', 'thighR', 'shankR', 'torso', 'head', 'uparmR', 'farmR'], FAR
 
@@ -632,7 +632,7 @@ def f():
 @pose('eka-pada-rajakapotasana-ii', 'Eka Pāda Rājakapotāsana II')
 def f():
     b = Figure((0, 21, 0), (0.35, 0.93, 0), (-0.72, 0.72, 0), neck=(-0.8, 0.6, 0), head=(-1, 0.0, 0), face=Y)
-    b.leg('R', (23, 4, 3), (1, 1, 0), X, -Y)
+    b.leg('R', (23, 4, 5), (1, 1, 0), X, -Y)
     b.leg('L', (-25, 28, -3), (-1, -1, 0), (0.45, 0.9, 0), (-0.9, 0.45, 0))
     both(b, None, lambda z: A((-15, 57, 4 * z), (0.3, 1, 0), (-0.75, -0.45, 0), shift=(0, 2.5, 0)))
     return b, PG, ('farmL', 'uparmL')
@@ -800,15 +800,15 @@ def f():
     b = Figure(
         (0, 6.3, 0),
         (-1, 0.0, 0),
-        (-0.95, 0.25, 0),
-        neck=(-0.8, 0.55, 0),
-        head=(-0.75, 0.65, 0),
-        face=(0.65, 0.75, 0),
+        (-1, -0.03, 0),
+        neck=(-1, 0.04, 0),
+        head=X * -1,
+        face=Y,
         bulge=0.6,
     )
     b.leg('L', (48.8, 4.5, -4), (0, 1, 0), (0.35, 0.93, 0), (0.93, -0.35, 0))
-    b.leg('R', (-19, 50.5, 3), (1, 0, 0), (-0.9, -0.1, 0), (0.1, 1, 0))
-    b.arm('R', (-27.5, 40.5, 6), (1, 0, 0), (0, 1, 0))
+    b.leg('R', (-20.5, 48.5, 3), (1, 0, 0), (-0.9, -0.22, 0), (0.1, 1, 0))
+    b.arm('R', (-28, 37.5, 6), (1, 0, 0), (0, 1, 0))
     b.arm('L', (4, 10, -9), (0, 1, 0), (1, -0.1, 0))
     return (
         b,

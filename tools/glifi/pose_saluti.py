@@ -85,7 +85,7 @@ def plank(sh, el):
 
 
 pose('chaturanga-dandasana', 'Caturaṅga Daṇḍāsana')(plank(18.3, 16.8))
-pose('phalakasana', 'Phalakāsana')(plank(37.2, 0.5))
+pose('phalakasana', 'Phalakāsana')(plank(36, 0.5))
 
 
 @pose('urdhva-mukha-svanasana', 'Ūrdhva Mukha Śvānāsana')
@@ -192,7 +192,7 @@ def f():
 @pose('utthita-hasta-padangusthasana', 'Utthita Hasta Pādāṅguṣṭhāsana')
 def f():
     b = Figure((0, 53, 0), Y, Y)
-    b.leg('L', (0, 4, -2), (1, 0, 0), X, -Y)
+    b.leg('L', (0, 4, -0.5), (1, 0, 0), X, -Y)
     b.leg('R', (41, 79.5, 4), (0, 1, 0), (-0.45, 0.9, 0), (0.9, 0.45, 0))
     b.arm('R', (28.5, 86, 7), (0, -1, 0), (0.95, 0.3, 0))
     b.arm('L', (1.5, 56, -9), (-1, 0, 0), (0.5, -0.8, 0.3))
@@ -266,12 +266,12 @@ def f():
 
 @pose('purvottanasana', 'Pūrvottānāsana')
 def f():
-    u = U((-0.925, 0.38, 0))
+    u = U((-0.925, 0.36, 0))
     b = Figure((0, 25.2, 0), u, u, neck=(-0.97, 0.1, 0), head=(-0.9, -0.45, 0), face=(-0.45, 0.9, 0))
     sx = b.S['R'][0]
     both(
         b,
-        lambda z: ((45, 7.4, z), (0, 1, 0), (0.9, -0.42, 0), (-0.42, -0.9, 0)),
+        lambda z: ((45, 8.4, z), (0, 1, 0), (0.9, -0.42, 0), (-0.42, -0.9, 0)),
         lambda z: A((sx - 0.5, 2.8, 9 * z), (-1, 0, 0), (1, -0.13, 0)),
     )
     return b, NEARLAST, FAR
@@ -291,7 +291,7 @@ def f():
 @pose('urdhva-dhanurasana', 'Ūrdhva Dhanurāsana')
 def f():
     b = Figure(
-        (9, 41, 0),
+        (9, 39, 0),
         (-0.93, 0.38, 0),
         (-0.5, -0.87, 0),
         mid=(-1, -0.12, 0),
@@ -412,7 +412,7 @@ def f():
 @pose('setu-bandha-sarvangasana', 'Setu Bandha Sarvāṅgāsana')
 def f():
     b = Figure(
-        (0, 26, 0),
+        (0, 21, 0),
         (-0.95, 0.1, 0),
         (-0.5, -0.87, 0),
         mid=(-0.8, -0.6, 0),
@@ -420,7 +420,9 @@ def f():
         head=(-1, 0, 0),
         face=(0, 1, 0),
     )
-    both(b, lambda z: ((23, 4, 3 * z), (1, 1, 0), X, -Y), lambda z: A((7.5, 3, 5 * z), (0, -1, 0.3 * z), (1, -0.08, 0)))
+    both(
+        b, lambda z: ((23, 4, 3 * z), (1, 1, 0), X, -Y), lambda z: A((7.5, 2.4, 5 * z), (0, -1, 0.3 * z), (1, -0.08, 0))
+    )
     return b, NEARLAST, FAR
 
 

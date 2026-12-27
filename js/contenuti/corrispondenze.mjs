@@ -196,7 +196,7 @@ export const CORRISPONDENZE = traduci({
     campo: 'fisica',
     titolo: 'Pendolo inverso',
     regge:
-      'Negli appoggi sulle mani l’altezza del baricentro è compresa fra il 17 e il 30 per cento della statura, al di sopra di una base poco più larga delle mani, e l’equilibrio, che è instabile, richiede correzioni continue, come quello di un’asta mantenuta verticale sul palmo.',
+      'Negli appoggi sulle mani l’altezza del baricentro è compresa fra il 17 e il 29 per cento della statura, al di sopra di una base poco più larga delle mani, e l’equilibrio, che è instabile, richiede correzioni continue, come quello di un’asta mantenuta verticale sul palmo.',
     limite: 'Per l’asta l’angolo da controllare è uno solo, mentre il corpo ne coordina molti simultaneamente.',
     grado: 'parziale',
     pratica:
