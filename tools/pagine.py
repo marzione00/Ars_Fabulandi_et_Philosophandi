@@ -83,7 +83,7 @@ def pagina(italiana, lingua, tr):
     uscita = re.sub(r'(href|src)="(?![#/]|\w+:|manifest)', r'\1="../', uscita)
     uscita = uscita.replace('/deed.it"', f'/{regole["deed"]}"').replace('\0', regole['torna'])
     uscita = uscita.replace(f'rel="canonical" href="{SITO}"', f'rel="canonical" href="{SITO}{lingua}/"')
-    return uscita.replace('<html lang="it">', f'<html lang="{lingua}">')
+    return uscita.replace('<html lang="it"', f'<html lang="{lingua}"')
 
 
 def manifesto(italiano, lingua, tr):

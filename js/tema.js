@@ -1,11 +1,13 @@
-// The theme chosen by the user, applied before the page is drawn. The first visit is dark.
+// What the browser remembers and the first drawing of the page needs: the theme, and whether the reader has accepted this
+// version of the disclaimer. The first visit is dark, and shows only the gate (js/interfaccia/soglia.mjs).
 (() => {
   'use strict';
-  let theme = null;
+  const radice = document.documentElement;
   try {
-    theme = localStorage.getItem('vinyasa-tema');
+    if (localStorage.getItem('vinyasa-tema') === 'chiaro') radice.dataset.theme = 'chiaro';
+    const accettate = JSON.parse(localStorage.getItem('vinyasa-avvertenze'));
+    if (accettate?.versione === radice.dataset.versione) radice.dataset.avvertenze = 'accettate';
   } catch {
-    /* storage not available */
+    /* storage not available, or damaged: the gate stays closed */
   }
-  if (theme === 'chiaro') document.documentElement.dataset.theme = theme;
 })();

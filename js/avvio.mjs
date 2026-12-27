@@ -2,6 +2,7 @@
 import {$} from './interfaccia/dom.mjs';
 import {avviaTema} from './interfaccia/tema.mjs';
 import {avviaCambioLingua} from './interfaccia/cambio-lingua.mjs';
+import {dichiarazione} from './interfaccia/soglia.mjs';
 import {paginaAmmessa} from './nucleo/portale.mjs';
 import {caricaRepertorio} from './nucleo/repertorio.mjs';
 import {caricaCaratteri} from './stampa/caratteri.mjs';
@@ -20,10 +21,12 @@ import {vaiAllIndirizzo} from './pagine/instradamento.mjs';
 async function avvia() {
   if (!(await paginaAmmessa())) {
     $('cornice').hidden = false;
+    $('soglia').hidden = true;
     return;
   }
   avviaTema(home.misura);
   avviaCambioLingua();
+  await dichiarazione();
   await home.caricaApertura();
   await Promise.all([caricaRepertorio(), caricaCaratteri(), caricaMeccanica(), caricaForze()]);
   leggiMisure();

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-versione="2026-12-27">
 <head>
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
@@ -40,6 +40,25 @@
 <p id="guasto" class="notice" role="alert" hidden>The site has not loaded completely. Check the connection and reload the page.</p>
 <p id="cornice" class="notice" role="alert" hidden>This page is shown inside another site and, for security, remains inactive. <a href="#home" target="_blank" rel="noopener">Open the site in a new tab</a>.</p>
 
+<section id="soglia" class="gate" role="dialog" aria-modal="true" aria-labelledby="h-soglia" tabindex="-1">
+  <h2 id="h-soglia">Before entering</h2>
+  <p class="ask">Access to the site is subject to the reading and acceptance of the disclaimer, whose essential points are summarised here.</p>
+  <ul>
+    <li><strong>The author is not a yoga master.</strong> The site is a free work of popular science, written outside any teaching, health or sports activity, and does not establish with the user any relationship of instruction, consultancy or reliance.</li>
+    <li><strong>The calculations are theoretical.</strong> Forces, moments and energies describe an average, motionless body, may depart from reality and do not allow it to be established whether a posture is safe.</li>
+    <li><strong>The sequences are ideas for study.</strong> They constitute neither a training programme nor a prescription, and their presence on the site does not attest their suitability for any particular person.</li>
+    <li><strong>The practice involves risks, including serious injury.</strong> Before undertaking it one must consult a doctor and rely on a qualified teacher; anyone who performs it does so by free choice and at their own risk.</li>
+    <li><strong>Within the limits permitted by law, the author is not liable</strong> for accidents, injuries or other damage arising from the use of the site and of the documents it generates.</li>
+  </ul>
+  <details><summary>Full text of the disclaimer</summary><div id="testo-avvertenze"></div></details>
+  <form id="modulo-soglia">
+    <label><input type="checkbox" required> <span>I declare that I have read and understood the disclaimer, and that I am aware that the author is not a yoga master and that calculations and sequences have no medical or prescriptive value.</span></label>
+    <label><input type="checkbox" required> <span>I declare that I know the risks of the practice and assume them, and I specifically approve clauses 5 (Health and practice), 6 (Assumption of risk) and 7 (Limitation of liability).</span></label>
+    <p class="note">By pressing the button I further declare that I am of legal age, or that I am consulting the site under the supervision of a person holding parental responsibility. The declaration is kept only in this browser. Anyone who does not intend to make it is requested to close the page.</p>
+    <button type="submit" class="primary" disabled>I understand and accept</button>
+  </form>
+</section>
+
 <main id="home" class="page vista">
   <section id="apertura" class="overture" aria-label="The sun salutation">
     <div><h1>Vinyāsa <em>Vidyā</em></h1><p class="lead">A sequence of āsanas interpreted as motion, molecule, proof and message.</p>
@@ -74,7 +93,7 @@
   <h2>Texts</h2><p>Cards and lessons are written for the site, with the sources indicated at the end of each lesson, while the lists of attestations and counts are taken from the works cited in <a href="#lezione-storia">History and texts</a> and in <a href="#lezione-respiro">Breath and vinyāsa</a>.</p>
   <h2>Appearance</h2><p>Colours, shapes and layout of the pages derive from <a href="https://marzione00.github.io/R_Lab/">Ars Programmandi</a> by Marzio De Corato and follow SistemiLab, by Marzio De Corato and Danilo Bruschi, from which the background is also taken, with adaptations; the licence is the same.</p>
   <h2>Typefaces</h2><p>Vidya Title derives from Chakra Petch; Vidya Sans and Vidya Mono derive from IBM Plex, with the addition of the letters for transliteration. SIL Open Font License 1.1.</p>
-  <h2>Data</h2><p>The site has no accounts, collects no statistics and does not transmit the sequences, which remain in the browser until they are deleted from the File tab. A shared link contains the sequence itself, which can therefore be read by whoever receives it. GitHub Pages, which hosts the site, processes IP addresses according to its own rules.</p>
+  <h2>Data</h2><p>The site has no accounts, collects no statistics and does not transmit the sequences, which remain in the browser until they are deleted from the File tab. A shared link contains the sequence itself, which can therefore be read by whoever receives it. The access declaration, with the version of the disclaimer and the date, is likewise kept only in the browser. GitHub Pages, which hosts the site, processes IP addresses according to its own rules.</p>
 </main>
 
 <main id="avvertenze" class="page vista credits legal">
@@ -88,7 +107,8 @@
   <h2>6. Assumption of risk</h2><p>Anyone who performs postures, sequences or techniques described on the Site does so by free choice and at their own risk, having independently assessed their own fitness, the environment and the equipment.</p>
   <h2>7. Limitation of liability</h2><p>To the maximum extent permitted by applicable law, the author accepts no liability for accidents, injuries, damage to health, or damage to persons or property, direct or indirect, nor for any other consequence arising from the use, misuse or inability to use the Site, its contents and the documents generated by it. This is without prejudice to any liability that cannot be excluded or limited by law, in particular for wilful misconduct or gross negligence pursuant to Article 1229 of the Italian Civil Code, and to the mandatory rights granted to consumers.</p>
   <h2>8. Absence of warranties and third-party sources</h2><p>The Site is provided as it stands, without any express or implied warranty of accuracy, completeness, currency, continuity or fitness for a particular purpose. The works cited and the sites linked belong to their respective owners; a link does not imply endorsement, and the author is not answerable for their contents.</p>
-  <h2>9. Final provisions</h2><p>The author may modify the contents and this disclaimer at any time, with effect from publication. The invalidity of any clause leaves the validity of the others unaffected. This disclaimer is governed by Italian law, without prejudice to mandatory provisions affording greater protection; in the event of any discrepancy between the language versions, the Italian version prevails.</p>
+  <h2>9. Access declaration</h2><p>Access to the pages of the Site is subject to the declaration, made by selecting the relevant boxes and pressing the corresponding button, of having read and understood this disclaimer and of accepting it. The declaration attests knowledge of the nature of the contents, of the capacity of the author and of the risks of the practice; it is made without consideration and gives rise to no obligation on the part of the author. The version accepted and the date are kept only in the user’s browser, and the declaration is requested again whenever the disclaimer is modified.</p>
+  <h2>10. Final provisions</h2><p>The author may modify the contents and this disclaimer at any time, with effect from publication. The invalidity of any clause leaves the validity of the others unaffected. This disclaimer is governed by Italian law, without prejudice to mandatory provisions affording greater protection; in the event of any discrepancy between the language versions, the Italian version prevails.</p>
   <p class="note">Version of 27 December 2026.</p>
 </main>
 
@@ -143,6 +163,6 @@
 <footer class="signature"><div><p><strong>Marzio De Corato</strong> · Licence <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en">CC BY-NC-SA 4.0</a></p><nav aria-label="Information about the site"><a href="#avvertenze">Disclaimer</a><a href="#crediti">Licence and credits</a></nav></div></footer>
 <footer class="signature slim"><a href="#crediti"><strong>Marzio De Corato</strong> · Licence CC BY-NC-SA 4.0</a><a href="#avvertenze">Disclaimer</a></footer>
 <nav class="areas-bar" aria-label="Parts of the composer"><button type="button" data-area="studio" aria-pressed="false">Repertoire</button><button type="button" data-area="sequenza" aria-pressed="true">Sequence</button><button type="button" data-area="documento" aria-pressed="false">Document</button></nav>
-<noscript><p class="notice">The composer requires a browser with JavaScript enabled.</p></noscript>
+<noscript><p class="notice">The site requires a browser with JavaScript enabled.</p></noscript>
 </body>
 </html>

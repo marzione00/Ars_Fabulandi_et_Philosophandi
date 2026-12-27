@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import {existsSync, readdirSync} from 'node:fs';
 import {test} from 'node:test';
-import {RADICE} from './preparazione.mjs';
+import {RADICE, leggi} from './preparazione.mjs';
 import {FAMIGLIE, GLIFI, LIVELLI, REP, SCHEDE, SERIE, esiste, serie} from '../../js/nucleo/repertorio.mjs';
 import {BLOCCHI, GRUPPI, TEMI, blocco, chiavi} from '../../js/contenuti/blocchi.mjs';
 import {CAMPI, CORRISPONDENZE, GRADI} from '../../js/contenuti/corrispondenze.mjs';
@@ -147,6 +147,22 @@ test('ogni idea ha la voce, il disegno e il file', async t => {
       for (const p of [...m.testo, ...m.nesso].flatMap(testiDi)) controllaCollegamenti(p, x.id);
       controllaFonti(m.fonti, x.id);
     });
+  }
+});
+
+test('la versione delle avvertenze è la data scritta in fondo alla pagina, nelle due lingue', () => {
+  for (const [f, regione] of [
+    ['index.html', 'it-IT'],
+    ['en/index.html', 'en-GB'],
+  ]) {
+    const pagina = leggi(f);
+    const versione = /<html [^>]*data-versione="([^"]+)"/.exec(pagina)[1];
+    const data = new Date(`${versione}T12:00:00Z`).toLocaleDateString(regione, {
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+    });
+    assert.ok(pagina.includes(data), `${f}: ${data}`);
   }
 });
 

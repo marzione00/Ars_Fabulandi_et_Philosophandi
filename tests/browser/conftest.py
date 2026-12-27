@@ -7,6 +7,7 @@ VINYASA_FOTO names a folder.
 import functools
 import http.server
 import os
+import re
 import threading
 from pathlib import Path
 
@@ -14,6 +15,9 @@ import pytest
 from playwright.sync_api import sync_playwright
 
 RADICE = Path(__file__).resolve().parents[2]
+VERSIONE = re.search(r'data-versione="([^"]+)"', (RADICE / 'index.html').read_text(encoding='utf8'))[1]
+# The visitors of the tests have accepted the disclaimer, except those of test_soglia.py.
+ACCETTATE = f'try {{ localStorage.setItem(\'vinyasa-avvertenze\', \'{{"versione":"{VERSIONE}"}}\') }} catch {{}}'
 
 
 class Servitore(http.server.SimpleHTTPRequestHandler):
@@ -76,10 +80,12 @@ class Visita:
 def nuova_visita(browser, sito):
     aperte, contesti = [], []
 
-    def crea(nome='pc', **opzioni):
+    def crea(nome='pc', accettate=True, **opzioni):
         opzioni = {'viewport': {'width': 1280, 'height': 860}, 'locale': 'it-IT', **opzioni}
         contesto = browser.new_context(**opzioni)
         contesti.append(contesto)
+        if accettate:
+            contesto.add_init_script(ACCETTATE)
         visita = Visita(contesto, sito, nome)
         aperte.append(visita)
         return visita

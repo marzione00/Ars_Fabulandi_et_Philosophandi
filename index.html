@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="it">
+<html lang="it" data-versione="2026-12-27">
 <head>
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
@@ -40,6 +40,25 @@
 <p id="guasto" class="notice" role="alert" hidden>Il caricamento del sito è incompleto. Verifica la connessione e ricarica la pagina.</p>
 <p id="cornice" class="notice" role="alert" hidden>Questa pagina è mostrata all’interno di un altro sito e, per sicurezza, rimane inattiva. <a href="#home" target="_blank" rel="noopener">Apri il sito in una nuova scheda</a>.</p>
 
+<section id="soglia" class="gate" role="dialog" aria-modal="true" aria-labelledby="h-soglia" tabindex="-1">
+  <h2 id="h-soglia">Prima di entrare</h2>
+  <p class="ask">L’accesso al sito è subordinato alla lettura e all’accettazione delle avvertenze, delle quali si riassumono i punti essenziali.</p>
+  <ul>
+    <li><strong>L’autore non è un maestro di yoga.</strong> Il sito è un’opera divulgativa e gratuita, redatta al di fuori di ogni attività di insegnamento, sanitaria o sportiva, e non instaura con l’utente alcun rapporto di istruzione, consulenza o affidamento.</li>
+    <li><strong>I calcoli sono teorici.</strong> Forze, momenti ed energie descrivono un corpo medio e immobile, possono discostarsi dalla realtà e non consentono di stabilire se una posizione sia sicura.</li>
+    <li><strong>Le sequenze sono idee di studio.</strong> Non costituiscono un programma di allenamento né una prescrizione, e la loro presenza nel sito non ne attesta l’idoneità per una persona determinata.</li>
+    <li><strong>La pratica comporta rischi, comprese lesioni gravi.</strong> Prima di intraprenderla occorre consultare un medico e affidarsi a un insegnante qualificato; chi la esegue lo fa per propria libera scelta e a proprio rischio.</li>
+    <li><strong>Nei limiti consentiti dalla legge, l’autore non risponde</strong> di infortuni, lesioni o altri danni derivanti dall’uso del sito e dei documenti che esso genera.</li>
+  </ul>
+  <details><summary>Testo integrale delle avvertenze</summary><div id="testo-avvertenze"></div></details>
+  <form id="modulo-soglia">
+    <label><input type="checkbox" required> <span>Dichiaro di avere letto e compreso le avvertenze, e di essere consapevole che l’autore non è un maestro di yoga e che calcoli e sequenze sono privi di valore medico e prescrittivo.</span></label>
+    <label><input type="checkbox" required> <span>Dichiaro di conoscere i rischi della pratica e di assumerli, e approvo specificamente le clausole 5 (Salute e pratica), 6 (Assunzione del rischio) e 7 (Limitazione di responsabilità).</span></label>
+    <p class="note">Premendo il pulsante dichiaro inoltre di essere maggiorenne, oppure di consultare il sito sotto la sorveglianza di chi esercita la responsabilità genitoriale. La dichiarazione è conservata soltanto in questo browser. Chi non intende renderla è pregato di chiudere la pagina.</p>
+    <button type="submit" class="primary" disabled>Ho compreso e accetto</button>
+  </form>
+</section>
+
 <main id="home" class="page vista">
   <section id="apertura" class="overture" aria-label="Il saluto al sole">
     <div><h1>Vinyāsa <em>Vidyā</em></h1><p class="lead">Una sequenza di āsana interpretata come moto, molecola, dimostrazione e messaggio.</p>
@@ -74,7 +93,7 @@
   <h2>Testi</h2><p>Schede e lezioni sono scritte per il sito, con l’indicazione delle fonti in fondo a ogni lezione, mentre gli elenchi delle attestazioni e dei conteggi sono tratti dalle opere citate in <a href="#lezione-storia">Storia e testi</a> e in <a href="#lezione-respiro">Respiro e vinyāsa</a>.</p>
   <h2>Aspetto</h2><p>Colori, forme e impianto delle pagine derivano da <a href="https://marzione00.github.io/R_Lab/">Ars Programmandi</a> di Marzio De Corato e seguono SistemiLab, di Marzio De Corato e Danilo Bruschi, dal quale è tratto, con adattamenti, anche lo sfondo; la licenza è la stessa.</p>
   <h2>Caratteri</h2><p>Vidya Title deriva da Chakra Petch; Vidya Sans e Vidya Mono derivano da IBM Plex, con l’aggiunta delle lettere per la traslitterazione. Licenza SIL Open Font License 1.1.</p>
-  <h2>Dati</h2><p>Il sito non prevede account, non raccoglie statistiche e non trasmette le sequenze, che rimangono nel browser fino alla loro cancellazione dalla scheda File. Un collegamento condiviso contiene la sequenza stessa, che risulta pertanto leggibile da chi lo riceve. GitHub Pages, che ospita il sito, tratta gli indirizzi IP secondo le proprie regole.</p>
+  <h2>Dati</h2><p>Il sito non prevede account, non raccoglie statistiche e non trasmette le sequenze, che rimangono nel browser fino alla loro cancellazione dalla scheda File. Un collegamento condiviso contiene la sequenza stessa, che risulta pertanto leggibile da chi lo riceve. La dichiarazione di accesso, con la versione delle avvertenze e la data, è conservata anch’essa soltanto nel browser. GitHub Pages, che ospita il sito, tratta gli indirizzi IP secondo le proprie regole.</p>
 </main>
 
 <main id="avvertenze" class="page vista credits legal">
@@ -88,7 +107,8 @@
   <h2>6. Assunzione del rischio</h2><p>Chi esegue posizioni, sequenze o tecniche descritte nel Sito lo fa per propria libera scelta e a proprio rischio, dopo avere valutato autonomamente la propria idoneità, l’ambiente e le attrezzature.</p>
   <h2>7. Limitazione di responsabilità</h2><p>Nei limiti massimi consentiti dalla legge applicabile, l’autore non assume alcuna responsabilità per infortuni, lesioni, danni alla salute, danni a persone o cose, diretti o indiretti, né per qualsiasi altra conseguenza derivante dall’uso, dall’uso improprio o dall’impossibilità di usare il Sito, i suoi contenuti e i documenti da esso generati. Resta ferma la responsabilità che per legge non può essere esclusa o limitata, in particolare per dolo o colpa grave ai sensi dell’articolo 1229 del codice civile, e restano impregiudicati i diritti inderogabili riconosciuti ai consumatori.</p>
   <h2>8. Assenza di garanzie e fonti di terzi</h2><p>Il Sito è fornito nello stato in cui si trova, senza garanzia espressa o implicita di esattezza, completezza, aggiornamento, continuità o idoneità a uno scopo particolare. Le opere citate e i siti collegati appartengono ai rispettivi titolari; il collegamento non implica approvazione, e l’autore non risponde dei loro contenuti.</p>
-  <h2>9. Disposizioni finali</h2><p>L’autore può modificare i contenuti e le presenti avvertenze in qualsiasi momento, con effetto dalla pubblicazione. L’eventuale invalidità di una clausola lascia impregiudicata la validità delle altre. Le avvertenze sono regolate dalla legge italiana, salve le norme inderogabili di maggiore tutela; in caso di divergenza fra le versioni linguistiche prevale quella italiana.</p>
+  <h2>9. Dichiarazione di accesso</h2><p>L’accesso alle pagine del Sito è subordinato alla dichiarazione, resa mediante la selezione delle apposite caselle e la pressione del relativo pulsante, di avere letto e compreso le presenti avvertenze e di accettarle. La dichiarazione attesta la conoscenza della natura dei contenuti, della qualità dell’autore e dei rischi della pratica; è resa senza corrispettivo e non fa sorgere alcuna obbligazione a carico dell’autore. La versione accettata e la data sono conservate soltanto nel browser dell’utente, e la dichiarazione è richiesta nuovamente quando le avvertenze sono modificate.</p>
+  <h2>10. Disposizioni finali</h2><p>L’autore può modificare i contenuti e le presenti avvertenze in qualsiasi momento, con effetto dalla pubblicazione. L’eventuale invalidità di una clausola lascia impregiudicata la validità delle altre. Le avvertenze sono regolate dalla legge italiana, salve le norme inderogabili di maggiore tutela; in caso di divergenza fra le versioni linguistiche prevale quella italiana.</p>
   <p class="note">Versione del 27 dicembre 2026.</p>
 </main>
 
@@ -143,6 +163,6 @@
 <footer class="signature"><div><p><strong>Marzio De Corato</strong> · Licenza <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it">CC BY-NC-SA 4.0</a></p><nav aria-label="Informazioni sul sito"><a href="#avvertenze">Avvertenze</a><a href="#crediti">Licenza e crediti</a></nav></div></footer>
 <footer class="signature slim"><a href="#crediti"><strong>Marzio De Corato</strong> · Licenza CC BY-NC-SA 4.0</a><a href="#avvertenze">Avvertenze</a></footer>
 <nav class="areas-bar" aria-label="Parti del compositore"><button type="button" data-area="studio" aria-pressed="false">Repertorio</button><button type="button" data-area="sequenza" aria-pressed="true">Sequenza</button><button type="button" data-area="documento" aria-pressed="false">Documento</button></nav>
-<noscript><p class="notice">Il compositore richiede un browser con JavaScript attivo.</p></noscript>
+<noscript><p class="notice">Il sito richiede un browser con JavaScript attivo.</p></noscript>
 </body>
 </html>

@@ -73,7 +73,7 @@ Ogni strato può usare soltanto quelli indicati. Sono vietati le importazioni ci
 | `compositore` | Stato della sequenza aperta, azioni, tavolo, pannelli, trascinamento, pratica guidata.                        | tutti tranne idee e pagine              |
 | `pagine`      | Le altre pagine e il passaggio dall'indirizzo alla pagina.                                                    | tutti                                   |
 
-`js/avvio.mjs` carica i dati e avvia le singole parti. `js/tema.js` e `js/sfondo.js` sono script ordinari, indipendenti dai moduli.
+`js/avvio.mjs` carica i dati e avvia le singole parti. `js/tema.js`, che legge tema e dichiarazione prima del primo disegno, e `js/sfondo.js` sono script ordinari, indipendenti dai moduli.
 
 Un modulo nuovo si colloca nello strato più basso che ne consente la scrittura. Se due strati necessitano della stessa funzione, questa scende nel primo strato comune.
 
@@ -253,7 +253,9 @@ Per aggiungere una lingua: una voce in `LINGUE` e `REGIONE` di `js/nucleo/lingua
 
 ### 6.3 Avvertenze
 
-La pagina `#avvertenze` di `index.html` contiene le condizioni d'uso e la limitazione di responsabilità, con la data della versione. Vi conducono il piede di ogni pagina, la pagina iniziale, la raccolta delle sequenze, le schede con le forze e ogni documento stampato (`js/stampa/avvertenza.mjs`). In caso di divergenza prevale il testo italiano. Una modifica del contenuto richiede l'approvazione dell'autore e l'aggiornamento della data.
+La pagina `#avvertenze` di `index.html` contiene le condizioni d'uso e la limitazione di responsabilità, con la data della versione. Vi conducono il piede di ogni pagina, la pagina iniziale, la raccolta delle sequenze, le schede con le forze e ogni documento stampato (`js/stampa/avvertenza.mjs`). In caso di divergenza prevale il testo italiano. Una modifica del contenuto richiede l'approvazione dell'autore e l'aggiornamento della data, scritta in fondo alla pagina e nell'attributo `data-versione` di `<html>` **[T]**.
+
+L'accesso è subordinato a una dichiarazione (`#soglia`, `js/interfaccia/soglia.mjs`). Prima di essa le pagine sono nascoste dal foglio di stile e nessun dato è caricato **[T]**. Le caselle non sono mai selezionate in anticipo. Il browser conserva versione e data, e una versione nuova richiede una nuova dichiarazione **[T]**. I punti riassunti nella soglia corrispondono alle clausole e si aggiornano con esse.
 
 ## 7. Compatibilità
 
