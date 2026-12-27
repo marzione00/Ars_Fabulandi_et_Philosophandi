@@ -103,7 +103,7 @@ export const LEZIONI = traduci([
   {
     id: 'forze',
     titolo: 'Le forze in una posizione immobile',
-    sommario: 'Pesi, reazioni e momenti di dodici āsana, con il riscontro di misure e descrizioni altrui.',
+    sommario: 'Pesi, reazioni e momenti di trenta āsana, con il riscontro di misure e descrizioni altrui.',
     figure: ['virabhadrasana-ii', 'vrksasana', 'phalakasana', 'chaturanga-dandasana', 'bakasana', 'sirsasana'],
     testo: [
       'Chi mantiene una posizione appare in quiete, e tuttavia ogni parte del corpo è soggetta a forze che si compensano esattamente: i pesi dei segmenti, diretti verso il basso, le reazioni del suolo, dirette verso l’alto, e le azioni dei muscoli, che impediscono alle articolazioni di cedere. La statica permette di calcolare le prime due e di stabilire quale effetto debbano produrre le terze.',
@@ -114,15 +114,18 @@ export const LEZIONI = traduci([
       'Quando gli appoggi sono due, come le mani e i piedi in Phalakāsana, le reazioni si ricavano dal principio della leva: se il baricentro dista a da un appoggio e b dall’altro, il primo riceve la frazione b/(a + b) del peso e il secondo la frazione a/(a + b), cosicché è maggiormente caricato quello più vicino. Poiché la pressione si distribuisce sull’intera superficie di un piede o di una mano, il calcolo pone il punto di applicazione a metà dell’appoggio e indica come cambia la quota spostandolo da un estremo all’altro.',
       {titolo: 'Il momento a un’articolazione'},
       'Il momento di una forza rispetto a un’articolazione è il prodotto della sua intensità per la distanza fra l’articolazione e la retta lungo la quale agisce, e ne misura la capacità di produrre una rotazione. Sommando i momenti di tutte le forze applicate oltre l’articolazione, dalla parte dell’estremità dell’arto, si ottiene quello che muscoli e legamenti devono equilibrare. Un arto disteso in orizzontale produce un momento elevato anche quando il suo peso è modesto, mentre un carico intenso trasmesso lungo l’osso ne produce uno quasi nullo.',
-      {titolo: 'Dodici āsana'},
+      {titolo: 'Trenta āsana'},
       'La tabella riassume i risultati e il riscontro con le fonti, esposto per esteso nelle singole schede, dove le grandezze possono essere ricalcolate per una massa e una statura qualsiasi.',
       {forze: true},
+      {titolo: 'Gli equilibri su una gamba'},
+      'Quando il corpo poggia su un solo piede la quota del peso è nota in anticipo, e l’interesse si sposta sui momenti. La verticale del baricentro può cadere ovunque fra il tallone e le dita, da quattro centimetri dietro la caviglia a venti davanti, e a ciascuna posizione corrisponde un diverso momento alla caviglia: la statica stabilisce questo intervallo e lascia al corpo la scelta del punto. Le misure di Mears, comprese fra 0,79 e 1,03 N·m per chilogrammo, indicano che i praticanti lo collocano fra gli otto e i dieci centimetri davanti all’articolazione, mentre nelle figure cade fra i due e gli otto. Poiché la metà dell’intervallo si trova a otto centimetri, una spiegazione verosimile è che il corpo reale, soggetto a oscillazioni, scelga il punto che lascia un margine simile in entrambe le direzioni.',
+      'All’anca il confronto fra le figure mostra l’effetto della direzione in cui è sollevata la gamba. Il momento vale 0,83 N·m per chilogrammo in Naṭarājāsana, dove la gamba posteriore compensa il busto, 0,98 quando la gamba è distesa in avanti, 1,28 quando si apre di lato e 1,97 in Vīrabhadrāsana III, nella quale l’intero busto si trova a sbalzo oltre l’articolazione.',
       {titolo: 'I limiti del calcolo'},
       {
         elenco: [
           'Sono considerate soltanto forze verticali. Quando mani e piedi premono sul suolo anche in orizzontale, come nelle posizioni a gambe divaricate, i momenti alle articolazioni restano indeterminati e sono omessi.',
           'Il momento è la somma algebrica delle azioni di tutti i muscoli e dei legamenti. La forza di un singolo muscolo, e la compressione che ne deriva nell’articolazione, possono essere molto maggiori di quanto il momento suggerisca, soprattutto quando muscoli opposti si contraggono insieme.',
-          'Il contatto fra due parti del corpo, come il piede contro la coscia in Vṛkṣāsana, trasmette forze che il modello trascura.',
+          'Il contatto fra due parti del corpo, come il piede contro la coscia in Vṛkṣāsana o la mano che trattiene il piede in Naṭarājāsana, trasmette forze che il modello trascura.',
           'Le proporzioni sono quelle medie di una popolazione, mentre le singole persone se ne discostano anche nella forma delle ossa: secondo i dati riportati da Keil, l’angolo di torsione del femore, dal quale dipende la rotazione dell’anca, è compreso fra 7 e 30 gradi.',
           'La posizione è immobile: l’ingresso, l’uscita e l’oscillazione producono forze diverse, di norma maggiori.',
         ],

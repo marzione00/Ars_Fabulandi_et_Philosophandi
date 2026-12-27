@@ -29,18 +29,36 @@ PIEDE, MANO = 'shank', 'farm'
 POSE = {
     'tadasana': (dict(piedi=('shankL', 'shankR')), ()),
     'utkatasana': (dict(piedi=('shankL', 'shankR')), ('ancaR', 'ginocchioR')),
+    'ardha-uttanasana': (dict(piedi=('shankL', 'shankR')), ('ancaR',)),
+    'virabhadrasana-i': (dict(posteriore=('shankL',), anteriore=('shankR',)), ()),
     'virabhadrasana-ii': (dict(posteriore=('shankR',), anteriore=('shankL',)), ('spallaL',)),
-    'vrksasana': (dict(piede=('shankR',)), ('ancaR',)),
+    'viparita-virabhadrasana': (dict(posteriore=('shankR',), anteriore=('shankL',)), ()),
+    'trikonasana': (dict(posteriore=('shankR',), anteriore=('shankL',)), ()),
+    'parsvottanasana': (dict(posteriore=('shankL',), anteriore=('shankR',)), ()),
+    'vrksasana': (dict(piede=('shankR',)), ('ancaR', 'cavigliaR')),
+    'garudasana': (dict(piede=('shankR',)), ('cavigliaR',)),
+    'utthita-hasta-padangusthasana': (dict(piede=('shankL',)), ('ancaL', 'cavigliaL')),
+    'utthita-parsvasahita': (dict(piede=('shankR',)), ('ancaR', 'cavigliaR')),
+    'natarajasana': (dict(piede=('shankR',)), ('ancaR', 'cavigliaR')),
     'virabhadrasana-iii': (dict(piede=('shankR',)), ('ancaR', 'ancaL', 'spallaR')),
     'ardha-chandrasana': (dict(piede=('shankL',), mano=('farmL',)), ('ancaR',)),
+    'parivrtta-ardha-chandrasana': (dict(piede=('shankR',), mano=('farmR',)), ('ancaL',)),
+    'navasana': (dict(bacino=('torso',)), ('ancaR',)),
+    'urdhva-mukha-svanasana': (dict(piedi=('shankL', 'shankR'), mani=('farmL', 'farmR')), ('polsoR', 'spallaR')),
+    'urdhva-dhanurasana': (dict(piedi=('shankL', 'shankR'), mani=('farmL', 'farmR')), ()),
+    'purvottanasana': (dict(piedi=('shankL', 'shankR'), mani=('farmL', 'farmR')), ('polsoR', 'spallaR')),
     'phalakasana': (dict(piedi=('shankL', 'shankR'), mani=('farmL', 'farmR')), ('polsoR', 'gomitoR', 'spallaR')),
     'chaturanga-dandasana': (
         dict(piedi=('shankL', 'shankR'), mani=('farmL', 'farmR')),
         ('polsoR', 'gomitoR', 'spallaR'),
     ),
+    'vasisthasana': (dict(piedi=('shankL', 'shankR'), mano=('farmL',)), ('polsoL', 'spallaL')),
     'bakasana': (dict(mani=('farmL', 'farmR')), ('polsoR', 'gomitoR')),
+    'tittibhasana': (dict(mani=('farmL', 'farmR')), ('polsoR',)),
+    'mayurasana': (dict(mani=('farmL', 'farmR')), ('polsoR',)),
     'adho-mukha-svanasana': (dict(piedi=('shankL', 'shankR'), mani=('farmL', 'farmR')), ()),
     'sirsasana': (dict(base=('head', 'farmL', 'farmR')), ()),
+    'pincha-mayurasana': (dict(avambracci=('farmL', 'farmR')), ('spallaR',)),
     'adho-mukha-vrksasana': (dict(mani=('farmL', 'farmR')), ('polsoR',)),
 }
 CATENE = dict(
@@ -123,7 +141,9 @@ def momento(b, nome, appoggi, quote):
         if arto in parti:
             p = quote[n][3]
             if len(parti) == 2:  # the two sides carry the same: this one pushes in its own plane
-                p = np.array([p[0], contatto(b, (arto,))[:, 1].mean()])
+                qui, altro = (contatto(b, (x,)).mean(0) for x in (arto, next(x for x in parti if x != arto)))
+                u = (qui - altro) / np.linalg.norm(qui - altro)
+                p = p + u * ((qui - p) @ u)
             m = m + quote[n][0] / len(parti) * (p - centro)
     return m / 100
 

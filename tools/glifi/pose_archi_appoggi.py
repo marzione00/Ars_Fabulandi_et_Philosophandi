@@ -652,43 +652,42 @@ def f():
 
 
 def forearms(up=(0, -1, 0), up1=(0, -1, 0), y=46.5, **k):
-    b = Figure(
-        (0, y, 0), up, up1, left0=Z, **{**dict(neck=(0.3, -1, 0), head=(0.75, -0.66, 0), face=(0.6, 0.75, 0)), **k}
-    )
+    """Upside down on the forearms: the fingers point to the side of the back, as after stepping up from the dog."""
+    dietro = (0, 0, -1)
+    capo = dict(neck=(0.3, -1, 0), head=(0.6, -0.8, 0), face=(-0.8, -0.6, 0))
+    b = Figure((0, y, 0), up, up1, left0=dietro, **{**capo, **k})
     x = b.S['L'][0]
-    for s, z in (('R', -1), ('L', 1)):
+    for s, z in (('L', -1), ('R', 1)):
         b.arm(s, (x + 14.6, 2.4, 9 * z), (0, -1, 0), X)
     return b
 
 
 @pose('pincha-mayurasana', 'Piñcha Mayūrāsana')
 def f():
-    b = forearms()
-    for s, z in (('R', -1), ('L', 1)):
-        b.leg(s, (0, 95, z), (1, 0, 0), (0.1, 1, 0), (-1, 0, 0))
-    return b, SIDEI, FARI
+    b = forearms((-0.07, -1, 0), (-0.07, -1, 0))
+    for s, z in (('L', -1), ('R', 1)):
+        b.leg(s, (5, 94.8, z), (-1, 0, 0), (-0.1, 1, 0), (1, 0, 0))
+    return b, NEARLAST, FAR
 
 
 @pose('karandavasana', 'Kāraṇḍavāsana')
 def f():
-    b = forearms((0.35, -0.94, 0), (0.1, -1, 0), 44)
-    b.leg('R', (18, 32, 5), (1, -0.3, -0.4), (-0.3, 0.3, 0.9), (0.5, -0.6, 0))
-    b.leg('L', (18, 30, -5), (1, -0.3, 0.4), (-0.3, 0.3, -0.9), (0.5, -0.6, 0))
+    b = forearms((-0.45, -0.9, 0), (-0.3, -0.95, 0), 43)
+    b.leg('L', (-14, 28, 5), (-1, -0.3, -0.4), (0.3, 0.3, 0.9), (-0.5, -0.6, 0))
+    b.leg('R', (-14, 26, -5), (-1, -0.3, 0.4), (0.3, 0.3, -0.9), (-0.5, -0.6, 0))
     return (
         b,
-        ['farmR', 'uparmR', 'shankL', 'shankR', 'thighR', 'torso', 'head', 'thighL', 'uparmL', 'farmL'],
-        ('farmR', 'uparmR'),
+        ['farmL', 'uparmL', 'shankR', 'shankL', 'thighL', 'torso', 'head', 'thighR', 'uparmR', 'farmR'],
+        ('farmL', 'uparmL'),
     )
 
 
 @pose('vrschikasana', 'Vṛścikāsana')
 def f():
-    b = forearms(
-        (0.55, -0.84, 0), (-0.25, -0.97, 0), 45, neck=(0.7, -0.6, 0), head=(0.95, -0.1, 0), face=(0.1, 0.95, 0)
-    )
-    for s, z in (('R', -1), ('L', 1)):
-        b.leg(s, (15.5, 39, 2 * z), (-0.2, 1, 0.2 * z), (0.75, -0.66, 0), (0.66, 0.75, 0))
-    return b, SIDEI, FARI
+    b = forearms((-0.6, -0.8, 0), (0.45, -0.9, 0), 45, neck=(0.7, -0.6, 0), head=(0.95, 0.1, 0), face=(0.1, -0.95, 0))
+    for s, z in (('L', -1), ('R', 1)):
+        b.leg(s, (22, 44, 2 * z), (-0.2, 1, 0.2 * z), (0.75, -0.66, 0), (0.66, 0.75, 0))
+    return b, NEARLAST, FAR
 
 
 @pose('urdhva-kukkutasana', 'Ūrdhva Kukkuṭāsana')

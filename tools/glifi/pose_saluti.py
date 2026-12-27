@@ -58,9 +58,9 @@ def f():
 @pose('ardha-uttanasana', 'Ardha Uttānāsana')
 def f():
     b = Figure(
-        (-4, 52.6, 0), (0.97, 0.12, 0), (1, 0.0, 0), neck=(0.95, 0.3, 0), head=(0.75, 0.66, 0), face=(0.66, -0.75, 0)
+        (-8.5, 52.2, 0), (0.97, 0.12, 0), (1, 0.0, 0), neck=(0.95, 0.3, 0), head=(0.75, 0.66, 0), face=(0.66, -0.75, 0)
     )
-    both(b, lambda z: ((-1, 4, z), (1, 0, 0), X, -Y), lambda z: A((9, 26, 8 * z), (1, 0, 0), (-0.35, -1, 0)))
+    both(b, lambda z: ((-1, 4, z), (1, 0, 0), X, -Y), lambda z: A((4.5, 26, 8 * z), (1, 0, 0), (-0.35, -1, 0)))
     return b, NEARLAST, FAR
 
 
@@ -205,9 +205,9 @@ def f():
 
 @pose('vrksasana', 'Vṛkṣāsana')
 def f():
-    b = Figure((0, 53, 0), Y, Y, left0=X, face=Z)
+    b = Figure((0, 53, 1.3), Y, Y, left0=X, face=Z)
     b.leg('R', (2, 4, 0), (0, 0, 1), (-0.15, 0, 1), -Y)
-    b.leg('L', (3.4, 44, 4), (1, -0.35, 0.25), (-0.12, -1, 0), (-1, 0.1, 0.1))
+    b.leg('L', (3.4, 44, 5.3), (1, -0.35, 0.25), (-0.12, -1, 0), (-1, 0.1, 0.1))
     for s, k in (('L', 1), ('R', -1)):
         b.arm(s, (1.6 * k, 108, 0), (k, 0, -0.2), (-0.02 * k, 1, 0), shift=(-1.2 * k, 2.5, 0), wide=Z)
     return b, ['head', 'torso', 'thighR', 'shankR', 'thighL', 'shankL', 'uparmL', 'uparmR', 'farmL', 'farmR'], ()
@@ -445,11 +445,11 @@ def f():
 
 @pose('adho-mukha-vrksasana', 'Adho Mukha Vṛkṣāsana')
 def f():
-    b = Figure((0, 61.6, 0), -Y, -Y, left0=Z, neck=-Y, head=(-0.15, -1, 0), face=(1, -0.2, 0))
-    for s, z in (('R', -1), ('L', 1)):
-        b.leg(s, (0, 110.4, z), (1, 0, 0), (0.1, 1, 0), (-1, 0, 0))
+    b = Figure((0, 61.6, 0), -Y, -Y, left0=-Z, neck=-Y, head=(0.15, -1, 0), face=(-1, -0.2, 0))
+    for s, z in (('L', -1), ('R', 1)):
+        b.leg(s, (0, 110.4, z), (-1, 0, 0), (-0.1, 1, 0), (1, 0, 0))
         b.arm(s, (-3.6, 2.8, 9 * z), (-1, 0, 0), (1, -0.13, 0), shift=(0, 0.3, 0))
-    return b, SIDEI, FARI
+    return b, NEARLAST, FAR
 
 
 @pose('anjaneyasana', 'Āñjaneyāsana')

@@ -232,11 +232,11 @@ def f():
 # ---- balances
 @pose('garudasana', 'Garuḍāsana')
 def f():
-    b = Figure((0, 49.5, -4), Y, Y, left0=X, face=Z)
+    b = Figure((0, 49.5, -1), Y, Y, left0=X, face=Z)
     b.leg('R', (-1.5, 4, 0), (0.2, 0, 1), (0.05, 0, 1), -Y)
     b.leg('L', (-7.5, 13, -3), (-0.35, 0.1, 1), (0.5, -0.85, 0.3), (0.3, 0.3, -1))
-    b.arm('L', (-2, 74, 9), (-0.55, -1, 0.6), (0.1, 1, 0), wide=Z)
-    b.arm('R', (2, 74, 11), (0.5, -1.1, 0.8), (-0.1, 1, 0), wide=Z)
+    b.arm('L', (-2, 74, 12), (-0.55, -1, 0.6), (0.1, 1, 0), wide=Z)
+    b.arm('R', (2, 74, 14), (0.5, -1.1, 0.8), (-0.1, 1, 0), wide=Z)
     return b, ['shankL', 'thighR', 'shankR', 'head', 'torso', 'thighL', 'uparmL', 'uparmR', 'farmL', 'farmR'], ()
 
 

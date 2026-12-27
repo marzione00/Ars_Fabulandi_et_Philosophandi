@@ -195,12 +195,14 @@ I programmi sono riproducibili: senza modifiche alle pose i file generati restan
 
 I valori delle figure citati nei testi sono confrontati con i dati **[T]**: dopo una correzione il test indica quelli da aggiornare.
 
+**Verticali.** Capovolto sulle mani o sugli avambracci, il corpo volge il dorso dalla parte delle dita, come accade sollevandosi da Adho Mukha Śvānāsana: ginocchia, viso e ventre guardano dalla parte opposta.
+
 **Forze.** `forze.py` calcola in condizioni statiche le āsana elencate in `POSE`, con le masse di Winter e le sole forze verticali, e scrive `dati/forze.json`.
 
 1. Gli appoggi si dichiarano per ogni āsana: il riconoscimento automatico dei contatti è inaffidabile.
 2. Con un solo appoggio la verticale del baricentro deve cadere al suo interno, altrimenti il programma si arresta: si corregge la posa, mai il margine.
 3. Un momento si pubblica soltanto quando le ipotesi lo determinano. Sono esclusi gli arti che premono sul suolo anche in orizzontale e quelli che si appoggiano ad altre parti del corpo.
-4. Ogni āsana calcolata ha in `js/contenuti/forze.mjs` una lettura e un riscontro con fonti indipendenti, fra cui almeno una misura quando esiste. Il giudizio (`concorda`, `parziale`, `diverge`, `misura`) è dichiarato anche quando è sfavorevole al modello **[T]** e si fonda sulla grandezza principale della scheda: `concorda` se rientra nell'intervallo misurato, `diverge` se ne è esterna, `parziale` se la misura manca o si riferisce a condizioni diverse.
+4. Ogni āsana calcolata ha in `js/contenuti/forze.mjs` una lettura e un riscontro con fonti indipendenti, fra cui almeno una misura quando esiste. Il giudizio (`concorda`, `parziale`, `diverge`, `assente`, `misura`) è dichiarato anche quando è sfavorevole al modello **[T]** e si fonda sulla grandezza principale della scheda: `concorda` se rientra nell'intervallo misurato, `diverge` se ne è esterna, `parziale` se si riferisce a condizioni diverse o riguarda soltanto una parte delle grandezze, `assente` se la misura manca e il riscontro si limita alla forma.
 5. I valori sono accompagnati dalla nota sul carattere teorico del calcolo e dal collegamento alle avvertenze **[T]**.
 
 ### 5.2 Piccoli segni

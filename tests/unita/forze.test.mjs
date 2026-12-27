@@ -43,7 +43,14 @@ test('le quote concordano con le misure dove il testo lo dichiara', () => {
   // Wilcox: front and back foot in the warriors, standing leg in the balances. Suprak: 69.16 % on the hands.
   const w = quote('virabhadrasana-ii');
   assert.ok(w.anteriore >= 0.52 && w.anteriore <= 0.68 && w.posteriore >= 0.32 && w.posteriore <= 0.47);
-  assert.ok(quote('ardha-chandrasana').piede >= 0.84);
+  for (const k of ['virabhadrasana-i', 'viparita-virabhadrasana', 'trikonasana', 'parsvottanasana']) {
+    const {anteriore, posteriore} = quote(k);
+    assert.ok(anteriore >= 0.52 && anteriore <= 0.68 && posteriore >= 0.32 && posteriore <= 0.475, k);
+  }
+  const cane = quote('urdhva-mukha-svanasana');
+  assert.ok(cane.mani >= 0.5 && cane.mani <= 0.76 && cane.piedi >= 0.21 && cane.piedi <= 0.48);
+  assert.ok(quote('vasisthasana').mano >= 0.62 && quote('vasisthasana').mano <= 0.66);
+  for (const k of ['ardha-chandrasana', 'parivrtta-ardha-chandrasana']) assert.ok(quote(k).piede >= 0.84, k);
   const [, , min, max] = FORZE.phalakasana.a[1];
   assert.ok(min <= 0.6916 && 0.6916 <= max);
   vicino(quote('phalakasana').mani, 0.68, 0.005, 'phalakasana');
@@ -64,6 +71,16 @@ test('newton e newton metri per la persona indicata', () => {
   const perChilo = (k, i) => statica(k, {massa: 1, statura: 1.75}).momenti[i].valore;
   vicino(perChilo('utkatasana', 0), 0.74, 0.01, 'utkatasana');
   vicino(perChilo('virabhadrasana-iii', 0), 1.97, 0.01, 'virabhadrasana-iii');
+  const citati = {
+    'ardha-uttanasana': [1.04],
+    vrksasana: [null, 0.27],
+    garudasana: [0.24],
+    natarajasana: [0.83],
+    'utthita-hasta-padangusthasana': [0.98, 0.57],
+    'utthita-parsvasahita': [1.28],
+  };
+  for (const [k, valori] of Object.entries(citati))
+    valori.forEach((v, i) => v === null || vicino(perChilo(k, i), v, 0.0051, k));
 });
 
 test('ogni āsana calcolata ha lettura, riscontro e fonti', () => {
