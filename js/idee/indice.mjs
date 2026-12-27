@@ -264,6 +264,15 @@ export const IDEE = traduci([
     sequenza: 'estensioni',
   },
   {
+    id: 'distanza',
+    campo: 'informatica',
+    tipo: 'Algoritmo',
+    titolo: 'La distanza fra due sequenze',
+    sommario: 'Il minor numero di modifiche che trasforma l’una nell’altra, secondo Vladimir Levenshtein.',
+    sequenza: 'surya-b',
+    altre: ['luna'],
+  },
+  {
     id: 'nofree',
     campo: 'informatica',
     tipo: 'Dimostrazione',

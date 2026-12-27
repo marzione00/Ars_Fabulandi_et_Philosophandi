@@ -205,6 +205,22 @@
   width: min(100%, 520px);
   height: auto;
 }
+.stagebox > .alignment > svg {
+  max-width: 620px;
+  max-height: none;
+}
+.alignment > svg + svg {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.pick {
+  flex: 1 1 220px;
+  color: var(--soft);
+}
+.pick select {
+  width: 100%;
+}
 .sums {
   display: flex;
   flex-wrap: wrap;

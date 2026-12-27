@@ -112,6 +112,19 @@ def test_esperimenti_con_le_mani(visita):
     assert p.get_by_role('button', name='Apri nel compositore').is_disabled()
 
 
+def test_distanza_fra_sequenze(visita):
+    p = visita.vai('idea-distanza', 250)
+    nota = p.locator('.trial .reading-line')
+    assert nota.inner_text().startswith('Distanza 10, ')
+    p.get_by_label('Prima sequenza').select_option('bihar')
+    p.get_by_label('Seconda sequenza').select_option('luna')
+    assert nota.inner_text().startswith('Distanza 4, ')
+    p.get_by_label('Prima sequenza').select_option('surya-a')
+    p.get_by_label('Seconda sequenza').select_option('bihar')
+    p.get_by_role('button', name='Costo secondo la figura').click()
+    assert nota.inner_text().startswith('Distanza 14,9, ')
+
+
 def test_sequenze_esaminate(visita):
     p = visita.vai('sequenze')
     righe = p.locator('#gruppi li')

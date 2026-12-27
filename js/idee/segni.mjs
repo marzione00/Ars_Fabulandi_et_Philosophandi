@@ -119,6 +119,14 @@ const SEGNI = {
       [38, 42],
     ].map(([cx, cy]) => el('circle', {cx, cy, r: 3, fill: 'currentColor'})),
   ],
+  distanza: () => [
+    ...[10, 22, 46].map(x => L(`M${x} 10V18M${x} 32V40`, {'stroke-width': 3})),
+    L('M34 32V40', {'stroke-width': 3}),
+    ...[10, 22, 46].map(x => L(`M${x} 22V28`, {'stroke-opacity': 0.55})),
+    L('M34 11V17M31 14H37', {'stroke-opacity': 0.55}),
+    L('M56 10V18', {'stroke-width': 3}),
+    L('M53 36H59', {'stroke-opacity': 0.55}),
+  ],
   fermata: () => [L('M4 42L12 20L18 30L26 8L32 26L40 18L46 36L52 32L60 42')],
   primi: () => [
     ...[2, 3, 5, 7, 11, 13].map(p => L(`M${4 + p * 3.6} 36V14`, {'stroke-width': 3})),

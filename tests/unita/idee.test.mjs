@@ -200,6 +200,46 @@ test('commesso: il metodo esatto non è mai peggiore dello scambio', async () =>
   assert.ok(lungo(D, dueOpt(D, base)) < lungo(D, base));
   for (const x of [lungo(D, heldKarp(D)), lungo(D, base)]) assert.ok(nesso[0].includes(` ${Math.round(x)}`), String(x));
 });
+test('distanza: la tabella concorda con le letture, e i valori citati sono quelli calcolati', async () => {
+  const {allinea, figure, nesso, posizioni} = await informatica('distanza');
+  const d = (a, b, costo) => allinea(posizioni(a), posizioni(b), costo).distanza;
+  const ids = ['surya-a', 'surya-b', 'bihar', 'luna', 'in-piedi', 'hatha'];
+  for (const a of ids) {
+    assert.equal(d(a, a), 0);
+    for (const b of ids) {
+      assert.equal(d(a, b), L.distanza(posizioni(a), posizioni(b)));
+      vicino(d(a, b, figure), d(b, a, figure));
+      for (const c of ids) assert.ok(d(a, c, figure) <= d(a, b, figure) + d(b, c, figure) + 1e-9);
+    }
+  }
+  // Every column with different contents costs one, and the columns give back both sequences.
+  const [a, b] = [posizioni('surya-a'), posizioni('surya-b')];
+  const {colonne} = allinea(a, b);
+  assert.deepEqual(
+    colonne.flatMap(([i]) => (i < 0 ? [] : [a[i]])),
+    a,
+  );
+  assert.deepEqual(
+    colonne.flatMap(([, j]) => (j < 0 ? [] : [b[j]])),
+    b,
+  );
+  const sostituite = colonne.filter(([i, j]) => i >= 0 && j >= 0 && a[i] !== b[j]);
+  assert.deepEqual(
+    sostituite.map(([i, j]) => [a[i], b[j]]),
+    Array(2).fill(['urdhva-vrksasana', 'utkatasana']),
+  );
+  assert.deepEqual(
+    [d('surya-a', 'surya-b'), d('bihar', 'luna'), d('serie-1', 'serie-2'), d('surya-a', 'bihar')],
+    [10, 4, 90, 23],
+  );
+  vicino(d('surya-a', 'bihar', figure) - 13, 1.9, 0.05);
+  for (const x of [' 10:', ' 4,', ' 90,']) assert.ok(nesso[0].includes(x), x);
+  // The alignments of 11 and 19 elements are the paths of a table with three steps.
+  const vie = Array.from({length: 12}, () => Array(20).fill(1));
+  for (let i = 1; i < 12; i++)
+    for (let j = 1; j < 20; j++) vie[i][j] = vie[i - 1][j] + vie[i][j - 1] + vie[i - 1][j - 1];
+  assert.ok(vie[11][19] > 1e10 && vie[11][19] < 1.1e10);
+});
 test('nofree: in media su tutte le regole ogni metodo vale una moneta', async () => {
   const {METODI, REGOLE8, ordinate, precisione} = await informatica('nofree');
   for (const visti of [[1, 4, 6], [0], [2, 3, 7], interi(7)]) {
