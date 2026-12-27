@@ -4,17 +4,21 @@ A test fails also when the page writes an error in the console or asks something
 VINYASA_FOTO names a folder.
 """
 
+import base64
 import functools
 import http.server
+import json
 import os
 import re
 import threading
+import zlib
 from pathlib import Path
 
 import pytest
 from playwright.sync_api import sync_playwright
 
 RADICE = Path(__file__).resolve().parents[2]
+CAMPIONI = RADICE / 'tests' / 'campioni'
 VERSIONE = re.search(r'data-versione="([^"]+)"', (RADICE / 'index.html').read_text(encoding='utf8'))[1]
 # The visitors of the tests have accepted the disclaimer, except those of test_soglia.py.
 ACCETTATE = f'try {{ localStorage.setItem(\'vinyasa-avvertenze\', \'{{"versione":"{VERSIONE}"}}\') }} catch {{}}'
@@ -76,6 +80,20 @@ class Visita:
             self.p.screenshot(path=f'{cartella}/{self.nome}_{nome}.png', **k)
 
 
+def in_link(dati):
+    c = zlib.compressobj(wbits=-15)
+    testo = c.compress(json.dumps(dati).encode()) + c.flush()
+    return base64.urlsafe_b64encode(testo).decode().rstrip('=')
+
+
+def apri_campione(visita):
+    """Opens in the composer the sample sequence, which has thirty asanas."""
+    p = visita.vai('sequenza=' + in_link(json.loads((CAMPIONI / 'sequenza.json').read_text(encoding='utf8'))))
+    p.wait_for_selector('.row .tile')
+    assert p.locator('.row .tile').count() == 30
+    return p
+
+
 @pytest.fixture
 def nuova_visita(browser, sito):
     aperte, contesti = [], []
@@ -111,9 +129,6 @@ def telefono(nuova_visita):
 
 @pytest.fixture
 def compositore(visita):
-    """The composer with «Sequenza abbreviata» open: thirty asanas."""
-    p = visita.vai('sequenze')
-    p.locator('#sequenza-breve').get_by_role('link', name='Apri una copia nel compositore').click()
-    p.wait_for_selector('.row .tile')
-    assert p.locator('.row .tile').count() == 30
+    """The composer with «Sequenza di prova» open: thirty asanas."""
+    apri_campione(visita)
     return visita

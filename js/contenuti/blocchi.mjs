@@ -87,9 +87,8 @@ supta-parsvasahita 5 2
 ubhaya-padangusthasana 5
 urdhva-mukha-paschimottanasana 5
 setu-bandhasana 5`;
-const SECONDA = `pasasana 5 2
-krounchasana 5 2
-shalabhasana 10; Cinque respiri con le braccia lungo i fianchi, cinque con le mani a terra accanto alla vita.
+// Two stretches of the intermediate series, examined also on their own.
+const ESTENSIONI = `shalabhasana 10; Cinque respiri con le braccia lungo i fianchi, cinque con le mani a terra accanto alla vita.
 bhekasana 5
 dhanurasana 5
 parsva-dhanurasana 5 2
@@ -97,19 +96,23 @@ dhanurasana 5
 ustrasana 5
 laghu-vajrasana 5
 kapotasana 10; Cinque respiri con le mani ai piedi, cinque con le braccia distese.
-supta-vajrasana 5; Nella serie si esegue dal loto, con la presa degli alluci.
+supta-vajrasana 5; Nella serie si esegue dal loto, con la presa degli alluci.`;
+const APPOGGI = `tittibhasana 5
+tittibhasana-b 10; Forma B in piedi, poi forma C camminando con le mani legate.
+pincha-mayurasana 5
+karandavasana 5
+mayurasana 5
+nakrasana 5`;
+const SECONDA = `pasasana 5 2
+krounchasana 5 2
+${ESTENSIONI}
 bakasana 10; Forma A dalla posizione accosciata, forma B con un balzo.
 bharadvajasana 5 2
 ardha-matsyendrasana 5 2
 eka-pada-sirsasana 5 2
 dwi-pada-sirsasana 5
 yoganidrasana 5
-tittibhasana 5
-tittibhasana-b 10; Forma B in piedi, poi forma C camminando con le mani legate.
-pincha-mayurasana 5
-karandavasana 5
-mayurasana 5
-nakrasana 5
+${APPOGGI}
 vatayanasana 5 2
 parighasana 5 2
 gomukhasana 10 2
@@ -157,18 +160,16 @@ ${luna && `${luna} ${secondo}\n`}padahastasana e
 hasta-uttanasana i
 pranamasana e`;
 
-export const GRUPPI = traduci(['Saluti', 'Serie dell’Ashtanga', 'Costruzioni per lo studio', 'Dai testi']);
+export const GRUPPI = traduci(['Saluti', 'Serie dell’Ashtanga', 'Dai testi']);
 export const TEMI = traduci({
   saluti: 'saluti',
   piedi: 'posizioni in piedi',
   flessioni: 'flessioni',
   estensioni: 'estensioni',
   torsioni: 'torsioni',
-  anche: 'anche',
   braccia: 'appoggi sulle braccia',
   inversioni: 'inversioni',
   riposo: 'riposo',
-  respiro: 'respiro',
   testi: 'dai testi',
 });
 /** The groups are places in GRUPPI, the themes keys of TEMI, the levels keys of LIVELLI.
@@ -264,8 +265,41 @@ export const BLOCCHI = traduci([
     sezioni: [sezione('Serie intermedia', 1, SECONDA, PASSAGGIO)],
   },
   {
+    id: 'sedute',
+    temi: ['flessioni', 'torsioni'],
+    gruppo: 1,
+    titolo: 'Prima serie, posizioni sedute',
+    figura: 'janu-sirsasana',
+    uso: 'Da Daṇḍāsana a Setu Bandhāsana.',
+    testo:
+      'La parte della prima serie compresa fra le posizioni in piedi e la chiusura, nella quale le flessioni in avanti si alternano alle torsioni di Marīcyāsana e alle posizioni con le gambe divaricate.',
+    sezioni: [sezione('Prima serie', 1, PRIMA, PASSAGGIO)],
+  },
+  {
+    id: 'estensioni',
+    temi: ['estensioni'],
+    gruppo: 1,
+    titolo: 'Serie intermedia, estensioni',
+    figura: 'ustrasana',
+    uso: 'Da Śalabhāsana a Supta Vajrāsana.',
+    testo:
+      'Le estensioni della schiena della serie intermedia, nell’ordine in cui la scuola le insegna: prima in posizione prona, poi sulle ginocchia.',
+    sezioni: [sezione('Estensioni', 1, ESTENSIONI, PASSAGGIO)],
+  },
+  {
+    id: 'appoggi',
+    temi: ['braccia', 'inversioni'],
+    gruppo: 1,
+    titolo: 'Serie intermedia, appoggi sulle braccia',
+    figura: 'pincha-mayurasana',
+    uso: 'Da Ṭiṭṭibhāsana a Nakrāsana.',
+    testo:
+      'La parte della serie intermedia affidata alle mani e agli avambracci, della quale fa parte anche Ṭiṭṭibhāsana B, eseguita in piedi.',
+    sezioni: [sezione('Appoggi sulle braccia', 1, APPOGGI, PASSAGGIO)],
+  },
+  {
     id: 'chiusura',
-    temi: ['inversioni'],
+    temi: ['inversioni', 'riposo'],
     gruppo: 1,
     titolo: 'Sequenza di chiusura',
     figura: 'sarvangasana',
@@ -274,261 +308,9 @@ export const BLOCCHI = traduci([
     sezioni: [ARCHI(), INVERSIONI(), LOTO()],
   },
   {
-    id: 'breve',
-    temi: ['piedi', 'flessioni', 'inversioni'],
-    gruppo: 2,
-    titolo: 'Sequenza abbreviata',
-    figura: 'padmasana',
-    uso: 'Un modello ridotto, dall’apertura al riposo.',
-    testo:
-      'Riproduce in forma abbreviata la successione di saluti, posizioni in piedi, posizioni sedute, inversione e riposo, della quale consente di esaminare la struttura.',
-    sezioni: [
-      sezione('Apertura', 1, 'sukhasana 10'),
-      sezione('Sūrya Namaskāra A', 3, SURYA_A),
-      sezione(
-        'In piedi',
-        1,
-        `trikonasana 5 2
-parsvakonasana 5 2
-prasarita-padottanasana-a 5
-parsvottanasana 5 2
-vrksasana 5 2`,
-      ),
-      sezione(
-        'A terra',
-        1,
-        `dandasana 5
-paschimottanasana 10
-purvottanasana 5
-janu-sirsasana 5 2
-marichyasana-c 5 2
-navasana 5
-baddha-konasana 10`,
-      ),
-      sezione(
-        'Chiusura',
-        1,
-        `setu-bandha-sarvangasana 5
-sarvangasana 15
-halasana 8
-matsyasana 5
-padmasana 10
-savasana 5m`,
-      ),
-    ],
-  },
-  {
-    id: 'dolce',
-    temi: ['riposo'],
-    gruppo: 2,
-    titolo: 'Sequenza a terra',
-    figura: 'viparita-karani',
-    uso: 'Oscillazioni della schiena, poi posizioni tenute a lungo.',
-    testo:
-      'Costruita per esaminare il passaggio da una fase di movimento alternato a una di quiete, con il baricentro in prossimità del suolo.',
-    sezioni: [
-      sezione('Apertura', 1, 'supta-baddha-konasana 3m'),
-      sezione(
-        'Mobilità della schiena',
-        8,
-        `bitilasana i
-marjaryasana e`,
-      ),
-      sezione(
-        'A terra',
-        1,
-        `parsva-balasana 8 2
-balasana 10
-salamba-bhujangasana 10
-adho-mukha-kapotasana 10 2
-paschimottanasana 15`,
-      ),
-      sezione(
-        'Chiusura',
-        1,
-        `apanasana 10
-supta-matsyendrasana 10 2
-viparita-karani 5m
-savasana 8m`,
-      ),
-    ],
-  },
-  {
-    id: 'mattino',
-    temi: ['piedi', 'saluti'],
-    gruppo: 2,
-    titolo: 'Salita e discesa',
-    figura: 'virabhadrasana-ii',
-    uso: 'Dai quattro appoggi all’equilibrio su una gamba, poi al suolo.',
-    testo: 'Costruita per esaminare un profilo dell’altezza del baricentro che raggiunge il massimo in Vṛkṣāsana.',
-    sezioni: [
-      sezione(
-        'Mobilità',
-        5,
-        `bitilasana i
-marjaryasana e`,
-      ),
-      sezione('Sūrya Namaskāra A', 3, SURYA_A),
-      sezione(
-        'In piedi',
-        1,
-        `virabhadrasana-ii 5 2
-parsvakonasana 5 2
-trikonasana 5 2
-prasarita-padottanasana-a 5
-vrksasana 8 2`,
-      ),
-      sezione(
-        'A terra',
-        1,
-        `setu-bandha-sarvangasana 8
-supta-matsyendrasana 8 2
-savasana 4m`,
-      ),
-    ],
-  },
-  {
-    id: 'schiena',
-    temi: ['estensioni'],
-    gruppo: 2,
-    titolo: 'Aperture della schiena',
-    figura: 'natarajasana',
-    uso: 'Dal cobra a Naṭarājāsana.',
-    testo: 'Una successione di estensioni della schiena, conclusa da una flessione.',
-    sezioni: [
-      sezione(
-        'Aperture della schiena',
-        1,
-        `bhujangasana 5
-urdhva-mukha-svanasana 5
-adho-mukha-svanasana 5
-anjaneyasana 5 2
-setu-bandha-sarvangasana 5
-ustrasana 5
-urdhva-dhanurasana 5
-eka-pada-rajakapotasana 5 2
-natarajasana 5 2
-balasana 10`,
-      ),
-    ],
-  },
-  {
-    id: 'anche',
-    temi: ['anche'],
-    gruppo: 2,
-    titolo: 'Verso il loto',
-    figura: 'agnistambhasana',
-    uso: 'Rotazione delle anche.',
-    testo: 'Una successione di posizioni accomunate dalla rotazione dell’anca, che culmina in Padmāsana.',
-    sezioni: [
-      sezione(
-        'Verso il loto',
-        1,
-        `malasana 8
-skandasana 5 2
-utthan-pristhasana 8 2
-adho-mukha-kapotasana 10 2
-baddha-konasana 10
-hindolasana 5 2
-agnistambhasana 8 2
-gomukhasana 5 2
-ardha-padmasana 10 2
-padmasana 10
-dandasana 5
-savasana 5m`,
-      ),
-    ],
-  },
-  {
-    id: 'torsioni',
-    temi: ['torsioni'],
-    gruppo: 2,
-    titolo: 'Torsioni',
-    figura: 'ardha-matsyendrasana',
-    uso: 'In piedi, in posizione seduta e supina.',
-    testo:
-      'Torsioni in piedi, sedute e supine, ripetute sui due lati, accanto alle posizioni che secondo le schede le preparano.',
-    sezioni: [
-      sezione(
-        'Torsioni',
-        1,
-        `anjaneyasana 5 2
-parivrtta-anjaneyasana 5 2
-trikonasana 5 2
-parivrtta-trikonasana 5 2
-prasarita-padottanasana-a 5
-virasana 5
-bharadvajasana 5 2
-marichyasana-c 5 2
-ardha-matsyendrasana 5 2
-paschimottanasana 10
-supta-matsyendrasana 10 2
-savasana 5m`,
-      ),
-    ],
-  },
-  {
-    id: 'braccia',
-    temi: ['braccia'],
-    gruppo: 2,
-    titolo: 'Appoggi sulle braccia',
-    figura: 'bakasana',
-    uso: 'Dalla tavola alla gru e agli equilibri asimmetrici.',
-    testo: 'Sei equilibri sulle mani, preceduti da posizioni che caricano gradualmente polsi e spalle.',
-    sezioni: [
-      sezione(
-        'Preparazione',
-        1,
-        `bharmanasana 5
-phalakasana 5
-makara-adho-mukha-svanasana 5
-adho-mukha-svanasana 5
-malasana 8
-vasisthasana 5 2`,
-      ),
-      sezione(
-        'Equilibri',
-        1,
-        `kakasana 5
-bakasana 5
-parsva-bakasana 5 2
-bhujapidasana 5
-eka-hasta-bhujasana 5 2
-astavakrasana 5 2`,
-      ),
-      sezione(
-        'Ritorno',
-        1,
-        `purvottanasana 5
-balasana 10`,
-      ),
-    ],
-  },
-  {
-    id: 'respiro',
-    temi: ['respiro', 'riposo'],
-    gruppo: 2,
-    titolo: 'Respiro e raccoglimento',
-    figura: 'dhyana',
-    uso: 'Posizioni sedute e tecniche del respiro.',
-    testo: 'Quattro tecniche prive di ritenzioni, alle quali segue Śavāsana.',
-    sezioni: [
-      sezione(
-        'Respiro e raccoglimento',
-        1,
-        `sukhasana 10
-ujjayi 5m
-nadi-shodhana 6m
-bhramari 10
-dhyana 10m
-savasana 5m`,
-      ),
-    ],
-  },
-  {
     id: 'hatha',
     temi: ['testi'],
-    gruppo: 3,
+    gruppo: 2,
     titolo: 'Le āsana della Haṭhapradīpikā',
     figura: 'mayurasana',
     uso: 'Quattordici posizioni del primo capitolo.',

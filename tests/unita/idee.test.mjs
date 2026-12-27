@@ -194,7 +194,7 @@ test('eulero: il giro percorre una volta ogni passaggio', async () => {
 });
 test('commesso: il metodo esatto non è mai peggiore dello scambio', async () => {
   const {dueOpt, heldKarp, lungo, nesso, piano} = await informatica('commesso');
-  const {k, D} = piano('schiena');
+  const {k, D} = piano('estensioni');
   const base = interi(k.length);
   assert.ok(lungo(D, heldKarp(D)) <= lungo(D, dueOpt(D, base)) + 1e-9);
   assert.ok(lungo(D, dueOpt(D, base)) < lungo(D, base));

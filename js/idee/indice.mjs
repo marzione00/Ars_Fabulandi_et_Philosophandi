@@ -17,7 +17,7 @@ export const IDEE = traduci([
     titolo: 'La caduta di un’asta',
     sommario:
       'La durata della caduta in funzione della lunghezza, e il margine che ne deriva per il controllo dell’equilibrio.',
-    sequenza: 'braccia',
+    sequenza: 'appoggi',
   },
   {
     id: 'appoggio',
@@ -49,7 +49,7 @@ export const IDEE = traduci([
     tipo: 'Dimostrazione',
     titolo: 'Il cammino più rapido',
     sommario: 'La legge della rifrazione, dedotta dal principio di Fermat.',
-    sequenza: 'anche',
+    sequenza: 'estensioni',
   },
   {
     id: 'noether',
@@ -66,7 +66,7 @@ export const IDEE = traduci([
     tipo: 'Dimostrazione',
     titolo: 'La dilatazione del tempo',
     sommario: 'Il rallentamento degli orologi in moto, dedotto dal solo teorema di Pitagora.',
-    sequenza: 'respiro',
+    sequenza: 'chiusura',
   },
   {
     id: 'acca',
@@ -74,7 +74,7 @@ export const IDEE = traduci([
     tipo: 'Dimostrazione',
     titolo: 'Il teorema H e la freccia del tempo',
     sommario: 'La dimostrazione di Boltzmann e l’ipotesi da cui discende la direzione del tempo.',
-    sequenza: 'mattino',
+    sequenza: 'serie-1',
   },
   {
     id: 'ergodico',
@@ -98,7 +98,7 @@ export const IDEE = traduci([
     tipo: 'Dimostrazione',
     titolo: 'Un gioco e la disuguaglianza di Bell',
     sommario: 'La differenza fra correlazioni classiche e quantistiche, esposta come un gioco a due.',
-    sequenza: 'torsioni',
+    sequenza: 'sedute',
   },
   {
     id: 'specchio',
@@ -114,7 +114,7 @@ export const IDEE = traduci([
     tipo: 'Dimostrazione',
     titolo: 'L’intermedio di reazione',
     sommario: 'L’andamento di una sostanza che si forma e si consuma nella stessa reazione.',
-    sequenza: 'mattino',
+    sequenza: 'estensioni',
   },
   {
     id: 'codoni',
@@ -172,7 +172,7 @@ export const IDEE = traduci([
     tipo: 'Dimostrazione',
     titolo: 'La carta e il territorio',
     sommario: 'Il teorema di Banach e il punto che una riduzione in scala lascia immutato.',
-    sequenza: 'respiro',
+    sequenza: 'surya-a',
   },
   {
     id: 'thue',
@@ -180,7 +180,7 @@ export const IDEE = traduci([
     tipo: 'Dimostrazione',
     titolo: 'L’equità nell’ordine dei turni',
     sommario: 'La successione di Thue e Morse, che non favorisce alcuno dei due lati.',
-    sequenza: 'torsioni',
+    sequenza: 'sedute',
   },
   {
     id: 'metri',
@@ -188,7 +188,7 @@ export const IDEE = traduci([
     tipo: 'Dimostrazione',
     titolo: 'I metri di Hemacandra',
     sommario: 'I numeri di Fibonacci nei trattati indiani di metrica, anteriori a Fibonacci.',
-    sequenza: 'respiro',
+    sequenza: 'surya-b',
   },
   {
     id: 'euclide',
@@ -196,7 +196,7 @@ export const IDEE = traduci([
     tipo: 'Algoritmo',
     titolo: 'La coincidenza di due ritmi',
     sommario: 'L’algoritmo di Euclide e l’intervallo dopo il quale due respiri tornano a coincidere.',
-    sequenza: 'respiro',
+    sequenza: 'luna',
   },
   {
     id: 'cassetti',
@@ -204,7 +204,7 @@ export const IDEE = traduci([
     tipo: 'Dimostrazione',
     titolo: 'I limiti della compressione',
     sommario: 'L’impossibilità di abbreviare tutti i dati, dimostrata mediante un conteggio.',
-    sequenza: 'braccia',
+    sequenza: 'hatha',
   },
   {
     id: 'palindromo',
@@ -220,7 +220,7 @@ export const IDEE = traduci([
     tipo: 'Dimostrazione',
     titolo: 'Il problema della fermata',
     sommario: 'L’impossibilità di stabilire, per ogni programma, se la sua esecuzione avrà termine.',
-    sequenza: 'breve',
+    sequenza: 'sedute',
   },
   {
     id: 'kolmogorov',
@@ -228,7 +228,7 @@ export const IDEE = traduci([
     tipo: 'Dimostrazione',
     titolo: 'Il programma più breve',
     sommario: 'La complessità di Kolmogorov, definibile in una riga e non calcolabile.',
-    sequenza: 'breve',
+    sequenza: 'sedute',
     altre: ['surya-a'],
   },
   {
@@ -261,7 +261,7 @@ export const IDEE = traduci([
     tipo: 'Algoritmo',
     titolo: 'L’ordine più breve',
     sommario: 'Il commesso viaggiatore, problema di enunciato elementare e di soluzione lentissima.',
-    sequenza: 'schiena',
+    sequenza: 'estensioni',
   },
   {
     id: 'nofree',
@@ -269,7 +269,7 @@ export const IDEE = traduci([
     tipo: 'Dimostrazione',
     titolo: 'L’assenza di un metodo universale',
     sommario: 'Il teorema no free lunch e le ipotesi necessarie a un algoritmo di apprendimento.',
-    sequenza: 'dolce',
+    sequenza: 'serie-1',
   },
 ]);
 

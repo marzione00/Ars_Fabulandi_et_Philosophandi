@@ -31,5 +31,6 @@
   "La sequenza ottenuta può essere aperta nel compositore; essa rispetta le preparazioni e prescinde da ogni altro criterio, quali la durata, le compensazioni, il riposo e le transizioni.": "The sequence obtained can be opened in the composer; it respects the preparations and disregards every other criterion, such as duration, counterposes, rest and transitions.",
   "Va dunque considerata una struttura di partenza, poiché quando più posizioni sono eseguibili nello stesso momento l’algoritmo ne sceglie una per convenzione, mentre nella composizione la scelta può fondarsi su criteri migliori.": "It should therefore be considered a starting structure, since when several postures can be performed at the same moment the algorithm chooses one by convention, while in composition the choice can rest on better criteria.",
   "A. B. Kahn, Topological sorting of large networks, Communications of the ACM, 1962": true,
-  "Apri nel compositore": "Open in the composer"
+  "Apri nel compositore": "Open in the composer",
+  "Preparazione": "Preparation"
 }

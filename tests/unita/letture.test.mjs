@@ -21,8 +21,8 @@ test('messaggio: il vinyāsa ritorna tre volte nel secondo saluto', () => {
   assert.equal(L.distanza([...'gatto'], [...'ratti']), 2);
 });
 
-test('moto: nelle torsioni i due lati si compensano', () => {
-  assert.equal(L.moto(sequenza('torsioni')).giro, 0);
+test('moto: nella prima serie le torsioni dei due lati si compensano', () => {
+  assert.equal(L.moto(sequenza('sedute')).giro, 0);
 });
 
 test('dimostrazione: le premesse precedono sempre le conclusioni', () => {
@@ -64,15 +64,29 @@ test('i valori citati nelle corrispondenze sono quelli delle figure', () => {
   cita('serie-1', 'regge', interi([media(piedi.map(h)), media(sedute.map(h)), h('savasana')]));
   assert.deepEqual([salite(piedi), salite(sedute)], [6, 14]); // written in words
   cita('serie-2', 'regge', ['shalabhasana', 'ustrasana', 'laghu-vajrasana', 'kapotasana'].map(c));
-  const archi = parti('schiena', 'Aperture della schiena');
-  const colmo = archi.indexOf('ustrasana');
-  cita('schiena', 'esame', archi.slice(0, colmo).map(c));
-  cita('schiena', 'regge', archi.slice(colmo).map(c));
-  cita('mattino', 'regge', interi([h('bitilasana'), h('vrksasana'), h('savasana')]));
-  cita('mattino', 'esame', interi([h('vrksasana'), h('urdhva-vrksasana')]));
-  const mani = parti('braccia', 'Equilibri').map(h);
-  cita('braccia', 'regge', interi([Math.min(...mani), Math.max(...mani)]));
-  const seduti = parti('respiro', 'Respiro e raccoglimento').slice(0, -1).map(h);
-  cita('respiro', 'regge', interi([Math.min(...seduti), Math.max(...seduti)]));
-  cita('dolce', 'regge', ['bitilasana', 'marjaryasana'].map(c));
+  const archi = parti('estensioni', 'Estensioni');
+  assert.equal(c('bhekasana'), c('dhanurasana'));
+  assert.equal(Math.max(...archi.map(c)), c('kapotasana'));
+  const saldi = ['shalabhasana', 'dhanurasana', 'ustrasana', 'kapotasana', 'supta-vajrasana', 'bakasana'];
+  cita('estensioni', 'regge', saldi.map(c));
+  cita('estensioni', 'esame', ['parsva-dhanurasana', 'laghu-vajrasana'].map(c));
+  const mani = ['tittibhasana', 'pincha-mayurasana', 'karandavasana', 'mayurasana'].map(h);
+  cita('appoggi', 'regge', interi([Math.min(...mani), Math.max(...mani)]));
+  // Written in words: 27 entries, 38 postures held, 37 passages of three figures, 149 steps.
+  const righe = blocco('sedute').sezioni[0].a;
+  const tenute = righe.length + righe.filter(a => a.l === '2').length;
+  assert.deepEqual([righe.length, tenute, tenute + 3 * (tenute - 1)], [27, 38, 149]);
+});
+
+test('le parti esaminate separatamente sono tratti contigui delle serie', () => {
+  const testo = v => v.map(a => JSON.stringify(a)).join();
+  const intera = id => testo(blocco(id).sezioni.flatMap(s => s.a));
+  for (const [parte, serie] of [
+    ['in-piedi', 'serie-1'],
+    ['sedute', 'serie-1'],
+    ['chiusura', 'serie-1'],
+    ['estensioni', 'serie-2'],
+    ['appoggi', 'serie-2'],
+  ])
+    assert.ok(intera(serie).includes(intera(parte)), parte);
 });

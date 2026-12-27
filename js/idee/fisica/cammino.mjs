@@ -25,7 +25,7 @@ export const testo = traduci([
 ]);
 
 export const nesso = traduci([
-  'La lettura di questa sequenza la descrive come un cammino in uno spazio di angoli, nel quale fra due posizioni i cammini possibili sono infiniti e la composizione consiste nel selezionarne uno, come nel caso del bagnino.',
+  'Poiché le lunghezze delle ossa sono costanti, una posizione è descritta dai soli angoli articolari, e il passaggio da Uṣṭrāsana a Laghu Vajrāsana è un cammino nello spazio che ha tali angoli per coordinate: i cammini possibili sono infiniti, come per il bagnino, e la scuola ne prescrive uno.',
   'Per la luce il criterio è unico, ed è il tempo; per il corpo concorrono la fatica, il carico sulle ginocchia e il ritmo del respiro, senza che sia definita una sola grandezza da rendere minima, e fino a che questa manca qualificare una transizione come «la più naturale» equivale a esprimere una preferenza.',
 ]);
 

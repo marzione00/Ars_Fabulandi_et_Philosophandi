@@ -1,5 +1,7 @@
 """The site on a narrow screen with touch."""
 
+from conftest import apri_campione
+
 PAGINE = [
     'home', 'repertorio', 'crediti', 'componi', 'sequenze', 'lezioni', 'lezione-nomi', 'lezione-serie', 'testi',
     'asana-trianga-mukhaikapada-paschimottanasana', 'asana-virabhadrasana-ii', 'lezione-forze', 'avvertenze', 'letture', 'lettura-serie-1', 'lettura-surya-a', 'idee',
@@ -24,9 +26,7 @@ def test_schermi_piu_stretti(telefono):
 
 
 def test_componi_con_il_dito(telefono):
-    p = telefono.vai('sequenze')
-    p.locator('#sequenza-breve').get_by_role('link', name='Apri una copia nel compositore').click()
-    p.wait_for_selector('.row .tile')
+    p = apri_campione(telefono)
     p.click('.areas-bar button >> nth=0')
     p.locator('#elenco .tile').nth(7).click()
     assert p.locator('.row .tile').count() == 31

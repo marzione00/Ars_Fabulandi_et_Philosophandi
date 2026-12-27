@@ -383,7 +383,6 @@ export const LEZIONI = traduci([
     titolo: 'Prāṇāyāma e raccoglimento',
     sommario: 'Il respiro nei testi e quattro tecniche.',
     figure: ['ujjayi', 'nadi-shodhana', 'bhramari', 'dhyana'],
-    sequenza: 'respiro',
     testo: [
       'Prāṇāyāma è la disciplina del respiro, che negli Yogasūtra segue l’āsana, della quale presuppone il conseguimento (II, 49), e precede il ritiro dei sensi. Il secondo capitolo della Haṭhapradīpikā tratta dapprima della respirazione a narici alterne ed elenca poi otto ritenzioni: Sūryabhedana, Ujjāyī, Sītkārī, Śītalī, Bhastrikā, Bhrāmarī, Mūrcchā, Plāvinī.',
       {
@@ -394,8 +393,7 @@ export const LEZIONI = traduci([
           'Dhyāna. L’attenzione è rivolta a un solo sostegno, per esempio il respiro, al quale viene ricondotta a ogni distrazione.',
         ],
       },
-      'La sequenza esaminata nel sito dispone nell’ordine il respiro spontaneo, Ujjāyī, Nāḍī Śodhana, Bhrāmarī, una seduta silenziosa e Śavāsana.',
-      'Le tecniche rapide e forzate, come Kapālabhāti e Bhastrikā, e le ritenzioni prolungate compaiono fra le pratiche associate a eventi avversi nella letteratura medica, e poiché il loro apprendimento richiede la presenza di un insegnante il sito non le include nelle sequenze esaminate.',
+      'Le tecniche rapide e forzate, come Kapālabhāti e Bhastrikā, e le ritenzioni prolungate compaiono fra le pratiche associate a eventi avversi nella letteratura medica, e poiché il loro apprendimento richiede la presenza di un insegnante il sito si limita a menzionarle.',
     ],
     fonti: [F.hyp, F.roots, F.cramer],
   },

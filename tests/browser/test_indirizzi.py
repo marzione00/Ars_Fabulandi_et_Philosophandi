@@ -14,7 +14,9 @@ VISTE = {
     'idea-noether': 'idea',
     'asana-padmasana': 'asana',
     'lezione-storia': 'lezione',
+    'sequenza-sedute': 'sequenze',
     'sequenza-breve': 'sequenze',
+    'lettura-schiena': 'letture',
     'crediti': 'crediti',
     'avvertenze': 'avvertenze',
     # unknown names lead to the entry page

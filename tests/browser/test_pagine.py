@@ -70,7 +70,7 @@ def test_ogni_scheda(visita):
 def test_letture(visita):
     p = visita.vai('letture')
     letture = indirizzi(p, '#atlante')
-    assert len(letture) == 17
+    assert len(letture) == 12
     visita.foto('letture', full_page=True)
     for k in letture:
         visita.vai(k)
@@ -80,7 +80,7 @@ def test_letture(visita):
         assert not GUASTI.search(p.inner_html('#lettura')), k
         visita.foto(k, full_page=True)
     visita.vai('letture-matematica')
-    assert 0 < p.locator('#atlante li').count() < 17
+    assert 0 < p.locator('#atlante li').count() < 12
 
 
 def test_ogni_idea(visita):
@@ -115,11 +115,11 @@ def test_esperimenti_con_le_mani(visita):
 def test_sequenze_esaminate(visita):
     p = visita.vai('sequenze')
     righe = p.locator('#gruppi li')
-    assert righe.count() == 17
+    assert righe.count() == 12
     p.select_option('#s-campo', 'chimica')
-    assert 0 < righe.count() < 17
+    assert 0 < righe.count() < 12
     p.select_option('#s-campo', '')
-    p.select_option('#s-tema', 'riposo')
+    p.select_option('#s-tema', 'braccia')
     assert righe.count() == 2
     # A title leads to the study of the sequence; the composer receives a copy.
     p.locator('#gruppi h3 a').first.click()

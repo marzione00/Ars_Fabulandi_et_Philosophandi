@@ -23,7 +23,7 @@ def accetta(p):
     p.wait_for_selector('body[data-pronto]')
 
 
-@pytest.mark.parametrize('indirizzo', ['', 'componi', 'asana-bakasana', 'sequenza-breve', 'avvertenze'])
+@pytest.mark.parametrize('indirizzo', ['', 'componi', 'asana-bakasana', 'sequenza-sedute', 'avvertenze'])
 def test_senza_dichiarazione_nessuna_pagina_si_apre(nuovo, indirizzo):
     richieste = []
     nuovo.p.on('request', lambda r: richieste.append(r.url))

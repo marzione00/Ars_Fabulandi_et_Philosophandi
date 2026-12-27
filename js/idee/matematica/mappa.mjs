@@ -23,8 +23,8 @@ export const testo = traduci([
 ]);
 
 export const nesso = traduci([
-  'Un respiro lento e ripetuto a lungo presenta un’affinità con questo procedimento, poiché a ogni ciclo il corpo ritorna pressoché nella stessa posizione e lo scarto si riduce fino a divenire trascurabile.',
-  'L’affinità è soltanto qualitativa, dal momento che il fattore k di una seduta non è mai stato misurato e che il torace continua comunque a muoversi.',
+  'Il saluto ripetuto più volte presenta un’affinità con questo procedimento, poiché a ogni giro il corpo ritorna in Tāḍāsana, e con l’apprendimento lo scarto fra un ritorno e l’altro verosimilmente si riduce.',
+  'L’affinità è soltanto qualitativa, dal momento che nessuna misura del fattore k è disponibile e che la stazione eretta comporta comunque una lieve oscillazione.',
 ]);
 
 export const fonti = traduci([

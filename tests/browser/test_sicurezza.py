@@ -1,22 +1,13 @@
 """Attacks tried on the real site: hostile links and files, a page that frames it, a spoilt archive."""
 
-import base64
 import functools
 import http.server
-import json
 import threading
-import zlib
 from urllib.parse import urlsplit
 
-from conftest import RADICE, Servitore
+from conftest import RADICE, Servitore, in_link
 
 OSTILE = '<img src=x onerror="window.colpito=1"><svg onload="window.colpito=1"><script>window.colpito=1</script>'
-
-
-def in_link(dati):
-    c = zlib.compressobj(wbits=-15)
-    testo = c.compress(json.dumps(dati).encode()) + c.flush()
-    return base64.urlsafe_b64encode(testo).decode().rstrip('=')
 
 
 def sequenza(testo):

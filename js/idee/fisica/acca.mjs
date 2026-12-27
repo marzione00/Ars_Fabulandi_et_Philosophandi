@@ -29,7 +29,7 @@ export const testo = traduci([
 ]);
 
 export const nesso = traduci([
-  'La sequenza raggiunge la massima altezza in Vṛkṣāsana e termina in Śavāsana, con il baricentro al 6 per cento della statura, e se ne potrebbe trarre l’immagine di un sistema che evolve verso l’equilibrio.',
+  'La prima serie raggiunge la massima altezza nelle posizioni in piedi, con il baricentro al 63 per cento della statura in Utthita Hasta Pādāṅguṣṭhāsana, e termina al 6 in Śavāsana, e se ne potrebbe trarre l’immagine di un sistema che evolve verso l’equilibrio.',
   'Un corpo disteso ne è, al contrario, lontanissimo, poiché mantiene una temperatura di trentasette gradi, consuma ossigeno e conserva separate sostanze che tenderebbero spontaneamente a mescolarsi, mentre l’aumento di entropia avviene in prevalenza nell’ambiente, al quale il corpo cede calore: fra il riposo della pratica e quello della termodinamica la coincidenza è soltanto terminologica.',
 ]);
 

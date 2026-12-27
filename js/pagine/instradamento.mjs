@@ -18,6 +18,10 @@ import {tr} from '../nucleo/lingua.mjs';
 const ANTICHI = new Map([
   ['pratica', 'sequenze'],
   ['studia', 'lezioni'],
+  ...['breve', 'dolce', 'mattino', 'schiena', 'anche', 'torsioni', 'braccia', 'respiro'].flatMap(x => [
+    [`sequenza-${x}`, 'sequenze'],
+    [`lettura-${x}`, 'letture'],
+  ]),
 ]); // names used by earlier versions of the site
 const VOCI = {idee: 'letture', testi: 'lezioni'}; // entry of the menu, where it differs from the page
 

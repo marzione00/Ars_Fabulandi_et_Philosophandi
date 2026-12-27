@@ -22,7 +22,7 @@ Le regole contrassegnate da **[T]** sono verificate da un test o da un controllo
 3. **Ciò che i lettori possiedono continua a funzionare.** File, collegamenti e sequenze conservate nel browser restano leggibili in ogni versione successiva.
 4. **I dati rimangono al lettore.** Nessun account, nessuna statistica, nessuna richiesta ad altri siti **[T]**.
 5. **Le affermazioni sono verificabili.** Un calcolo mostrato al lettore ha un test, un'affermazione storica o scientifica ha una fonte, un accostamento fra discipline dichiara il proprio grado di validità.
-6. **Il sito studia le sequenze e non ne propone l'esecuzione.** Le sequenze pubblicate sono oggetti di analisi: forme codificate, elenchi dai testi, costruzioni elaborate per mostrare una struttura. Sono esclusi programmi, percorsi di apprendimento, scelte in base al tempo disponibile, all'ora o alla condizione di chi legge, consigli di esecuzione. Comporre spetta al visitatore, nel compositore **[T]**.
+6. **Il sito studia le sequenze e non ne propone l'esecuzione.** Le sequenze pubblicate sono oggetti di analisi: forme codificate dalle scuole, loro parti contigue ed elenchi dai testi. Sono escluse sequenze composte per il sito, programmi, percorsi di apprendimento, scelte in base al tempo disponibile, all'ora o alla condizione di chi legge, consigli di esecuzione. Comporre spetta al visitatore, nel compositore **[T]**.
 
 ## 2. Preparazione e comandi
 

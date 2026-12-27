@@ -29,7 +29,7 @@ export const testo = traduci([
 ]);
 
 export const nesso = traduci([
-  'A ogni torsione verso destra ne corrisponde una verso sinistra, con lo stesso angolo e il verso opposto, cosicché la conoscenza di un lato determina quella dell’altro e la correlazione è perfetta.',
+  'In Marīcyāsana C e D a ogni torsione verso destra ne corrisponde una verso sinistra, con lo stesso angolo e il verso opposto, cosicché la conoscenza di un lato determina quella dell’altro e la correlazione è perfetta.',
   'Si tratta di una correlazione stabilita in anticipo da chi ha composto la sequenza, dunque di una strategia concordata, che nel gioco di Anna e Bruno non supererebbe il 75 per cento. Il criterio ha una portata più generale: quando un legame fra mente e corpo viene definito «quantistico», è legittimo domandare quale esperimento abbia oltrepassato quella soglia.',
 ]);
 

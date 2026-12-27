@@ -25,8 +25,8 @@ export const testo = traduci([
 ]);
 
 export const nesso = traduci([
-  'La sequenza «Salita e discesa» conduce da uno stato iniziale di quiete a uno finale di riposo attraverso una fase di lavoro, la cui durata dipende, come per la sostanza B, dalla rapidità con cui la si raggiunge e la si abbandona.',
-  'L’analogia è limitata alla forma della curva, poiché fra le posizioni non opera alcuna legge di velocità e i tempi sono stabiliti da chi compone.',
+  'Nelle estensioni della serie intermedia la curvatura della schiena cresce fino a Kapotāsana, diminuisce in Supta Vajrāsana e scompare nella posizione seguente, che flette la schiena, con un andamento complessivo simile a quello della sostanza B, che si accumula e viene poi consumata.',
+  'L’analogia è limitata alla forma della curva, poiché fra le posizioni non opera alcuna legge di velocità e i tempi sono stabiliti dalla scuola.',
 ]);
 
 export const fonti = traduci([

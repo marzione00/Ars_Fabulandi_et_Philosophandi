@@ -17,7 +17,7 @@ _Vinyāsa_ è la disposizione ordinata, _vidyā_ il sapere di un’arte. Il nome
 - **Forze.** Per trenta āsana, pesi, reazioni del suolo e momenti alle articolazioni, calcolati in condizioni statiche e confrontati con misure pubblicate e descrizioni didattiche, con un giudizio sul grado di accordo.
 - **Avvertenze.** L’accesso alle pagine è subordinato alla lettura e all’accettazione delle avvertenze, che dichiarano la natura teorica dei calcoli e l’assenza di valore prescrittivo.
 - **Lezioni.** Dodici, con le fonti: lettura di una sequenza come processo, forze, respiro, dṛṣṭi, bandha, serie, composizione, saluti, nomi, storia, prāṇāyāma, prudenza.
-- **Sequenze esaminate.** Diciassette, con filtri per tema e per lettura, fra cui la prima serie completa, la serie intermedia, i saluti al sole e alla luna della Scuola di Bihar, le āsana della Haṭhapradīpikā.
+- **Sequenze esaminate.** Dodici, tutte attestate nelle scuole o nei testi, con filtri per tema e per lettura: la prima serie completa e la serie intermedia, con alcune loro parti, i saluti al sole e alla luna della Scuola di Bihar, le āsana della Haṭhapradīpikā.
 - **Compositore.** Parti con titolo e ripetizioni; per ogni āsana respiri, minuti oppure un solo movimento del respiro, lato e nota. L’ordine si modifica con il mouse, con il tocco o da tastiera, e ogni operazione è annullabile.
 - **Equilibrio.** Distribuzione del tempo fra famiglie e parti; segnala preparazioni, compensazioni, lati e riposi mancanti, e ne permette l’inserimento.
 - **Apertura.** Una figura esegue Sūrya Namaskāra A al ritmo del respiro; il movimento è generato dallo stesso modello del corpo da cui derivano i disegni. Sotto la figura scorrono, in sincronia, partitura, moto, molecola, dimostrazione e messaggio.
@@ -36,7 +36,7 @@ _Vinyāsa_ è la disposizione ordinata, _vidyā_ il sapere di un’arte. Il nome
 | Dimostrazione | Ogni āsana è una proposizione; le premesse sono le preparazioni della sua scheda che compaiono prima nella sequenza. La tesi è il nodo più profondo del grafo, la dimostrazione minima l’insieme delle posizioni da cui dipende.                                     |
 | Messaggio     | Entropia di Shannon, frasi di Lempel e Ziv, motivo la cui ripetizione consente il maggiore risparmio, grafo dei passaggi.                                                                                                                                            |
 
-La regola di accoppiamento, la lettura delle preparazioni come premesse e le diciassette associazioni sono scelte di questo sito e non hanno un riscontro nella letteratura.
+La regola di accoppiamento, la lettura delle preparazioni come premesse e le dodici associazioni sono scelte di questo sito e non hanno un riscontro nella letteratura.
 
 ## Pubblicazione
 
