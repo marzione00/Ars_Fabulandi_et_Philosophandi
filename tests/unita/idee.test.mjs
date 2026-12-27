@@ -193,11 +193,12 @@ test('eulero: il giro percorre una volta ogni passaggio', async () => {
   assert.equal(g[0], g.at(-1));
 });
 test('commesso: il metodo esatto non è mai peggiore dello scambio', async () => {
-  const {dueOpt, heldKarp, lungo, piano} = await informatica('commesso');
+  const {dueOpt, heldKarp, lungo, nesso, piano} = await informatica('commesso');
   const {k, D} = piano('schiena');
   const base = interi(k.length);
   assert.ok(lungo(D, heldKarp(D)) <= lungo(D, dueOpt(D, base)) + 1e-9);
   assert.ok(lungo(D, dueOpt(D, base)) < lungo(D, base));
+  for (const x of [lungo(D, heldKarp(D)), lungo(D, base)]) assert.ok(nesso[0].includes(` ${Math.round(x)}`), String(x));
 });
 test('nofree: in media su tutte le regole ogni metodo vale una moneta', async () => {
   const {METODI, REGOLE8, ordinate, precisione} = await informatica('nofree');

@@ -105,7 +105,7 @@ export const CORRISPONDENZE = traduci({
       'Nell’algoritmo le risalite sono casuali e servono ad abbandonare soluzioni mediocri, mentre l’ordine della serie, e con esso la collocazione di ogni risalita, è stabilito in anticipo, passo per passo.',
     grado: 'immagine',
     esame:
-      'Le risalite si individuano nel profilo dell’altezza, dove ciascuna corrisponde a un saluto, a un arco o a un’inversione, e il loro numero può essere confrontato con quello di una ricottura simulata di pari lunghezza.',
+      'Risalite di minore entità compaiono anche all’interno delle singole parti, sei fra le posizioni in piedi e quattordici nella prima serie, cosicché la discesa si riconosce confrontando le medie e si perde nella successione dei singoli passi.',
   },
   'serie-2': {
     campo: 'matematica',
@@ -166,12 +166,12 @@ export const CORRISPONDENZE = traduci({
     campo: 'fisica',
     titolo: 'Molla caricata',
     regge:
-      'La curvatura all’indietro aumenta fino ai 111 gradi di Uṣṭrāsana, si mantiene elevata negli archi successivi e si annulla in Bālāsana, che presenta una flessione di 54 gradi, analogamente a quanto accade in una molla che si avvolge, dove l’energia accumulata cresce con il quadrato dell’angolo e viene infine restituita.',
+      'La curvatura all’indietro raggiunge il massimo in Uṣṭrāsana, con 111 gradi, diminuisce negli archi successivi, che ne conservano 82, 74 e 47, e muta segno in Bālāsana, dove la schiena si flette di 54 gradi, analogamente a quanto accade in una molla che si avvolge e poi si distende, nella quale l’energia accumulata cresce con il quadrato dell’angolo e viene infine restituita.',
     limite:
       'La schiena è una catena di vertebre mossa da muscoli, la cui attivazione modifica la resistenza delle articolazioni anche a parità di angolo, cosicché nessuna costante elastica può descriverla nel suo insieme.',
     grado: 'immagine',
     esame:
-      'La crescita è irregolare, poiché dopo i 111 gradi di Uṣṭrāsana la curvatura assume i valori di 82, 74 e 47 gradi, prima di mutare segno in Bālāsana.',
+      'Prima del massimo la curvatura è discontinua e assume i valori di 65, 52, 0, 13 e 66 gradi, poiché Adho Mukha Śvānāsana e l’affondo interrompono l’estensione, cosicché la fase di carico corrisponde soltanto agli ultimi passi che precedono Uṣṭrāsana.',
   },
   anche: {
     campo: 'fisica',

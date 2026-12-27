@@ -39,7 +39,7 @@ export const testo = traduci([
 ]);
 
 export const nesso = traduci([
-  'La pratica breve comprende trenta voci scritte e cinquantadue passi eseguiti, poiché il saluto si ripete tre volte: il testo della sequenza è dunque un programma che la genera, e la sua lunghezza costituisce un limite superiore alla complessità.',
+  'La sequenza abbreviata comprende trenta voci scritte e cinquantadue passi eseguiti, poiché il saluto si ripete tre volte: il testo della sequenza è dunque un programma che la genera, e la sua lunghezza costituisce un limite superiore alla complessità.',
   'L’esistenza di un testo più breve può essere accertata soltanto esibendolo; occorre inoltre ricordare che la misura prescinde dalla difficoltà di esecuzione, poiché il primo saluto, breve da descrivere, richiede mesi di apprendimento.',
 ]);
 

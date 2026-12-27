@@ -35,7 +35,7 @@ export function tempo(a) {
 }
 export const dettaglio = a => tempo(a) + (a.l === 'n' ? '' : ` · ${LATI[a.l]}`);
 
-// The steps of the guided practice: repetitions and sides one after the other.
+// The steps of the sequence: repetitions and sides one after the other.
 export function passi(q) {
   const out = [];
   for (const s of q.sezioni) {

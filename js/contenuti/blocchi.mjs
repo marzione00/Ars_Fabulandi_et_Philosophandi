@@ -149,7 +149,7 @@ hasta-uttanasana i
 padahastasana e
 ashwa-sanchalanasana i ${primo}
 ${luna && `${luna} ${primo}; Nella Scuola di Bihar questa forma si chiama Ardha Candrāsana.\n`}adho-mukha-svanasana e; Nella Scuola di Bihar: Parvatāsana.
-ashtanga-namaskara e; Il respiro rimane sospeso a polmoni vuoti. I principianti respirano liberamente.
+ashtanga-namaskara e; Il respiro rimane sospeso a polmoni vuoti. Nelle forme semplificate la respirazione rimane libera.
 bhujangasana i
 adho-mukha-svanasana e
 ashwa-sanchalanasana i ${secondo}

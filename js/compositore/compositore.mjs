@@ -12,8 +12,8 @@ import {tr} from '../nucleo/lingua.mjs';
 
 /* ---------- ways in ---------- */
 export const apriBlocco = b => stato.apri(sequenzaDa(b));
-function apriPratica() {
-  apriScheda('pratica');
+function apriScorrimento() {
+  apriScheda('scorrimento');
   vaiArea('documento');
   allarga(true);
 }
@@ -85,7 +85,7 @@ export function avviaCompositore() {
     creaPdf();
     apriScheda('anteprima');
   };
-  $('pratica').onclick = apriPratica;
+  $('scorri').onclick = apriScorrimento;
   $('largo').onclick = () => allarga(document.body.dataset.largo !== 'true');
   document.querySelectorAll('.areas-bar button').forEach(b => {
     b.onclick = () => vaiArea(b.dataset.area);

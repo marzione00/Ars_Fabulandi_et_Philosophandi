@@ -65,24 +65,140 @@ SENZA_EQUILIBRIO = {
     'parsva-dhanurasana': 'drawn as seen from above: the body lies on its side',
     'supta-kurmasana': 'the back that bears the body is above the head, by the inclination of the view',
 }
-APPOGGIO, PIANTA, ORLO = (
-    4,
-    1.6,
-    1,
-)  # how near the ground a part and its points must be to bear weight; half width of the edge
+APPOGGIO, PIANTA = 2.8, 1.6  # how near the ground a part, and its points, must be to bear weight
 
 
 def fuori_appoggio(b):
     """Distance of the vertical of the centre of mass from the area enclosed by the points of support; 0 when inside."""
     parti = [[(q, q[1] - r) for h in p.hulls for q, r in h] for p in b.parts.values()]
-    terra = max(-3, min(t for v in parti for _, t in v))
+    terra = max(-3.5, min(t for v in parti for _, t in v))
     punti = []
     for v in parti:
         y = min(t for _, t in v)
         if y < terra + APPOGGIO:
             punti += [(q[0], q[2]) for q, t in v if t < max(y, terra) + PIANTA]
     x, _, z = baricentro(b)
-    return MultiPoint(punti).convex_hull.buffer(ORLO).distance(Point(x, z))
+    return MultiPoint(punti).convex_hull.distance(Point(x, z))
+
+
+# What touches the ground, as the cards say: a plural asks for both sides, a singular for one at least.
+CONTATTI = """
+uttanasana piedi mani
+adho-mukha-svanasana piedi mani
+eka-pada-adho-mukha-svanasana piede mani
+anjaneyasana ginocchio piede
+virabhadrasana-i piedi
+virabhadrasana-ii piedi
+trikonasana piedi
+parivrtta-trikonasana piedi mano
+parsvakonasana piedi mano
+parivrtta-parsvakonasana piedi mano
+prasarita-padottanasana-a piedi mani
+ardha-chandrasana piede mano
+parivrtta-ardha-chandrasana piede mano
+ardha-baddha-padmottanasana piede mano
+vatayanasana ginocchio piede
+dandasana mani
+vajrasana ginocchia piedi
+supta-virasana ginocchia piedi schiena capo
+supta-vajrasana ginocchia capo
+balasana ginocchia piedi capo
+yoga-mudrasana capo
+kurmasana petto capo
+supta-matsyendrasana schiena capo
+jathara-parivartanasana schiena capo
+yoganidrasana schiena
+bhairavasana schiena
+supta-padangusthasana schiena capo
+supta-parsvasahita schiena capo
+supta-trivikramasana schiena
+savasana schiena capo
+apanasana schiena capo
+ardha-apanasana schiena capo
+ananda-balasana schiena capo
+yastikasana schiena capo
+urdhva-prasarita-padasana schiena capo
+supta-baddha-konasana schiena capo
+uttana-padasana capo
+ardha-hanumanasana ginocchio piede
+utthan-pristhasana gomiti mani piede
+bhujangasana mani piedi
+salamba-bhujangasana gomiti mani piedi
+urdhva-mukha-svanasana mani piedi
+purna-salabhasana capo petto
+viparita-salabhasana capo petto
+ganda-bherundasana capo petto
+urdhva-dhanurasana mani piedi
+eka-pada-urdhva-dhanurasana mani piede
+laghu-vajrasana ginocchia piedi capo
+kapotasana ginocchia piedi gomiti mani
+dwi-pada-viparita-dandasana gomiti mani capo piedi
+eka-pada-viparita-dandasana gomiti mani capo piede
+setu-bandhasana capo piedi
+setu-bandha-sarvangasana schiena capo piedi
+eka-pada-setu-bandhasana schiena capo piede
+camatkarasana mano piedi
+purvottanasana mani piedi
+matsyasana capo
+chaturanga-dandasana mani piedi
+phalakasana mani piedi
+visvamitrasana mano piede
+vasisthasana mano piede
+kasyapasana mano piede
+kala-bhairavasana mano piede
+hamsasana mani piedi
+sirsasana capo gomiti
+sirsasana-ii capo mani
+mukta-hasta-sirsasana capo mani
+baddha-hasta-sirsasana capo gomiti
+sarvangasana schiena capo gomiti
+niralamba-sarvangasana schiena capo
+eka-pada-sarvangasana schiena capo gomiti piede
+halasana schiena capo piedi
+parsva-halasana schiena capo gomiti piedi
+karnapidasana schiena capo ginocchia piedi
+supta-konasana schiena capo piedi
+urdhva-padmasana schiena capo
+pindasana schiena capo
+viparita-karani schiena capo gomiti
+catur-svanasana gomiti mani piedi
+pincha-mayurasana gomiti mani
+vrschikasana gomiti mani
+makara-adho-mukha-svanasana gomiti mani piedi
+advasana capo
+makarasana gomiti
+bharmanasana mani ginocchia
+marjaryasana mani ginocchia
+bitilasana mani ginocchia
+vyaghrasana mani ginocchio
+anahatasana mani ginocchia
+parsva-balasana spalla ginocchia capo
+ashtanga-namaskara piedi ginocchia mani petto capo
+"""
+CONTATTI = {r.split()[0]: r.split()[1:] for r in CONTATTI.split('\n') if r}
+CONTATTO = 2.4  # greatest distance from the ground: about 4 cm for a person of 1.75 m
+PLURALI = dict(mani='mano', gomiti='gomito', ginocchia='ginocchio', piedi='piede')
+
+
+def sospesi(b, contatti):
+    """The parts that should touch the ground and are drawn above it: {name: height}."""
+    basso = lambda hulls: min(p[1] - r for h in hulls for p, r in h)
+    terra = min(basso(p.hulls) for p in b.parts.values())
+    o = dict(capo=basso(b.parts['head'].hulls[:5]))
+    o['petto'] = o['schiena'] = basso(b.parts['torso'].hulls[36:])
+    for q in 'LR':
+        o['mano' + q] = basso(b.parts['farm' + q].hulls[20:])
+        o['piede' + q] = basso(b.parts['shank' + q].hulls[-4:])
+        o['gomito' + q] = b.joint[q + 'E'][1] - 1.95
+        o['ginocchio' + q] = b.joint[q + 'K'][1] - 2.95
+        o['spalla' + q] = b.joint[q + 'S'][1] - 3
+    alto = {}
+    for c in contatti:
+        lati = [o[PLURALI.get(c, c) + q] for q in 'LR'] if PLURALI.get(c, c) + 'L' in o else [o[c]]
+        y = (max if c in PLURALI else min)(lati) - terra
+        if y > CONTATTO:
+            alto[c] = round(float(y), 1)
+    return alto
 
 
 def misure(b):

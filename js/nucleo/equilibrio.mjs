@@ -75,7 +75,7 @@ export function analizza(q) {
     tempi.set(e.z.f, (tempi.get(e.z.f) ?? 0) + e.sec);
     if (!viste.has(e.a.k) && mancaPreparazione(e, fila.slice(0, n))) {
       avvisi.push({
-        t: tr`Prima di ${e.z.n} potrebbe essere necessaria una preparazione.`,
+        t: tr`Prima di ${e.z.n} è assente ogni preparazione indicata nella scheda.`,
         k: scheda.p[0],
         s: e.s,
         i: e.i,
@@ -83,7 +83,7 @@ export function analizza(q) {
     }
     viste.add(e.a.k);
     if (mancaCompenso(e, fila.slice(n + 1, n + 1 + DOPO))) {
-      avvisi.push({t: tr`Dopo ${e.z.n} manca una posizione di compensazione.`, k: scheda.q[0], s: e.s, i: e.i + 1});
+      avvisi.push({t: tr`Dopo ${e.z.n} è assente una posizione di compensazione.`, k: scheda.q[0], s: e.s, i: e.i + 1});
     }
   });
   for (const [k, l] of contaLati(fila)) {

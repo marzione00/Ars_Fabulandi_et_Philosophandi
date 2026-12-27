@@ -14,7 +14,9 @@ _Vinyāsa_ è la disposizione ordinata, _vidyā_ il sapere di un’arte. Il nome
 - **Schede.** Per ogni āsana: significato del nome, forma, dṛṣṭi, posto nelle serie dell’Ashtanga con il conteggio dei vinyāsa, attestazione, attenzioni, posizioni preparatorie e di compensazione.
 - **Ingresso e uscita.** Per 61 āsana delle prime due serie, i movimenti numerati del vinyāsa in forma di partitura, trasferibili nel compositore.
 - **Testi e fonti.** Testi sanscriti, studi, manuali ed elenchi, distinti per natura.
-- **Lezioni.** Undici, con le fonti: lettura di una sequenza come processo, respiro, dṛṣṭi, bandha, serie, composizione, saluti, nomi, storia, prāṇāyāma, prudenza.
+- **Forze.** Per dodici āsana, pesi, reazioni del suolo e momenti alle articolazioni, calcolati in condizioni statiche e confrontati con misure pubblicate e descrizioni didattiche, con un giudizio sul grado di accordo.
+- **Avvertenze.** L’accesso alle pagine è subordinato alla lettura e all’accettazione delle avvertenze, che dichiarano la natura teorica dei calcoli e l’assenza di valore prescrittivo.
+- **Lezioni.** Dodici, con le fonti: lettura di una sequenza come processo, forze, respiro, dṛṣṭi, bandha, serie, composizione, saluti, nomi, storia, prāṇāyāma, prudenza.
 - **Sequenze esaminate.** Diciassette, con filtri per tema e per lettura, fra cui la prima serie completa, la serie intermedia, i saluti al sole e alla luna della Scuola di Bihar, le āsana della Haṭhapradīpikā.
 - **Compositore.** Parti con titolo e ripetizioni; per ogni āsana respiri, minuti oppure un solo movimento del respiro, lato e nota. L’ordine si modifica con il mouse, con il tocco o da tastiera, e ogni operazione è annullabile.
 - **Equilibrio.** Distribuzione del tempo fra famiglie e parti; segnala preparazioni, compensazioni, lati e riposi mancanti, e ne permette l’inserimento.
@@ -23,7 +25,7 @@ _Vinyāsa_ è la disposizione ordinata, _vidyā_ il sapere di un’arte. Il nome
 - **PDF.** Scheda a griglia, sequenza commentata con il testo delle schede, partitura, sole figure. Vettoriale, con caratteri incorporati e testo ricercabile, uguale all’anteprima.
 - **LaTeX.** La stessa sequenza come sorgente, con `latex/vinyasa.sty`.
 - **Due lingue.** Italiano e inglese, per tutte le pagine, le schede, il compositore, il PDF e il LaTeX. Il passaggio da una lingua all’altra conserva la pagina aperta.
-- **Scorrimento.** Una figura alla volta, con respiri, lati e ripetizioni.
+- **Scorrimento.** Le figure della sequenza, una alla volta, per esaminarne l’ordine.
 
 ## Come si calcolano le letture
 

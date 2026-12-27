@@ -11,7 +11,9 @@ _Vinyāsa_ is ordered arrangement, _vidyā_ the knowledge of an art. Author: Mar
 - **Readings.** Each of the seventeen sequences examined is set beside an idea from physics, chemistry, mathematics or computer science. The page presents the foundation of the comparison, its limits and the elements to examine, and judges it exact, partial or a mere image. The same four readings apply to any sequence open in the composer.
 - **Proofs and algorithms.** Thirty-two pages for the general reader, each with a problem, an experiment, the proof carried out in full, the sources and the connection with a sequence.
 - **Repertoire.** 222 entries in thirteen families, all drawn from the same model of the body, with study cards and, for 61 āsanas, the numbered movements for entering and leaving.
-- **Lessons, texts and sources.** Eleven lessons, a guide to the works on which the site is based.
+- **Forces.** For twelve āsanas, weights, reactions of the ground and moments at the joints, calculated in static conditions and compared with published measurements and teaching descriptions.
+- **Disclaimer.** Access to the pages is subject to the reading and acceptance of the disclaimer, which states the theoretical nature of the calculations and the absence of prescriptive value.
+- **Lessons, texts and sources.** Twelve lessons, a guide to the works on which the site is based.
 - **Composer.** Parts, repetitions, breaths, sides and notes; balance of the sequence; vector PDF in four formats; LaTeX source; playback of the figures.
 
 The pairing rule, the reading of preparations as premises and the seventeen comparisons are choices of this site and have no counterpart in the literature.

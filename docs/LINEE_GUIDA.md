@@ -188,14 +188,19 @@ python3 tools/glifi/movimento.py                        # saluto in movimento de
 
 I programmi sono riproducibili: senza modifiche alle pose i file generati restano identici. Dopo la correzione di una posa `git diff --stat dati/` deve quindi indicare soltanto ciò che ne dipende. La figura si esamina grande, a 60 pixel e accanto alle altre della stessa famiglia.
 
-**Equilibrio.** La verticale del baricentro cade entro l'area racchiusa dai punti di appoggio, e gli appoggi toccano la linea di terra. `costruisci.py` lo verifica per ogni āsana e si arresta quando la condizione manca: si corregge la posa, mai la soglia. Il controllo considera anche la profondità, invisibile nel disegno di profilo. Le eccezioni sono elencate con il motivo in `SENZA_EQUILIBRIO` (`meccanica.py`) e riguardano i movimenti e le vedute nelle quali il suolo non è orizzontale. Dopo una correzione si rileggono i valori citati in `js/contenuti/corrispondenze.mjs`.
+**Equilibrio e appoggi.** `costruisci.py` si arresta quando una figura manca a una di due condizioni; si corregge la posa, mai la soglia.
+
+1. La verticale del baricentro cade entro l'area racchiusa dai punti di appoggio, compresa la profondità, invisibile nel disegno di profilo. Le eccezioni sono elencate con il motivo in `SENZA_EQUILIBRIO` (`meccanica.py`) e riguardano i movimenti e le vedute nelle quali il suolo non è orizzontale.
+2. Le parti che secondo la scheda toccano il suolo si trovano sulla linea di terra, con uno scarto massimo di 2,4 unità, pari a circa 4 centimetri. L'elenco è in `CONTATTI`, e si aggiorna quando cambia la forma descritta nella scheda.
+
+I valori delle figure citati nei testi sono confrontati con i dati **[T]**: dopo una correzione il test indica quelli da aggiornare.
 
 **Forze.** `forze.py` calcola in condizioni statiche le āsana elencate in `POSE`, con le masse di Winter e le sole forze verticali, e scrive `dati/forze.json`.
 
 1. Gli appoggi si dichiarano per ogni āsana: il riconoscimento automatico dei contatti è inaffidabile.
 2. Con un solo appoggio la verticale del baricentro deve cadere al suo interno, altrimenti il programma si arresta: si corregge la posa, mai il margine.
 3. Un momento si pubblica soltanto quando le ipotesi lo determinano. Sono esclusi gli arti che premono sul suolo anche in orizzontale e quelli che si appoggiano ad altre parti del corpo.
-4. Ogni āsana calcolata ha in `js/contenuti/forze.mjs` una lettura e un riscontro con fonti indipendenti, fra cui almeno una misura quando esiste. Il giudizio (`concorda`, `parziale`, `diverge`, `misura`) è dichiarato anche quando è sfavorevole al modello **[T]**.
+4. Ogni āsana calcolata ha in `js/contenuti/forze.mjs` una lettura e un riscontro con fonti indipendenti, fra cui almeno una misura quando esiste. Il giudizio (`concorda`, `parziale`, `diverge`, `misura`) è dichiarato anche quando è sfavorevole al modello **[T]** e si fonda sulla grandezza principale della scheda: `concorda` se rientra nell'intervallo misurato, `diverge` se ne è esterna, `parziale` se la misura manca o si riferisce a condizioni diverse.
 5. I valori sono accompagnati dalla nota sul carattere teorico del calcolo e dal collegamento alle avvertenze **[T]**.
 
 ### 5.2 Piccoli segni

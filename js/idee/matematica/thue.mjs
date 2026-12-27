@@ -23,7 +23,7 @@ export const testo = traduci([
 ]);
 
 export const nesso = traduci([
-  'Nell’Ashtanga l’esecuzione comincia di norma dal lato destro, cosicché il sinistro è sempre praticato con il corpo lievemente più affaticato, o più caldo; per compensare l’asimmetria si può scegliere il lato iniziale, da una posizione alla successiva, secondo l’ordine destra, sinistra, sinistra, destra.',
+  'Nell’Ashtanga l’esecuzione comincia di norma dal lato destro, cosicché il sinistro è sempre praticato con il corpo lievemente più affaticato, o più caldo; se il lato iniziale seguisse, da una posizione alla successiva, l’ordine destra, sinistra, sinistra, destra, l’asimmetria si ripartirebbe fra i due lati.',
   'Il calcolo considera il solo ordine; la scelta della tradizione può essere dipesa da altre ragioni.',
 ]);
 

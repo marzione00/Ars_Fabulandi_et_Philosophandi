@@ -1,6 +1,6 @@
 // The right side of the composer: six panels over the same sequence, one at a time.
 import {sequenza} from './stato.mjs';
-import {avviaPratica} from './pratica.mjs';
+import {avviaScorrimento} from './scorrimento.mjs';
 import {pannelloAsana} from './pannelli/asana.mjs';
 import {pannelloTesti} from './pannelli/testi.mjs';
 import {pannelloLetture} from './pannelli/letture.mjs';
@@ -15,8 +15,8 @@ const PANNELLI = {
   partitura: pannelloLetture,
   equilibrio: pannelloEquilibrio,
   anteprima: pannelloAnteprima,
-  pratica: host => {
-    guida = avviaPratica(host, structuredClone(sequenza()));
+  scorrimento: host => {
+    guida = avviaScorrimento(host, structuredClone(sequenza()));
   },
 };
 // These panels show the whole sequence: they follow the words typed elsewhere, after a short pause.

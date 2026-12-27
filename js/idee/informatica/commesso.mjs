@@ -38,8 +38,8 @@ export const testo = traduci([
 ]);
 
 export const nesso = traduci([
-  'Per le dieci aperture della schiena il percorso più breve misura 295 unità del disegno, quello della sequenza 466, poiché la sequenza ritorna frequentemente su posizioni vicine alle precedenti per ragioni di preparazione, di compensazione e di riposo.',
-  'La distanza sul disegno non tiene conto di queste ragioni: il confronto ne misura il costo, e la decisione di sostenerlo compete a chi insegna.',
+  'Per le dieci aperture della schiena il percorso più breve misura 292 unità del disegno, quello della sequenza 469, poiché la sequenza ritorna frequentemente su posizioni vicine alle precedenti per ragioni di preparazione, di compensazione e di riposo.',
+  'La distanza sul disegno non tiene conto di queste ragioni: il confronto ne misura il costo, e la decisione di sostenerlo compete a chi compone.',
 ]);
 
 export const fonti = traduci([

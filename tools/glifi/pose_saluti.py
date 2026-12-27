@@ -22,7 +22,7 @@ def A(*a, **k):
 
 @pose('tadasana', 'Tāḍāsana')
 def f():
-    b = Figure((0, 53, 0), Y, Y, left0=X, face=Z)
+    b = Figure((0, 52.95, 2.6), Y, Y, left0=X, face=Z)
     for s, k in (('L', 1), ('R', -1)):
         b.leg(s, (3.6 * k, 4, 0), (0, 0, 1), (0.22 * k, 0, 1), -Y)
         b.arm(s, (13.5 * k, 48.5, 2), (k, 0, -0.6), (0.05 * k, -1, 0.1), wide=Z)
@@ -32,7 +32,7 @@ def f():
 
 @pose('urdhva-vrksasana', 'Ūrdhva Hastāsana')
 def f():
-    b = Figure((0, 53, 0), Y, Y, left0=X, face=Z)
+    b = Figure((0, 52.95, 2.6), Y, Y, left0=X, face=Z)
     for s, k in (('L', 1), ('R', -1)):
         b.leg(s, (3.6 * k, 4, 0), (0, 0, 1), (0.22 * k, 0, 1), -Y)
         b.arm(s, (1.6 * k, 110, 0), (k, 0, -0.2), (-0.02 * k, 1, 0), shift=(-1.2 * k, 2.5, 0), wide=Z)
@@ -142,19 +142,19 @@ def f():
 @pose('parsvakonasana', 'Utthita Pārśvakoṇāsana')
 def f():
     b = Figure(
-        (0, 31, 0),
-        (0.8, 0.6, 0),
-        (0.86, 0.5, 0),
-        left0=(0.6, -0.8, 0),
-        left1=(0.5, -0.86, 0),
-        neck=(0.86, 0.5, 0),
+        (0, 29, 0),
+        (0.87, 0.5, 0),
+        (0.9, 0.43, 0),
+        left0=(0.5, -0.87, 0),
+        left1=(0.43, -0.9, 0),
+        neck=(0.9, 0.43, 0),
         head=(0.8, 0.6, 0),
         face=(-0.5, 0.8, 0.4),
     )
     b.leg('L', (28, 4, -2), (1, 0.4, 0), X, -Y)
     b.leg('R', (-40, 4, 0), (0, 0, 1), (-0.35, 0, 0.94), -Y)
-    b.arm('L', (31.5, 3.2, 9), (0, 0, 1), (0.9, -0.15, 0.1))
-    b.arm('R', (47, 71, -3), (0, 0, 1), (0.86, 0.5, 0), shift=(1.5, 1, 0))
+    b.arm('L', (31, 2.6, 9), (0, 0, 1), (0.9, -0.15, 0.1))
+    b.arm('R', (49, 63, -3), (0, 0, 1), (0.88, 0.47, 0), shift=(1.5, 1, 0))
     return b, ['thighR', 'shankR', 'uparmR', 'farmR', 'head', 'torso', 'thighL', 'shankL', 'uparmL', 'farmL'], ()
 
 
@@ -192,7 +192,7 @@ def f():
 @pose('utthita-hasta-padangusthasana', 'Utthita Hasta Pādāṅguṣṭhāsana')
 def f():
     b = Figure((0, 53, 0), Y, Y)
-    b.leg('L', (0, 4, -0.5), (1, 0, 0), X, -Y)
+    b.leg('L', (0, 4, 0.2), (1, 0, 0), X, -Y)
     b.leg('R', (41, 79.5, 4), (0, 1, 0), (-0.45, 0.9, 0), (0.9, 0.45, 0))
     b.arm('R', (28.5, 86, 7), (0, -1, 0), (0.95, 0.3, 0))
     b.arm('L', (1.5, 56, -9), (-1, 0, 0), (0.5, -0.8, 0.3))
@@ -206,7 +206,7 @@ def f():
 @pose('vrksasana', 'Vṛkṣāsana')
 def f():
     b = Figure((0, 53, 0), Y, Y, left0=X, face=Z)
-    b.leg('R', (2.7, 4, 0), (0, 0, 1), (-0.15, 0, 1), -Y)
+    b.leg('R', (2, 4, 0), (0, 0, 1), (-0.15, 0, 1), -Y)
     b.leg('L', (3.4, 44, 4), (1, -0.35, 0.25), (-0.12, -1, 0), (-1, 0.1, 0.1))
     for s, k in (('L', 1), ('R', -1)):
         b.arm(s, (1.6 * k, 108, 0), (k, 0, -0.2), (-0.02 * k, 1, 0), shift=(-1.2 * k, 2.5, 0), wide=Z)
@@ -320,7 +320,7 @@ def shoulderstand(leg, arm, up0=(0.08, -1, 0), order=None):
 def f():
     return shoulderstand(
         lambda z: ((-1.5, 83, z), (1, 0, 0), (0.1, 1, 0), (-1, 0, 0)),
-        lambda z: A((-9.5, 19, 7 * z), (-1, -1, 0), (0.55, 0.85, 0)),
+        lambda z: A((-8, 13, 7 * z), (-1, -1.5, 0), (0.55, 0.85, 0)),
     )
 
 
@@ -412,7 +412,7 @@ def f():
 @pose('setu-bandha-sarvangasana', 'Setu Bandha Sarvāṅgāsana')
 def f():
     b = Figure(
-        (0, 21, 0),
+        (0, 19.4, 0),
         (-0.95, 0.1, 0),
         (-0.5, -0.87, 0),
         mid=(-0.8, -0.6, 0),
@@ -420,9 +420,7 @@ def f():
         head=(-1, 0, 0),
         face=(0, 1, 0),
     )
-    both(
-        b, lambda z: ((23, 4, 3 * z), (1, 1, 0), X, -Y), lambda z: A((7.5, 2.4, 5 * z), (0, -1, 0.3 * z), (1, -0.08, 0))
-    )
+    both(b, lambda z: ((23, 4, 3 * z), (1, 1, 0), X, -Y), lambda z: A((7.5, 2.6, 5 * z), (0, 0.1, z), (1, -0.08, 0)))
     return b, NEARLAST, FAR
 
 

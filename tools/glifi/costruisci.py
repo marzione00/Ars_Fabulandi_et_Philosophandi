@@ -10,7 +10,7 @@ import numpy as np
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import testi
 from percorsi import DATI, IMMAGINI, LATEX, STRUMENTI, scrivi_json
-from meccanica import SENZA_EQUILIBRIO, fuori_appoggio
+from meccanica import CONTATTI, SENZA_EQUILIBRIO, fuori_appoggio, sospesi
 from pose import POSES, disegno, riquadro
 from body import THIGH, SHANK, UPARM, FOREARM
 from outline import beziers, svg_path
@@ -40,6 +40,8 @@ for k, (_name, fn) in POSES.items():
         assert abs(a - t[0]) < 1e-6 and abs(c - t[1]) < 1e-6, (k, limb)
     if hasattr(b, 'sp') and k not in SENZA_EQUILIBRIO:
         assert fuori_appoggio(b) == 0, (k, 'the centre of mass falls outside the support', fuori_appoggio(b))
+    if k in CONTATTI:
+        assert not sospesi(b, CONTATTI[k]), (k, 'above the ground', sospesi(b, CONTATTI[k]))
     cx, _, q = riquadro(N, F)
     assert q > 0.88 and q * (y1 - y0) < H - FLOOR, (k, x1 - x0, y1 - y0)
     mv = lambda B: [[(c + np.array([-cx, -y0])) * q for c in r] for r in B]

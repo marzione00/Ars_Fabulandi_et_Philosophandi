@@ -1,4 +1,4 @@
-"""The composer: insertion, dragging, history, panels, printing, practice, links."""
+"""The composer: insertion, dragging, history, panels, printing, playback, links."""
 
 import re
 from pathlib import Path
@@ -148,17 +148,20 @@ def test_stampa(compositore, tmp_path):
 
 def test_scorrimento(compositore):
     p = compositore.p
-    p.click('#pratica')
-    p.wait_for_selector('.practice')
-    p.get_by_role('button', name='Comincia').click()
-    p.wait_for_timeout(700)
-    assert 'Respiro 1 di 10' in p.inner_text('.count')
-    posto = p.locator('.practice .stand').bounding_box()
-    figura = p.locator('.practice .stand svg').bounding_box()
+    p.click('#scorri')
+    p.wait_for_selector('.viewer')
+    assert p.inner_text('.count').startswith('Figura 1 di ')
+    posto = p.locator('.viewer .stand').bounding_box()
+    figura = p.locator('.viewer .stand svg').bounding_box()
     assert figura['height'] <= posto['height']
-    p.get_by_role('button', name='Pausa').click()
-    p.get_by_role('button', name='Successiva').click()
-    assert 'Respiro' not in p.inner_text('.practice .now')
+    p.get_by_role('button', name='Avvia').click()
+    p.wait_for_selector('.count:has-text("Figura 3 di")')
+    # A step taken by hand stops the succession.
+    p.get_by_role('button', name='Precedente').click()
+    p.wait_for_timeout(2800)
+    assert p.inner_text('.count').startswith('Figura 2 di ')
+    # The figures are shown, not performed: neither breaths nor times are counted.
+    assert 'respir' not in p.inner_text('.viewer').lower()
 
 
 def test_archivio(compositore):

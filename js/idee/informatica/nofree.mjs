@@ -25,7 +25,7 @@ export const testo = traduci([
 ]);
 
 export const nesso = traduci([
-  'Agli insegnanti si domanda spesso quale sia la sequenza migliore, ma la pratica lenta, indicata per la sera o per una giornata di affaticamento, risulterebbe inadeguata al mattino di un’altra persona.',
+  'La domanda su quale sia la sequenza migliore è ricorrente e rimane priva di risposta finché manca il criterio del confronto, poiché un ordine che riduce al minimo i passaggi inutili può essere il peggiore per continuità del respiro o per gradualità del carico.',
   'Il teorema riguarda algoritmi e medie su tutte le regole possibili, e l’estensione alle sequenze è arbitraria; ne discende comunque un’indicazione metodologica, in quanto, di fronte a un metodo presentato come universale, è opportuno accertare su quali casi sia stato verificato e quali ipotesi presupponga.',
 ]);
 

@@ -8,7 +8,7 @@ import {durata, secondiSezione} from '../../nucleo/tempi.mjs';
 import {tr} from '../../nucleo/lingua.mjs';
 
 const MASSIMO = 12; // remarks shown at once
-const LATO = {d: ' a destra', s: tr` a sinistra`};
+const LATO = {d: tr` a destra`, s: tr` a sinistra`};
 
 export function pannelloEquilibrio(host) {
   const q = stato.sequenza();
@@ -49,7 +49,7 @@ export function pannelloEquilibrio(host) {
     h(
       'p',
       {class: 'note'},
-      tr`Le osservazioni sono ricavate dalle schede delle āsana e hanno valore indicativo, cosicché possono comparire anche nelle serie tradizionali, il cui ordine risponde a criteri propri. La decisione definitiva spetta a chi insegna.`,
+      tr`Le osservazioni sono ricavate dalle schede delle āsana e hanno valore indicativo, cosicché possono comparire anche nelle serie tradizionali, il cui ordine risponde a criteri propri. Riguardano la struttura della sequenza e lasciano ogni scelta a chi compone.`,
     ),
   );
 }
