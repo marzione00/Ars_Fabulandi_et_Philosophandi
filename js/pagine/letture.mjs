@@ -4,13 +4,13 @@ import {glifo} from '../interfaccia/figure.mjs';
 import {caricaMovimento} from '../interfaccia/movimento.mjs';
 import {scorri} from '../interfaccia/partitura.mjs';
 import {sceltaCampo, segnoCampo, voltaPagina} from '../interfaccia/parti.mjs';
-import {preferenza, ricorda} from '../nucleo/archivio.mjs';
 import {comeSequenza, durata, totale} from '../nucleo/tempi.mjs';
 import {blocco} from '../contenuti/blocchi.mjs';
 import {CORRISPONDENZE, GRADI} from '../contenuti/corrispondenze.mjs';
 import {ideeDi} from '../idee/indice.mjs';
 import * as L from '../letture/calcolo.mjs';
 import * as viste from '../letture/viste/viste.mjs';
+import {misureDelCorpo} from './corpo.mjs';
 import {comandi} from './offerta.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
@@ -79,28 +79,6 @@ const TACE = {
 };
 
 const quarto = (campo, titolo, testo, corpo, dati) => ({campo, titolo, testo, corpo, dati});
-function misureDelCorpo(ridisegna) {
-  const campo = (nome, valore, min, max, cambia) => {
-    const cambiato = e => {
-      const v = +e.target.value;
-      if (!(v >= min && v <= max)) return;
-      cambia(v);
-      ricorda('corpo', [L.corpo.massa, L.corpo.statura]);
-      ridisegna();
-    };
-    return h('label', {}, nome, h('input', {type: 'number', value: valore, min, max, step: 1, onchange: cambiato}));
-  };
-  return h(
-    'div',
-    {class: 'body-size'},
-    campo(tr`Massa, kg`, L.corpo.massa, 30, 200, v => {
-      L.corpo.massa = v;
-    }),
-    campo(tr`Statura, cm`, Math.round(L.corpo.statura * 100), 120, 220, v => {
-      L.corpo.statura = v / 100;
-    }),
-  );
-}
 function quattro(q, {ciclo, ridisegna}) {
   const stretta = innerWidth < LARGHEZZA_STRETTA;
   const e = viste.energia(q, {ciclo});
@@ -218,12 +196,6 @@ function approfondimenti(id) {
   const voci = idee.flatMap((x, i) => [i ? ', ' : '', h('a', {href: `#idea-${x.id}`}, x.titolo)]);
   return h('p', {class: 'deeper'}, tr`Dimostrazioni e algoritmi collegati a questa sequenza: `, voci, '.');
 }
-function leggiMisure() {
-  const salvate = preferenza('corpo', null);
-  if (!Array.isArray(salvate)) return;
-  const [massa, statura] = salvate;
-  if (massa >= 30 && massa <= 200 && statura >= 1.2 && statura <= 2.2) Object.assign(L.corpo, {massa, statura});
-}
 const vicina = id => id && {href: `#lettura-${id}`, testo: CORRISPONDENZE[id].titolo};
 
 // Long drawings open on the part that matters.
@@ -239,7 +211,6 @@ export async function lettura(id, mia) {
   const q = b ? comeSequenza(b.sezioni) : mia;
   const c = CORRISPONDENZE[id];
   const pagina = $('lettura');
-  leggiMisure();
   if (!L.una(q).length) {
     return () =>
       pagina.replaceChildren(

@@ -1,5 +1,6 @@
 // What the A4 formats share: heading, titles of the parts, final note, numbers of the pages.
 import {NOME} from '../../nucleo/config.mjs';
+import {SCOPO} from '../avvertenza.mjs';
 import {quante} from '../../nucleo/sequenza.mjs';
 import {durata, secondiSezione, totale} from '../../nucleo/tempi.mjs';
 import {M5, S4, S6, T6, T7, larghezza, righe} from '../caratteri.mjs';
@@ -115,7 +116,7 @@ export function fascicolo(q, inchiostro, prepara) {
   }
   if (q.nota) notaFinale(f, q.nota);
   f.piede((i, tutte) => {
-    f.testo(NOME, f.sinistra, f.alto - 9, M5, 7, GRIGIO);
+    f.testo(`${NOME}  ·  ${SCOPO}`, f.sinistra, f.alto - 9, M5, 7, GRIGIO);
     f.testo(`${i} / ${tutte}`, f.destra, f.alto - 9, M5, 7, GRIGIO, 'r');
   });
   return f.finito();

@@ -472,3 +472,48 @@
   margin-top: 28px;
   font-size: 1.1rem;
 }
+
+/* The forces of an asana, on its card. */
+.forces {
+  display: grid;
+  grid-template-columns: minmax(280px, 5fr) minmax(0, 6fr);
+  gap: 20px 36px;
+  align-items: start;
+}
+.force-name {
+  font-weight: 500;
+  paint-order: stroke;
+  stroke: var(--deep);
+  stroke-width: 1.2px;
+}
+#asana h3 {
+  margin: 26px 0 8px;
+}
+#asana h3 .grade {
+  vertical-align: middle;
+}
+.facts .grade,
+.table .grade {
+  margin: 4px 0 0;
+  white-space: nowrap;
+}
+.grade.concorda {
+  border-style: solid;
+  border-color: var(--cyan-line);
+  color: var(--cyan);
+}
+.grade.diverge {
+  border-style: solid;
+  border-color: var(--red);
+  color: var(--red-ink);
+}
+.caution {
+  margin-top: 14px;
+  padding-left: 14px;
+  border-left: 3px solid var(--edge);
+}
+@media (width <= 820px) {
+  .forces {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

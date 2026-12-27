@@ -11,6 +11,7 @@ const TITOLI = {
   testi: tr`Testi e fonti · ${NOME}`,
   letture: tr`Letture · ${NOME}`,
   idee: tr`Dimostrazioni e algoritmi · ${NOME}`,
+  avvertenze: tr`Avvertenze · ${NOME}`,
   crediti: tr`Licenza e crediti · ${NOME}`,
 };
 const ascoltatori = [];

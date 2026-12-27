@@ -9,6 +9,7 @@ import {maiuscola} from '../nucleo/testo.mjs';
 import {BLOCCHI, chiavi} from '../contenuti/blocchi.mjs';
 import {SIGLE} from '../contenuti/lezioni.mjs';
 import {NOTE, movimenti} from '../contenuti/vinyasa.mjs';
+import {sezioneForze} from './forze.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
 const CAUTELE = {
@@ -175,6 +176,7 @@ export function schedaAsana(k, {aggiungi, componi}) {
         ),
       ),
     ),
+    ...sezioneForze(k),
     ...entrareEUscire(k, componi),
     ...attenzioni(s.x),
     ...galleria(tr`Posizioni preparatorie`, s.p),
@@ -190,6 +192,8 @@ export function schedaAsana(k, {aggiungi, componi}) {
       h('a', {href: '#testi'}, tr`Testi e fonti`),
       '. ',
       h('a', {href: '#lezione-prudenza'}, tr`Indicazioni di prudenza`),
+      '. ',
+      h('a', {href: '#avvertenze'}, tr`Avvertenze`),
       '.',
     ),
   );

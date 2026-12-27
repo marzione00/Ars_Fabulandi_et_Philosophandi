@@ -2,6 +2,7 @@
 import {readFileSync} from 'node:fs';
 import {installa} from '../../js/nucleo/repertorio.mjs';
 import {installaMeccanica} from '../../js/letture/calcolo.mjs';
+import {installaForze} from '../../js/letture/forze.mjs';
 import {installaCaratteri} from '../../js/stampa/caratteri.mjs';
 
 export const RADICE = new URL('../../', import.meta.url);
@@ -10,6 +11,7 @@ const dati = nome => JSON.parse(leggi(`dati/${nome}.json`));
 
 installa({repertorio: dati('repertorio'), glifi: dati('glifi'), schede: dati('schede')});
 installaMeccanica(dati('meccanica'));
+installaForze(dati('forze'));
 installaCaratteri(dati('metriche'));
 
 /** Numbers between 0 and 1, always the same for the same seed. */

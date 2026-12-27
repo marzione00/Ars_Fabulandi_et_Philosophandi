@@ -181,10 +181,19 @@ def f():
 python3 tools/glifi/vedi.py prova.png chiave1 chiave2   # soltanto queste, su un foglio
 python3 tools/glifi/costruisci.py                       # figure, schede, pacchetto LaTeX
 python3 tools/glifi/meccanica.py                        # baricentro, curvatura, torsione
+python3 tools/glifi/forze.py -v                         # pesi, reazioni e momenti delle āsana calcolate
 python3 tools/glifi/movimento.py                        # saluto in movimento della pagina iniziale
 ```
 
 I programmi sono riproducibili: senza modifiche alle pose i file generati restano identici. Dopo la correzione di una posa `git diff --stat dati/` deve quindi indicare soltanto ciò che ne dipende. La figura si esamina grande, a 60 pixel e accanto alle altre della stessa famiglia.
+
+**Forze.** `forze.py` calcola in condizioni statiche le āsana elencate in `POSE`, con le masse di Winter e le sole forze verticali, e scrive `dati/forze.json`.
+
+1. Gli appoggi si dichiarano per ogni āsana: il riconoscimento automatico dei contatti è inaffidabile.
+2. Con un solo appoggio la verticale del baricentro deve cadere al suo interno, altrimenti il programma si arresta: si corregge la posa, mai il margine.
+3. Un momento si pubblica soltanto quando le ipotesi lo determinano. Sono esclusi gli arti che premono sul suolo anche in orizzontale e quelli che si appoggiano ad altre parti del corpo.
+4. Ogni āsana calcolata ha in `js/contenuti/forze.mjs` una lettura e un riscontro con fonti indipendenti, fra cui almeno una misura quando esiste. Il giudizio (`concorda`, `parziale`, `diverge`, `misura`) è dichiarato anche quando è sfavorevole al modello **[T]**.
+5. I valori sono accompagnati dalla nota sul carattere teorico del calcolo e dal collegamento alle avvertenze **[T]**.
 
 ### 5.2 Piccoli segni
 
@@ -241,6 +250,10 @@ L'italiano è la lingua di partenza e si scrive nel codice. Il testo italiano è
 6. Una modifica del testo italiano rende obsoleta la traduzione: `node tools/parole.mjs --scrivi` la rimuove e segnala quella da scrivere. Prima di eseguirlo conviene conservare la traduzione precedente, se il cambiamento è minimo.
 
 Per aggiungere una lingua: una voce in `LINGUE` e `REGIONE` di `js/nucleo/lingua.mjs`, una in `ALTRE` di `tools/pagine.py`, una in `LINGUE` di `tools/parole.mjs`, una in `PAGINE` e in `FISSE` di `tools/pubblica.py`, la lingua di babel in `js/stampa/latex.mjs`, la cartella dei dizionari e i test di `tests/browser/test_inglese.py`.
+
+### 6.3 Avvertenze
+
+La pagina `#avvertenze` di `index.html` contiene le condizioni d'uso e la limitazione di responsabilità, con la data della versione. Vi conducono il piede di ogni pagina, la pagina iniziale, la raccolta delle sequenze, le schede con le forze e ogni documento stampato (`js/stampa/avvertenza.mjs`). In caso di divergenza prevale il testo italiano. Una modifica del contenuto richiede l'approvazione dell'autore e l'aggiornamento della data.
 
 ## 7. Compatibilità
 

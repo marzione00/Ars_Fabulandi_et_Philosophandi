@@ -8,6 +8,7 @@ import {blocco} from '../contenuti/blocchi.mjs';
 import {FONTI} from '../contenuti/fonti.mjs';
 import {LEZIONI, SIGLE} from '../contenuti/lezioni.mjs';
 import {apriBlocco} from '../compositore/compositore.mjs';
+import {legendaEsiti, tabellaForze} from './forze.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
 export const eLezione = id => LEZIONI.some(l => l.id === id);
@@ -63,6 +64,7 @@ const PARTI = {
       x.map(y => h('li', {}, y)),
     ),
   tabella,
+  forze: () => h('div', {}, tabellaForze(), h('h2', {}, tr`Significato dei giudizi`), legendaEsiti()),
   sigle: () =>
     h(
       'dl',

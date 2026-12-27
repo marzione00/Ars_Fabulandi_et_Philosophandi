@@ -13,7 +13,7 @@ export function installaMeccanica({p, moto}) {
 export async function caricaMeccanica() {
   installaMeccanica(await leggiJson('meccanica.json'));
 }
-const G = 9.80665;
+export const G = 9.80665;
 export const corpo = {massa: 70, statura: 1.75}; // example body, changed by the reader
 export const joule = h => (corpo.massa * G * corpo.statura * h) / 100;
 // One entry for every asana; markers have no body and are left out.

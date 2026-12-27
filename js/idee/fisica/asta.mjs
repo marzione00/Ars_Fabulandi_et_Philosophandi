@@ -27,7 +27,7 @@ export const testo = traduci([
 ]);
 
 export const nesso = traduci([
-  'Negli appoggi sulle mani il corpo si trova nella condizione dell’asta corta, poiché in Bakāsana l’altezza del baricentro è pari al 30 per cento della statura, contro il 57 della stazione eretta; supponendo l’intera massa concentrata nel baricentro, il tempo di caduta si riduce al 72 per cento, e la correzione deve intervenire con maggiore prontezza.',
+  'Negli appoggi sulle mani il corpo si trova nella condizione dell’asta corta, poiché in Bakāsana l’altezza del baricentro è pari al 29 per cento della statura, contro il 57 della stazione eretta; supponendo l’intera massa concentrata nel baricentro, il tempo di caduta si riduce al 71 per cento, e la correzione deve intervenire con maggiore prontezza.',
   'Il modello trascura la larghezza dell’appoggio, esaminata in un’[[appoggio|altra pagina]], l’azione delle dita, che spostano di continuo il centro di pressione, e le risposte automatiche dei muscoli, che nella postura intervengono dopo un tempo compreso fra 50 e 100 millisecondi, in anticipo sulla correzione volontaria, per la quale ne occorrono da 150 a 200.',
 ]);
 

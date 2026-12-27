@@ -1,5 +1,6 @@
 // The score on an A3 sheet, as large as the sheet allows; a very long sequence takes more than one.
 import {NOME} from '../../nucleo/config.mjs';
+import {SCOPO} from '../avvertenza.mjs';
 import {quante} from '../../nucleo/sequenza.mjs';
 import {durata, totale} from '../../nucleo/tempi.mjs';
 import {M5, S4, T7, larghezza} from '../caratteri.mjs';
@@ -55,7 +56,7 @@ export function tavola(q, {inchiostro}) {
       if (Math.floor(r / perFoglio) !== i) continue;
       f.segni.push(sposta(m, M, M + CAPO + aria * (fogli > 1 ? 0 : r + 0.5) - i * perFoglio * alto));
     }
-    f.testo(NOME, M, f.alto - 8, M5, 7.5, GRIGIO);
+    f.testo(`${NOME}  ·  ${SCOPO}`, M, f.alto - 8, M5, 7.5, GRIGIO);
     const numero = fogli > 1 ? `  ·  ${i + 1} / ${fogli}` : '';
     const legenda = tr`Mezza onda, un movimento; un’onda piccola, un respiro${numero}`;
     f.testo(legenda, f.destra, f.alto - 8, M5, 7.5, GRIGIO, 'r');

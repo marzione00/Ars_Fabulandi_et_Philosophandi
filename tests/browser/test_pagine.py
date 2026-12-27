@@ -131,7 +131,7 @@ def test_sequenze_e_percorso(visita):
 def test_lezioni_e_testi(visita):
     p = visita.vai('lezioni')
     lezioni = indirizzi(p, '#indice')
-    assert len(lezioni) == 11
+    assert len(lezioni) == 12
     for k in lezioni:
         visita.vai(k)
         assert p.locator('#lezione .sources a').count() >= 1, k
@@ -139,3 +139,21 @@ def test_lezioni_e_testi(visita):
         visita.foto(k, full_page=True)
     visita.vai('testi')
     assert p.locator('.texts li').count() > 15
+
+
+def test_le_forze_seguono_la_persona(visita):
+    p = visita.vai('asana-phalakasana')
+    valori = p.locator('.forces .facts')
+    assert '686 N' in valori.inner_text() and '68 per cento' in valori.inner_text()
+    campo = p.locator('.forces .body-size input').first
+    campo.fill('100')
+    campo.press('Tab')
+    assert '981 N' in valori.inner_text() and '68 per cento' in valori.inner_text()
+    p.reload()
+    p.wait_for_selector('.forces')
+    assert '981 N' in p.inner_text('.forces .facts')
+    # The theoretical character of the numbers is declared beside them, with the way to the disclaimer.
+    p.locator('.caution a[href="#avvertenze"]').click()
+    assert 'non è un maestro' in p.inner_text('#avvertenze')
+    visita.vai('asana-savasana')
+    assert p.locator('.forces').count() == 0

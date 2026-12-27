@@ -3,6 +3,8 @@ import {asana} from '../nucleo/repertorio.mjs';
 import {quante} from '../nucleo/sequenza.mjs';
 import {lingua, tr} from '../nucleo/lingua.mjs';
 import {dettaglio, durata, secondiSezione, totale} from '../nucleo/tempi.mjs';
+import {SCOPO} from './avvertenza.mjs';
+
 const SEGNI = {
   '\\': '\\textbackslash{}',
   '{': '\\{',
@@ -49,5 +51,6 @@ export function latex(q, colonne = 5) {
     r.push('\\vvend');
   }
   if (q.nota) r.push('', `\\bigskip ${tex(q.nota)}\\par`);
+  r.push('', `\\bigskip{\\footnotesize ${tex(SCOPO)}\\par}`);
   return r.concat('\\end{document}', '').join('\n');
 }

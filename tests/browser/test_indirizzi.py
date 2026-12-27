@@ -16,6 +16,7 @@ VISTE = {
     'lezione-storia': 'lezione',
     'sequenza-breve': 'sequenze',
     'crediti': 'crediti',
+    'avvertenze': 'avvertenze',
     # unknown names lead to the entry page
     'lettura-serie-3': 'home',
     'idea-inesistente': 'home',

@@ -2,7 +2,7 @@
 
 PAGINE = [
     'home', 'repertorio', 'crediti', 'componi', 'sequenze', 'lezioni', 'lezione-nomi', 'lezione-serie', 'testi',
-    'asana-trianga-mukhaikapada-paschimottanasana', 'letture', 'lettura-serie-1', 'lettura-surya-a', 'idee',
+    'asana-trianga-mukhaikapada-paschimottanasana', 'asana-virabhadrasana-ii', 'lezione-forze', 'avvertenze', 'letture', 'lettura-serie-1', 'lettura-surya-a', 'idee',
 ]  # fmt: skip
 
 

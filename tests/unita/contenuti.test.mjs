@@ -14,7 +14,18 @@ import {IDEE} from '../../js/idee/indice.mjs';
 import {disegnati} from '../../js/idee/segni.mjs';
 
 const unici = v => new Set(v).size === v.length;
-const PAGINE = ['home', 'componi', 'repertorio', 'sequenze', 'lezioni', 'testi', 'letture', 'idee', 'crediti'];
+const PAGINE = [
+  'home',
+  'componi',
+  'repertorio',
+  'sequenze',
+  'lezioni',
+  'testi',
+  'letture',
+  'idee',
+  'crediti',
+  'avvertenze',
+];
 function esistePagina(hash) {
   if (PAGINE.includes(hash)) return true;
   const [, tipo, nome] = /^([a-z]+)-(.+)$/.exec(hash) ?? [];

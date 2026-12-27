@@ -8,7 +8,7 @@ import pose_sedute  # noqa: F401
 from pose_base import POSES
 from shapely.geometry import box
 
-__all__ = ['POSES', 'disegno']
+__all__ = ['POSES', 'disegno', 'riquadro']
 
 
 def disegno(b, order, far):
@@ -24,3 +24,9 @@ def disegno(b, order, far):
         mat = mat.difference(mat.buffer(-1.5)).difference(A.buffer(2.2))
         F = mat if F is None else F.union(mat)
     return N, F
+
+
+def riquadro(N, F):
+    """Where a figure stands in the common box: (x of its middle, y of its lowest point, scale)."""
+    x0, y0, x1, _ = (N if F is None else N.union(F)).bounds
+    return (x0 + x1) / 2, y0, min(1, 107.5 / (x1 - x0))  # splits and long reaches are reduced a little

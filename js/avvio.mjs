@@ -6,12 +6,14 @@ import {paginaAmmessa} from './nucleo/portale.mjs';
 import {caricaRepertorio} from './nucleo/repertorio.mjs';
 import {caricaCaratteri} from './stampa/caratteri.mjs';
 import {caricaMeccanica} from './letture/calcolo.mjs';
+import {caricaForze} from './letture/forze.mjs';
 import {avviaCompositore} from './compositore/compositore.mjs';
 import * as home from './pagine/home.mjs';
 import {avviaRepertorio} from './pagine/repertorio.mjs';
 import {avviaSequenze} from './pagine/sequenze.mjs';
 import {avviaLezioni} from './pagine/lezioni.mjs';
 import {avviaIdee} from './pagine/idee.mjs';
+import {leggiMisure} from './pagine/corpo.mjs';
 import {atlante} from './pagine/letture.mjs';
 import {vaiAllIndirizzo} from './pagine/instradamento.mjs';
 
@@ -23,7 +25,8 @@ async function avvia() {
   avviaTema(home.misura);
   avviaCambioLingua();
   await home.caricaApertura();
-  await Promise.all([caricaRepertorio(), caricaCaratteri(), caricaMeccanica()]);
+  await Promise.all([caricaRepertorio(), caricaCaratteri(), caricaMeccanica(), caricaForze()]);
+  leggiMisure();
   avviaCompositore();
   home.avviaHome();
   atlante();

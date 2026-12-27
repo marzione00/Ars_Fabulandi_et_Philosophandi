@@ -1,4 +1,4 @@
-// The lessons. testo: paragraphs, {titolo}, {elenco}, {tabella}, {sigle}; figure: shown under the title; sequenza: the ready
+// The lessons. testo: paragraphs, {titolo}, {elenco}, {tabella}, {sigle}, {forze}; figure: shown under the title; sequenza: the ready
 // sequence offered at the end; fonti: [text, address].
 import {traduci} from '../nucleo/lingua.mjs';
 
@@ -97,6 +97,49 @@ export const LEZIONI = traduci([
       [
         'P. Selinger, R. Zach, derivazioni in stile Fitch',
         'https://ctan.csail.mit.edu/macros/latex/contrib/fitch/fitchdoc.pdf',
+      ],
+    ],
+  },
+  {
+    id: 'forze',
+    titolo: 'Le forze in una posizione immobile',
+    sommario: 'Pesi, reazioni e momenti di dodici āsana, con il riscontro di misure e descrizioni altrui.',
+    figure: ['virabhadrasana-ii', 'vrksasana', 'phalakasana', 'chaturanga-dandasana', 'bakasana', 'sirsasana'],
+    testo: [
+      'Chi mantiene una posizione appare in quiete, e tuttavia ogni parte del corpo è soggetta a forze che si compensano esattamente: i pesi dei segmenti, diretti verso il basso, le reazioni del suolo, dirette verso l’alto, e le azioni dei muscoli, che impediscono alle articolazioni di cedere. La statica permette di calcolare le prime due e di stabilire quale effetto debbano produrre le terze.',
+      {titolo: 'Il corpo come catena di segmenti'},
+      'Il modello con cui sono disegnate le figure è costituito da segmenti rigidi uniti da articolazioni, a ciascuno dei quali è attribuita la frazione di massa indicata da Winter, concentrata nel rispettivo baricentro. A ogni segmento è applicato un vettore proporzionale al suo peso, e la somma di tutti i vettori, pari al peso del corpo, è applicata nel baricentro complessivo.',
+      'La prima condizione di equilibrio richiede che la verticale del baricentro cada entro l’area di appoggio. Applicata alle figure del repertorio, essa ha rivelato alcuni disegni verosimili alla vista e impossibili per la meccanica, fra cui Bakāsana, che sono stati corretti; la verifica riguarda per ora le dodici āsana della tabella che segue.',
+      {titolo: 'La ripartizione del peso'},
+      'Quando gli appoggi sono due, come le mani e i piedi in Phalakāsana, le reazioni si ricavano dal principio della leva: se il baricentro dista a da un appoggio e b dall’altro, il primo riceve la frazione b/(a + b) del peso e il secondo la frazione a/(a + b), cosicché è maggiormente caricato quello più vicino. Poiché la pressione si distribuisce sull’intera superficie di un piede o di una mano, il calcolo pone il punto di applicazione a metà dell’appoggio e indica come cambia la quota spostandolo da un estremo all’altro.',
+      {titolo: 'Il momento a un’articolazione'},
+      'Il momento di una forza rispetto a un’articolazione è il prodotto della sua intensità per la distanza fra l’articolazione e la retta lungo la quale agisce, e ne misura la capacità di produrre una rotazione. Sommando i momenti di tutte le forze applicate oltre l’articolazione, dalla parte dell’estremità dell’arto, si ottiene quello che muscoli e legamenti devono equilibrare. Un arto disteso in orizzontale produce un momento elevato anche quando il suo peso è modesto, mentre un carico intenso trasmesso lungo l’osso ne produce uno quasi nullo.',
+      {titolo: 'Dodici āsana'},
+      'La tabella riassume i risultati e il riscontro con le fonti, esposto per esteso nelle singole schede, dove le grandezze possono essere ricalcolate per una massa e una statura qualsiasi.',
+      {forze: true},
+      {titolo: 'I limiti del calcolo'},
+      {
+        elenco: [
+          'Sono considerate soltanto forze verticali. Quando mani e piedi premono sul suolo anche in orizzontale, come nelle posizioni a gambe divaricate, i momenti alle articolazioni restano indeterminati e sono omessi.',
+          'Il momento è la somma algebrica delle azioni di tutti i muscoli e dei legamenti. La forza di un singolo muscolo, e la compressione che ne deriva nell’articolazione, possono essere molto maggiori di quanto il momento suggerisca, soprattutto quando muscoli opposti si contraggono insieme.',
+          'Il contatto fra due parti del corpo, come il piede contro la coscia in Vṛkṣāsana, trasmette forze che il modello trascura.',
+          'Le proporzioni sono quelle medie di una popolazione, e la posizione è immobile: l’ingresso, l’uscita e l’oscillazione producono forze diverse, di norma maggiori.',
+        ],
+      },
+      'I valori descrivono un modello e sono privi di significato clinico; per stabilire se una posizione sia adatta a una persona occorre il giudizio di un insegnante e, quando le condizioni di salute lo richiedano, di un medico. Le condizioni d’uso del sito sono esposte nelle [[#avvertenze|avvertenze]].',
+    ],
+    fonti: [
+      [
+        'D. A. Winter, Biomechanics and Motor Control of Human Movement, quarta edizione, 2009, capitoli 4 e 5',
+        'https://onlinelibrary.wiley.com/book/10.1002/9780470549148',
+      ],
+      [
+        'M. L. Latash, V. M. Zatsiorsky, Biomechanics and Motor Control, 2016, capitolo 1',
+        'https://shop.elsevier.com/books/biomechanics-and-motor-control/latash/978-0-12-800384-8',
+      ],
+      [
+        'S. Wilcox e altri, Ground Reaction Forces Generated by Twenty-eight Hatha Yoga Postures, 2012',
+        'https://pmc.ncbi.nlm.nih.gov/articles/PMC4738971/',
       ],
     ],
   },

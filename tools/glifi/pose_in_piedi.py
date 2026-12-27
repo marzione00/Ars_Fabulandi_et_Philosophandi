@@ -127,11 +127,17 @@ def f():
 @pose('virabhadrasana-iii', 'Vīrabhadrāsana III')
 def f():
     b = Figure(
-        (0, 53, 0), (1, 0.02, 0), (1, 0.04, 0), neck=(0.97, 0.2, 0), head=(0.8, 0.6, 0), face=(0.6, -0.8, 0), az=-38
+        (-6.5, 52.3, 0),
+        (1, 0.02, 0),
+        (1, 0.04, 0),
+        neck=(0.97, 0.2, 0),
+        head=(0.8, 0.6, 0),
+        face=(0.6, -0.8, 0),
+        az=-38,
     )
-    b.leg('R', (0, 4, 3), (1, 0, 0), X, -Y)
-    b.leg('L', (-48.8, 55, -3), (0, 1, 0), (-1, 0, 0), (0, 1, 0))
-    both(b, None, lambda z: A((58, 57, 5 * z), (0, -1, 0), (1, 0.05, 0), shift=(2, 0, 0)))
+    b.leg('R', (0, 4, 0.2), (1, 0, 0), X, -Y)
+    b.leg('L', (-55.3, 54.3, -3), (0, 1, 0), (-1, 0, 0), (0, 1, 0))
+    both(b, None, lambda z: A((51.5, 56.3, 5 * z), (0, -1, 0), (1, 0.05, 0), shift=(2, 0, 0)))
     return (
         b,
         ['farmL', 'uparmL', 'shankL', 'thighL', 'torso', 'head', 'thighR', 'shankR', 'uparmR', 'farmR'],

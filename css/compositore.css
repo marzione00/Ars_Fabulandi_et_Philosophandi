@@ -5,7 +5,8 @@
 }
 [data-vista='home'] > #home,
 [data-vista='repertorio'] > #repertorio,
-[data-vista='crediti'] > #crediti {
+[data-vista='crediti'] > #crediti,
+[data-vista='avvertenze'] > #avvertenze {
   display: block;
 }
 html:has(body[data-vista='componi']),

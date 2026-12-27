@@ -49,7 +49,22 @@ export function tr(testo, ...valori) {
 }
 
 // Properties that hold names for the code, not words for the reader.
-const NOMI = new Set(['id', 'figura', 'figure', 'campo', 'grado', 'sequenza', 'altre', 'temi', 'k', 'u', 'f', 'l']);
+const NOMI = new Set([
+  'id',
+  'figura',
+  'figure',
+  'campo',
+  'grado',
+  'sequenza',
+  'altre',
+  'temi',
+  'esito',
+  'studi',
+  'k',
+  'u',
+  'f',
+  'l',
+]);
 /**
  * @template T
  * @param {T} dati

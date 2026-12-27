@@ -6,7 +6,7 @@ import pytest
 
 PAGINE = [
     'home', 'letture', 'idee', 'repertorio', 'sequenze', 'lezioni', 'testi', 'crediti', 'componi', 'lettura-mia',
-    'asana-kapotasana', 'asana-paschimottanasana', 'asana-trianga-mukhaikapada-paschimottanasana', 'asana-dhyana',
+    'avvertenze', 'asana-kapotasana', 'asana-chaturanga-dandasana', 'lezione-forze', 'asana-paschimottanasana', 'asana-trianga-mukhaikapada-paschimottanasana', 'asana-dhyana',
 ]  # fmt: skip
 ITALIANO = re.compile(
     r'\b(?:che|con|dei|del|della|delle|degli|di|gli|il|le|nella|nel|dalla|più|perché|una|sono|è|ogni|da|seduti|assunta|ripetuto|bit di)\b',
