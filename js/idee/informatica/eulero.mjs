@@ -7,21 +7,21 @@ import {cursore, tasto, anima, figurina} from '../strumenti.mjs';
 import {tr, traduci} from '../../nucleo/lingua.mjs';
 
 export const testo = traduci([
-  'La città di Königsberg era attraversata da un fiume che vi formava due isole, collegate fra loro e alle rive da sette ponti. Gli abitanti si domandavano se fosse possibile una passeggiata che attraversasse ogni ponte una e una sola volta. Eulero ne diede la soluzione nel 1736, inaugurando la teoria dei grafi, ossia delle figure costituite da punti e da linee che li congiungono.',
-  'Il medesimo problema si presenta quando si intende esercitare, oltre alle posizioni, anche i passaggi dall’una all’altra. Con tre āsana i passaggi sono sei, dal momento che procedere da Tāḍāsana a Uttānāsana e compiere il percorso inverso costituiscono movimenti diversi; con k āsana sono k(k − 1). Si ricerca una sequenza che li comprenda tutti senza ripeterne alcuno.',
+  'La città di Königsberg era attraversata da un fiume che vi formava due isole, collegate fra loro e alle rive da sette ponti, e gli abitanti si domandavano se fosse possibile una passeggiata che attraversasse ogni ponte una e una sola volta. Eulero ne diede la soluzione nel 1736, inaugurando la teoria dei grafi, ossia delle figure costituite da punti e da linee che li congiungono.',
+  'Il medesimo problema si presenta quando si intende esercitare, oltre alle posizioni, anche i passaggi dall’una all’altra. Con tre āsana i passaggi sono sei, dal momento che procedere da Tāḍāsana a Uttānāsana e compiere il percorso inverso costituiscono movimenti diversi, mentre con k āsana sono k(k − 1); si ricerca una sequenza che li comprenda tutti senza ripeterne alcuno.',
   {esperimento: true},
   {titolo: 'La condizione necessaria'},
-  'Si rappresenti ogni zona della città con un punto e ogni ponte con una linea. Nel corso della passeggiata, ogni volta che si entra in una zona attraverso un ponte se ne esce attraverso un altro. I ponti di ciascuna zona vengono quindi utilizzati a coppie e devono essere in numero pari, con la sola possibile eccezione della zona di partenza e di quella di arrivo.',
+  'Si rappresenti ogni zona della città con un punto e ogni ponte con una linea. Nel corso della passeggiata, ogni volta che si entra in una zona attraverso un ponte se ne esce attraverso un altro, cosicché i ponti di ciascuna zona vengono utilizzati a coppie e devono essere in numero pari, con la sola possibile eccezione della zona di partenza e di quella di arrivo.',
   {
     conclusione:
-      'A Königsberg un’isola aveva cinque ponti e ciascuna delle altre tre zone ne aveva tre. Le zone con un numero dispari di ponti erano dunque quattro, mentre se ne possono ammettere al massimo due: la passeggiata è impossibile. Eulero pervenne alla conclusione senza esaminare alcun percorso.',
+      'A Königsberg un’isola aveva cinque ponti e ciascuna delle altre tre zone ne aveva tre: le zone con un numero dispari di ponti erano dunque quattro, mentre se ne possono ammettere al massimo due, e la passeggiata è impossibile, conclusione alla quale Eulero pervenne senza esaminare alcun percorso.',
   },
   {titolo: 'La condizione sufficiente'},
-  'Nel caso delle āsana le linee sono orientate, e la condizione richiede che in ogni punto il numero delle entrate uguagli quello delle uscite. Essa è soddisfatta, in quanto ogni posizione può essere raggiunta da tutte le altre e può precederle tutte. Che la condizione sia anche sufficiente fu dimostrato da Carl Hierholzer, in un lavoro pubblicato postumo nel 1873, mediante un procedimento per costruire il giro.',
-  'A partire da un punto qualsiasi si seguano linee non ancora percorse finché è possibile. Quando si entra in un punto diverso da quello iniziale esiste sempre una linea libera per uscirne, poiché entrate e uscite sono in ugual numero e la più recente entrata non è stata ancora compensata. Il cammino può dunque arrestarsi soltanto nel punto iniziale. Si ottiene così un giro chiuso, che può non comprendere tutte le linee.',
+  'Nel caso delle āsana le linee sono orientate, e la condizione richiede che in ogni punto il numero delle entrate uguagli quello delle uscite, come effettivamente accade, in quanto ogni posizione può essere raggiunta da tutte le altre e può precederle tutte. Che la condizione sia anche sufficiente fu dimostrato da Carl Hierholzer, in un lavoro pubblicato postumo nel 1873, mediante un procedimento per costruire il giro.',
+  'A partire da un punto qualsiasi si seguano linee non ancora percorse finché è possibile. Quando si entra in un punto diverso da quello iniziale esiste sempre una linea libera per uscirne, poiché entrate e uscite sono in ugual numero e la più recente entrata non è stata ancora compensata; il cammino può dunque arrestarsi soltanto nel punto iniziale, e si ottiene così un giro chiuso, che può non comprendere tutte le linee.',
   {
     conclusione:
-      'Se rimangono linee non percorse, almeno una di esse ha origine in un punto già appartenente al giro, poiché il grafo è connesso. Da quel punto si costruisce un secondo giro con le linee rimaste, per le quali entrate e uscite sono ancora in ugual numero, e lo si inserisce nel primo. A ogni inserimento le linee libere diminuiscono; quando sono esaurite, il giro le comprende tutte.',
+      'Se rimangono linee non percorse, almeno una di esse ha origine in un punto già appartenente al giro, poiché il grafo è connesso. Da quel punto si costruisce un secondo giro con le linee rimaste, per le quali entrate e uscite sono ancora in ugual numero, e lo si inserisce nel primo: a ogni inserimento le linee libere diminuiscono, e quando sono esaurite il giro le comprende tutte.',
   },
   {
     codice: [
@@ -36,11 +36,11 @@ export const testo = traduci([
     ].join('\n'),
   },
   {titolo: 'Un problema solo in apparenza simile'},
-  'Se si richiede di attraversare una sola volta ogni punto, anziché ogni linea, il problema sembra equivalente. Per le linee, tuttavia, la condizione si verifica immediatamente, mentre per i punti non è noto alcun metodo che rimanga rapido su grafi di grandi dimensioni. Con l’ulteriore richiesta che il percorso sia il più breve si perviene al problema del [[commesso|commesso viaggiatore]].',
+  'Se si richiede di attraversare una sola volta ogni punto, anziché ogni linea, il problema sembra equivalente; mentre per le linee, tuttavia, la condizione si verifica immediatamente, per i punti non è noto alcun metodo che rimanga rapido su grafi qualsiasi di grandi dimensioni. Con l’ulteriore richiesta che il percorso sia il più breve si perviene al problema del [[commesso|commesso viaggiatore]].',
 ]);
 
 export const nesso = traduci([
-  'Ogni sequenza che termini nella posizione iniziale costituisce un giro di questo tipo sui propri passaggi. Il saluto alla luna comincia e termina nella stazione eretta, e in ciascuna delle sue posizioni le entrate sono tante quante le uscite, come si può verificare sul grafo della relativa lettura.',
+  'Ogni sequenza che termini nella posizione iniziale costituisce un giro di questo tipo sui propri passaggi: il saluto alla luna, per esempio, comincia e termina nella stazione eretta, e in ciascuna delle sue posizioni le entrate sono tante quante le uscite, come si può verificare sul grafo della relativa lettura.',
 ]);
 
 export const fonti = traduci([

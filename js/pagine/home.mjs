@@ -112,7 +112,7 @@ const LENTI = {
   fisica: [
     tr`Moto`,
     'fisica',
-    tr`La linea rappresenta l’altezza del baricentro. Il saluto comincia e termina nella stazione eretta, e l’energia finale è uguale a quella iniziale.`,
+    tr`La linea rappresenta l’altezza del baricentro, e poiché il saluto comincia e termina nella stazione eretta l’energia finale è uguale a quella iniziale.`,
   ],
   chimica: [
     tr`Molecola`,
@@ -122,7 +122,7 @@ const LENTI = {
   matematica: [
     tr`Dimostrazione`,
     'matematica',
-    tr`In un giro del saluto il lavoro del peso è nullo. Nella somma dei dislivelli Δh le altezze intermedie si elidono, e il totale S è zero.`,
+    tr`In un giro del saluto il lavoro del peso è nullo, poiché nella somma dei dislivelli Δh le altezze intermedie si elidono, e il totale S è zero.`,
   ],
   informatica: [
     tr`Messaggio`,

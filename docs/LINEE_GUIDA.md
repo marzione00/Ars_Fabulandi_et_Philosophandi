@@ -215,11 +215,12 @@ Le misure sono in millimetri, i corpi in punti. `foglio.mjs` produce un solo ele
 ### 6.1 Registro
 
 1. Prosa accademica in terza persona o in forma impersonale, periodi compiuti, termini tecnici definiti alla prima occorrenza.
-2. Sono esclusi il tono colloquiale o promozionale, l'imperativo rivolto al lettore al di fuori dei comandi, le costruzioni ricalcate su un'altra lingua, le antitesi retoriche.
-3. Una dimostrazione è svolta per intero. L'ordine è costante: problema, esperimento, dimostrazione, portata e limiti, nesso con la sequenza, fonti.
-4. I nomi sanscriti seguono la traslitterazione IAST.
-5. Le indicazioni di salute sono caute, attribuite a una fonte e prive di promesse di effetti terapeutici.
-6. Un testo tratto da una fonte è riformulato; la fonte è indicata in fondo alla pagina con un indirizzo `https:` **[T]**.
+2. Il periodo è ampio e ipotattico: causa, conseguenza, condizione e concessione sono espresse da subordinate, evitando le serie di frasi brevi. Nelle pagine divulgative la media è compresa fra 30 e 45 parole per periodo; schede, avvisi e comandi rimangono concisi.
+3. Sono esclusi il tono colloquiale o promozionale, l'imperativo rivolto al lettore al di fuori dei comandi, le costruzioni ricalcate su un'altra lingua, le antitesi retoriche.
+4. Una dimostrazione è svolta per intero. L'ordine è costante: problema, esperimento, dimostrazione, portata e limiti, nesso con la sequenza, fonti.
+5. I nomi sanscriti seguono la traslitterazione IAST.
+6. Le indicazioni di salute sono caute, attribuite a una fonte e prive di promesse di effetti terapeutici.
+7. Un testo tratto da una fonte è riformulato; la fonte è indicata in fondo alla pagina con un indirizzo `https:` **[T]**.
 
 ### 6.2 Meccanismo delle lingue
 
@@ -304,7 +305,7 @@ A ogni modifica di `main`, `.github/workflows/controlli.yml` esegue tutti i cont
 ### Aggiungere un'āsana
 
 1. La posa in `tools/glifi/` (5.1), esaminata con `vedi.py`.
-2. Una riga in `tools/repertorio.txt` e in `schede.txt`; se occorre in `alias.txt` e `livelli.txt`. La chiave è definitiva (7).
+2. Una riga in `tools/repertorio.txt` e in `schede.txt`; se occorre in `alias.txt` e `livelli.txt`. La chiave è definitiva (7). Le preparazioni non formano cicli, e l'attenzione `c`, che chiede di tenere fermo il capo, è incompatibile con uno sguardo laterale o verso la mano, per il quale si usa `r` **[T]**.
 3. `costruisci.py` e `meccanica.py`.
 4. La traduzione delle nuove voci in `lingue/en/repertorio.json`; in `alias.txt` il nome inglese, che serve alla ricerca.
 

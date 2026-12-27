@@ -7,22 +7,22 @@ import {tasto, scritta, pannello, figurina} from '../strumenti.mjs';
 import {tr, traduci} from '../../nucleo/lingua.mjs';
 
 export const testo = traduci([
-  'Un commesso viaggiatore deve visitare un insieme di città, una sola volta ciascuna, lungo il percorso più breve possibile. Il problema si presenta, in forma identica, nella consegna dei pacchi e nella programmazione di un trapano che debba forare un circuito in mille punti. In questa pagina le città sono le posizioni di una sequenza, rappresentate su un piano secondo la curvatura della schiena e l’altezza del baricentro, e la lunghezza del percorso è misurata sul disegno.',
+  'Un commesso viaggiatore deve visitare un insieme di città, una sola volta ciascuna, lungo il percorso più breve possibile, e il problema si presenta, in forma identica, nella consegna dei pacchi e nella programmazione di un trapano che debba forare un circuito in mille punti. In questa pagina le città sono le posizioni di una sequenza, rappresentate su un piano secondo la curvatura della schiena e l’altezza del baricentro, e la lunghezza del percorso è misurata sul disegno.',
   {esperimento: true},
   {titolo: 'L’enumerazione completa'},
-  'Con dieci posizioni la prima può essere scelta in dieci modi, la seconda in nove, e così di seguito. Il prodotto è 3.628.800; poiché un percorso e il suo inverso hanno la stessa lunghezza, è sufficiente esaminarne la metà, 1.814.400, operazione che un calcolatore esegue in un tempo trascurabile. Con ventotto posizioni, quante ne comprende la serie intermedia, il numero ha trenta cifre: esaminandone un miliardo al secondo dall’inizio dell’universo, se ne sarebbe completato finora meno dell’uno per cento.',
+  'Con dieci posizioni la prima può essere scelta in dieci modi, la seconda in nove, e così di seguito, per un prodotto di 3.628.800; poiché un percorso e il suo inverso hanno la stessa lunghezza, è sufficiente esaminarne la metà, 1.814.400, operazione che un calcolatore esegue in un tempo trascurabile. Con ventotto posizioni, quante ne comprende la serie intermedia, il numero ha trenta cifre, e se dall’inizio dell’universo se ne fosse esaminato un miliardo al secondo il lavoro sarebbe stato completato finora per meno dell’uno per cento.',
   {titolo: 'L’eliminazione delle informazioni superflue'},
-  'Nel 1962 Bellman e, indipendentemente, Held e Karp osservarono che la maggior parte di tale lavoro è ripetitiva. Si supponga di avere già visitato un determinato gruppo di posizioni e di trovarsi nell’ultima. Per proseguire è necessario conoscere quali siano state visitate e quale sia quella attuale, mentre l’ordine in cui le precedenti sono state percorse è ininfluente sulla parte restante.',
+  'Nel 1962 Bellman e, indipendentemente, Held e Karp osservarono che la maggior parte di tale lavoro è ripetitiva. Si supponga di avere già visitato un determinato gruppo di posizioni e di trovarsi nell’ultima: per proseguire è necessario conoscere quali siano state visitate e quale sia quella attuale, mentre l’ordine in cui le precedenti sono state percorse è ininfluente sulla parte restante.',
   {
     conclusione:
-      'Fra tutti i percorsi parziali che comprendono lo stesso gruppo e terminano nello stesso punto è dunque sufficiente conservare il più breve. Se il percorso ottimale ne contenesse uno più lungo, la sostituzione di quel tratto con il più breve produrrebbe un percorso migliore dell’ottimale, il che è assurdo.',
+      'Fra tutti i percorsi parziali che comprendono lo stesso gruppo e terminano nello stesso punto è dunque sufficiente conservare il più breve, poiché, se il percorso ottimale ne contenesse uno più lungo, la sostituzione di quel tratto con il più breve produrrebbe un percorso migliore dell’ottimale, il che è assurdo.',
   },
-  'I gruppi possibili di n posizioni sono 2ⁿ, e per ciascuno le posizioni finali sono al più n. Poiché il calcolo di ogni casella della tabella richiede fino a n confronti, le operazioni sono in tutto circa n² · 2ⁿ, ossia centomila per dieci posizioni. Il principio è lo stesso del [[piega|ripiegamento dell’RNA]], con una differenza sostanziale: in quel caso il lavoro cresceva come il cubo della lunghezza, mentre qui raddoppia a ogni posizione aggiunta. Intorno alle trenta posizioni anche questo metodo diviene impraticabile.',
+  'I gruppi possibili di n posizioni sono 2ⁿ, e per ciascuno le posizioni finali sono al più n; poiché il calcolo di ogni casella della tabella richiede fino a n confronti, le operazioni sono in tutto circa n² · 2ⁿ, ossia centomila per dieci posizioni. Il principio è lo stesso del [[piega|ripiegamento dell’RNA]], con la differenza sostanziale che in quel caso il lavoro cresceva come il cubo della lunghezza, mentre qui raddoppia a ogni posizione aggiunta, cosicché intorno alle trenta posizioni anche questo metodo diviene impraticabile.',
   {titolo: 'L’eliminazione degli incroci'},
-  'Quando la soluzione ottimale non è calcolabile in un tempo ragionevole, si parte da un ordine arbitrario e lo si migliora progressivamente. Un difetto immediatamente riconoscibile è l’intersezione del percorso con sé stesso. Se esso procede da a a b e, in seguito, da c a d, e i due tratti si intersecano in un punto o, è vantaggioso procedere da a a c e da b a d, percorrendo in senso inverso la parte intermedia.',
+  'Quando la soluzione ottimale non è calcolabile in un tempo ragionevole, si parte da un ordine arbitrario e lo si migliora progressivamente. Un difetto immediatamente riconoscibile è l’intersezione del percorso con sé stesso: se esso procede da a a b e, in seguito, da c a d, e i due tratti si intersecano in un punto o, è vantaggioso procedere da a a c e da b a d, percorrendo in senso inverso la parte intermedia.',
   {
     conclusione:
-      'La riduzione è garantita. Il tratto da a a c è più breve del cammino passante per o, ossia ao + oc, e quello da b a d è più breve di bo + od. La lunghezza complessiva dei due nuovi tratti è pertanto inferiore ad ao + ob + co + od, che è quella dei due precedenti. Ne consegue che un percorso con un’intersezione non è mai il più breve.',
+      'La riduzione è garantita, poiché il tratto da a a c è più breve del cammino passante per o, ossia ao + oc, e quello da b a d è più breve di bo + od, cosicché la lunghezza complessiva dei due nuovi tratti è inferiore ad ao + ob + co + od, che è quella dei due precedenti. Ne consegue che un percorso con un’intersezione non è mai il più breve.',
   },
   {
     codice: [
@@ -32,14 +32,14 @@ export const testo = traduci([
       '            inverti il tratto da b a c',
     ].join('\n'),
   },
-  'Il procedimento termina, poiché la lunghezza diminuisce a ogni passo e gli ordini possibili sono in numero finito. Può tuttavia arrestarsi in un percorso che nessuna inversione migliora e che non è il più breve in assoluto, analogamente all’escursionista che, accettando le sole discese, si ferma nella [[ricottura|prima valle]].',
+  'Il procedimento termina, poiché la lunghezza diminuisce a ogni passo e gli ordini possibili sono in numero finito, ma può arrestarsi in un percorso che nessuna inversione migliora e che non è il più breve in assoluto, analogamente all’escursionista che, accettando le sole discese, si ferma nella [[ricottura|prima valle]].',
   {titolo: 'Una questione aperta'},
-  'Nel 1972 Richard Karp dimostrò che il problema appartiene alla classe detta NP-difficile. I problemi di questa famiglia sono centinaia, provengono da ambiti lontani e sono legati fra loro in modo tale che un metodo rapido per uno solo di essi consentirebbe di risolverli tutti. Un simile metodo non è stato trovato, né è stato dimostrato che sia impossibile. La questione, nota come P contro NP, è fra i maggiori problemi aperti della matematica.',
+  'Nel 1972 Richard Karp dimostrò che il problema appartiene alla classe detta NP-difficile. I problemi di questa famiglia sono centinaia, provengono da ambiti lontani e sono legati fra loro in modo tale che un metodo rapido per uno solo dei più studiati consentirebbe di risolverli tutti; un simile metodo non è stato trovato, né è stato dimostrato che sia impossibile, e la questione, nota come P contro NP, è fra i maggiori problemi aperti della matematica.',
 ]);
 
 export const nesso = traduci([
-  'Per le dieci aperture della schiena il percorso più breve misura 295 unità del disegno, quello della sequenza 466. La sequenza ritorna frequentemente su posizioni vicine alle precedenti per ragioni di preparazione, di compensazione e di riposo.',
-  'La distanza sul disegno non tiene conto di queste ragioni. Il confronto ne misura il costo, e la decisione di sostenerlo compete a chi insegna.',
+  'Per le dieci aperture della schiena il percorso più breve misura 295 unità del disegno, quello della sequenza 466, poiché la sequenza ritorna frequentemente su posizioni vicine alle precedenti per ragioni di preparazione, di compensazione e di riposo.',
+  'La distanza sul disegno non tiene conto di queste ragioni: il confronto ne misura il costo, e la decisione di sostenerlo compete a chi insegna.',
 ]);
 
 export const fonti = traduci([

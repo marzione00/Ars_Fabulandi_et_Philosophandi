@@ -177,11 +177,13 @@ test('kolmogorov: i programmi scrivono le cifre promesse', async () => {
   assert.ok(String(FILE.pi[1]).length < 416, 'il programma è più corto dell’elenco');
 });
 test('ordine: le preparazioni vengono prima, e un cerchio si riconosce', async () => {
-  const {antenati, kahn} = await informatica('ordine');
+  const {antenati, kahn, reciproci} = await informatica('ordine');
   const k = kahn(antenati('kapotasana'));
   assert.equal(k.resto.length, 0);
+  assert.equal(k.ordine.length, 18, 'il numero scritto nel testo');
   assert.ok(k.ordine.every((x, i) => (SCHEDE[x].p ?? []).every(q => k.ordine.indexOf(q) < i)));
-  assert.ok(kahn(antenati('padmasana')).resto.length > 0);
+  assert.equal(kahn(antenati('padmasana')).resto.length, 0);
+  assert.equal(kahn(antenati('padmasana', reciproci), reciproci).ordine.length, 0);
 });
 test('eulero: il giro percorre una volta ogni passaggio', async () => {
   const {giro} = await informatica('eulero');

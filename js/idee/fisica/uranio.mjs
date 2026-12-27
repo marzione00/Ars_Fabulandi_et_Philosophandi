@@ -4,26 +4,26 @@ import {cursore, tasto, scritta, pannello} from '../strumenti.mjs';
 import {tr, traduci} from '../../nucleo/lingua.mjs';
 
 export const testo = traduci([
-  'Un nucleo di uranio-238 può conservarsi immutato per miliardi di anni e trasformarsi poi, in un istante impossibile da prevedere, nel nucleo di un altro elemento. Anche quest’ultimo è instabile, e altrettanto i successivi, fino al piombo-206, con il quale la successione si arresta. L’intera catena comprende quattordici trasformazioni, numero che si può dedurre senza alcuna osservazione, a partire dai soli nuclei estremi.',
+  'Un nucleo di uranio-238 può conservarsi immutato per miliardi di anni e trasformarsi poi, in un istante impossibile da prevedere, nel nucleo di un altro elemento, instabile a sua volta al pari dei successivi, fino al piombo-206, con il quale la successione si arresta. L’intera catena comprende quattordici trasformazioni, numero che si può dedurre senza osservarne alcuna, a partire dai soli nuclei estremi.',
   {titolo: 'I due tipi di decadimento'},
-  'Un nucleo è costituito da protoni e neutroni, detti collettivamente nucleoni. Il numero dei nucleoni si indica con A e accompagna il nome dell’elemento; il numero dei protoni si indica con Z e determina di quale elemento si tratti. L’uranio possiede 92 protoni, il piombo 82.',
-  'Lungo la catena in esame le trasformazioni sono di due tipi. Nel decadimento α il nucleo espelle un gruppo di due protoni e due neutroni, cosicché A diminuisce di 4 e Z di 2. Nel decadimento β un neutrone si converte in protone con emissione di un elettrone: A rimane invariato e Z aumenta di 1.',
+  'Un nucleo è costituito da protoni e neutroni, detti collettivamente nucleoni: il numero complessivo di questi ultimi si indica con A e accompagna il nome dell’elemento, mentre il numero dei protoni, indicato con Z, determina di quale elemento si tratti, e vale 92 per l’uranio e 82 per il piombo.',
+  'Lungo la catena in esame le trasformazioni sono di due tipi. Nel decadimento α il nucleo espelle un gruppo di due protoni e due neutroni, cosicché A diminuisce di 4 e Z di 2; nel decadimento β un neutrone si converte in protone con emissione di un elettrone, cosicché A rimane invariato e Z aumenta di 1.',
   {esperimento: true},
   {titolo: 'Il conteggio'},
-  'Il numero dei nucleoni passa da 238 a 206 e diminuisce dunque di 32 unità. Poiché i decadimenti β lo lasciano invariato, l’intera diminuzione è imputabile ai decadimenti α, ciascuno dei quali sottrae 4 unità: ne occorrono perciò otto.',
-  'Otto decadimenti α riducono Z di 16 e porterebbero dai 92 protoni dell’uranio ai 76 dell’osmio, mentre il piombo ne possiede 82. Le sei unità mancanti possono derivare soltanto dai decadimenti β, ciascuno dei quali ne aggiunge una.',
+  'Il numero dei nucleoni passa da 238 a 206 e diminuisce dunque di 32 unità; poiché i decadimenti β lo lasciano invariato, l’intera diminuzione è imputabile ai decadimenti α, ciascuno dei quali sottrae 4 unità, e ne occorrono perciò otto.',
+  'Otto decadimenti α riducono Z di 16 e porterebbero dai 92 protoni dell’uranio ai 76 dell’osmio, mentre il piombo ne possiede 82: le sei unità mancanti possono derivare soltanto dai decadimenti β, ciascuno dei quali ne aggiunge una.',
   {
     conclusione:
-      'Qualunque successione di questi due tipi di decadimento che conduca dall’uranio-238 al piombo-206 comprende quindi otto decadimenti α e sei β, per un totale di quattordici. L’argomento si fonda su due sole somme e prescinde da ogni ipotesi sull’ordine.',
+      'Qualunque successione di questi due tipi di decadimento che conduca dall’uranio-238 al piombo-206 comprende quindi otto decadimenti α e sei β, per un totale di quattordici, secondo un argomento che si fonda su due sole somme e prescinde da ogni ipotesi sull’ordine.',
   },
   {titolo: 'Le questioni che il conteggio non risolve'},
-  'L’ordine effettivo dipende dalle forze nucleari, e i tempi di decadimento presentano una grande varietà: per l’uranio-238 il dimezzamento richiede 4,5 miliardi di anni, per il polonio-214 meno di due decimillesimi di secondo. In un punto la catena si ramifica, poiché il bismuto-214 emette di norma prima una particella β e poi una α, ma in due casi su diecimila segue l’ordine inverso. I due rami si ricongiungono immediatamente, come il conteggio impone.',
-  'Il medesimo ragionamento consente di escludere alcuni prodotti finali. Poiché A varia soltanto di quattro unità per volta, il resto della divisione di A per 4 si mantiene uguale lungo l’intera catena; per l’uranio-238 e per il piombo-206 vale 2. I piombi 207 e 208, che danno rispettivamente resto 3 e 0, sono anch’essi stabili e presenti in natura, ma discendono da altri capostipiti. Una quantità che si conserva a ogni passo prende il nome di invariante, ed è lo strumento con cui si risolve anche il problema della [[scacchiera|scacchiera priva di due angoli]].',
+  'L’ordine effettivo dipende dalle forze nucleari, e i tempi di decadimento presentano una grande varietà, dai 4,5 miliardi di anni richiesti dal dimezzamento dell’uranio-238 ai meno di due decimillesimi di secondo del polonio-214. In un punto la catena si ramifica, poiché il bismuto-214 emette di norma prima una particella β e poi una α, ma in due casi su diecimila segue l’ordine inverso; i due rami si ricongiungono immediatamente, come il conteggio impone.',
+  'Il medesimo ragionamento consente di escludere alcuni prodotti finali, poiché A varia soltanto di quattro unità per volta e il resto della sua divisione per 4, uguale lungo l’intera catena, vale 2 tanto per l’uranio-238 quanto per il piombo-206: i piombi 207 e 208, che danno rispettivamente resto 3 e 0, sono anch’essi stabili e presenti in natura, ma discendono da altri capostipiti. Una quantità che si conserva a ogni passo prende il nome di invariante, ed è lo strumento con cui si risolve anche il problema della [[scacchiera|scacchiera priva di due angoli]].',
 ]);
 
 export const nesso = traduci([
-  'Anche in una sequenza alcune grandezze dipendono dai soli estremi. Sūrya Namaskāra A comincia e termina nella stazione eretta, e la somma dei dislivelli del baricentro è nulla qualunque sia l’ordine delle posizioni intermedie, come mostra la [[#lettura-surya-a|lettura del saluto]].',
-  'Per ogni altro aspetto l’ordine è determinante. Nella catena radioattiva lo stabiliscono le leggi del nucleo; nel saluto, il respiro e la possibilità di passare da una posizione alla successiva.',
+  'Anche in una sequenza alcune grandezze dipendono dai soli estremi: poiché Sūrya Namaskāra A comincia e termina nella stazione eretta, la somma dei dislivelli del baricentro è nulla qualunque sia l’ordine delle posizioni intermedie, come mostra la [[#lettura-surya-a|lettura del saluto]].',
+  'Per ogni altro aspetto l’ordine è determinante, e se nella catena radioattiva lo stabiliscono le leggi del nucleo, nel saluto esso dipende dal respiro e dalla possibilità di passare da una posizione alla successiva.',
 ]);
 
 export const fonti = traduci([

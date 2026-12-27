@@ -4,30 +4,30 @@ import {tasto, pannello} from '../strumenti.mjs';
 import {tr, traduci} from '../../nucleo/lingua.mjs';
 
 export const testo = traduci([
-  'Una scacchiera di 64 caselle può essere ricoperta con 32 tessere del domino, ciascuna delle quali occupa due caselle adiacenti. Si eliminino due angoli opposti. Rimangono 62 caselle, lo spazio esatto per 31 tessere, e nel 1946 il filosofo Max Black propose il problema di stabilire se il ricoprimento sia ancora possibile.',
-  'È opportuno compiere qualche tentativo prima di proseguire. Di norma si collocano 30 tessere e rimangono scoperte due caselle lontane fra loro, e la ripetizione della prova conduce allo stesso esito. Ne nasce il sospetto che il ricoprimento sia impossibile; il solo sospetto non esclude tuttavia che un tentativo più accorto possa riuscire, e le disposizioni possibili sono milioni.',
+  'Una scacchiera di 64 caselle può essere ricoperta con 32 tessere del domino, ciascuna delle quali occupa due caselle adiacenti. Eliminando due angoli opposti rimangono 62 caselle, lo spazio esatto per 31 tessere, e nel 1946 il filosofo Max Black propose il problema di stabilire se il ricoprimento sia ancora possibile.',
+  'È opportuno compiere qualche tentativo prima di proseguire: di norma si collocano 30 tessere e rimangono scoperte due caselle lontane fra loro, e poiché la ripetizione della prova conduce allo stesso esito, nasce il sospetto che il ricoprimento sia impossibile, sospetto che non esclude tuttavia la riuscita di un tentativo più accorto, essendo le disposizioni possibili nell’ordine dei milioni.',
   {esperimento: true},
   {titolo: 'Il ruolo dei colori'},
-  'La soluzione dipende da un elemento che l’enunciato del problema omette, poiché in apparenza ornamentale. Le caselle sono di due colori alternati. Due caselle adiacenti hanno sempre colori diversi, e una tessera, comunque collocata e orientata, ne copre dunque una chiara e una scura.',
-  'I due angoli eliminati appartengono alla stessa diagonale e hanno quindi lo stesso colore. La scacchiera intera contava 32 caselle per colore; quella mutilata ne conta 32 di un colore e 30 dell’altro.',
+  'La soluzione dipende da un elemento che l’enunciato del problema omette, poiché in apparenza ornamentale, ossia l’alternanza dei due colori delle caselle: due caselle adiacenti hanno sempre colori diversi, e una tessera, comunque collocata e orientata, ne copre dunque una chiara e una scura.',
+  'I due angoli eliminati appartengono alla stessa diagonale e hanno quindi lo stesso colore, cosicché, mentre la scacchiera intera contava 32 caselle per colore, quella mutilata ne conta 32 di un colore e 30 dell’altro.',
   {
     conclusione:
-      'Si consideri ora la differenza fra le caselle scoperte dei due colori. All’inizio il suo valore è 2. Ogni tessera sottrae una casella a ciascun colore e la lascia invariata, mentre a ricoprimento completato dovrebbe essere 0. Poiché nessuna successione di mosse conduce da 2 a 0, il ricoprimento è impossibile. Ciò spiega inoltre perché le due caselle rimaste scoperte in ogni tentativo abbiano sempre lo stesso colore.',
+      'Si consideri ora la differenza fra le caselle scoperte dei due colori, che all’inizio vale 2: ogni tessera sottrae una casella a ciascun colore e la lascia invariata, mentre a ricoprimento completato essa dovrebbe essere 0, e poiché nessuna successione di mosse conduce da 2 a 0, il ricoprimento è impossibile. Ciò spiega inoltre perché le due caselle rimaste scoperte in ogni tentativo abbiano sempre lo stesso colore.',
   },
   {titolo: 'Il teorema inverso'},
-  'È naturale domandarsi se la differenza fra i colori sia l’unico ostacolo. Si eliminino allora due caselle di colore diverso, scelte ad arbitrio. I due colori tornano a essere rappresentati in ugual numero, condizione che di per sé non garantisce l’esistenza del ricoprimento. Una seconda dimostrazione, attribuita a Ralph Gomory, mostra che esso è sempre possibile.',
-  'Si tracci sulla scacchiera un percorso chiuso che proceda da una casella a una adiacente e le attraversi tutte una sola volta. Ne esistono molti; per esempio, si può discendere lungo la prima colonna e risalire a serpentina attraverso le altre sette. Lungo il percorso i colori si alternano. L’eliminazione di una casella chiara e di una scura lo suddivide in due tratti, oppure in uno solo quando le caselle sono consecutive.',
+  'È naturale domandarsi se la differenza fra i colori sia l’unico ostacolo. Si eliminino allora due caselle di colore diverso, scelte ad arbitrio: i due colori tornano a essere rappresentati in ugual numero, condizione che di per sé non garantisce l’esistenza del ricoprimento, il quale è però sempre possibile, come mostra una seconda dimostrazione, attribuita a Ralph Gomory.',
+  'Si tracci sulla scacchiera un percorso chiuso che proceda da una casella a una adiacente e le attraversi tutte una sola volta, per esempio discendendo lungo la prima colonna e risalendo a serpentina attraverso le altre sette. Lungo il percorso i colori si alternano, e l’eliminazione di una casella chiara e di una scura lo suddivide in due tratti, oppure in uno solo quando le caselle sono consecutive.',
   {
     conclusione:
-      'Ogni tratto comincia con un colore e termina con l’altro, e contiene perciò un numero pari di caselle: per ricoprirlo è sufficiente disporre le tessere in successione. L’uguaglianza fra i colori, che è condizione necessaria al ricoprimento, risulta dunque anche sufficiente ogni volta che le caselle eliminate sono due.',
+      'Ogni tratto comincia con un colore e termina con l’altro, e contiene perciò un numero pari di caselle, cosicché per ricoprirlo è sufficiente disporre le tessere in successione: l’uguaglianza fra i colori, che è condizione necessaria al ricoprimento, risulta dunque anche sufficiente ogni volta che le caselle eliminate sono due.',
   },
   {titolo: 'Il concetto di invariante'},
-  'Si dice invariante una grandezza che si conserva mentre ogni altro elemento si trasforma. La sua individuazione permette di escludere in poche righe un numero sterminato di casi. In fisica svolgono questa funzione le leggi di conservazione; in questa raccolta un conteggio analogo stabilisce quanti decadimenti separino l’[[uranio|uranio dal piombo]].',
+  'Si dice invariante una grandezza che si conserva mentre ogni altro elemento si trasforma, e la cui individuazione permette di escludere in poche righe un numero sterminato di casi. In fisica svolgono questa funzione le leggi di conservazione; in questa raccolta un conteggio analogo stabilisce quanti decadimenti separino l’[[uranio|uranio dal piombo]].',
 ]);
 
 export const nesso = traduci([
-  'Le quattro forme di Prasārita Pādottānāsana si distinguono per la presa delle mani. Nel modello del corpo la flessione della schiena è identica in tutte e quattro e costituisce un invariante del gruppo.',
-  'Ricercare che cosa rimanga costante nel passaggio da una posizione all’altra è un utile esercizio di osservazione. Nel corpo reale la costanza sarà soltanto approssimativa, e proprio lo scarto offre le informazioni più significative.',
+  'Nella sequenza dei saluti completi si conserva la parità dei lati, poiché ogni posizione eseguita a destra è seguita dalla corrispondente a sinistra e la differenza fra i due conteggi ritorna a zero al termine di ciascun giro; quando la pratica si interrompe a metà, la differenza è uguale a uno, e nessuna aggiunta di posizioni simmetriche può annullarla.',
+  'Ricercare che cosa rimanga costante nel passaggio da una posizione all’altra è comunque un utile esercizio di osservazione, nel quale la costanza sarà soltanto approssimativa e proprio lo scarto offrirà le informazioni più significative.',
 ]);
 
 export const fonti = traduci([

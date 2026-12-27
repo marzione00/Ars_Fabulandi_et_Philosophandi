@@ -46,7 +46,7 @@ def scrivi(scrivi_json=scrivi_json):
     for l in righe('schede.txt'):
         k, sig, forma, dr, vin, orig, caut, prima, dopo = l.split('|')
         assert k in keys and k not in S, k
-        assert set(dr) <= set('NBPHLUAV') and set(caut) <= set('itefgpcq'), k
+        assert set(dr) <= set('NBPHLUAV') and set(caut) <= set('itefgpcrq'), k
         assert all(x in keys for x in (prima + ' ' + dopo).split()), k
         d = dict(s=sig, c=forma, d=dr, o=orig, x=caut, p=prima.split(), q=dopo.split())
         if vin:

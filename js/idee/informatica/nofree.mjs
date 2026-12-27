@@ -5,28 +5,28 @@ import {tasto, scritta, pannello} from '../strumenti.mjs';
 import {tr, traduci} from '../../nucleo/lingua.mjs';
 
 export const testo = traduci([
-  'Un programma di apprendimento automatico riceve un insieme di esempi già risolti e deve fornire risposte su casi nuovi. I metodi disponibili sono numerosi, e altri ne vengono proposti ogni anno; è dunque naturale domandarsi se ne esista uno superiore a tutti gli altri, qualunque sia il problema. Nel 1996 David Wolpert dimostrò che la risposta è negativa. Il risultato prende il nome da un’espressione proverbiale americana, «no free lunch», secondo la quale nessun pranzo è gratuito.',
+  'Un programma di apprendimento automatico riceve un insieme di esempi già risolti e deve fornire risposte su casi nuovi, e poiché i metodi disponibili sono numerosi, e altri ne vengono proposti ogni anno, è naturale domandarsi se ne esista uno superiore a tutti gli altri, qualunque sia il problema. Nel 1996 David Wolpert dimostrò che la risposta è negativa, con un risultato che prende il nome da un’espressione proverbiale americana, «no free lunch», secondo la quale nessun pranzo è gratuito.',
   {titolo: 'Un modello elementare'},
-  'Siano dati otto casi, a ciascuno dei quali corrisponde una risposta corretta, sì o no. L’oggetto dell’apprendimento è una regola, ossia un elenco di otto risposte, e le regole possibili sono 2⁸ = 256. Il metodo riceve le risposte relative a tre casi e deve prevedere le altre cinque. Il punteggio è calcolato esclusivamente su queste ultime, poiché la riproduzione degli esempi già noti non costituisce una prova di apprendimento.',
+  'Siano dati otto casi, a ciascuno dei quali corrisponde una risposta corretta, sì o no. L’oggetto dell’apprendimento è una regola, ossia un elenco di otto risposte, e le regole possibili sono 2⁸ = 256; il metodo riceve le risposte relative a tre casi e deve prevedere le altre cinque, sulle quali soltanto è calcolato il punteggio, poiché la riproduzione degli esempi già noti non costituisce una prova di apprendimento.',
   {esperimento: true},
   {titolo: 'La dimostrazione'},
-  'Si consideri un metodo qualsiasi, indipendentemente dalla sua qualità. Ricevuti i tre esempi, esso produce una risposta per ciascuno dei casi rimanenti. Si esamini uno di questi, il settimo, e si supponga che la risposta sia sì.',
-  'Le regole compatibili con i tre esempi sono 2⁵ = 32, una per ogni combinazione delle cinque risposte ignote. Esse possono essere raggruppate in coppie, associando due regole che coincidano ovunque tranne che nel settimo caso. In ogni coppia una regola assegna al settimo caso il sì, l’altra il no. Poiché gli esempi ricevuti sono identici, il metodo fornisce in entrambe le situazioni la stessa risposta, che risulta corretta per una regola ed errata per l’altra.',
+  'Si consideri un metodo qualsiasi, indipendentemente dalla sua qualità, il quale, ricevuti i tre esempi, produce una risposta per ciascuno dei casi rimanenti, e si esamini uno di questi, il settimo, supponendo che la risposta sia sì.',
+  'Le regole compatibili con i tre esempi sono 2⁵ = 32, una per ogni combinazione delle cinque risposte ignote, e possono essere raggruppate in coppie, associando due regole che coincidano ovunque tranne che nel settimo caso, cosicché in ogni coppia una regola assegna a quel caso il sì, l’altra il no. Poiché gli esempi ricevuti sono identici, il metodo fornisce in entrambe le situazioni la stessa risposta, che risulta corretta per una regola ed errata per l’altra.',
   {
     conclusione:
-      'Nel settimo caso la risposta del metodo è dunque corretta per esattamente metà delle regole. La conclusione si estende a ogni altro caso ignoto e a qualunque terna di esempi: la precisione media su tutte le regole possibili è del 50 per cento. L’argomento non si è fondato su alcuna proprietà del metodo e si ripete identico con un numero maggiore di casi e di esempi. Una rete neurale, il lancio di una moneta e un metodo che risponda sistematicamente il contrario di quanto suggerito dagli esempi ottengono la stessa media.',
+      'Nel settimo caso la risposta del metodo è dunque corretta per esattamente metà delle regole, e poiché la conclusione si estende a ogni altro caso ignoto e a qualunque terna di esempi l’accuratezza media su tutte le regole possibili è del 50 per cento. L’argomento non si è fondato su alcuna proprietà del metodo e si ripete identico con un numero maggiore di casi e di esempi, cosicché una rete neurale, il lancio di una moneta e un metodo che risponda sistematicamente il contrario di quanto suggerito dagli esempi ottengono la stessa media.',
   },
   {titolo: 'Le condizioni dell’apprendimento'},
-  'La media considerata dal teorema attribuisce lo stesso peso a tutte le regole, le quali, nella quasi totalità, sono elenchi di sì e di no privi di qualunque ordine, [[kolmogorov|incomprimibili]] nel senso di Kolmogorov. Se la realtà fosse governata da una regola simile, gli esempi noti non fornirebbero alcuna informazione su quelli ignoti, e l’apprendimento sarebbe impossibile.',
+  'La media considerata dal teorema attribuisce lo stesso peso a tutte le regole, le quali, quando i casi sono numerosi, sono nella quasi totalità elenchi di sì e di no privi di qualunque ordine, [[kolmogorov|incomprimibili]] nel senso di Kolmogorov; se la realtà fosse governata da una regola estratta in questo modo, gli esempi noti non fornirebbero alcuna informazione su quelli ignoti, e l’apprendimento sarebbe impossibile.',
   'I problemi reali si discostano notevolmente da questa media, poiché a casi vicini corrispondono spesso risposte vicine e le regolarità si ripetono. Nell’esperimento è sufficiente limitarsi alle regole che lungo la successione dei casi cambiano risposta al massimo una volta perché il metodo che riproduce l’esempio più vicino risulti nettamente superiore agli altri.',
-  'Ogni metodo efficace contiene un’ipotesi di questo genere, quale la vicinanza, oppure l’assunzione che l’identità di un oggetto in una fotografia sia indipendente dalla sua posizione. Il teorema afferma che un’ipotesi è indispensabile, e che un buon risultato è attribuibile in parte al metodo, in parte alla sua affinità con il problema.',
+  'Ogni metodo efficace contiene un’ipotesi di questo genere, quale la vicinanza, oppure l’assunzione che l’identità di un oggetto in una fotografia sia indipendente dalla sua posizione, e il teorema afferma che un’ipotesi è indispensabile, cosicché un buon risultato è attribuibile in parte al metodo, in parte alla sua affinità con il problema.',
   {titolo: 'Un’interpretazione errata'},
-  'Il teorema viene talvolta invocato per sostenere che tutti gli algoritmi si equivalgono. Per un problema determinato, al contrario, alcuni metodi sono superiori ad altri, e la differenza è misurabile. Fra gli specialisti si discute inoltre sulla plausibilità della media uniforme. Uno studio recente sostiene che i dati reali hanno in genere complessità bassa e che le reti neurali tendono spontaneamente verso soluzioni di complessità bassa; la corrispondenza fra le due proprietà spiegherebbe perché uno stesso modello risulti efficace in ambiti tanto lontani.',
+  'Il teorema viene talvolta invocato per sostenere che tutti gli algoritmi si equivalgono, mentre per un problema determinato alcuni metodi sono superiori ad altri, e la differenza è misurabile. Fra gli specialisti si discute inoltre sulla plausibilità della media uniforme: uno studio recente sostiene che i dati reali hanno in genere complessità bassa e che le reti neurali tendono spontaneamente verso soluzioni di complessità bassa, e la corrispondenza fra le due proprietà spiegherebbe perché uno stesso modello risulti efficace in ambiti tanto lontani.',
 ]);
 
 export const nesso = traduci([
-  'Agli insegnanti si domanda spesso quale sia la sequenza migliore. La pratica lenta è indicata per la sera o per una giornata di affaticamento, mentre il mattino di un’altra persona ne richiede una diversa.',
-  'Il teorema riguarda algoritmi e medie su tutte le regole possibili, e alle sequenze si applica soltanto come immagine. Ne discende comunque un’indicazione metodologica: di fronte a un metodo presentato come universale, è opportuno accertare su quali casi sia stato verificato e quali ipotesi presupponga.',
+  'Agli insegnanti si domanda spesso quale sia la sequenza migliore, ma la pratica lenta, indicata per la sera o per una giornata di affaticamento, risulterebbe inadeguata al mattino di un’altra persona.',
+  'Il teorema riguarda algoritmi e medie su tutte le regole possibili, e l’estensione alle sequenze è arbitraria; ne discende comunque un’indicazione metodologica, in quanto, di fronte a un metodo presentato come universale, è opportuno accertare su quali casi sia stato verificato e quali ipotesi presupponga.',
 ]);
 
 export const fonti = traduci([
@@ -87,7 +87,7 @@ export function esperimento() {
     viewBox: '0 0 260 52',
     class: 'few',
     role: 'img',
-    'aria-label': tr`Precisione media di ciascun metodo`,
+    'aria-label': tr`Accuratezza media di ciascun metodo`,
   });
   const nota = h('p', {class: 'reading-line', role: 'status'});
   const chi = h('div', {class: 'chips', role: 'group', 'aria-label': tr`Regole considerate`});
@@ -188,7 +188,7 @@ export function esperimento() {
       }),
     );
     nota.textContent = tutte
-      ? tr`Nella media su tutte le regole la precisione dei tre metodi sui casi nuovi è del 50 per cento, quali che siano gli esempi mostrati.`
+      ? tr`Nella media su tutte le regole l’accuratezza dei tre metodi sui casi nuovi è del 50 per cento, quali che siano gli esempi mostrati.`
       : tr`Se la regola cambia risposta al massimo una volta lungo la successione, la vicinanza diviene un indizio attendibile e i metodi si differenziano.`;
   };
   const altra = () => {

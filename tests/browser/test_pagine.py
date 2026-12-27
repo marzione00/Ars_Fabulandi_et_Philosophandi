@@ -107,7 +107,7 @@ def test_esperimenti_con_le_mani(visita):
     p.locator('.chess button').nth(1).click()
     assert 'Tessere 1 ' in riga.inner_text()
     visita.vai('idea-ordine', 250)
-    p.get_by_role('button', name='Padmāsana').click()
+    p.get_by_role('button', name='con un vincolo reciproco').click()
     assert 'ciclo' in riga.inner_text()
     assert p.get_by_role('button', name='Apri nel compositore').is_disabled()
 

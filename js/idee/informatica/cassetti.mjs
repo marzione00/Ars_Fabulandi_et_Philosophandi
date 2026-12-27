@@ -5,26 +5,26 @@ import {cursore, scritta, pannello} from '../strumenti.mjs';
 import {tr, traduci} from '../../nucleo/lingua.mjs';
 
 export const testo = traduci([
-  'Un programma di compressione riduce un documento a una frazione della sua lunghezza ed è in grado di ricostruirlo senza alcun errore. Se si tenta di comprimere una seconda volta il risultato, il file rimane pressoché invariato e spesso si allunga lievemente. Qualora la compressione riuscisse sempre, la sua ripetizione permetterebbe di ridurre un’intera biblioteca a un solo bit, dal quale sarebbe impossibile ricostruire i testi. Deve dunque esistere un limite, e per individuarlo è sufficiente un conteggio.',
+  'Un programma di compressione riduce un documento a una frazione della sua lunghezza ed è in grado di ricostruirlo senza alcun errore; se però si tenta di comprimere una seconda volta il risultato, il file rimane pressoché invariato e spesso si allunga lievemente. Qualora la compressione riuscisse sempre, la sua ripetizione permetterebbe di ridurre un’intera biblioteca a un solo bit, dal quale sarebbe impossibile ricostruire i testi: deve dunque esistere un limite, e per individuarlo è sufficiente un conteggio.',
   {titolo: 'Messaggi e sostituti disponibili'},
-  'Per un calcolatore un messaggio è una successione di zeri e uni, detti bit. I messaggi di 3 bit sono otto. Poiché ogni bit aggiuntivo raddoppia le possibilità, i messaggi di n bit sono 2ⁿ.',
-  'Comprimere significa assegnare a ogni messaggio un sostituto più breve. Per i messaggi di 3 bit i sostituti disponibili sono i quattro messaggi di 2 bit, i due di 1 bit e il messaggio vuoto: in tutto sette, a fronte di otto messaggi.',
+  'Per un calcolatore un messaggio è una successione di zeri e uni, detti bit, e poiché ogni bit aggiuntivo raddoppia le possibilità i messaggi di 3 bit sono otto e, in generale, quelli di n bit sono 2ⁿ.',
+  'Comprimere significa assegnare a ogni messaggio un sostituto più breve, e per i messaggi di 3 bit i sostituti disponibili sono i quattro messaggi di 2 bit, i due di 1 bit e il messaggio vuoto, in tutto sette a fronte di otto messaggi.',
   {esperimento: true},
   {titolo: 'La dimostrazione'},
-  'In generale i messaggi più brevi di n bit sono 1 + 2 + 4 + … + 2ⁿ⁻¹. La somma vale 2ⁿ − 1, come si verifica aggiungendole 1: il primo addendo, 1, sommato all’unità aggiunta dà 2, che sommato al 2 successivo dà 4, e così via fino a 2ⁿ. I sostituti sono quindi uno in meno dei messaggi.',
+  'In generale i messaggi più brevi di n bit sono 1 + 2 + 4 + … + 2ⁿ⁻¹, e la somma vale 2ⁿ − 1, come si verifica aggiungendole 1: il primo addendo, 1, sommato all’unità aggiunta dà 2, che sommato al 2 successivo dà 4, e così via fino a 2ⁿ. I sostituti sono quindi uno in meno dei messaggi.',
   {
     conclusione:
-      'Se tutti i messaggi di n bit venissero abbreviati, almeno due riceverebbero lo stesso sostituto. Il programma di ricostruzione non potrebbe stabilire quale dei due originali restituire, e la compressione non sarebbe più fedele. Per ogni lunghezza esiste perciò almeno un messaggio che il programma, comunque sia realizzato, non abbrevia.',
+      'Se tutti i messaggi di n bit venissero abbreviati, almeno due riceverebbero lo stesso sostituto, il programma di ricostruzione non potrebbe stabilire quale dei due originali restituire e la compressione cesserebbe di essere fedele. Per ogni lunghezza esiste perciò almeno un messaggio che il programma, comunque sia realizzato, è incapace di abbreviare.',
   },
-  'L’argomento si fonda su un principio elementare: quando gli oggetti da riporre sono più numerosi dei cassetti, almeno un cassetto ne contiene due. Il principio, attribuito a Dirichlet, ricorre in contesti assai diversi, fra i quali la dimostrazione che un [[palindromo|automa possiede una memoria limitata]].',
+  'L’argomento si fonda su un principio elementare, secondo il quale, quando gli oggetti da riporre sono più numerosi dei cassetti, almeno un cassetto ne contiene due; attribuito a Dirichlet, esso ricorre in contesti assai diversi, fra i quali la dimostrazione che un [[palindromo|automa possiede una memoria limitata]].',
   {titolo: 'La rarità dei messaggi comprimibili'},
-  'Il medesimo conteggio determina quanti messaggi si possano abbreviare in misura apprezzabile. I sostituti di lunghezza non superiore a n − 11 bit sono meno di 2ⁿ⁻¹⁰, ossia meno di uno ogni mille rispetto ai 2ⁿ messaggi di partenza. Anche un risparmio di undici bit, poco più di una lettera, è dunque possibile soltanto per una frazione minima dei messaggi.',
-  'I programmi di compressione risultano ugualmente utili, poiché i file di uso comune sono ricchi di regolarità: in un testo le stesse parole ricorrono più volte, in un’immagine vi sono ampie zone di colore uniforme. Un buon programma abbrevia i messaggi che si presentano nella pratica e allunga lievemente gli altri, che di fatto non si presentano mai. Una volta eliminate le ripetizioni, il risultato è però indistinguibile da un messaggio qualsiasi, e una seconda compressione non trova altre regolarità da sfruttare.',
+  'Il medesimo conteggio determina quanti messaggi si possano abbreviare in misura apprezzabile. I sostituti di lunghezza non superiore a n − 11 bit sono meno di 2ⁿ⁻¹⁰, ossia meno di uno ogni mille rispetto ai 2ⁿ messaggi di partenza, cosicché anche un risparmio di undici bit, poco più di una lettera, è possibile soltanto per una frazione minima dei messaggi.',
+  'I programmi di compressione risultano ugualmente utili, poiché i file di uso comune sono ricchi di regolarità, quali le parole che ricorrono più volte in un testo o le ampie zone di colore uniforme di un’immagine: un buon programma abbrevia i messaggi che si presentano nella pratica e allunga lievemente gli altri, che di fatto non si presentano mai. Una volta eliminate le ripetizioni, tuttavia, il risultato è indistinguibile da un messaggio qualsiasi, e una seconda compressione non trova altre regolarità da sfruttare.',
 ]);
 
 export const nesso = traduci([
-  'La sequenza comprende quattordici posizioni, tutte diverse. Per comunicarla, come per impararla, è necessario enumerarle una per una.',
-  'Cinque giri di Sūrya Namaskāra A comprendono quasi il quadruplo dei passi e possono essere descritti in una riga: undici posizioni, da ripetere cinque volte. Fra le due sequenze sussiste la stessa differenza che separa un file comprimibile da uno che non lo è.',
+  'La sequenza comprende quattordici posizioni, tutte diverse, e per comunicarla, come per impararla, è necessario enumerarle una per una.',
+  'Cinque giri di Sūrya Namaskāra A comprendono quasi il quadruplo dei passi e possono essere descritti in una riga, undici posizioni da ripetere cinque volte: fra le due sequenze sussiste la stessa differenza che separa un file comprimibile da uno che non lo è.',
 ]);
 
 export const fonti = traduci([

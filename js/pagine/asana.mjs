@@ -37,6 +37,10 @@ const CAUTELE = {
     tr`Tratto cervicale`,
     tr`Durante la posizione la testa non deve ruotare. In presenza di problemi cervicali si sceglie un’alternativa.`,
   ],
+  r: [
+    tr`Rotazione del capo`,
+    tr`Il capo ruota per ultimo e senza forzatura. In presenza di problemi cervicali lo sguardo rimane rivolto in avanti o verso il suolo.`,
+  ],
   q: [tr`Equilibrio`, tr`Ai principianti si consiglia di praticare in prossimità di una parete.`],
 };
 
@@ -84,7 +88,11 @@ function entrareEUscire(k, componi) {
       {class: 'note'},
       NOTE[k] ? `${NOTE[k]} ` : '',
       tr`Conteggio di `,
-      h('a', {href: 'https://www.ashtangayoga.info/', rel: 'noopener'}, 'AshtangaYoga.info'),
+      h(
+        'a',
+        {href: 'https://www.ashtangayoga.info/practice/traditional-practice-series', rel: 'noopener'},
+        'AshtangaYoga.info',
+      ),
       '. ',
     ),
     h(

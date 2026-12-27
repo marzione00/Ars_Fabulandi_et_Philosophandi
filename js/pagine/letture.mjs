@@ -113,7 +113,7 @@ function quattro(q, {ciclo, ridisegna}) {
     quarto(
       'fisica',
       tr`Il paesaggio di energia`,
-      tr`La linea rappresenta l’altezza del baricentro, calcolata sul modello del corpo. Moltiplicata per il peso, tale altezza fornisce l’energia potenziale, indicata in joule sotto ogni figura.`,
+      tr`La linea rappresenta l’altezza del baricentro, calcolata sul modello del corpo, che moltiplicata per il peso fornisce l’energia potenziale, indicata in joule sotto ogni figura.`,
       h('div', {}, e.host, misureDelCorpo(ridisegna)),
       e.dati,
     ),
@@ -121,8 +121,8 @@ function quattro(q, {ciclo, ridisegna}) {
       'chimica',
       tr`La catena ripiegata`,
       ripiegata
-        ? tr`Due āsana uguali si legano quando sono separate da almeno altre tre, come le basi di un filamento di RNA. Il disegno mostra il massimo numero di coppie che si possono formare senza intersezioni.`
-        : tr`Due āsana uguali possono legarsi quando sono separate da almeno altre tre. In questa sequenza nessuna posizione ricorre a distanza sufficiente, e la catena rimane distesa.`,
+        ? tr`Due āsana uguali si legano quando sono separate da almeno altre tre, come le basi di un filamento di RNA, e il disegno mostra il massimo numero di coppie che si possono formare senza intersezioni.`
+        : tr`Due āsana uguali possono legarsi quando sono separate da almeno altre tre, ma poiché in questa sequenza nessuna posizione ricorre a distanza sufficiente la catena rimane distesa.`,
       c.host,
       c.dati,
     ),
@@ -131,14 +131,14 @@ function quattro(q, {ciclo, ridisegna}) {
       tr`La derivazione`,
       derivata
         ? tr`Ogni āsana si fonda sulle posizioni che la preparano, quando compaiono in precedenza nella sequenza, e in assenza di preparazioni è assunta come ipotesi. La posizione raggiunta dalla catena più lunga assume il ruolo di tesi.${stretta ? tr` Su uno schermo stretto è rappresentata la sola dimostrazione minima.` : ''}`
-        : tr`Ogni āsana si fonda sulle posizioni che la preparano, quando compaiono in precedenza nella sequenza. In questo caso nessuna ne possiede, e tutte sono assunte come ipotesi.`,
+        : tr`Ogni āsana si fonda sulle posizioni che la preparano, quando compaiono in precedenza nella sequenza, e poiché in questo caso nessuna ne possiede tutte sono assunte come ipotesi.`,
       p.host,
       p.dati,
     ),
     quarto(
       'informatica',
       tr`Il messaggio`,
-      tr`Ogni āsana è un simbolo. Il grafo rappresenta i passaggi dall’una all’altra, con un tratto più marcato per i più frequenti. I valori numerici esprimono la varietà della sequenza e la misura in cui potrebbe essere abbreviata.`,
+      tr`Ogni āsana è un simbolo, e il grafo rappresenta i passaggi dall’una all’altra, con un tratto più marcato per i più frequenti, mentre i valori numerici esprimono la varietà della sequenza e la misura in cui potrebbe essere abbreviata.`,
       a.host,
       a.dati,
     ),
@@ -157,7 +157,7 @@ const sommaChiusa = q =>
     h(
       'p',
       {class: 'under'},
-      tr`Ogni movimento innalza o abbassa il baricentro di un tratto Δh. S è la somma dei tratti percorsi fino a quel punto, in per cento della statura.`,
+      tr`Ogni movimento innalza o abbassa il baricentro di un tratto Δh, e S è la somma dei tratti percorsi fino a quel punto, in per cento della statura.`,
     ),
     h('div', {class: 'inout'}, viste.telescopio(q, {scala: 4}).host),
     h(
@@ -166,12 +166,12 @@ const sommaChiusa = q =>
       h(
         'p',
         {},
-        tr`Sommando le differenze fra altezze consecutive, ogni altezza intermedia compare due volte, con segni opposti, e si elide. Rimane la differenza fra l’ultima e la prima. Poiché il saluto comincia e termina nella stazione eretta, la somma è nulla.`,
+        tr`Sommando le differenze fra altezze consecutive, ogni altezza intermedia compare due volte, con segni opposti, e si elide, cosicché rimane la sola differenza fra l’ultima e la prima, che è nulla, poiché il saluto comincia e termina nella stazione eretta.`,
       ),
       h(
         'p',
         {},
-        tr`Il lavoro compiuto dal peso è proporzionale a tale somma ed è nullo a ogni giro. Ciò non riduce il dispendio muscolare, in quanto l’energia impiegata nella salita non viene restituita nella discesa.`,
+        tr`Il lavoro compiuto dal peso è proporzionale a tale somma ed è nullo a ogni giro, senza che ciò riduca il dispendio muscolare, in quanto l’energia impiegata nella salita non viene restituita nella discesa.`,
       ),
     ),
   );
@@ -187,7 +187,7 @@ const orbitaChiusa = ciclo =>
       h(
         'p',
         {},
-        tr`Nello spazio delle fasi, con l’altezza del baricentro in ascissa e la sua velocità in ordinata, il saluto descrive una curva che ritorna al punto di partenza. La sua ripetizione equivale a percorrere nuovamente la stessa orbita, e il moto è dunque periodico. La curva interseca l’asse orizzontale otto volte, quante sono le inversioni del moto del baricentro.`,
+        tr`Nello spazio delle fasi, con l’altezza del baricentro in ascissa e la sua velocità in ordinata, il saluto descrive una curva che ritorna al punto di partenza, cosicché la sua ripetizione equivale a percorrere nuovamente la stessa orbita e il moto è periodico. La curva interseca l’asse orizzontale otto volte, quante sono le inversioni del moto del baricentro.`,
       ),
     ),
   );

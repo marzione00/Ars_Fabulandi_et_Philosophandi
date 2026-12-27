@@ -6,27 +6,27 @@ import {cursore, pannello} from '../strumenti.mjs';
 import {tr, traduci} from '../../nucleo/lingua.mjs';
 
 export const testo = traduci([
-  'Una spinta sufficiente a rovesciare un armadio alto e stretto lascia pressoché immobile una cassapanca; allo stesso modo, chi prevede un urto divarica istintivamente i piedi e flette le ginocchia. In entrambi i casi la stabilità dipende da due grandezze, la larghezza della base e l’altezza del baricentro, la cui combinazione può essere determinata per via geometrica.',
+  'Una spinta sufficiente a rovesciare un armadio alto e stretto lascia pressoché immobile una cassapanca, e chi prevede un urto divarica istintivamente i piedi e flette le ginocchia: in entrambi i casi la stabilità dipende da due grandezze, la larghezza della base e l’altezza del baricentro, la cui combinazione può essere determinata per via geometrica.',
   {esperimento: true},
   {titolo: 'Il bordo della base'},
-  'Si consideri un corpo rigido appoggiato su una base di larghezza b, con il baricentro ad altezza h sopra il punto medio. Quando viene inclinato, il corpo si solleva da un lato e rimane a contatto con il suolo lungo un solo bordo, attorno al quale ruota come attorno a un cardine. Agiscono allora su di esso due forze: il peso, applicato nel baricentro e diretto verso il basso, e la reazione del pavimento, applicata al bordo.',
-  'Si tracci la verticale passante per il baricentro. Finché essa cade all’interno della base, il peso si oppone alla rotazione e il corpo, lasciato libero, ritorna alla posizione iniziale; quando ne oltrepassa il bordo, il peso agisce nel verso opposto e completa il rovesciamento. Fra le due situazioni si colloca il caso limite, nel quale il baricentro si trova esattamente al di sopra del bordo.',
-  'Prima dell’inclinazione il baricentro dista dal bordo b/2 in orizzontale e h in verticale. Dopo una rotazione di un angolo α la distanza orizzontale diviene',
+  'Si consideri un corpo rigido appoggiato su una base di larghezza b, con il baricentro ad altezza h sopra il punto medio. Quando viene inclinato, il corpo si solleva da un lato e rimane a contatto con il suolo lungo un solo bordo, attorno al quale ruota come attorno a un cardine, soggetto a due forze: il peso, applicato nel baricentro e diretto verso il basso, e la reazione del pavimento, applicata al bordo.',
+  'Finché la verticale passante per il baricentro cade all’interno della base, il peso si oppone alla rotazione e il corpo, lasciato libero, ritorna alla posizione iniziale; quando ne oltrepassa il bordo, il peso agisce nel verso opposto e completa il rovesciamento. Fra le due situazioni si colloca il caso limite, nel quale il baricentro si trova esattamente al di sopra del bordo.',
+  'Poiché prima dell’inclinazione il baricentro dista dal bordo b/2 in orizzontale e h in verticale, dopo una rotazione di un angolo α la distanza orizzontale diviene',
   {formula: '(b/2) cos α − h sin α'},
   {
     conclusione:
-      'e si annulla per tan α = b/2h. Per angoli minori la distanza è positiva e il corpo ritorna nella posizione iniziale, mentre per angoli maggiori è negativa e il corpo si rovescia. L’angolo critico è dunque quello la cui tangente vale b/2h: aumenta con la larghezza della base e diminuisce con l’altezza del baricentro.',
+      'e si annulla per tan α = b/2h: per angoli minori la distanza è positiva e il corpo ritorna nella posizione iniziale, mentre per angoli maggiori è negativa e il corpo si rovescia. L’angolo critico è dunque quello la cui tangente vale b/2h, che aumenta con la larghezza della base e diminuisce con l’altezza del baricentro.',
   },
   {titolo: 'La formulazione in termini di energia'},
-  'Al medesimo risultato si perviene considerando l’energia. Durante la rotazione il baricentro descrive un arco di circonferenza con centro nel bordo e raggio √(h² + b²/4), del quale raggiunge la sommità in corrispondenza dell’angolo critico. L’innalzamento richiesto è pertanto',
+  'Al medesimo risultato si perviene considerando l’energia, poiché durante la rotazione il baricentro descrive un arco di circonferenza con centro nel bordo e raggio √(h² + b²/4), del quale raggiunge la sommità in corrispondenza dell’angolo critico, e l’innalzamento richiesto è pertanto',
   {formula: '√(h² + b²/4) − h'},
-  'e, moltiplicato per il peso, fornisce il lavoro che una spinta deve compiere. Per una persona di 70 chilogrammi in equilibrio su un solo piede, con una base di 10 centimetri, l’innalzamento è di un millimetro e il lavoro inferiore a un joule. Con le gambe divaricate, i piedi a 110 centimetri di distanza e il busto flesso, il baricentro deve innalzarsi di 27 centimetri, per un lavoro di 184 joule, e l’angolo critico passa da 2,6 a 52 gradi.',
+  'e, moltiplicato per il peso, fornisce il lavoro che una spinta deve compiere. Per una persona di 70 chilogrammi in equilibrio su un solo piede, con una base di 10 centimetri, l’innalzamento è di un millimetro e il lavoro inferiore a un joule; con le gambe divaricate, i piedi a 110 centimetri di distanza e il busto flesso, il baricentro deve innalzarsi di 27 centimetri, per un lavoro di 184 joule, e l’angolo critico passa da 2,6 a 52 gradi.',
   {titolo: 'I limiti del modello rigido'},
-  'Una persona mantiene l’equilibrio su un piede solo anche per alcuni minuti, sebbene il margine sia di appena due gradi e mezzo; un armadio dotato dello stesso margine si rovescerebbe alla minima vibrazione del pavimento. La differenza è dovuta alle correzioni continue, in quanto la caviglia sposta il centro di pressione sotto il piede, mentre il bacino e le braccia riconducono il baricentro sopra la base. Il calcolo determina l’ampiezza entro la quale tali correzioni devono risultare efficaci.',
+  'Una persona mantiene l’equilibrio su un piede solo anche per alcuni minuti, sebbene il margine sia di appena due gradi e mezzo e un armadio dotato dello stesso margine si rovescerebbe alla minima vibrazione del pavimento. La differenza è dovuta alle correzioni continue, in quanto la caviglia sposta il centro di pressione sotto il piede, mentre il bacino e le braccia riconducono il baricentro sopra la base, e il calcolo determina l’ampiezza entro la quale tali correzioni devono risultare efficaci.',
 ]);
 
 export const nesso = traduci([
-  'Le posizioni in piedi coprono quasi per intero l’intervallo degli angoli critici. Secondo le altezze fornite dal modello del corpo, per una statura di 1,75 metri e per basi di larghezza indicativa, si passa dai 2,6 gradi laterali di Vṛkṣāsana ai 52 di Prasārita Pādottānāsana.',
+  'Le posizioni in piedi coprono quasi per intero l’intervallo degli angoli critici, poiché, secondo le altezze fornite dal modello del corpo, per una statura di 1,75 metri e per basi di larghezza indicativa, si passa dai 2,6 gradi laterali di Vṛkṣāsana ai 52 di Prasārita Pādottānāsana.',
   'Nella composizione di una sequenza questa scala consente di alternare posizioni che esigono un controllo continuo ad altre nelle quali l’equilibrio è garantito dalla forma stessa.',
 ]);
 

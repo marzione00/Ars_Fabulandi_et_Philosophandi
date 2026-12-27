@@ -183,7 +183,7 @@ export const BLOCCHI = traduci([
     figura: 'surya-namaskara',
     uso: 'Nove vinyāsa.',
     testo:
-      'Il primo saluto al sole dell’Ashtanga. A ogni inspirazione e a ogni espirazione corrisponde un movimento; Adho Mukha Śvānāsana è tenuta cinque respiri.',
+      'Nel primo saluto al sole dell’Ashtanga a ogni inspirazione e a ogni espirazione corrisponde un movimento, con la sola eccezione di Adho Mukha Śvānāsana, che è tenuta cinque respiri.',
     sezioni: [sezione('Sūrya Namaskāra A', 5, SURYA_A)],
   },
   {
@@ -206,7 +206,7 @@ export const BLOCCHI = traduci([
     figura: 'ashtanga-namaskara',
     uso: 'La forma della Scuola di Bihar.',
     testo:
-      'Le gambe sono portate indietro una per volta e la discesa prevede otto appoggi a terra. Due mezzi giri, uno per lato, formano un giro completo.',
+      'Le gambe sono portate indietro una per volta e la discesa prevede otto appoggi a terra, cosicché due mezzi giri, uno per lato, formano un giro completo.',
     sezioni: [
       sezione('Primo mezzo giro', 3, MEZZO_GIRO('d', 's')),
       sezione('Secondo mezzo giro', 3, MEZZO_GIRO('s', 'd')),
@@ -221,7 +221,7 @@ export const BLOCCHI = traduci([
     figura: 'chandra-namaskara',
     uso: 'Il saluto alla luna in quattordici posizioni.',
     testo:
-      'Deriva dal saluto in dodici passi: dopo ciascun affondo le braccia si sollevano ad arco. Si pratica lentamente, di preferenza la sera.',
+      'Derivato dal saluto in dodici passi, se ne distingue in quanto dopo ciascun affondo le braccia si sollevano ad arco; si pratica lentamente, di preferenza la sera.',
     sezioni: [
       sezione('Primo mezzo giro', 2, MEZZO_GIRO('d', 's', 'anjaneyasana 1')),
       sezione('Secondo mezzo giro', 2, MEZZO_GIRO('s', 'd', 'anjaneyasana 1')),
@@ -247,7 +247,7 @@ export const BLOCCHI = traduci([
     figura: 'marichyasana-c',
     uso: 'Yoga Cikitsā, dall’apertura al riposo.',
     testo:
-      'Saluti, posizioni in piedi, posizioni sedute e chiusura. La durata non comprende i vinyāsa di passaggio, che la prolungano sensibilmente.',
+      'La serie comprende i saluti, le posizioni in piedi, le posizioni sedute e la chiusura; la durata indicata esclude i vinyāsa di passaggio, che la prolungano sensibilmente.',
     sezioni: [
       sezione('Sūrya Namaskāra A', 5, SURYA_A),
       sezione('Sūrya Namaskāra B', 3, SURYA_B),
@@ -267,7 +267,7 @@ export const BLOCCHI = traduci([
     figura: 'kapotasana',
     uso: 'Nāḍī Śodhana, limitatamente al nucleo centrale.',
     testo:
-      'Si pratica dopo i saluti e le posizioni in piedi e si completa con la chiusura. È omessa Supta Ūrdhva Pāda Vajrāsana, che nella serie è collocata fra Gomukhāsana e le verticali.',
+      'Si pratica dopo i saluti e le posizioni in piedi, che ne costituiscono la necessaria preparazione, e si completa con la chiusura. È omessa Supta Ūrdhva Pāda Vajrāsana, che nella serie è collocata fra Gomukhāsana e le verticali.',
     sezioni: [sezione('Serie intermedia', 1, SECONDA, PASSAGGIO)],
   },
   {
@@ -445,7 +445,8 @@ agnistambhasana 8 2
 gomukhasana 5 2
 ardha-padmasana 10 2
 padmasana 10; In presenza di dolore al ginocchio si mantiene il mezzo loto o la seduta a gambe incrociate.
-dandasana 5`,
+dandasana 5
+savasana 5m`,
       ),
     ],
   },
@@ -457,14 +458,18 @@ dandasana 5`,
     titolo: 'Torsioni',
     figura: 'ardha-matsyendrasana',
     uso: 'In piedi, in posizione seduta e supina.',
-    testo: 'Torsioni in piedi, sedute e supine, ciascuna sui due lati.',
+    testo:
+      'Torsioni in piedi, sedute e supine, eseguite sui due lati e precedute, quando è necessario, dalla posizione che le prepara.',
     sezioni: [
       sezione(
         'Torsioni',
         1,
-        `parivrtta-anjaneyasana 5 2
+        `anjaneyasana 5 2
+parivrtta-anjaneyasana 5 2
+trikonasana 5 2
 parivrtta-trikonasana 5 2
 prasarita-padottanasana-a 5
+virasana 5
 bharadvajasana 5 2
 marichyasana-c 5 2
 ardha-matsyendrasana 5 2
@@ -543,7 +548,7 @@ savasana 5m`,
     figura: 'mayurasana',
     uso: 'Quattordici posizioni del primo capitolo.',
     testo:
-      'L’ordine segue il testo, composto intorno al 1400, che ne descrive quindici; è omessa Uttāna Kūrmāsana. Le figure rappresentano le forme moderne, che in alcuni casi, come Vīrāsana, Kūrmāsana e Dhanurāsana, differiscono da quelle descritte.',
+      'L’ordine segue quello del testo, composto intorno al 1400, che descrive quindici posizioni, delle quali è omessa Uttāna Kūrmāsana, e prescinde pertanto dai criteri con cui si compone una pratica. Le figure rappresentano le forme moderne, che in alcuni casi, come Vīrāsana, Kūrmāsana e Dhanurāsana, differiscono da quelle descritte.',
     sezioni: [
       sezione(
         'Haṭhapradīpikā, capitolo I',

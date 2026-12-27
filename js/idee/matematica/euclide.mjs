@@ -5,32 +5,32 @@ import {cursore, scritta, pannello} from '../strumenti.mjs';
 import {tr, traduci} from '../../nucleo/lingua.mjs';
 
 export const testo = traduci([
-  'Due persone sedute l’una accanto all’altra cominciano a inspirare nello stesso istante. La prima completa un respiro ogni 10 secondi, la seconda ogni 6, e si intende stabilire dopo quanto tempo le due inspirazioni torneranno a coincidere. Occorre determinare il più piccolo multiplo comune a 10 e a 6. Per numeri così piccoli il risultato, 30, è immediato; per numeri grandi si dispone di un procedimento descritto da Euclide nel settimo libro degli Elementi, che i calcolatori eseguono tuttora, per esempio nei protocolli crittografici che proteggono gli acquisti in rete.',
+  'Due persone sedute l’una accanto all’altra cominciano a inspirare nello stesso istante; la prima completa un respiro ogni 10 secondi, la seconda ogni 6, e si intende stabilire dopo quanto tempo le due inspirazioni torneranno a coincidere, ossia determinare il più piccolo multiplo comune a 10 e a 6. Per numeri così piccoli il risultato, 30, è immediato; per numeri grandi si dispone di un procedimento descritto da Euclide nel settimo libro degli Elementi, che i calcolatori eseguono tuttora, per esempio nei protocolli crittografici che proteggono gli acquisti in rete.',
   {titolo: 'Il massimo comune divisore'},
-  'Il procedimento determina il più grande numero che divide entrambi, dal quale il multiplo si ricava immediatamente. Si divide il maggiore per il minore, quindi il minore per il resto, e si ripete l’operazione finché il resto è nullo.',
+  'Il procedimento determina il più grande numero che divide entrambi, dal quale il multiplo si ricava immediatamente: si divide il maggiore per il minore, quindi il minore per il resto, e si ripete l’operazione finché il resto è nullo.',
   {codice: ['finché b ≠ 0:', '    (a, b) ← (b, a mod b)', 'risposta: a'].join('\n')},
   'Con 10 e 6 si ottiene 10 = 1 · 6 + 4, poi 6 = 1 · 4 + 2, infine 4 = 2 · 2 + 0. L’ultimo divisore, 2, è il risultato cercato.',
   {esperimento: true},
-  'Il disegno rappresenta il calcolo nella forma geometrica propria della matematica greca. Da un rettangolo di 10 per 6 si sottrae il più grande quadrato possibile, e l’operazione si ripete sul rettangolo rimanente. Il lato dell’ultimo quadrato è il massimo comune divisore, e piastrelle di tale misura ricoprono esattamente l’intero rettangolo.',
+  'Il disegno rappresenta il calcolo nella forma geometrica propria della matematica greca: da un rettangolo di 10 per 6 si sottrae il più grande quadrato possibile, e l’operazione si ripete sul rettangolo rimanente, fino a un ultimo quadrato il cui lato è il massimo comune divisore, cosicché piastrelle di tale misura ricoprono esattamente l’intero rettangolo.',
   {titolo: 'La correttezza del procedimento'},
-  'Si scriva la divisione nella forma a = q · b + r. Un numero che divide a e b divide anche r, poiché r = a − q · b; viceversa, un numero che divide b e r divide anche a, in virtù della medesima uguaglianza. Le coppie (a, b) e (b, r) hanno quindi gli stessi divisori comuni e, in particolare, lo stesso massimo. A ogni passo i numeri variano, mentre il massimo comune divisore rimane invariato.',
+  'Si scriva la divisione nella forma a = q · b + r. Un numero che divide a e b divide anche r, poiché r = a − q · b, e viceversa un numero che divide b e r divide anche a, in virtù della medesima uguaglianza: le coppie (a, b) e (b, r) hanno quindi gli stessi divisori comuni e, in particolare, lo stesso massimo, cosicché a ogni passo i numeri variano, mentre il massimo comune divisore rimane invariato.',
   {
     conclusione:
-      'Il procedimento termina, in quanto ogni resto è minore del precedente e una successione di interi non negativi non può decrescere indefinitamente. Quando il resto si annulla la coppia è (g, 0). Il più grande numero che divide g e zero è g, il quale coincide pertanto con il massimo comune divisore dei numeri di partenza.',
+      'Il procedimento termina, in quanto ogni resto è minore del precedente e una successione di interi non negativi non può decrescere indefinitamente; e quando il resto si annulla la coppia è (g, 0), il cui massimo divisore comune, essendo lo zero divisibile per ogni numero, è g, che coincide pertanto con quello dei numeri di partenza.',
   },
   {titolo: 'Dal divisore al multiplo'},
-  'Si ritorni ora al problema dei due respiri. Dividendo a e b per il loro massimo comune divisore g si ottiene a = g · u e b = g · v, con u e v privi di divisori comuni. Un multiplo di a ha la forma k · g · u; perché sia anche multiplo di b occorre che k · u sia multiplo di v, e poiché v non ha divisori comuni con u esso deve dividere k.',
+  'Ritornando al problema dei due respiri, e dividendo a e b per il loro massimo comune divisore g, si ottiene a = g · u e b = g · v, con u e v privi di divisori comuni. Un multiplo di a ha la forma k · g · u; perché sia anche multiplo di b occorre che k · u sia multiplo di v, e poiché v non ha divisori comuni con u esso deve dividere k.',
   {
     conclusione:
       'Il più piccolo valore ammissibile di k è v, e il minimo comune multiplo è g · u · v, equivalente al prodotto a · b diviso per g. Con 10 e 6 si ottiene 60 diviso 2, ossia 30 secondi, corrispondenti a tre respiri della prima persona e a cinque della seconda.',
   },
   {titolo: 'L’efficienza'},
-  'Dopo due passi il numero maggiore si è ridotto a meno della metà. Il resto r è infatti minore di b, e se b non supera la metà di a la proprietà è immediata; se la supera, b è contenuto in a una sola volta e il resto a − b è minore della metà di a. Per due numeri di cento cifre sono quindi sufficienti meno di settecento divisioni, laddove la ricerca dei divisori uno per uno richiederebbe un tempo superiore all’età dell’universo.',
+  'Dopo due passi il numero maggiore si è ridotto a meno della metà, poiché il resto r è minore di b, e se b non supera la metà di a la proprietà è immediata, mentre se la supera b è contenuto in a una sola volta e il resto a − b è minore della metà di a. Per due numeri di cento cifre sono quindi sufficienti meno di settecento divisioni, laddove la ricerca dei divisori uno per uno richiederebbe un tempo superiore all’età dell’universo.',
 ]);
 
 export const nesso = traduci([
-  'Nella conduzione di un gruppo i respiri dei partecipanti hanno durate diverse. Con durate di 4 e 6 secondi le inspirazioni coincidono ogni 12, con durate di 5 e 7 soltanto ogni 35.',
-  'Poiché la respirazione non ha la regolarità di un orologio, nella realtà la coincidenza è approssimativa. Il calcolo spiega tuttavia perché alcune coppie di ritmi appaiano concordi e altre discordanti.',
+  'Nella conduzione di un gruppo i respiri dei partecipanti hanno durate diverse, e se con durate di 4 e 6 secondi le inspirazioni coincidono ogni 12, con durate di 5 e 7 coincidono soltanto ogni 35.',
+  'Poiché la respirazione non ha la regolarità di un orologio, nella realtà la coincidenza è approssimativa, ma il calcolo spiega perché alcune coppie di ritmi appaiano concordi e altre discordanti.',
 ]);
 
 export const fonti = traduci([

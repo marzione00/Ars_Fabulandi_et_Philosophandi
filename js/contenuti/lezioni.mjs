@@ -7,7 +7,10 @@ const F = {
     'Voce «List of asanas», Wikipedia, con rinvii a Mallinson e Singleton, Sjoman, Bühnemann',
     'https://en.wikipedia.org/wiki/List_of_asanas',
   ],
-  prima: ['Conteggio dei vinyāsa, prima serie, AshtangaYoga.info', 'https://www.ashtangayoga.info/'],
+  prima: [
+    'Conteggio dei vinyāsa, prima serie, AshtangaYoga.info',
+    'https://www.ashtangayoga.info/practice/traditional-practice-series',
+  ],
   liste: [
     'Elenchi delle serie, «Ashtanga Vinyasa Krama Yoga at Home»',
     'https://grimmly1997.blogspot.com/2012/12/lists-lists-and-more-lists-plus-tan.html',
@@ -56,22 +59,22 @@ export const LEZIONI = traduci([
       'adho-mukha-svanasana',
     ],
     testo: [
-      'Una sequenza di āsana è una successione di stati, ciascuno dei quali si trasforma nel successivo secondo il ritmo del respiro. La descrizione è sufficientemente generale da applicarsi al moto di un corpo, al ripiegamento di una molecola, ai passi di una dimostrazione e ai simboli di un messaggio. Perché ne derivi un risultato occorre precisare quale grandezza venga confrontata e come sia calcolata, ed è questo l’oggetto della lezione.',
-      'Ogni accostamento è accompagnato da un giudizio. È esatto quando la struttura risulta effettivamente presente nella sequenza, come si verifica mediante un conteggio; è parziale quando coincide una sola relazione o una sola grandezza; è un’immagine quando la somiglianza ha funzione puramente mnemonica. Se per una determinata sequenza una lettura risulta vuota, la pagina ne indica la ragione e omette il disegno.',
+      'Una sequenza di āsana è una successione di stati, ciascuno dei quali si trasforma nel successivo secondo il ritmo del respiro, e la descrizione è sufficientemente generale da applicarsi al moto di un corpo, al ripiegamento di una molecola, ai passi di una dimostrazione e ai simboli di un messaggio. Perché ne derivi un risultato occorre precisare quale grandezza venga confrontata e come sia calcolata, ed è questo l’oggetto della lezione.',
+      'Ogni accostamento è accompagnato da un giudizio, che è esatto quando la struttura risulta effettivamente presente nella sequenza, come si verifica mediante un conteggio, parziale quando coincide una sola relazione o una sola grandezza, e si riduce a un’immagine quando la somiglianza ha funzione puramente mnemonica. Se per una determinata sequenza una lettura risulta vuota, la pagina ne indica la ragione e omette il disegno.',
       {titolo: 'Moto'},
-      'Per ogni figura sono note le posizioni delle articolazioni nello spazio. A ciascun segmento del corpo si attribuisce la frazione di massa indicata dalla tabella di Winter: al tronco il 49,7 per cento del totale, a testa e collo l’8,1, a ciascuna coscia il 10, a ciascuna gamba il 4,65. La media delle posizioni, ponderata con tali masse, è il baricentro. Nella stazione eretta la sua altezza è pari al 57 per cento della statura, valore prossimo a quelli misurati; in posizione distesa al 6.',
-      'Il prodotto dell’altezza del baricentro per il peso fornisce l’energia potenziale. Il lavoro indicato è la somma delle sole risalite fra una posizione e la successiva, e costituisce un limite inferiore: ne sono esclusi i movimenti intermedi, le tenute e l’attività muscolare che non produce un innalzamento del corpo. Da quel valore non è pertanto possibile ricavare il consumo calorico.',
+      'Per ogni figura sono note le posizioni delle articolazioni nello spazio, e a ciascun segmento del corpo si attribuisce la frazione di massa indicata dalla tabella di Winter, ossia il 49,7 per cento del totale al tronco, l’8,1 a testa e collo, il 10 a ciascuna coscia, il 4,65 a ciascuna gamba. La media delle posizioni, ponderata con tali masse, è il baricentro, la cui altezza nella stazione eretta è pari al 57 per cento della statura, valore prossimo a quelli misurati, e in posizione distesa al 6.',
+      'Il prodotto dell’altezza del baricentro per il peso fornisce l’energia potenziale. Il lavoro indicato è la somma delle sole risalite fra una posizione e la successiva, e costituisce un limite inferiore, poiché ne sono esclusi i movimenti intermedi, le tenute e l’attività muscolare che non produce un innalzamento del corpo: da quel valore non è pertanto possibile ricavare il consumo calorico.',
       {titolo: 'Molecola'},
-      'Due ripetizioni della stessa āsana formano una coppia quando sono separate da almeno tre posizioni, come accade alle basi dell’RNA. L’algoritmo di Nussinov, esposto nella pagina [[piega|Il ripiegamento di una catena]], determina il massimo numero di coppie che possono essere disposte senza intersezioni.',
-      'Accanto al disegno è riportato il numero degli isomeri, ossia degli ordini diversi in cui le stesse āsana potrebbero essere disposte. Se la sequenza comprende N passi e le singole āsana compaiono n₁, n₂, … volte, gli ordini sono N! / (n₁! · n₂! · …). Si tratta dello stesso conteggio con cui Boltzmann definì l’entropia di un gas.',
+      'Due ripetizioni della stessa āsana formano una coppia quando sono separate da almeno tre posizioni, come accade alle basi dell’RNA, e l’algoritmo di Nussinov, esposto nella pagina [[piega|Il ripiegamento di una catena]], determina il massimo numero di coppie che possono essere disposte senza intersezioni.',
+      'Accanto al disegno è riportato il numero degli isomeri, ossia degli ordini diversi in cui le stesse āsana potrebbero essere disposte. Se la sequenza comprende N passi e le singole āsana compaiono n₁, n₂, … volte, gli ordini sono N! / (n₁! · n₂! · …), secondo lo stesso conteggio con cui Boltzmann definì l’entropia di un gas.',
       {titolo: 'Dimostrazione'},
-      'Una dimostrazione formalizzata è un elenco di righe numerate, ciascuna delle quali è un’ipotesi oppure discende da righe precedenti, indicate a fianco. Allo stesso modo sono disposte le āsana. Le premesse di ciascuna sono le preparazioni registrate nella relativa scheda, quando compaiono in precedenza nella sequenza; un’āsana priva di premesse è un’ipotesi.',
-      'La posizione che conclude la catena più lunga assume il ruolo di tesi. Risalendo dalla tesi alle ipotesi si ottiene la dimostrazione minima, ossia l’insieme delle sole posizioni necessarie per raggiungerla. Una preparazione successiva alla posizione che la richiede è segnalata come premessa in ritardo. L’intero disegno si fonda sul giudizio didattico espresso nelle schede, e una preparazione rende possibile una posizione senza implicarla.',
+      'Una dimostrazione formalizzata è un elenco di righe numerate, ciascuna delle quali è un’ipotesi oppure discende da righe precedenti, indicate a fianco, e allo stesso modo sono disposte le āsana: le premesse di ciascuna sono le preparazioni registrate nella relativa scheda, quando compaiono in precedenza nella sequenza, mentre un’āsana priva di premesse è un’ipotesi.',
+      'La posizione che conclude la catena più lunga assume il ruolo di tesi, e risalendo da questa alle ipotesi si ottiene la dimostrazione minima, ossia l’insieme delle sole posizioni necessarie per raggiungerla; una preparazione successiva alla posizione che la richiede è segnalata come premessa in ritardo. L’intero disegno si fonda sul giudizio didattico espresso nelle schede, e una preparazione rende possibile una posizione senza implicarla.',
       {titolo: 'Messaggio'},
-      'A ogni āsana corrisponde un simbolo, alla sequenza una successione di simboli. L’entropia di Shannon misura l’incertezza su una posizione quando se ne conoscano soltanto le frequenze: è nulla se la posizione è sempre la stessa, massima se le posizioni sono tutte diverse. La misura di Lempel e Ziv conta i passaggi nuovi che si incontrano nella lettura, e distingue una sequenza ripetitiva da una sempre variata. Il limite di ogni abbreviazione è l’argomento della pagina [[cassetti|I limiti della compressione]].',
-      'Si chiama motivo il passaggio che, scritto una sola volta, consentirebbe il maggiore risparmio di simboli. In un’esecuzione di Sūrya Namaskāra B l’algoritmo individua, senza alcuna indicazione preliminare, la successione di Caturaṅga Daṇḍāsana, Ūrdhva Mukha Śvānāsana e Adho Mukha Śvānāsana, ossia il vinyāsa.',
+      'A ogni āsana corrisponde un simbolo e alla sequenza una successione di simboli, della quale si calcolano due misure. L’entropia di Shannon esprime l’incertezza su una posizione quando se ne conoscano soltanto le frequenze, ed è nulla se la posizione è sempre la stessa, massima se le posizioni sono tutte diverse; la misura di Lempel e Ziv conta i passaggi nuovi che si incontrano nella lettura, e distingue una sequenza ripetitiva da una sempre variata. Il limite di ogni abbreviazione è l’argomento della pagina [[cassetti|I limiti della compressione]].',
+      'Si chiama motivo il passaggio che, scritto una sola volta, consentirebbe il maggiore risparmio di simboli: in un’esecuzione di Sūrya Namaskāra B l’algoritmo individua, senza alcuna indicazione preliminare, la successione di Caturaṅga Daṇḍāsana, Ūrdhva Mukha Śvānāsana e Adho Mukha Śvānāsana, ossia il vinyāsa.',
       {titolo: 'I limiti'},
-      'Le quattro letture descrivono la forma di una sequenza e sono prive di implicazioni sugli effetti della pratica. Termini come energia e lavoro vi compaiono nella sola accezione che hanno in meccanica.',
+      'Le quattro letture descrivono la forma di una sequenza e sono prive di implicazioni sugli effetti della pratica, cosicché termini come energia e lavoro vi compaiono nella sola accezione che hanno in meccanica.',
     ],
     sequenza: 'surya-a',
     fonti: [
@@ -107,17 +110,17 @@ export const LEZIONI = traduci([
       'adho-mukha-svanasana',
     ],
     testo: [
-      'Il termine vinyāsa unisce il prefisso vi, «in modo ordinato», e nyāsa, «il collocare». In una pratica dinamica designa un movimento associato a una fase del respiro: all’inspirazione corrispondono l’apertura e il sollevamento del corpo, all’espirazione la flessione, la chiusura e la discesa.',
-      'Nella scuola di Mysore a ogni āsana è associato un conteggio, descritto da due numeri: il totale dei movimenti, dalla stazione eretta fino al ritorno, e il movimento nel quale la posizione è compiuta. Paścimottānāsana comprende sedici vinyāsa e si raggiunge al nono; Jānu Śīrṣāsana ne comprende ventidue, con la posizione all’ottavo per un lato e al quindicesimo per l’altro.',
+      'Il termine vinyāsa unisce il prefisso vi, «in modo ordinato», e nyāsa, «il collocare», e in una pratica dinamica designa un movimento associato a una fase del respiro, secondo una corrispondenza per la quale all’inspirazione appartengono l’apertura e il sollevamento del corpo, all’espirazione la flessione, la chiusura e la discesa.',
+      'Nella scuola di Mysore a ogni āsana è associato un conteggio, descritto da due numeri, il totale dei movimenti, dalla stazione eretta fino al ritorno, e il movimento nel quale la posizione è compiuta: Paścimottānāsana comprende sedici vinyāsa e si raggiunge al nono, mentre Jānu Śīrṣāsana ne comprende ventidue, con la posizione all’ottavo per un lato e al quindicesimo per l’altro.',
       {titolo: 'Due unità di misura del tempo'},
       {
         elenco: [
-          'Le posizioni tenute si misurano in respiri completi, di norma cinque; per quelle finali si raggiungono i dieci, i quindici o più.',
+          'Le posizioni tenute si misurano in respiri completi, di norma cinque, mentre per quelle finali si raggiungono i dieci, i quindici o più.',
           'Nei passaggi e nei saluti al sole ogni figura vale mezzo respiro, cioè un’inspirazione oppure un’espirazione.',
         ],
       },
-      'Il compositore adotta la stessa distinzione. Con un ritmo di cinque secondi per respiro, cinque respiri durano venticinque secondi; il valore può essere modificato nella scheda Testi, e tutte le durate vengono aggiornate.',
-      'Il respiro costituisce anche un indicatore dell’intensità. Quando diviene irregolare, accelera o si arresta involontariamente, la posizione deve essere alleggerita o abbreviata.',
+      'Il compositore adotta la stessa distinzione, cosicché, con un ritmo di cinque secondi per respiro, cinque respiri durano venticinque secondi; il valore può essere modificato nella scheda Testi, e tutte le durate vengono aggiornate di conseguenza.',
+      'Il respiro costituisce anche un indicatore dell’intensità, poiché, quando diviene irregolare, accelera o si arresta involontariamente, la posizione deve essere alleggerita o abbreviata.',
     ],
     fonti: [F.prima, F.ashtanga],
   },
@@ -134,7 +137,7 @@ export const LEZIONI = traduci([
       'ustrasana',
     ],
     testo: [
-      'Dṛṣṭi significa «vista, sguardo». Nella pratica Ashtanga a ogni posizione è assegnato un punto verso il quale rivolgere gli occhi, senza tensione. Lo sguardo orienta la testa, e con essa il tratto cervicale; favorisce inoltre la concentrazione.',
+      'Dṛṣṭi significa «vista, sguardo», e nella pratica Ashtanga indica il punto, assegnato a ciascuna posizione, verso il quale rivolgere gli occhi senza tensione. Lo sguardo orienta la testa, e con essa il tratto cervicale, e favorisce inoltre la concentrazione.',
       {
         tabella: [
           ['Dṛṣṭi', 'Punto', 'Esempi'],
@@ -148,7 +151,7 @@ export const LEZIONI = traduci([
           ['pādayoragre', 'dita dei piedi', 'Paścimottānāsana, Jānu Śīrṣāsana'],
         ],
       },
-      'Il numero tradizionale è nove, poiché lo sguardo laterale è conteggiato a destra e a sinistra. La più antica indicazione relativa allo sguardo in un contesto di yoga si trova nella Bhagavadgītā, VI, 13, che prescrive di fissare la punta del naso mantenendo allineati corpo, testa e collo. Gli Yogasūtra non ne trattano; la Joga Pradīpikā, del 1737, ne prescrive due per le āsana che descrive. L’assegnazione sistematica di un punto a ciascuna posizione appartiene all’insegnamento moderno di Mysore.',
+      'Il numero tradizionale è nove, poiché lo sguardo laterale è conteggiato a destra e a sinistra. La più antica indicazione relativa allo sguardo in un contesto di yoga si trova nella Bhagavadgītā, VI, 13, che prescrive di fissare la punta del naso mantenendo allineati corpo, testa e collo, mentre gli Yogasūtra non ne trattano e la Joga Pradīpikā, del 1737, ne prescrive due per le āsana che descrive; l’assegnazione sistematica di un punto a ciascuna posizione appartiene all’insegnamento moderno di Mysore.',
       'Le schede del repertorio riportano il dṛṣṭi della serie quando la posizione ne fa parte; negli altri casi indicano quello in uso per la forma più affine.',
     ],
     fonti: [F.drishti, F.prima],
@@ -159,7 +162,7 @@ export const LEZIONI = traduci([
     sommario: 'Tre chiusure, fra gesto muscolare e significato simbolico.',
     figure: ['mulabandhasana', 'siddhasana', 'adho-mukha-svanasana', 'tolasana'],
     testo: [
-      'Bandha significa «legame, chiusura». La Haṭhapradīpikā ne tratta nel terzo capitolo, insieme alle mudrā, e ne descrive tre.',
+      'Bandha significa «legame, chiusura», e la Haṭhapradīpikā, che ne tratta nel terzo capitolo insieme alle mudrā, ne descrive tre.',
       {
         elenco: [
           'Mūlabandha: contrazione della regione del perineo, con il tallone premuto contro di essa, per invertire il moto discendente dell’apāna.',
@@ -167,8 +170,8 @@ export const LEZIONI = traduci([
           'Jālandharabandha: la gola si contrae e il mento si avvicina allo sterno.',
         ],
       },
-      'Nel testo si tratta di tecniche da eseguire in posizione seduta, associate alla ritenzione del respiro. L’Ashtanga moderno ne ha tratto un sostegno continuo del movimento, ossia un tono lieve del pavimento pelvico e della parte inferiore dell’addome, mantenuto durante la respirazione. L’uḍḍīyāna completo, che impedisce di inspirare, rimane un esercizio distinto.',
-      'Per i principianti è sufficiente un riferimento elementare: al termine dell’espirazione la parete addominale sotto l’ombelico rientra spontaneamente, e tale tono viene conservato, senza sforzo, nell’inspirazione successiva.',
+      'Nel testo si tratta di tecniche da eseguire in posizione seduta, associate alla ritenzione del respiro, dalle quali l’Ashtanga moderno ha tratto un sostegno continuo del movimento, ossia un tono lieve del pavimento pelvico e della parte inferiore dell’addome, mantenuto durante la respirazione; l’uḍḍīyāna completo, che impedisce di inspirare, rimane un esercizio distinto.',
+      'Per i principianti è sufficiente un riferimento elementare, che consiste nell’osservare come al termine dell’espirazione la parete addominale sotto l’ombelico rientri spontaneamente, e nel conservare tale tono, senza sforzo, nell’inspirazione successiva.',
       'La ritenzione del respiro e la contrazione intensa dell’addome si apprendono con un insegnante e devono essere evitate in gravidanza, dopo interventi addominali e in presenza di ipertensione o malattie cardiache.',
     ],
     fonti: [F.hyp, F.ashtanga],
@@ -180,7 +183,7 @@ export const LEZIONI = traduci([
     figure: ['marichyasana-d', 'kapotasana', 'eka-pada-koundinyasana-i', 'sarvangasana'],
     sequenza: 'serie-1',
     testo: [
-      'L’Ashtanga Vinyāsa insegnato da K. Pattabhi Jois a Mysore dispone le āsana in serie. Ogni pratica comincia con i due saluti al sole e le posizioni in piedi, prosegue con una serie e termina con la sequenza di chiusura.',
+      'Nell’Ashtanga Vinyāsa insegnato da K. Pattabhi Jois a Mysore le āsana sono disposte in serie, e ogni pratica comincia con i due saluti al sole e le posizioni in piedi, prosegue con una serie e termina con la sequenza di chiusura.',
       {
         tabella: [
           ['Serie', 'Nome', 'Carattere'],
@@ -193,10 +196,10 @@ export const LEZIONI = traduci([
           ['Avanzate, da A a D', 'Sthira Bhāga, «solidità»', 'appoggi sulle braccia, grandi estensioni, spaccate'],
         ],
       },
-      'La prima serie alterna le flessioni con le gambe in assetti diversi: tesa, in mezzo loto, flessa all’indietro. Marīcyāsana D riunisce questi elementi in una torsione. Nāvāsana e Bhujapīḍāsana trasferiscono il lavoro sull’addome e sulle braccia; Kūrmāsana e Supta Kūrmāsana rappresentano il punto di massima profondità, seguito da posizioni di apertura del petto fino al ponte.',
+      'La prima serie alterna le flessioni con le gambe in assetti diversi, tesa, in mezzo loto, flessa all’indietro, che Marīcyāsana D riunisce in una torsione; Nāvāsana e Bhujapīḍāsana trasferiscono il lavoro sull’addome e sulle braccia, mentre Kūrmāsana e Supta Kūrmāsana rappresentano il punto di massima profondità, seguito da posizioni di apertura del petto fino al ponte.',
       'La serie intermedia segue il percorso opposto: comincia con Pāśāsana e Krauñcāsana, procede per gradi da Śalabhāsana a Kapotāsana, compensa con due torsioni, introduce le posizioni con le gambe dietro la testa e termina con gli appoggi e le sette verticali sulla testa.',
-      'Per la composizione risulta istruttiva la logica dei passaggi: un gesto difficile è anticipato più volte in forma semplificata, e a ogni culmine segue una fase di ritorno.',
-      'I blocchi pronti seguono gli elenchi qui citati. Le scuole divergono su alcuni punti, fra i quali la collocazione delle varianti di Prasārita Pādottānāsana e di Parivṛtta Pārśvakoṇāsana.',
+      'Per la composizione risulta istruttiva la logica dei passaggi, secondo la quale un gesto difficile è anticipato più volte in forma semplificata, e a ogni culmine segue una fase di ritorno.',
+      'I blocchi pronti seguono gli elenchi qui citati, dai quali le scuole divergono su alcuni punti, fra cui la collocazione delle varianti di Prasārita Pādottānāsana e di Parivṛtta Pārśvakoṇāsana.',
     ],
     fonti: [F.liste, F.prima, F.ashtanga],
   },
@@ -215,12 +218,12 @@ export const LEZIONI = traduci([
     testo: [
       {
         elenco: [
-          'Scegliere un centro. Una sola āsana, o una sola qualità quale l’apertura delle anche, conferisce coerenza all’intera sequenza.',
-          'Analizzarne i requisiti. Naṭarājāsana richiede l’estensione della schiena, la flessibilità dei flessori dell’anca, l’apertura delle spalle e l’equilibrio su una gamba. Ciascun requisito suggerisce una o due posizioni preparatorie.',
-          'Riscaldare. Saluti al sole o posizioni a quattro appoggi, nelle quali si stabilisce il ritmo del respiro.',
+          'Scegliere un centro, poiché una sola āsana, o una sola qualità quale l’apertura delle anche, conferisce coerenza all’intera sequenza.',
+          'Analizzarne i requisiti: Naṭarājāsana, per esempio, richiede l’estensione della schiena, la flessibilità dei flessori dell’anca, l’apertura delle spalle e l’equilibrio su una gamba, e ciascun requisito suggerisce una o due posizioni preparatorie.',
+          'Riscaldare il corpo mediante saluti al sole o posizioni a quattro appoggi, nelle quali si stabilisce anche il ritmo del respiro.',
           'Procedere per gradi, dal semplice al complesso, dalle grandi articolazioni alle piccole, dalle posizioni in piedi a quelle a terra.',
-          'Compensare. Dopo un’estensione intensa si ritorna alla posizione neutra mediante una torsione lieve o una posizione raccolta, per passare poi alle flessioni; dopo la candela si riapre la gola con Matsyāsana.',
-          'Riservare un tempo adeguato al riposo. In una pratica di un’ora Śavāsana occupa almeno cinque minuti.',
+          'Compensare: dopo un’estensione intensa si ritorna alla posizione neutra mediante una torsione lieve o una posizione raccolta, per passare poi alle flessioni, e dopo la candela si riapre la gola con Matsyāsana.',
+          'Riservare un tempo adeguato al riposo, che in una pratica di un’ora comprende almeno cinque minuti di Śavāsana.',
         ],
       },
       {titolo: 'Una proporzione indicativa'},
@@ -235,7 +238,7 @@ export const LEZIONI = traduci([
           ['Riposo', '4', '7', '10'],
         ],
       },
-      'La tabella è una proposta di questo sito, da adattare al gruppo. La scheda Equilibrio del compositore mostra la distribuzione del tempo fra le famiglie e segnala le preparazioni o le compensazioni eventualmente mancanti. I suggerimenti sono ricavati dalle schede delle āsana, e la decisione finale spetta a chi insegna.',
+      'La tabella è una proposta di questo sito, da adattare al gruppo. La scheda Equilibrio del compositore mostra la distribuzione del tempo fra le famiglie e segnala le preparazioni o le compensazioni eventualmente mancanti, sulla base delle schede delle āsana, mentre la decisione finale spetta a chi insegna.',
     ],
     fonti: [F.liste],
   },
@@ -254,16 +257,16 @@ export const LEZIONI = traduci([
     ],
     sequenza: 'bihar',
     testo: [
-      'Il gesto di rivolgersi al sole all’alba è antico, mentre la sequenza ginnica che ne porta il nome risale all’inizio del Novecento. Fu diffusa dal rājā di Aundh e in seguito accolta nell’insegnamento di Krishnamacharya a Mysore.',
+      'Il gesto di rivolgersi al sole all’alba è antico, mentre la sequenza ginnica che ne porta il nome risale all’inizio del Novecento, quando fu diffusa dal rājā di Aundh, per essere in seguito accolta nell’insegnamento di Krishnamacharya a Mysore.',
       {
         elenco: [
-          'Sūrya Namaskāra A dell’Ashtanga comprende nove vinyāsa. Le gambe sono portate indietro simultaneamente e la sequenza passa per Caturaṅga Daṇḍāsana.',
+          'Sūrya Namaskāra A dell’Ashtanga comprende nove vinyāsa, nei quali le gambe sono portate indietro simultaneamente e la sequenza passa per Caturaṅga Daṇḍāsana.',
           'Sūrya Namaskāra B ne comprende diciassette e aggiunge Utkaṭāsana e Vīrabhadrāsana I sui due lati.',
           'La forma in dodici passi della Scuola di Bihar comincia e termina in Praṇāmāsana, porta indietro una gamba per volta e discende in Aṣṭāṅga Namaskāra, dove piedi, ginocchia, mani, petto e mento sono a contatto con il suolo. Un giro completo comprende due mezzi giri, uno per gamba.',
         ],
       },
-      'Nella forma di Bihar l’inspirazione accompagna Hasta Uttānāsana, Aśva Sañcalanāsana e Bhujaṅgāsana, l’espirazione Pādahastāsana e la montagna, che in questa scuola designa il cane a testa in giù. In Aṣṭāṅga Namaskāra il respiro rimane sospeso a polmoni vuoti.',
-      'Candra Namaskāra, il saluto alla luna, risale alla fine del Novecento e ne esistono versioni diverse. Quella di Bihar deriva dal saluto in dodici passi: a ciascun affondo segue Ardha Candrāsana, che in questo contesto è un affondo con le braccia in alto. Le posizioni divengono quattordici, quante le tappe della luna crescente o calante.',
+      'Nella forma di Bihar l’inspirazione accompagna Hasta Uttānāsana, Aśva Sañcalanāsana e Bhujaṅgāsana, l’espirazione Pādahastāsana e la montagna, che in questa scuola designa il cane a testa in giù, mentre in Aṣṭāṅga Namaskāra il respiro rimane sospeso a polmoni vuoti.',
+      'Candra Namaskāra, il saluto alla luna, risale alla fine del Novecento e ne esistono versioni diverse. Quella di Bihar deriva dal saluto in dodici passi e se ne distingue perché a ciascun affondo segue Ardha Candrāsana, che in questo contesto è un affondo con le braccia in alto, cosicché le posizioni divengono quattordici, quante le tappe della luna crescente o calante.',
     ],
     fonti: [F.bihar, F.elenco, F.ashtanga],
   },
@@ -273,7 +276,7 @@ export const LEZIONI = traduci([
     sommario: 'Traslitterazione, pronuncia ed elementi di lessico.',
     figure: ['adho-mukha-svanasana', 'ardha-chandrasana', 'supta-baddha-konasana', 'eka-pada-sirsasana'],
     testo: [
-      'Il sito adotta la traslitterazione scientifica del sanscrito, che assegna un segno a ogni suono. Nella ricerca sono sufficienti le lettere prive di segni diacritici: «sirsasana» individua Śīrṣāsana.',
+      'Il sito adotta la traslitterazione scientifica del sanscrito, che assegna un segno a ogni suono, mentre nella ricerca sono sufficienti le lettere prive di segni diacritici, cosicché «sirsasana» individua Śīrṣāsana.',
       {
         tabella: [
           ['Segno', 'Lettura approssimata'],
@@ -320,12 +323,12 @@ export const LEZIONI = traduci([
     figure: ['siddhasana', 'padmasana', 'mayurasana', 'kukkutasana', 'vrksasana', 'trikonasana'],
     sequenza: 'hatha',
     testo: [
-      'Negli Yogasūtra di Patañjali l’āsana è definita in tre parole: sthira-sukham āsanam, la posizione è stabile e comoda (II, 46). La definizione si riferisce alla seduta per la meditazione. I commenti e le Upaniṣad dello yoga aggiungono un numero ridotto di posizioni sedute, fra le quali Padmāsana, Svastikāsana e Vīrāsana.',
-      'Con lo haṭhayoga medievale compaiono posizioni diverse dalla seduta. Fra le più antiche è Mayūrāsana, il pavone, attestata nella Vimānārcanākalpa, del X secolo. La Haṭhapradīpikā, composta intorno al 1400, ne descrive quindici; la Gheraṇḍasaṃhitā, del XVII, trentadue; la Haṭharatnāvalī riporta un elenco di ottantaquattro nomi, numero di valore simbolico.',
-      'La maggior parte delle posizioni in piedi è priva di attestazioni nello haṭhayoga anteriore al Novecento. Fa eccezione Vṛkṣāsana, descritta nella Gheraṇḍasaṃhitā. Il repertorio attuale si costituisce fra Ottocento e Novecento, nell’incontro fra testi come la Śrītattvanidhi, compilata alla corte di Mysore, la ginnastica internazionale e la didattica di maestri quali Krishnamacharya. Light on Yoga di B. K. S. Iyengar, del 1966, ne stabilisce nomi e forme per il pubblico internazionale.',
+      'Negli Yogasūtra di Patañjali l’āsana è definita in tre parole, sthira-sukham āsanam, la posizione è stabile e comoda (II, 46), con riferimento alla seduta per la meditazione, alla quale i commenti e le Upaniṣad dello yoga aggiungono un numero ridotto di altre posizioni sedute, fra cui Padmāsana, Svastikāsana e Vīrāsana.',
+      'Con lo haṭhayoga medievale compaiono posizioni diverse dalla seduta, fra le più antiche delle quali è Mayūrāsana, il pavone, attestata nella Vimānārcanākalpa, del X secolo. La Haṭhapradīpikā, composta intorno al 1400, ne descrive quindici; la Gheraṇḍasaṃhitā, del XVII secolo, trentadue; la Haṭharatnāvalī riporta un elenco di ottantaquattro nomi, numero di valore simbolico.',
+      'La maggior parte delle posizioni in piedi è priva di attestazioni nello haṭhayoga anteriore al Novecento, con l’eccezione di Vṛkṣāsana, descritta nella Gheraṇḍasaṃhitā. Il repertorio attuale si costituisce fra Ottocento e Novecento, nell’incontro fra testi come la Śrītattvanidhi, compilata alla corte di Mysore, la ginnastica internazionale e la didattica di maestri quali Krishnamacharya, e Light on Yoga di B. K. S. Iyengar, del 1966, ne stabilisce nomi e forme per il pubblico internazionale.',
       {titolo: 'Sigle usate nelle schede'},
       {sigle: true},
-      'La riga «Attestazione» indica la più antica fonte registrata negli elenchi consultati. Quando un’āsana ne è assente, la sigla LoY segnala soltanto la sua presenza nel libro di Iyengar. Un nome antico può designare una forma diversa da quella attuale, circostanza che le schede riportano quando è indicata dalla fonte.',
+      'La riga «Attestazione» indica la più antica fonte registrata negli elenchi consultati, e quando un’āsana ne è assente la sigla LoY segnala soltanto la sua presenza nel libro di Iyengar. Un nome antico può designare una forma diversa da quella attuale, circostanza che le schede riportano quando è indicata dalla fonte; la numerazione delle strofe segue le edizioni correnti e può differire di qualche unità da quella dell’edizione critica.',
     ],
     fonti: [F.hyp, F.ghs, F.hyproj, F.singleton, F.makaranda, F.elenco],
   },
@@ -336,17 +339,17 @@ export const LEZIONI = traduci([
     figure: ['ujjayi', 'nadi-shodhana', 'bhramari', 'dhyana'],
     sequenza: 'respiro',
     testo: [
-      'Prāṇāyāma è la disciplina del respiro. Negli Yogasūtra segue l’āsana e precede il ritiro dei sensi. Il secondo capitolo della Haṭhapradīpikā tratta dapprima della respirazione a narici alterne ed elenca poi otto ritenzioni: Sūryabhedana, Ujjāyī, Sītkārī, Śītalī, Bhastrikā, Bhrāmarī, Mūrcchā, Plāvinī.',
+      'Prāṇāyāma è la disciplina del respiro, che negli Yogasūtra segue l’āsana e precede il ritiro dei sensi. Il secondo capitolo della Haṭhapradīpikā tratta dapprima della respirazione a narici alterne ed elenca poi otto ritenzioni: Sūryabhedana, Ujjāyī, Sītkārī, Śītalī, Bhastrikā, Bhrāmarī, Mūrcchā, Plāvinī.',
       {
         elenco: [
-          'Ujjāyī. L’aria passa dal naso producendo un lieve suono nella gola. Nella pratica dinamica accompagna l’intera sequenza.',
+          'Ujjāyī. L’aria passa dal naso producendo un lieve suono nella gola, che nella pratica dinamica accompagna l’intera sequenza.',
           'Nāḍī Śodhana. Si espira e si inspira alternativamente da ciascuna narice, inizialmente senza ritenzione e con durate uguali.',
           'Bhrāmarī. A orecchie chiuse l’espirazione produce un ronzio continuo.',
           'Dhyāna. L’attenzione è rivolta a un solo sostegno, per esempio il respiro, al quale viene ricondotta a ogni distrazione.',
         ],
       },
-      'Un ordine elementare è il seguente: alcuni minuti di respiro spontaneo, Ujjāyī, Nāḍī Śodhana, Bhrāmarī, seduta silenziosa, Śavāsana. La seduta risulta più stabile quando il bacino è più alto delle ginocchia.',
-      'Le tecniche rapide e forzate, come Kapālabhāti e Bhastrikā, e le ritenzioni prolungate compaiono fra le pratiche associate a eventi avversi nella letteratura medica. Il sito non le include nei blocchi pronti, poiché il loro apprendimento richiede la presenza di un insegnante.',
+      'Un ordine elementare comprende alcuni minuti di respiro spontaneo, Ujjāyī, Nāḍī Śodhana, Bhrāmarī, una seduta silenziosa e Śavāsana; la seduta risulta più stabile quando il bacino è più alto delle ginocchia.',
+      'Le tecniche rapide e forzate, come Kapālabhāti e Bhastrikā, e le ritenzioni prolungate compaiono fra le pratiche associate a eventi avversi nella letteratura medica, e poiché il loro apprendimento richiede la presenza di un insegnante il sito non le include nei blocchi pronti.',
     ],
     fonti: [F.hyp, F.cramer],
   },
@@ -356,9 +359,9 @@ export const LEZIONI = traduci([
     sommario: 'I risultati degli studi e le indicazioni che ne derivano.',
     figure: ['sirsasana', 'sarvangasana', 'padmasana', 'savasana'],
     testo: [
-      'Una rassegna del 2013 ha raccolto settantasei casi clinici di eventi avversi attribuiti allo yoga. Le pratiche citate con maggiore frequenza sono la verticale sulla testa, la candela, il loto e le respirazioni forzate. Gli autori consigliano ai principianti di evitare le pratiche estreme.',
-      'In un’indagine del 2019 condotta fra praticanti, circa uno su cinque riferiva almeno un effetto avverso acuto; le verticali sulle mani, sulle spalle e sulla testa ne costituivano quasi il trenta per cento. Lo studio da autodidatti era associato a un rischio maggiore. Trattandosi di dati riferiti dai partecipanti stessi, non è possibile dedurne un rapporto di causa.',
-      'Una rassegna di studi controllati del 2015 non ha rilevato differenze di rischio fra yoga, cure abituali ed esercizio fisico. Lo yoga praticato con moderazione appare dunque paragonabile ad altre attività, mentre il rischio si concentra in poche posizioni e in determinate condizioni personali.',
+      'Una rassegna del 2013 ha raccolto settantasei casi clinici di eventi avversi attribuiti allo yoga, nei quali le pratiche citate con maggiore frequenza sono la verticale sulla testa, la candela, il loto e le respirazioni forzate, e gli autori consigliano ai principianti di evitare le pratiche estreme.',
+      'In un’indagine del 2019 condotta fra praticanti, circa uno su cinque riferiva almeno un effetto avverso acuto, e le verticali sulle mani, sulle spalle e sulla testa ne costituivano quasi il trenta per cento; lo studio da autodidatti era associato a un rischio maggiore, ma, trattandosi di dati riferiti dai partecipanti stessi, è impossibile dedurne un rapporto di causa.',
+      'Poiché una rassegna di studi controllati del 2015 non ha rilevato differenze di rischio fra yoga, cure abituali ed esercizio fisico, lo yoga praticato con moderazione appare paragonabile ad altre attività, mentre il rischio si concentra in poche posizioni e in determinate condizioni personali.',
       {titolo: 'Indicazioni adottate nelle schede'},
       {
         elenco: [

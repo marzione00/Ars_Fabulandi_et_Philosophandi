@@ -5,26 +5,26 @@ import {cursore, tasto, anima, pannello} from '../strumenti.mjs';
 import {tr, traduci} from '../../nucleo/lingua.mjs';
 
 export const testo = traduci([
-  'Si distenda sul pavimento di una stanza di Milano una carta della Lombardia. Esiste un punto della carta che si trova esattamente al di sopra del luogo che rappresenta. Ruotando o spostando la carta il punto cambia, ma ne esiste sempre uno, e uno soltanto. L’affermazione è valida per qualunque carta esatta distesa all’interno del territorio raffigurato e costituisce un caso particolare di un teorema pubblicato da Stefan Banach nel 1922.',
+  'Si distenda sul pavimento di una stanza di Milano una carta della Lombardia: esiste un punto della carta che si trova esattamente al di sopra del luogo che rappresenta, e che cambia quando la carta viene ruotata o spostata, pur esistendone sempre uno, e uno soltanto. L’affermazione è valida per qualunque carta esatta distesa all’interno del territorio raffigurato e costituisce un caso particolare di un teorema pubblicato da Stefan Banach nel 1922.',
   {esperimento: true},
   {titolo: 'La carta come trasformazione'},
-  'A ogni luogo x del territorio si associ il luogo f(x) situato al di sotto del punto della carta che rappresenta x. La stanza di Milano, per esempio, è rappresentata sulla carta da un punto, il quale si trova al di sopra di una determinata piastrella. Cercare un punto della carta sovrapposto al luogo che rappresenta equivale a cercare un luogo p tale che f(p) = p. Un punto con questa proprietà si dice punto fisso.',
-  'La proprietà essenziale è la riduzione in scala: se due luoghi distano d, i corrispondenti distano k · d, dove k è un numero minore di 1. In una carta 1 a 250.000 il suo valore è un duecentocinquantamillesimo.',
+  'A ogni luogo x del territorio si associ il luogo f(x) situato al di sotto del punto della carta che rappresenta x, cosicché, per esempio, alla stanza di Milano, rappresentata sulla carta da un punto, corrisponde la piastrella che si trova al di sotto di questo. Cercare un punto della carta sovrapposto al luogo che rappresenta equivale a cercare un luogo p tale che f(p) = p, e un punto con questa proprietà si dice punto fisso.',
+  'La proprietà essenziale è la riduzione in scala, in virtù della quale, se due luoghi distano d, i corrispondenti distano k · d, dove k è un numero minore di 1, che in una carta 1 a 250.000 vale un duecentocinquantamillesimo.',
   {titolo: 'La dimostrazione'},
-  'A partire da un luogo qualsiasi x₀ si applichi ripetutamente f, ottenendo x₁ = f(x₀), x₂ = f(x₁) e così di seguito. Se il primo spostamento ha lunghezza D, il secondo ha lunghezza kD e il terzo k²D. Gli spostamenti si riducono in proporzione costante, e la lunghezza totale di quelli successivi ai primi n non supera',
+  'A partire da un luogo qualsiasi x₀ si applichi ripetutamente f, ottenendo x₁ = f(x₀), x₂ = f(x₁) e così di seguito. Se il primo spostamento ha lunghezza D, il secondo ha lunghezza kD e il terzo k²D, e poiché gli spostamenti si riducono in proporzione costante la lunghezza totale di quelli successivi ai primi n non supera',
   {formula: 'kⁿD + kⁿ⁺¹D + kⁿ⁺²D + …  =  kⁿD / (1 − k)'},
-  'quantità che diviene arbitrariamente piccola al crescere di n. I punti si addensano dunque attorno a una posizione p. Poiché f riduce le distanze, quando xₙ è vicinissimo a p anche f(xₙ) è vicinissimo a f(p); d’altra parte f(xₙ) è il punto successivo della successione, che tende anch’esso a p. Le due posizioni coincidono, e f(p) = p.',
+  'quantità che diviene arbitrariamente piccola al crescere di n. I punti si addensano dunque attorno a una posizione p, che appartiene al territorio, bordo compreso, e poiché f riduce le distanze, quando xₙ è vicinissimo a p anche f(xₙ) è vicinissimo a f(p); d’altra parte f(xₙ) è il punto successivo della successione, che tende anch’esso a p, cosicché le due posizioni coincidono, e f(p) = p.',
   {
     conclusione:
-      'Il punto fisso è unico. Se ne esistessero due, p e q, la distanza fra i corrispondenti dovrebbe essere k volte quella di partenza; i corrispondenti sono però p e q stessi, e una distanza uguale a k volte sé stessa, con k minore di 1, è necessariamente nulla.',
+      'Il punto fisso è unico, poiché, se ne esistessero due, p e q, la distanza fra i corrispondenti dovrebbe essere k volte quella di partenza, mentre i corrispondenti sono p e q stessi, e una distanza uguale a k volte sé stessa, con k minore di 1, è necessariamente nulla.',
   },
   {titolo: 'Un metodo di calcolo'},
-  'La dimostrazione fornisce anche un metodo per determinare il punto fisso: si sceglie un valore iniziale qualsiasi e si ripete l’operazione. Se su una calcolatrice regolata in radianti si inserisce un numero e si preme più volte il tasto del coseno, il risultato si stabilizza su 0,739085, indipendentemente dal valore iniziale. Si tratta del punto fisso del coseno, l’unico numero uguale al proprio coseno. Numerosi programmi risolvono in questo modo equazioni per le quali non è disponibile una formula.',
+  'La dimostrazione fornisce anche un metodo per determinare il punto fisso, che consiste nello scegliere un valore iniziale qualsiasi e nel ripetere l’operazione. Se su una calcolatrice regolata in radianti si inserisce un numero e si preme più volte il tasto del coseno, il risultato si stabilizza su 0,739085, indipendentemente dal valore iniziale: si tratta del punto fisso del coseno, l’unico numero uguale al proprio coseno, e numerosi programmi risolvono in questo modo equazioni per le quali non è disponibile una formula.',
 ]);
 
 export const nesso = traduci([
-  'Un respiro lento e ripetuto a lungo presenta un’affinità con questo procedimento: a ogni ciclo il corpo ritorna pressoché nella stessa posizione, e lo scarto si riduce fino a divenire trascurabile.',
-  'L’accostamento ha il valore di un’immagine. Il fattore k di una seduta non è mai stato misurato, e il torace continua comunque a muoversi.',
+  'Un respiro lento e ripetuto a lungo presenta un’affinità con questo procedimento, poiché a ogni ciclo il corpo ritorna pressoché nella stessa posizione e lo scarto si riduce fino a divenire trascurabile.',
+  'L’affinità è soltanto qualitativa, dal momento che il fattore k di una seduta non è mai stato misurato e che il torace continua comunque a muoversi.',
 ]);
 
 export const fonti = traduci([

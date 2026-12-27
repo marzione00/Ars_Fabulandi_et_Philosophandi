@@ -5,7 +5,7 @@ export const FONTI = traduci([
   {
     titolo: 'Testi sanscriti',
     presentazione:
-      'Le opere in cui le āsana sono nominate o descritte. I titoli rinviano a un’edizione o a una traduzione consultabile, quando esiste.',
+      'Le opere in cui le āsana sono nominate o descritte, con il rinvio, quando esiste, a un’edizione o a una traduzione consultabile.',
     opere: [
       [
         'Yogasūtra di Patañjali',
@@ -74,7 +74,7 @@ export const FONTI = traduci([
   {
     titolo: 'Manuali e scuole',
     presentazione:
-      'Testi di maestri moderni e siti di insegnamento. Documentano una tradizione dal suo interno; per la ricostruzione storica devono essere confrontati con gli studi.',
+      'Testi di maestri moderni e siti di insegnamento, che documentano una tradizione dal suo interno e che per la ricostruzione storica devono essere confrontati con gli studi.',
     opere: [
       [
         'T. Krishnamacharya, Yoga Makaranda',
@@ -115,7 +115,7 @@ export const FONTI = traduci([
       [
         'Voce «List of asanas», Wikipedia',
         'elenco',
-        'Fonte della maggior parte delle attestazioni riportate nelle schede. Alcune date sono state corrette sulla base della Gheraṇḍasaṃhitā.',
+        'Fonte della maggior parte delle attestazioni riportate nelle schede, alcune delle quali sono state corrette sulla base della Gheraṇḍasaṃhitā e della Haṭhapradīpikā.',
         'https://en.wikipedia.org/wiki/List_of_asanas',
       ],
       [
@@ -129,7 +129,7 @@ export const FONTI = traduci([
   {
     titolo: 'Letture',
     presentazione:
-      'Le opere da cui sono tratti i dati e i metodi delle quattro letture. L’accostamento con le āsana è una scelta di questo sito.',
+      'Le opere da cui sono tratti i dati e i metodi delle quattro letture, il cui accostamento con le āsana è una scelta di questo sito.',
     opere: [
       [
         'D. A. Winter, masse dei segmenti corporei',

@@ -49,7 +49,7 @@ export function pannelloEquilibrio(host) {
     h(
       'p',
       {class: 'note'},
-      tr`Le osservazioni sono ricavate dalle schede delle āsana e hanno valore indicativo. L’ordine definitivo spetta a chi insegna.`,
+      tr`Le osservazioni sono ricavate dalle schede delle āsana e hanno valore indicativo, cosicché possono comparire anche nelle serie tradizionali, il cui ordine risponde a criteri propri. La decisione definitiva spetta a chi insegna.`,
     ),
   );
 }

@@ -290,7 +290,7 @@
   justify-items: center;
   align-content: end;
   gap: 2px;
-  padding: 8px 6px;
+  padding: 8px 2px;
   text-align: center;
   border: 1px solid var(--line);
   background: var(--surface);
@@ -301,7 +301,7 @@
   width: 100%;
 }
 .kahn .who {
-  font: 600 0.84rem/1.2 var(--title);
+  font: 600 0.78rem/1.2 var(--title);
   color: var(--soft);
 }
 .kahn .how {

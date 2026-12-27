@@ -60,6 +60,23 @@ test('ogni āsana ha una figura, una scheda e rimandi che esistono', () => {
   }
 });
 
+test('le preparazioni non formano cicli', () => {
+  const chiuse = new Set();
+  const visita = (k, via) => {
+    assert.ok(!via.includes(k), [...via, k].join(' → '));
+    if (chiuse.has(k)) return;
+    for (const p of SCHEDE[k].p ?? []) visita(p, [...via, k]);
+    chiuse.add(k);
+  };
+  for (const a of REP) visita(a.k, []);
+});
+
+test('un’attenzione al tratto cervicale non contraddice lo sguardo assegnato', () => {
+  for (const [k, s] of Object.entries(SCHEDE)) {
+    assert.ok(!(s.x?.includes('c') && /[HL]/.test(s.d ?? '')), `${k}: capo fermo e sguardo di lato`);
+  }
+});
+
 test('le sequenze pronte', () => {
   assert.ok(unici(BLOCCHI.map(b => b.id)));
   assert.deepEqual(BLOCCHI.map(b => b.id).sort(), Object.keys(CORRISPONDENZE).sort());

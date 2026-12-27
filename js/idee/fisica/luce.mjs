@@ -7,40 +7,40 @@ import {tr, traduci} from '../../nucleo/lingua.mjs';
 export const testo = traduci([
   'Il rallentamento degli orologi in moto, che della relatività ristretta costituisce il risultato più noto, si dimostra in poche righe con il solo teorema di Pitagora, purché si accolga un fatto accertato dagli esperimenti: la velocità della luce risulta identica per ogni osservatore, tanto per chi le muove incontro quanto per chi è in quiete, e vale circa trecentomila chilometri al secondo. Nel 1905 Einstein ne fece uno dei due fondamenti della teoria, insieme al principio secondo cui le leggi della fisica hanno la stessa forma per tutti gli osservatori in moto uniforme.',
   {titolo: 'L’orologio'},
-  'Si dispongano due specchi paralleli, l’uno sopra l’altro, a distanza L, fra i quali si rifletta di continuo un lampo di luce, e si convenga che l’orologio batta un colpo a ogni riflessione. Per un osservatore solidale con l’apparecchio, fra due colpi successivi trascorre un tempo T₀, durante il quale la luce percorre la distanza cT₀ = L.',
-  'Si collochi ora l’orologio su un treno che viaggia a velocità v e lo si osservi dalla banchina. Poiché durante la salita della luce lo specchio superiore avanza insieme al treno, il lampo deve percorrere, per raggiungerlo, un tragitto obliquo, e dunque più lungo.',
+  'Si dispongano due specchi paralleli, l’uno sopra l’altro, a distanza L, fra i quali si rifletta di continuo un lampo di luce, e si convenga che l’orologio batta un colpo a ogni riflessione: per un osservatore solidale con l’apparecchio, fra due colpi successivi trascorre un tempo T₀, durante il quale la luce percorre la distanza cT₀ = L.',
+  'Si collochi ora l’orologio su un treno che viaggia a velocità v e lo si osservi dalla banchina: poiché durante la salita della luce lo specchio superiore avanza insieme al treno, il lampo deve percorrere, per raggiungerlo, un tragitto obliquo, e dunque più lungo.',
   {esperimento: true},
   {titolo: 'La dimostrazione'},
-  'Sia T il tempo che intercorre fra due colpi secondo l’osservatore sulla banchina. In tale intervallo il treno avanza di vT, cosicché il tragitto della luce è l’ipotenusa di un triangolo rettangolo i cui cateti misurano L e vT; la sua lunghezza è cT, dove c, per ipotesi, ha lo stesso valore di prima. Dal teorema di Pitagora segue',
+  'Sia T il tempo che intercorre fra due colpi secondo l’osservatore sulla banchina. Poiché in tale intervallo il treno avanza di vT, il tragitto della luce è l’ipotenusa di un triangolo rettangolo i cui cateti misurano L e vT, e la sua lunghezza è cT, dove c, per ipotesi, ha lo stesso valore di prima, cosicché dal teorema di Pitagora segue',
   {formula: '(cT)²  =  (cT₀)²  +  (vT)²'},
   {
     conclusione:
       'Isolando i termini in T si ottiene T²(c² − v²) = c²T₀², da cui T = T₀ / √(1 − v²/c²). Essendo il radicando minore di 1, T risulta maggiore di T₀: all’osservatore sulla banchina l’orologio in moto appare rallentato.',
   },
-  'La dimostrazione attribuisce ai due osservatori la stessa distanza L, e l’assunzione richiede una giustificazione. Si considerino due anelli uguali che avanzano l’uno verso l’altro lungo l’asse comune. Se il moto ne riducesse il diametro, un osservatore solidale con il primo vedrebbe il secondo passare all’interno del proprio, mentre un osservatore solidale con il secondo constaterebbe il contrario; quale dei due anelli sia passato all’interno è però un fatto sul quale entrambi devono concordare. Ne consegue che le lunghezze perpendicolari al moto restano immutate.',
+  'La dimostrazione attribuisce ai due osservatori la stessa distanza L, e l’assunzione richiede una giustificazione. Si considerino due anelli uguali che avanzano l’uno verso l’altro lungo l’asse comune: se il moto ne riducesse il diametro, un osservatore solidale con il primo vedrebbe il secondo passare all’interno del proprio, mentre un osservatore solidale con il secondo constaterebbe il contrario; ma quale dei due anelli sia passato all’interno è un fatto sul quale entrambi devono concordare, e ne consegue che le lunghezze perpendicolari al moto restano immutate.',
   {titolo: 'L’estensione a tutti gli orologi'},
-  'Si potrebbe supporre che l’effetto dipenda dalla costruzione particolare dell’orologio a luce. Si affianchi allora a esso un orologio meccanico, regolato in modo che i due battano all’unisono quando il treno è fermo. Se durante il viaggio si producesse uno sfasamento, il passeggero potrebbe stabilire di essere in moto senza alcun riferimento all’esterno, eventualità che il principio di relatività esclude. Il rallentamento riguarda pertanto ogni processo che si svolga sul treno, compresi il battito cardiaco e il respiro, e proprio per questo rimane impercettibile a chi viaggia.',
-  'Dal punto di vista del passeggero, del resto, è la banchina a muoversi, e sono gli orologi della banchina a rallentare. I due giudizi sono compatibili, in quanto un secondo confronto fra i medesimi orologi esigerebbe che uno dei due invertisse la rotta, abbandonando così la condizione di moto uniforme.',
+  'Si potrebbe supporre che l’effetto dipenda dalla costruzione particolare dell’orologio a luce. Si affianchi allora a esso un orologio meccanico, regolato in modo che i due battano all’unisono quando il treno è fermo: se durante il viaggio si producesse uno sfasamento, il passeggero potrebbe stabilire di essere in moto senza alcun riferimento all’esterno, eventualità che il principio di relatività esclude. Il rallentamento riguarda pertanto ogni processo che si svolga sul treno, compresi il battito cardiaco e il respiro, e proprio per questo rimane impercettibile a chi viaggia.',
+  'Dal punto di vista del passeggero, del resto, è la banchina a muoversi, e sono gli orologi della banchina a rallentare; i due giudizi sono compatibili, in quanto un secondo confronto fra i medesimi orologi esigerebbe che uno dei due invertisse la rotta, abbandonando così la condizione di moto uniforme.',
   {titolo: 'Muoni e satelliti'},
-  'I raggi cosmici producono nell’alta atmosfera particelle dette muoni, la cui vita media è di 2,2 milionesimi di secondo. In un tempo simile la luce percorre 660 metri, e i muoni dovrebbero pertanto estinguersi molto prima di raggiungere il suolo. Alla velocità con cui viaggiano, pari al 99,5 per cento di quella della luce, il fattore di rallentamento vale 10, il che spiega l’abbondanza con cui vengono rivelati a terra.',
+  'I raggi cosmici producono nell’alta atmosfera particelle dette muoni, la cui vita media è di 2,2 milionesimi di secondo: poiché in un tempo simile la luce percorre 660 metri, essi dovrebbero estinguersi molto prima di raggiungere il suolo, ma alla velocità con cui viaggiano, pari al 99,5 per cento di quella della luce, il fattore di rallentamento vale 10, il che spiega l’abbondanza con cui vengono rivelati a terra.',
   'Gli orologi dei satelliti GPS, che si muovono a quattordicimila chilometri l’ora, accumulano per effetto della velocità un ritardo di 7 milionesimi di secondo al giorno; per effetto della gravità, più debole alla loro quota, guadagnano invece 45 milionesimi, come prevede la relatività generale. La differenza, pari a 38 milionesimi, viene corretta, poiché trascurandola l’errore di posizione raggiungerebbe in un solo giorno l’ordine dei chilometri.',
 ]);
 
 export const nesso = traduci([
-  'Nella pratica il tempo si misura in respiri. Anche il respiro costituisce dunque un orologio, il cui ritmo rallenta al diminuire dell’attività del corpo.',
-  'Un rallentamento di questo tipo ha origine fisiologica, e qualunque orologio esterno consente di misurarlo. Quello relativistico concerne invece il tempo stesso e, alle velocità ordinarie, è impercettibile: per un’ora di volo su un aereo di linea ammonta a circa un miliardesimo di secondo.',
+  'Nella pratica il tempo si misura in respiri, e anche il respiro costituisce dunque un orologio, il cui ritmo rallenta al diminuire dell’attività del corpo.',
+  'Un rallentamento di questo tipo ha origine fisiologica, e qualunque orologio esterno consente di misurarlo, mentre quello relativistico concerne il tempo stesso e, alle velocità ordinarie, è impercettibile: per un’ora di volo su un aereo di linea l’effetto della velocità ammonta a circa un miliardesimo di secondo, ed è superato da quello della quota, che accelera gli orologi di circa quattro miliardesimi.',
 ]);
 
 export const fonti = traduci([
   [
     'Voce «Experimental testing of time dilation», Wikipedia',
-    'https://www.wikiwand.com/en/articles/Experimental_testing_of_time_dilation',
+    'https://en.wikipedia.org/wiki/Experimental_testing_of_time_dilation',
   ],
   [
     'Dr Karl, Super accurate clocks, University of Sydney, 2023',
     'https://sydney.edu.au/science/news-and-events/2023/08/11/dr-karl-super-accurate-clocks.html',
   ],
-  ['Voce «Hafele–Keating experiment», Wikipedia', 'https://en.wikipedia.com/wiki/Hafele-Keating_experiment'],
+  ['Voce «Hafele–Keating experiment», Wikipedia', 'https://en.wikipedia.org/wiki/Hafele-Keating_experiment'],
 ]);
 
 /* ---------- a clock made of light ---------- */
