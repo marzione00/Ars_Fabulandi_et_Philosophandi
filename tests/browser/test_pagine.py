@@ -112,6 +112,17 @@ def test_esperimenti_con_le_mani(visita):
     assert p.get_by_role('button', name='Apri nel compositore').is_disabled()
 
 
+def test_programma_che_scrive_se_stesso(visita):
+    p = visita.vai('idea-ricorsione', 250)
+    righe = p.locator('.trial dd')
+    p.get_by_label('Testo fra virgolette').fill('conta D(*)')
+    assert righe.nth(0).inner_text() != righe.nth(1).inner_text()
+    p.get_by_role('button', name='conta', exact=True).click()
+    p.get_by_role('button', name='conta D(*)', exact=True).click()
+    assert righe.nth(0).inner_text() == righe.nth(1).inner_text() == 'conta D(«conta D(*)»)'
+    assert righe.nth(2).inner_text() == '21'
+
+
 def test_distanza_fra_sequenze(visita):
     p = visita.vai('idea-distanza', 250)
     nota = p.locator('.trial .reading-line')

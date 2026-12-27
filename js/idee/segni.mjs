@@ -119,6 +119,11 @@ const SEGNI = {
       [38, 42],
     ].map(([cx, cy]) => el('circle', {cx, cy, r: 3, fill: 'currentColor'})),
   ],
+  ricorsione: () => [
+    L('M20 8L8 25L20 42M44 8L56 25L44 42', {'stroke-width': 3}),
+    L('M27 16L20 25L27 34M37 16L44 25L37 34'),
+    el('circle', {cx: 32, cy: 25, r: 2.6, fill: 'currentColor'}),
+  ],
   distanza: () => [
     ...[10, 22, 46].map(x => L(`M${x} 10V18M${x} 32V40`, {'stroke-width': 3})),
     L('M34 32V40', {'stroke-width': 3}),

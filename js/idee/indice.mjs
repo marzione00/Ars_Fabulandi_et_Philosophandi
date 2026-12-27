@@ -240,6 +240,14 @@ export const IDEE = traduci([
     sequenza: 'in-piedi',
   },
   {
+    id: 'ricorsione',
+    campo: 'informatica',
+    tipo: 'Dimostrazione',
+    titolo: 'Il programma che dispone del proprio testo',
+    sommario: 'Il teorema di ricorsione di Kleene, dai programmi che scrivono sé stessi alla macchina di von Neumann.',
+    sequenza: 'hatha',
+  },
+  {
     id: 'ordine',
     campo: 'informatica',
     tipo: 'Algoritmo',

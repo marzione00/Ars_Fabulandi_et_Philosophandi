@@ -200,6 +200,23 @@ test('commesso: il metodo esatto non è mai peggiore dello scambio', async () =>
   assert.ok(lungo(D, dueOpt(D, base)) < lungo(D, base));
   for (const x of [lungo(D, heldKarp(D)), lungo(D, base)]) assert.ok(nesso[0].includes(` ${Math.round(x)}`), String(x));
 });
+test('ricorsione: il programma scrive sé stesso, e con altri comandi dispone del proprio testo', async () => {
+  const {COMANDI, D, esegui, programma, testo} = await informatica('ricorsione');
+  for (const comando of Object.keys(COMANDI)) {
+    const p = programma(comando, `${comando} D(*)`);
+    assert.equal(p, D(`${comando} D(*)`));
+    assert.deepEqual(esegui(p), {testo: p, risultato: COMANDI[comando](p)});
+  }
+  const quine = 'scrivi D(«scrivi D(*)»)';
+  assert.equal(esegui(quine).risultato, quine);
+  assert.ok(testo.some(x => x.formula === quine));
+  assert.equal(esegui('scrivi D(«a * b»)').risultato, 'a «a * b» b');
+  for (const x of ['scrivi «a»', 'constructor D(«a»)', '']) assert.equal(esegui(x), null);
+  // The sentence for a person: the text, then the text in quotation marks.
+  const [frase] = testo.filter(x => x.formula?.startsWith('Scrivi')).map(x => x.formula);
+  const [, x] = /^(.*) «(.*)»$/.exec(frase);
+  assert.equal(`${x} «${x}»`, frase);
+});
 test('distanza: la tabella concorda con le letture, e i valori citati sono quelli calcolati', async () => {
   const {allinea, figure, nesso, posizioni} = await informatica('distanza');
   const d = (a, b, costo) => allinea(posizioni(a), posizioni(b), costo).distanza;

@@ -221,6 +221,29 @@
 .pick select {
   width: 100%;
 }
+.self {
+  margin: 0;
+  width: 100%;
+}
+.self dt {
+  color: var(--muted);
+}
+.self dd {
+  margin: 2px 0 14px;
+  font: 500 1rem/1.5 var(--mono);
+  color: var(--bright);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.self dd:last-child {
+  margin-bottom: 0;
+}
+.self .same {
+  color: var(--campo);
+}
+.slide.plain input {
+  letter-spacing: 0;
+}
 .sums {
   display: flex;
   flex-wrap: wrap;
