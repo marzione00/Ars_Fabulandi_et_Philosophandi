@@ -43,7 +43,7 @@ def test_ogni_pagina_e_in_inglese(inglese):
 
 def test_comporre_e_stampare_in_inglese(inglese):
     p = inglese.vai('sequenze')
-    p.get_by_role('link', name='Short practice').click()
+    p.locator('#sequenza-breve').get_by_role('link', name='Open a copy in the composer').click()
     p.wait_for_selector('.row .tile')
     p.fill('#cerca', 'triangle')
     assert p.locator('#elenco .tile').count() >= 2

@@ -42,7 +42,7 @@ const CAUTELE = {
     tr`Rotazione del capo`,
     tr`Il capo ruota per ultimo e senza forzatura. In presenza di problemi cervicali lo sguardo rimane rivolto in avanti o verso il suolo.`,
   ],
-  q: [tr`Equilibrio`, tr`Ai principianti si consiglia di praticare in prossimità di una parete.`],
+  q: [tr`Equilibrio`, tr`La base di appoggio è ristretta e la perdita di equilibrio può causare una caduta.`],
 };
 
 /* ---------- entering and leaving ---------- */

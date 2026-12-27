@@ -247,14 +247,14 @@ export const LEZIONI = traduci([
       'La prima serie alterna le flessioni con le gambe in assetti diversi, tesa, in mezzo loto, flessa all’indietro, che Marīcyāsana D riunisce in una torsione; Nāvāsana e Bhujapīḍāsana trasferiscono il lavoro sull’addome e sulle braccia, mentre Kūrmāsana e Supta Kūrmāsana rappresentano il punto di massima profondità, seguito da posizioni di apertura del petto fino al ponte.',
       'La serie intermedia segue il percorso opposto: comincia con Pāśāsana e Krauñcāsana, procede per gradi da Śalabhāsana a Kapotāsana, compensa con due torsioni, introduce le posizioni con le gambe dietro la testa e termina con gli appoggi e le sette verticali sulla testa.',
       'Per la composizione risulta istruttiva la logica dei passaggi, secondo la quale un gesto difficile è anticipato più volte in forma semplificata, e a ogni culmine segue una fase di ritorno.',
-      'I blocchi pronti seguono gli elenchi qui citati, dai quali le scuole divergono su alcuni punti, fra cui la collocazione delle varianti di Prasārita Pādottānāsana e di Parivṛtta Pārśvakoṇāsana.',
+      'Le sequenze esaminate nel sito seguono gli elenchi qui citati, dai quali le scuole divergono su alcuni punti, fra cui la collocazione delle varianti di Prasārita Pādottānāsana e di Parivṛtta Pārśvakoṇāsana.',
     ],
     fonti: [F.liste, F.prima, F.ashtanga],
   },
   {
     id: 'comporre',
     titolo: 'Comporre una sequenza',
-    sommario: 'Un metodo in sei passi.',
+    sommario: 'I criteri della didattica contemporanea.',
     figure: [
       'sukhasana',
       'surya-namaskara',
@@ -266,27 +266,15 @@ export const LEZIONI = traduci([
     testo: [
       {
         elenco: [
-          'Scegliere un centro, poiché una sola āsana, o una sola qualità quale l’apertura delle anche, conferisce coerenza all’intera sequenza.',
-          'Analizzarne i requisiti: Naṭarājāsana, per esempio, richiede l’estensione della schiena, la flessibilità dei flessori dell’anca, l’apertura delle spalle e l’equilibrio su una gamba, e ciascun requisito suggerisce una o due posizioni preparatorie.',
-          'Riscaldare il corpo mediante saluti al sole o posizioni a quattro appoggi, nelle quali si stabilisce anche il ritmo del respiro.',
-          'Procedere per gradi, dal semplice al complesso, dalle grandi articolazioni alle piccole, dalle posizioni in piedi a quelle a terra.',
-          'Compensare: dopo un’estensione intensa si ritorna alla posizione neutra mediante una torsione lieve o una posizione raccolta, per passare poi alle flessioni, e dopo la candela si riapre la gola con Matsyāsana.',
-          'Riservare un tempo adeguato al riposo, che in una pratica di un’ora comprende almeno cinque minuti di Śavāsana.',
+          'Il centro. Una sola āsana, o una sola qualità quale l’apertura delle anche, conferisce coerenza all’intera sequenza.',
+          'I requisiti. L’āsana centrale è scomposta nelle capacità che presuppone: Naṭarājāsana, per esempio, richiede l’estensione della schiena, la flessibilità dei flessori dell’anca, l’apertura delle spalle e l’equilibrio su una gamba, e a ciascun requisito corrispondono una o due posizioni preparatorie.',
+          'Il riscaldamento. È affidato di norma ai saluti al sole o alle posizioni a quattro appoggi, nelle quali si stabilisce anche il ritmo del respiro.',
+          'La gradualità. L’ordine procede dal semplice al complesso, dalle grandi articolazioni alle piccole, dalle posizioni in piedi a quelle a terra.',
+          'La compensazione. A un’estensione intensa seguono il ritorno alla posizione neutra, mediante una torsione lieve o una posizione raccolta, e poi le flessioni, mentre alla candela segue Matsyāsana, che riapre la gola.',
+          'Il riposo. Śavāsana conclude la sequenza.',
         ],
       },
-      {titolo: 'Una proporzione indicativa'},
-      {
-        tabella: [
-          ['Fase', '30 minuti', '60 minuti', '90 minuti'],
-          ['Apertura e respiro', '3', '5', '8'],
-          ['Saluti e riscaldamento', '7', '12', '15'],
-          ['Posizioni in piedi', '7', '14', '22'],
-          ['Lavoro centrale', '5', '14', '22'],
-          ['Chiusura', '4', '8', '13'],
-          ['Riposo', '4', '7', '10'],
-        ],
-      },
-      'La tabella è una proposta di questo sito, da adattare al gruppo. La scheda Equilibrio del compositore mostra la distribuzione del tempo fra le famiglie e segnala le preparazioni o le compensazioni eventualmente mancanti, sulla base delle schede delle āsana, mentre la decisione finale spetta a chi insegna.',
+      'Il sito descrive questi criteri e lascia a chi compone ogni scelta. La scheda Equilibrio del compositore mostra la distribuzione del tempo fra le famiglie e segnala le preparazioni o le compensazioni assenti rispetto alle schede delle āsana; la segnalazione riguarda la struttura della sequenza e non ne attesta l’idoneità per chi intenda eseguirla.',
       {titolo: 'Una premessa storica'},
       'La sequenza articolata di āsana è una forma recente: secondo Mallinson e Singleton nessun testo indiano premoderno ne insegna, e per lo yogin tradizionale era di norma sufficiente adottare una sola posizione e mantenerla a lungo. Movimenti ripetuti compaiono nei trattati soltanto dal XVIII secolo, dapprima come preparazione al respiro, cosicché i criteri qui esposti appartengono alla didattica contemporanea e su di essa devono essere valutati.',
     ],
@@ -385,7 +373,7 @@ export const LEZIONI = traduci([
   {
     id: 'pranayama',
     titolo: 'Prāṇāyāma e raccoglimento',
-    sommario: 'Quattro pratiche per l’apertura o la chiusura di una sequenza.',
+    sommario: 'Il respiro nei testi e quattro tecniche.',
     figure: ['ujjayi', 'nadi-shodhana', 'bhramari', 'dhyana'],
     sequenza: 'respiro',
     testo: [
@@ -398,14 +386,14 @@ export const LEZIONI = traduci([
           'Dhyāna. L’attenzione è rivolta a un solo sostegno, per esempio il respiro, al quale viene ricondotta a ogni distrazione.',
         ],
       },
-      'Un ordine elementare comprende alcuni minuti di respiro spontaneo, Ujjāyī, Nāḍī Śodhana, Bhrāmarī, una seduta silenziosa e Śavāsana; la seduta risulta più stabile quando il bacino è più alto delle ginocchia.',
-      'Le tecniche rapide e forzate, come Kapālabhāti e Bhastrikā, e le ritenzioni prolungate compaiono fra le pratiche associate a eventi avversi nella letteratura medica, e poiché il loro apprendimento richiede la presenza di un insegnante il sito non le include nei blocchi pronti.',
+      'La sequenza esaminata nel sito dispone nell’ordine il respiro spontaneo, Ujjāyī, Nāḍī Śodhana, Bhrāmarī, una seduta silenziosa e Śavāsana.',
+      'Le tecniche rapide e forzate, come Kapālabhāti e Bhastrikā, e le ritenzioni prolungate compaiono fra le pratiche associate a eventi avversi nella letteratura medica, e poiché il loro apprendimento richiede la presenza di un insegnante il sito non le include nelle sequenze esaminate.',
     ],
     fonti: [F.hyp, F.roots, F.cramer],
   },
   {
     id: 'prudenza',
-    titolo: 'Praticare con prudenza',
+    titolo: 'I rischi della pratica',
     sommario: 'I risultati degli studi e le indicazioni che ne derivano.',
     figure: ['sirsasana', 'sarvangasana', 'padmasana', 'savasana'],
     testo: [

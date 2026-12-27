@@ -22,6 +22,7 @@ Le regole contrassegnate da **[T]** sono verificate da un test o da un controllo
 3. **Ciò che i lettori possiedono continua a funzionare.** File, collegamenti e sequenze conservate nel browser restano leggibili in ogni versione successiva.
 4. **I dati rimangono al lettore.** Nessun account, nessuna statistica, nessuna richiesta ad altri siti **[T]**.
 5. **Le affermazioni sono verificabili.** Un calcolo mostrato al lettore ha un test, un'affermazione storica o scientifica ha una fonte, un accostamento fra discipline dichiara il proprio grado di validità.
+6. **Il sito studia le sequenze e non ne propone l'esecuzione.** Le sequenze pubblicate sono oggetti di analisi: forme codificate, elenchi dai testi, costruzioni elaborate per mostrare una struttura. Sono esclusi programmi, percorsi di apprendimento, scelte in base al tempo disponibile, all'ora o alla condizione di chi legge, consigli di esecuzione. Comporre spetta al visitatore, nel compositore **[T]**.
 
 ## 2. Preparazione e comandi
 
@@ -65,12 +66,12 @@ Ogni strato può usare soltanto quelli indicati. Sono vietati le importazioni ci
 | Strato        | Funzione                                                                                                      | Può usare                               |
 | ------------- | ------------------------------------------------------------------------------------------------------------- | --------------------------------------- |
 | `nucleo`      | Lingua, sequenza, repertorio, tempi, equilibrio, archivio, scambio di file e collegamenti. Non disegna nulla. |                                         |
-| `contenuti`   | Testi e sequenze pronte, scritti come dati.                                                                   | nucleo                                  |
+| `contenuti`   | Testi e sequenze esaminate, scritti come dati.                                                                | nucleo                                  |
 | `stampa`      | Impaginazione, disegno su schermo, PDF, LaTeX.                                                                | nucleo, interfaccia                     |
 | `interfaccia` | Elementi del DOM, figure, partitura, avvisi, schede, vista attiva.                                            | nucleo, contenuti, stampa               |
 | `letture`     | Calcolo delle quattro letture (`calcolo.mjs`) e loro disegni (`viste/`).                                      | nucleo, interfaccia, stampa             |
 | `idee`        | Indice, piccoli segni e un file per ogni dimostrazione, con testo ed esperimento.                             | nucleo, contenuti, interfaccia, letture |
-| `compositore` | Stato della sequenza aperta, azioni, tavolo, pannelli, trascinamento, pratica guidata.                        | tutti tranne idee e pagine              |
+| `compositore` | Stato della sequenza aperta, azioni, tavolo, pannelli, trascinamento, scorrimento.                            | tutti tranne idee e pagine              |
 | `pagine`      | Le altre pagine e il passaggio dall'indirizzo alla pagina.                                                    | tutti                                   |
 
 `js/avvio.mjs` carica i dati e avvia le singole parti. `js/tema.js`, che legge tema e dichiarazione prima del primo disegno, e `js/sfondo.js` sono script ordinari, indipendenti dai moduli.
@@ -326,7 +327,7 @@ A ogni modifica di `main`, `.github/workflows/controlli.yml` esegue tutti i cont
 3. `costruisci.py` e `meccanica.py`.
 4. La traduzione delle nuove voci in `lingue/en/repertorio.json`; in `alias.txt` il nome inglese, che serve alla ricerca.
 
-### Aggiungere una sequenza pronta
+### Aggiungere una sequenza da esaminare
 
 Una voce in `js/contenuti/blocchi.mjs`, con la notazione spiegata all'inizio del file, e la sua lettura in `js/contenuti/corrispondenze.mjs`, con fondamento, limiti, indicazioni e grado di validità. Poi le traduzioni.
 
@@ -336,14 +337,14 @@ Un nome in `FORMATI` e una funzione in `IMPAGINA`, in `js/stampa/impagina.mjs`.
 
 ### Correggere un testo
 
-| Testo                             | File                                                                             |
-| --------------------------------- | -------------------------------------------------------------------------------- |
-| Pagine, guida, crediti            | `index.html`, poi `npm run pagine`                                               |
-| Schede delle āsana                | `tools/schede.txt`, poi `python3 tools/testi.py`                                 |
-| Nomi, altri nomi, livelli         | `tools/repertorio.txt`, `alias.txt`, `livelli.txt`, poi `python3 tools/testi.py` |
-| Dimostrazioni e algoritmi         | `js/idee/<campo>/<id>.mjs`                                                       |
-| Letture, lezioni, fonti, percorso | `js/contenuti/`                                                                  |
-| Versione inglese                  | `lingue/en/`, con la chiave italiana invariata                                   |
+| Testo                     | File                                                                             |
+| ------------------------- | -------------------------------------------------------------------------------- |
+| Pagine, guida, crediti    | `index.html`, poi `npm run pagine`                                               |
+| Schede delle āsana        | `tools/schede.txt`, poi `python3 tools/testi.py`                                 |
+| Nomi, altri nomi, livelli | `tools/repertorio.txt`, `alias.txt`, `livelli.txt`, poi `python3 tools/testi.py` |
+| Dimostrazioni e algoritmi | `js/idee/<campo>/<id>.mjs`                                                       |
+| Letture, lezioni, fonti   | `js/contenuti/`                                                                  |
+| Versione inglese          | `lingue/en/`, con la chiave italiana invariata                                   |
 
 ### Elenco di controllo prima di pubblicare
 

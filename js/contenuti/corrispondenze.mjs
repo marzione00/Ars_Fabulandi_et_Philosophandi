@@ -1,4 +1,4 @@
-// The idea that each ready sequence borrows from a field, with the judgement on it: this is the file to correct.
+// The idea that each sequence borrows from a field, with the judgement on it: this is the file to correct.
 // The numbers can be checked on the page of the reading.
 import {traduci} from '../nucleo/lingua.mjs';
 
@@ -38,7 +38,7 @@ export const GRADI = traduci({
   immagine: {nome: 'Immagine', descrizione: 'La somiglianza ha funzione mnemonica ed è priva di valore probatorio.'},
 });
 
-/** regge: where the comparison holds; limite: where it stops; pratica: what it suggests in practice.
+/** regge: where the comparison holds; limite: where it stops; esame: what can be examined in it.
  * @type {Record<string, import('../tipi').Corrispondenza>} */
 export const CORRISPONDENZE = traduci({
   'surya-a': {
@@ -49,8 +49,8 @@ export const CORRISPONDENZE = traduci({
     limite:
       'Nell’RNA si legano basi diverse e complementari, e il legame libera energia, mentre in questo caso la coppia è formata da due posizioni uguali, associate soltanto dall’ordine della sequenza.',
     grado: 'esatta',
-    pratica:
-      'Le quattro posizioni del ritorno possono essere confrontate con le corrispondenti dell’andata, poiché un’eventuale differenza di qualità segnala una modificazione avvenuta nel corpo durante il giro.',
+    esame:
+      'Nelle tre coppie interne coincidono sia la figura sia la fase del respiro, mentre cambia la posizione che le precede, cosicché la simmetria riguarda i simboli e lascia fuori il contesto in cui compaiono.',
   },
   'surya-b': {
     campo: 'matematica',
@@ -60,8 +60,8 @@ export const CORRISPONDENZE = traduci({
     limite:
       'In matematica, quando i casi sono simmetrici, il secondo viene omesso, mentre il corpo deve eseguirli entrambi.',
     grado: 'esatta',
-    pratica:
-      'Poiché i movimenti richiesti sono gli stessi, una differenza percepita fra i due lati fornisce un’informazione sul corpo.',
+    esame:
+      'Il confronto fra i due lati, condotto passo per passo, mostra quale parte della sequenza rimane identica e quale muta soltanto di verso.',
   },
   bihar: {
     campo: 'chimica',
@@ -71,8 +71,8 @@ export const CORRISPONDENZE = traduci({
     limite:
       'Due enantiomeri si comportano in modo diverso in presenza di altre molecole chirali, mentre i due mezzi giri richiedono al corpo lo stesso lavoro.',
     grado: 'esatta',
-    pratica:
-      'È opportuno considerare come unità il giro completo, poiché l’interruzione a metà determina la prevalenza di un lato; una variante consiste nel cominciare dal lato opposto.',
+    esame:
+      'Una sequenza che contenga un solo mezzo giro perde la simmetria fra i lati, come una sostanza composta di uno solo dei due enantiomeri.',
   },
   luna: {
     campo: 'fisica',
@@ -82,7 +82,8 @@ export const CORRISPONDENZE = traduci({
     limite:
       'Le fasi lunari sono determinate dal moto degli astri, mentre il numero quattordici della sequenza è una scelta simbolica compiuta nel Novecento.',
     grado: 'immagine',
-    pratica: 'La simmetria del profilo suggerisce di attribuire alla risalita la stessa durata della discesa.',
+    esame:
+      'La simmetria del profilo è approssimata, e il confronto fra discesa e risalita indica in quali posizioni le due metà si discostano.',
   },
   'in-piedi': {
     campo: 'matematica',
@@ -92,8 +93,8 @@ export const CORRISPONDENZE = traduci({
     limite:
       'Un invariante matematico si conserva esattamente, mentre in una persona la flessione dipende in lieve misura dalla presa; che nelle figure del sito rimanga identica è una convenzione del modello del corpo, e non costituisce una misura.',
     grado: 'parziale',
-    pratica:
-      'Nel passaggio da una forma all’altra è possibile mantenere immobile la schiena e osservare le variazioni a carico delle spalle.',
+    esame:
+      'Le quattro forme permettono di distinguere ciò che varia, ossia la presa delle mani e l’assetto delle braccia, da ciò che il modello mantiene costante.',
   },
   'serie-1': {
     campo: 'fisica',
@@ -103,8 +104,8 @@ export const CORRISPONDENZE = traduci({
     limite:
       'Nell’algoritmo le risalite sono casuali e servono ad abbandonare soluzioni mediocri, mentre l’ordine della serie, e con esso la collocazione di ogni risalita, è stabilito in anticipo, passo per passo.',
     grado: 'immagine',
-    pratica:
-      'Quando il tempo è limitato, è preferibile ridurre ogni parte conservando la discesa dalle posizioni in piedi al riposo.',
+    esame:
+      'Le risalite si individuano nel profilo dell’altezza, dove ciascuna corrisponde a un saluto, a un arco o a un’inversione, e il loro numero può essere confrontato con quello di una ricottura simulata di pari lunghezza.',
   },
   'serie-2': {
     campo: 'matematica',
@@ -114,8 +115,8 @@ export const CORRISPONDENZE = traduci({
     limite:
       'Un lemma dimostrato è acquisito in modo definitivo, mentre una preparazione deve essere ripetuta a ogni pratica e non garantisce l’esito.',
     grado: 'parziale',
-    pratica:
-      'Qualora la serie venga abbreviata, è opportuno conservare Śalabhāsana, Uṣṭrāsana e Laghu Vajrāsana ogni volta che si conserva Kapotāsana.',
+    esame:
+      'Se una delle tre premesse viene eliminata la catena delle preparazioni si interrompe, come una dimostrazione alla quale manchi un lemma.',
   },
   chiusura: {
     campo: 'matematica',
@@ -125,8 +126,8 @@ export const CORRISPONDENZE = traduci({
     limite:
       'Un corollario discende dal teorema senza ulteriori condizioni, mentre in questo caso ogni passaggio richiede una capacità aggiuntiva, e Ūrdhva Padmāsana presuppone il loto.',
     grado: 'parziale',
-    pratica:
-      'Le quattro conseguenze possono essere eseguite in un’unica salita; in assenza del loto si segue il solo ramo di Halāsana e Karṇapīḍāsana.',
+    esame:
+      'Le quattro conseguenze formano due rami, dei quali quello di Halāsana e Karṇapīḍāsana è indipendente dal loto, mentre quello di Ūrdhva Padmāsana e Piṇḍāsana lo presuppone.',
   },
   breve: {
     campo: 'informatica',
@@ -136,8 +137,8 @@ export const CORRISPONDENZE = traduci({
     limite:
       'Un calcolatore esegue ogni ripetizione in modo identico, mentre per una persona il terzo saluto differisce dal primo.',
     grado: 'esatta',
-    pratica:
-      'La durata può essere regolata mediante il solo numero dei saluti, lasciando invariate l’apertura e la chiusura.',
+    esame:
+      'Al variare del numero dei saluti cambia la durata, mentre la descrizione scritta conserva la stessa lunghezza, proprietà che distingue un ciclo da un elenco.',
   },
   dolce: {
     campo: 'fisica',
@@ -147,8 +148,8 @@ export const CORRISPONDENZE = traduci({
     limite:
       'In un oscillatore smorzato l’ampiezza si riduce a ogni ciclo, mentre in questa sequenza rimane costante per otto cicli e si annulla in modo repentino.',
     grado: 'immagine',
-    pratica:
-      'Riducendo gradualmente l’ampiezza delle ultime oscillazioni si ottiene un passaggio più continuo alle posizioni tenute.',
+    esame:
+      'Una variante nella quale l’ampiezza delle ultime oscillazioni si riducesse gradualmente sarebbe più vicina al modello fisico; le figure del repertorio, che hanno ampiezza fissa, consentono di costruirla soltanto in modo approssimato.',
   },
   mattino: {
     campo: 'chimica',
@@ -158,8 +159,8 @@ export const CORRISPONDENZE = traduci({
     limite:
       'In una reazione la sommità corrisponde a uno stato di transizione di durata brevissima, mentre Vṛkṣāsana è tenuta otto respiri per lato.',
     grado: 'immagine',
-    pratica:
-      'Qualora si sostituisca la posizione più alta, è opportuno conservare quelle che la preparano e quelle che la seguono.',
+    esame:
+      'Se si elimina Vṛkṣāsana il massimo scende dal 62 al 60 per cento della statura, valore raggiunto da Ūrdhva Vṛkṣāsana nel saluto, e la forma complessiva del profilo rimane analoga.',
   },
   schiena: {
     campo: 'fisica',
@@ -169,7 +170,8 @@ export const CORRISPONDENZE = traduci({
     limite:
       'La schiena è una catena di vertebre mossa da muscoli, la cui attivazione modifica la resistenza delle articolazioni anche a parità di angolo, cosicché nessuna costante elastica può descriverla nel suo insieme.',
     grado: 'immagine',
-    pratica: 'Dopo l’arco più profondo è opportuno prolungare Bālāsana, che corrisponde alla fase di scarico.',
+    esame:
+      'La crescita è irregolare, poiché dopo i 111 gradi di Uṣṭrāsana la curvatura assume i valori di 82, 74 e 47 gradi, prima di mutare segno in Bālāsana.',
   },
   anche: {
     campo: 'fisica',
@@ -179,8 +181,8 @@ export const CORRISPONDENZE = traduci({
     limite:
       'I confini di tale spazio dipendono dalla conformazione ossea e dagli anni di pratica, mentre il modello del corpo ne adotta uno solo per tutti.',
     grado: 'parziale',
-    pratica:
-      'Quando il loto non è accessibile, si può individuare nelle posizioni che lo precedono quale rotazione dell’anca sia insufficiente.',
+    esame:
+      'Fra la posizione iniziale e il loto esistono infiniti cammini, dei quali la sequenza descrive uno solo, e un ordine diverso delle stesse posizioni ne descrive un altro.',
   },
   torsioni: {
     campo: 'fisica',
@@ -190,7 +192,8 @@ export const CORRISPONDENZE = traduci({
     limite:
       'Il pendolo attraversa la posizione centrale alla massima velocità, mentre nella sequenza al centro corrisponde una pausa.',
     grado: 'parziale',
-    pratica: 'Quando la mobilità dei due lati è diversa, si può adottare per entrambi l’angolo del meno mobile.',
+    esame:
+      'La somma si annulla soltanto se i due lati hanno la stessa durata, mentre una sequenza asimmetrica lascia un residuo, come un pendolo che oscilli attorno a una posizione spostata.',
   },
   braccia: {
     campo: 'fisica',
@@ -199,7 +202,7 @@ export const CORRISPONDENZE = traduci({
       'Negli appoggi sulle mani l’altezza del baricentro è compresa fra il 17 e il 29 per cento della statura, al di sopra di una base poco più larga delle mani, e l’equilibrio, che è instabile, richiede correzioni continue, come quello di un’asta mantenuta verticale sul palmo.',
     limite: 'Per l’asta l’angolo da controllare è uno solo, mentre il corpo ne coordina molti simultaneamente.',
     grado: 'parziale',
-    pratica:
+    esame:
       'Le correzioni avvengono per mezzo delle dita, in quanto la pressione dei polpastrelli sposta in avanti il centro d’appoggio e riconduce il baricentro al di sopra delle mani.',
   },
   respiro: {
@@ -210,7 +213,8 @@ export const CORRISPONDENZE = traduci({
     limite:
       'Il torace e l’addome si muovono a ogni respiro, movimento che la figura immobile del modello non rappresenta.',
     grado: 'immagine',
-    pratica: 'La seduta è adeguata quando rimane immutata attraverso molti respiri consecutivi.',
+    esame:
+      'La costanza riguarda la sola altezza del baricentro, poiché le cinque figure differiscono fra loro per l’assetto degli arti.',
   },
   hatha: {
     campo: 'matematica',
@@ -220,7 +224,7 @@ export const CORRISPONDENZE = traduci({
     limite:
       'Un sistema di assiomi rende esplicito tutto ciò che presuppone, mentre le posizioni del testo richiedono ulteriori preparazioni, che l’elenco non menziona.',
     grado: 'parziale',
-    pratica:
-      'Poiché un assioma viene scelto in funzione di ciò che consente di costruire, si può adottare una sola di queste posizioni come base del lavoro sul respiro.',
+    esame:
+      'La scelta degli assiomi varia da un trattato all’altro, e con essa il loro numero, che nella Gheraṇḍasaṃhitā è di trentadue.',
   },
 });

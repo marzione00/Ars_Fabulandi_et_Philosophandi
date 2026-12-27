@@ -37,8 +37,8 @@ def test_apertura(visita):
         visita.foto(f'lente_{i}')
     assert p.locator('#porte li').count() == 4
     assert p.locator('#idee-casa li').count() == 4
-    p.locator('#tempi button').last.click()
-    assert 'Prima serie completa' in p.inner_text('#proposta')
+    # The entry page proposes no sequence to perform.
+    assert p.locator('#home').get_by_text('Tempo a disposizione').count() == 0
 
 
 def test_repertorio(visita):
@@ -112,20 +112,21 @@ def test_esperimenti_con_le_mani(visita):
     assert p.get_by_role('button', name='Apri nel compositore').is_disabled()
 
 
-def test_sequenze_e_percorso(visita):
+def test_sequenze_esaminate(visita):
     p = visita.vai('sequenze')
     righe = p.locator('#gruppi li')
     assert righe.count() == 17
-    p.select_option('#s-livello', '3')
-    assert righe.count() == 2
+    p.select_option('#s-campo', 'chimica')
+    assert 0 < righe.count() < 17
+    p.select_option('#s-campo', '')
     p.select_option('#s-tema', 'riposo')
-    assert righe.count() == 0
-    p.locator('#tappe button').nth(3).click()
-    assert 'Tutte le posizioni in piedi' in p.inner_text('#tappa')
-    p.check('.reach input')
-    assert p.locator('#tappe .done').count() == 4
-    p.uncheck('.reach input')
-    assert p.locator('#tappe .done').count() == 3
+    assert righe.count() == 2
+    # A title leads to the study of the sequence; the composer receives a copy.
+    p.locator('#gruppi h3 a').first.click()
+    p.wait_for_selector('#lettura h1')
+    p.locator('#lettura').get_by_role('link', name='Apri una copia nel compositore').click()
+    p.wait_for_selector('#componi', state='visible')
+    assert p.evaluate('document.body.dataset.vista') == 'componi'
 
 
 def test_lezioni_e_testi(visita):

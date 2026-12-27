@@ -8,7 +8,6 @@ import {BLOCCHI, GRUPPI, TEMI, blocco, chiavi} from '../../js/contenuti/blocchi.
 import {CAMPI, CORRISPONDENZE, GRADI} from '../../js/contenuti/corrispondenze.mjs';
 import {FONTI} from '../../js/contenuti/fonti.mjs';
 import {LEZIONI} from '../../js/contenuti/lezioni.mjs';
-import {TAPPE} from '../../js/contenuti/percorso.mjs';
 import {CONTATE, NOTE, movimenti} from '../../js/contenuti/vinyasa.mjs';
 import {IDEE} from '../../js/idee/indice.mjs';
 import {disegnati} from '../../js/idee/segni.mjs';
@@ -88,21 +87,23 @@ test('un’attenzione al tratto cervicale non contraddice lo sguardo assegnato',
   }
 });
 
-test('le sequenze pronte', () => {
+test('le sequenze esaminate', () => {
   assert.ok(unici(BLOCCHI.map(b => b.id)));
   assert.deepEqual(BLOCCHI.map(b => b.id).sort(), Object.keys(CORRISPONDENZE).sort());
-  for (const b of [...BLOCCHI, ...TAPPE]) for (const k of chiavi(b)) assert.ok(esiste(k), `${b.id}: ${k}`);
+  for (const b of BLOCCHI) for (const k of chiavi(b)) assert.ok(esiste(k), `${b.id}: ${k}`);
   for (const b of BLOCCHI) {
-    assert.ok(esiste(b.figura) && b.livello in LIVELLI && b.gruppo in GRUPPI, b.id);
+    assert.ok(esiste(b.figura) && b.gruppo in GRUPPI, b.id);
     for (const t of b.temi) assert.ok(t in TEMI, `${b.id}: ${t}`);
     const c = CORRISPONDENZE[b.id];
-    assert.ok(c.campo in CAMPI && c.grado in GRADI && c.regge && c.limite && c.pratica, b.id);
+    assert.ok(c.campo in CAMPI && c.grado in GRADI && c.regge && c.limite && c.esame, b.id);
   }
 });
 
-test('ogni tappa aggiunge qualcosa oppure completa', () => {
-  assert.equal(TAPPE.length, 6);
-  assert.ok(TAPPE[0].nuove.size > 0);
+test('il sito studia le sequenze e non ne propone l’esecuzione', () => {
+  const testi = [leggi('index.html'), JSON.stringify([BLOCCHI, CORRISPONDENZE])].join(' ');
+  for (const x of [/sequenz\w+ pront/i, /pratica ora/i, /tempo a disposizione/i, /si consiglia/i, /è opportuno/i]) {
+    assert.ok(!x.test(testi), String(x));
+  }
 });
 
 test('i vinyāsa contati sono quanti la fonte dichiara, salvo le differenze annotate', () => {
@@ -157,7 +158,7 @@ test('la versione delle avvertenze è la data scritta in fondo alla pagina, nell
   ]) {
     const pagina = leggi(f);
     const versione = /<html [^>]*data-versione="([^"]+)"/.exec(pagina)[1];
-    const data = new Date(`${versione}T12:00:00Z`).toLocaleDateString(regione, {
+    const data = new Date(`${versione.slice(0, 10)}T12:00:00Z`).toLocaleDateString(regione, {
       day: 'numeric',
       month: 'long',
       year: 'numeric',

@@ -91,7 +91,6 @@ export interface Glifo {
 /** A ready sequence. */
 export interface Blocco {
   id: string;
-  livello: number;
   temi: string[];
   gruppo: number;
   titolo: string;
@@ -108,7 +107,7 @@ export interface Corrispondenza {
   regge: string;
   limite: string;
   grado: string;
-  pratica: string;
+  esame: string;
 }
 
 export interface Idea {

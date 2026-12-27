@@ -97,7 +97,7 @@ export async function vaiAllIndirizzo() {
     await riceviSequenza(indirizzo.slice('sequenza='.length));
     return;
   }
-  if (indirizzo === 'tempo-tuo') {
+  if (indirizzo === 'quattro-letture') {
     // A place of the entry page, not a page.
     if (vistaAttiva() !== 'home') mostraVista('home');
     return;

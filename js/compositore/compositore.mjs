@@ -12,11 +12,6 @@ import {tr} from '../nucleo/lingua.mjs';
 
 /* ---------- ways in ---------- */
 export const apriBlocco = b => stato.apri(sequenzaDa(b));
-export function praticaOra(b) {
-  apriBlocco(b);
-  location.hash = '#componi';
-  apriPratica();
-}
 function apriPratica() {
   apriScheda('pratica');
   vaiArea('documento');

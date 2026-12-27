@@ -6,12 +6,12 @@ import {scorri} from '../interfaccia/partitura.mjs';
 import {sceltaCampo, segnoCampo, voltaPagina} from '../interfaccia/parti.mjs';
 import {comeSequenza, durata, totale} from '../nucleo/tempi.mjs';
 import {blocco} from '../contenuti/blocchi.mjs';
+import {apriBlocco} from '../compositore/compositore.mjs';
 import {CORRISPONDENZE, GRADI} from '../contenuti/corrispondenze.mjs';
 import {ideeDi} from '../idee/indice.mjs';
 import * as L from '../letture/calcolo.mjs';
 import * as viste from '../letture/viste/viste.mjs';
 import {misureDelCorpo} from './corpo.mjs';
-import {comandi} from './offerta.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
 const LARGHEZZA_STRETTA = 760;
@@ -188,7 +188,7 @@ const giudizio = c =>
     {class: 'verdict'},
     h('div', {}, h('h2', {}, tr`Fondamento`), h('p', {}, c.regge)),
     h('div', {}, h('h2', {}, tr`Limiti`), h('p', {}, c.limite)),
-    h('div', {class: 'use'}, h('h2', {}, tr`Indicazioni per la pratica`), h('p', {}, c.pratica)),
+    h('div', {class: 'use'}, h('h2', {}, tr`Elementi da esaminare`), h('p', {}, c.esame)),
   );
 function approfondimenti(id) {
   const idee = ideeDi(id);
@@ -243,7 +243,17 @@ export async function lettura(id, mia) {
       h('h1', {}, c ? c.titolo : (q.titolo ?? tr`La tua sequenza`)),
       h('p', {class: 'ask'}, b ? `${b.titolo}, ${durata(totale(q))}` : tr`La sequenza aperta nel compositore`),
       c ? giudizio(c) : '',
-      b ? comandi(b) : '',
+      b
+        ? h(
+            'p',
+            {class: 'tools'},
+            h(
+              'a',
+              {class: 'button', href: '#componi', onclick: () => apriBlocco(b)},
+              tr`Apri una copia nel compositore`,
+            ),
+          )
+        : '',
       h(
         'section',
         {class: 'reading'},

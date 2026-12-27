@@ -153,7 +153,7 @@ export function avviaPratica(host, q) {
         h(
           'p',
           {class: 'note'},
-          tr`${P.length} passaggi, ${durata(P.reduce((s, p) => s + p.sec, 0))}. Una pratica guidata da uno schermo non sostituisce un insegnante.`,
+          tr`${P.length} passaggi, ${durata(P.reduce((s, p) => s + p.sec, 0))}. Le figure scorrono al ritmo del respiro; lo schermo non sostituisce un insegnante.`,
         ),
       ),
     ),

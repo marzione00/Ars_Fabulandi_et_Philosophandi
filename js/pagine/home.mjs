@@ -1,18 +1,16 @@
-// The entry page: the salutation in motion, its five views, one sequence for the time at hand, four doors.
+// The entry page: the salutation in motion, its five views, four doors.
 import {$, h, quieto} from '../interfaccia/dom.mjs';
 import {glifo} from '../interfaccia/figure.mjs';
 import {caricaMovimento, saluto} from '../interfaccia/movimento.mjs';
 import {scorri} from '../interfaccia/partitura.mjs';
 import {segnoCampo} from '../interfaccia/parti.mjs';
 import {alCambioVista, vistaAttiva} from '../interfaccia/vista.mjs';
-import {preferenza, ricorda} from '../nucleo/archivio.mjs';
 import {quante} from '../nucleo/sequenza.mjs';
-import {comeSequenza, durata, totale} from '../nucleo/tempi.mjs';
+import {comeSequenza} from '../nucleo/tempi.mjs';
 import {blocco} from '../contenuti/blocchi.mjs';
 import {CAMPI, CORRISPONDENZE} from '../contenuti/corrispondenze.mjs';
 import * as viste from '../letture/viste/viste.mjs';
 import * as stato from '../compositore/stato.mjs';
-import {offerta} from './offerta.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
 /* ---------- the moving figure ---------- */
@@ -89,7 +87,7 @@ async function apertura() {
 }
 /** The figure needs its own file alone: on the entry page it moves before the rest of the site is ready. */
 export async function caricaApertura() {
-  if (/^#?(home|tempo-tuo)?$/.test(location.hash)) {
+  if (/^#?(home|quattro-letture)?$/.test(location.hash)) {
     await apertura().catch(console.warn);
     return;
   }
@@ -185,33 +183,6 @@ function spartito(quale = 'partitura') {
   if (corpo && !corpo.attivo()) corpo.misura();
 }
 
-/* ---------- the sequence for the time at hand ---------- */
-const PROPOSTE = ['surya-a', 'mattino', 'breve', 'dolce', 'serie-1'];
-function tempo() {
-  const mostra = id => {
-    const b = blocco(PROPOSTE.includes(id) ? id : 'mattino');
-    ricorda('tempo', b.id);
-    $('tempi')
-      .querySelectorAll('button')
-      .forEach(x => x.setAttribute('aria-pressed', x.dataset.id === b.id));
-    $('proposta').replaceChildren(
-      offerta(b, [h('h3', {}, b.titolo), h('p', {class: 'use'}, b.uso), h('p', {}, b.testo)]),
-      scorri(comeSequenza(b.sezioni), {scala: 3.5, nome: tr`${b.titolo}, partitura`}).host,
-    );
-  };
-  $('tempi').replaceChildren(
-    ...PROPOSTE.map(id =>
-      h(
-        'button',
-        {type: 'button', 'data-id': id, onclick: () => mostra(id)},
-        durata(totale(comeSequenza(blocco(id).sezioni))),
-      ),
-    ),
-  );
-  const ora = new Date().getHours();
-  mostra(preferenza('tempo', ora >= 19 || ora < 4 ? 'dolce' : 'mattino'));
-}
-
 /* ---------- four doors, and the way back to the last sequence ---------- */
 const FIGURE_PORTE = {
   fisica: 'ustrasana',
@@ -248,7 +219,6 @@ function riprendi() {
 
 export function avviaHome() {
   spartito();
-  tempo();
   porte();
   alCambioVista(attiva => {
     if (attiva === 'home') riprendi();

@@ -170,27 +170,6 @@
   border-left: 3px solid var(--gold);
   background: var(--surface);
 }
-.offer {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 14px 30px;
-  padding: 20px 22px 14px;
-}
-.offer > div:first-child {
-  flex: 1 1 340px;
-}
-.offer h3 {
-  font-size: 1.6rem;
-}
-.offer .use {
-  color: var(--cyan);
-}
-.offer p {
-  color: var(--soft);
-  max-width: 64ch;
-}
 #proposta .score {
   border-top: 1px solid var(--line);
   background: var(--deep);
@@ -329,13 +308,6 @@
   .chips button {
     flex: 1 1 28%;
     padding: 0 8px;
-  }
-  .offer {
-    padding: 16px;
-  }
-  .offer .tools,
-  .offer .tools > * {
-    flex: 1 1 100%;
   }
   .panel .score {
     margin: 0 -12px;

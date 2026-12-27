@@ -111,9 +111,9 @@ def telefono(nuova_visita):
 
 @pytest.fixture
 def compositore(visita):
-    """The composer with «Pratica breve» open: thirty asanas."""
+    """The composer with «Sequenza abbreviata» open: thirty asanas."""
     p = visita.vai('sequenze')
-    p.get_by_role('link', name='Pratica breve').click()
+    p.locator('#sequenza-breve').get_by_role('link', name='Apri una copia nel compositore').click()
     p.wait_for_selector('.row .tile')
     assert p.locator('.row .tile').count() == 30
     return visita

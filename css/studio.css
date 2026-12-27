@@ -329,52 +329,6 @@ td {
   font-size: 1.25rem;
   color: var(--gold);
 }
-.steps {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  margin-top: 22px;
-}
-.steps button {
-  position: relative;
-  display: grid;
-  grid-template-rows: auto 1fr auto;
-  justify-items: start;
-  justify-content: start;
-  align-content: start;
-  gap: 4px;
-  min-height: 124px;
-  padding: 12px 14px;
-  text-align: left;
-  font: 600 1.02rem/1.25 var(--title);
-  border-color: var(--line-2);
-  border-right-width: 0;
-}
-.steps button:last-child {
-  border-right-width: 1px;
-}
-.steps .num {
-  font: 700 1.9rem/1 var(--title);
-  color: var(--spento);
-}
-.steps small {
-  font: 500 0.8rem var(--mono);
-  color: var(--muted);
-}
-.steps [aria-pressed='true'] {
-  background: var(--gold-bg);
-  box-shadow: inset 0 3px var(--gold);
-}
-.steps [aria-pressed='true'] .num,
-.steps .done .num {
-  color: var(--gold);
-}
-.steps .done .num::after {
-  content: ' ✓';
-  font-size: 1.1rem;
-}
-.steps button:focus-visible {
-  outline-offset: -4px;
-}
 #tappa {
   border: 1px solid var(--line-2);
   border-top: 0;
@@ -394,14 +348,6 @@ td {
   border-width: 1px;
   margin-top: 14px;
 }
-.news {
-  padding: 18px 22px 4px;
-}
-.news h4 {
-  margin: 0;
-  font: 600 1.1rem var(--title);
-  color: var(--bright);
-}
 .gallery.small {
   grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
   gap: 6px;
@@ -415,16 +361,6 @@ td {
 }
 .gallery.small span {
   display: none;
-}
-.reach {
-  padding: 12px 22px 18px;
-}
-.reach label {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 1rem;
-  cursor: pointer;
 }
 .texts {
   list-style: none;
@@ -452,35 +388,9 @@ td {
   color: var(--soft);
 }
 @media (max-width: 900px) {
-  .steps {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .steps button {
-    grid-template: auto / 40px minmax(0, 1fr) auto;
-    justify-content: stretch;
-    align-items: center;
-    align-content: center;
-    min-height: 52px;
-    padding: 6px 14px;
-    border-right-width: 1px;
-    border-bottom-width: 0;
-  }
-  .steps button:last-child {
-    border-bottom-width: 1px;
-  }
-  .steps .num {
-    font-size: 1.3rem;
-  }
-  .steps [aria-pressed='true'] {
-    box-shadow: inset 3px 0 var(--gold);
-  }
   #tappa {
     margin-top: 12px;
     border-top: 1px solid var(--line-2);
-  }
-  .news,
-  .reach {
-    padding-inline: 16px;
   }
 }
 @media (max-width: 900px) {

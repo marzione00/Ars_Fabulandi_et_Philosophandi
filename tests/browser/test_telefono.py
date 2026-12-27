@@ -25,7 +25,7 @@ def test_schermi_piu_stretti(telefono):
 
 def test_componi_con_il_dito(telefono):
     p = telefono.vai('sequenze')
-    p.get_by_role('link', name='Pratica breve').click()
+    p.locator('#sequenza-breve').get_by_role('link', name='Apri una copia nel compositore').click()
     p.wait_for_selector('.row .tile')
     p.click('.areas-bar button >> nth=0')
     p.locator('#elenco .tile').nth(7).click()

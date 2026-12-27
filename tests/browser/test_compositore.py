@@ -146,7 +146,7 @@ def test_stampa(compositore, tmp_path):
     assert '\\usepackage{vinyasa}' in testo and 'Patañjali' in testo
 
 
-def test_pratica_guidata(compositore):
+def test_scorrimento(compositore):
     p = compositore.p
     p.click('#pratica')
     p.wait_for_selector('.practice')
@@ -165,7 +165,7 @@ def test_archivio(compositore):
     p = compositore.p
     p.reload()
     p.wait_for_selector('.row .tile')
-    assert len(nomi(p)) == 30 and p.input_value('#titolo') == 'Pratica breve'
+    assert len(nomi(p)) == 30 and p.input_value('#titolo') == 'Sequenza abbreviata'
     scheda(p, 'File')
     prima = p.locator('#mie li').count()
     p.locator('#mie').get_by_role('button', name='Duplica').first.click()

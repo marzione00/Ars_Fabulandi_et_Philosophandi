@@ -366,17 +366,13 @@
   width: 86px !important;
 }
 .reads {
-  position: relative;
-  z-index: 1;
   margin-top: 6px;
 }
-.reads a {
-  color: var(--soft);
-  text-decoration: none;
-}
-.reads a:hover {
-  color: var(--bright);
-  text-decoration: underline;
+/* The whole card leads to the reading, except this link. */
+.copy {
+  position: relative;
+  z-index: 1;
+  width: fit-content;
 }
 .panel .graph svg {
   max-height: 420px;

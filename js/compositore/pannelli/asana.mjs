@@ -83,7 +83,7 @@ export function pannelloAsana(host) {
           campo(tr`Si misura in`, menu(MISURE, a.u === 'v' ? `v${a.f}` : a.u, cambiaMisura)),
           campoDurata(a),
           campo(tr`Lato`, menu(LATI, a.l, cambiaLato)),
-          campo(tr`Nota per chi pratica`, nota, true),
+          campo(tr`Nota`, nota, true),
         ),
         h(
           'div',

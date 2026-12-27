@@ -6,7 +6,7 @@ const TITOLI = {
   home: tr`${NOME} · Comporre sequenze di āsana`,
   componi: tr`Componi · ${NOME}`,
   repertorio: tr`Repertorio · ${NOME}`,
-  sequenze: tr`Pratica · ${NOME}`,
+  sequenze: tr`Sequenze · ${NOME}`,
   lezioni: tr`Studia · ${NOME}`,
   testi: tr`Testi e fonti · ${NOME}`,
   letture: tr`Letture · ${NOME}`,
