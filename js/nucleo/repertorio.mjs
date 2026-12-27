@@ -64,6 +64,7 @@ export function installa({repertorio, glifi, schede}) {
     const s = SCHEDE[a.k];
     s.s = tr(s.s);
     s.c = tr(s.c);
+    s.fonti = s.o; // as it is written in the cards, for contenuti/cronologia.mjs
     if (s.o) s.o = tr(s.o);
   }
   indice.clear();

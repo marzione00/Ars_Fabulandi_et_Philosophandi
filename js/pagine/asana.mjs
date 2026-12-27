@@ -189,6 +189,8 @@ export function schedaAsana(k, {aggiungi, componi}) {
       tr`La scheda ha finalità di studio. `,
       h('a', {href: '#lezione-storia'}, tr`Significato delle sigle`),
       '. ',
+      h('a', {href: '#lezione-cronologia'}, tr`Cronologia delle āsana`),
+      '. ',
       h('a', {href: '#testi'}, tr`Testi e fonti`),
       '. ',
       h('a', {href: '#lezione-prudenza'}, tr`Indicazioni di prudenza`),

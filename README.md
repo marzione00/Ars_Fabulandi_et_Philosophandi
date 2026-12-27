@@ -16,7 +16,7 @@ _Vinyāsa_ è la disposizione ordinata, _vidyā_ il sapere di un’arte. Il nome
 - **Testi e fonti.** Testi sanscriti, studi, manuali ed elenchi, distinti per natura.
 - **Forze.** Per trenta āsana, pesi, reazioni del suolo e momenti alle articolazioni, calcolati in condizioni statiche e confrontati con misure pubblicate e descrizioni didattiche, con un giudizio sul grado di accordo.
 - **Avvertenze.** L’accesso alle pagine è subordinato alla lettura e all’accettazione delle avvertenze, che dichiarano la natura teorica dei calcoli e l’assenza di valore prescrittivo.
-- **Lezioni.** Dodici, con le fonti: lettura di una sequenza come processo, forze, respiro, dṛṣṭi, bandha, serie, composizione, saluti, nomi, storia, prāṇāyāma, prudenza.
+- **Lezioni.** Tredici, con le fonti: lettura di una sequenza come processo, forze, respiro, dṛṣṭi, bandha, serie, composizione, saluti, nomi, storia, cronologia, prāṇāyāma, prudenza.
 - **Sequenze esaminate.** Dodici, tutte attestate nelle scuole o nei testi, con filtri per tema e per lettura: la prima serie completa e la serie intermedia, con alcune loro parti, i saluti al sole e alla luna della Scuola di Bihar, le āsana della Haṭhapradīpikā.
 - **Compositore.** Parti con titolo e ripetizioni; per ogni āsana respiri, minuti oppure un solo movimento del respiro, lato e nota. L’ordine si modifica con il mouse, con il tocco o da tastiera, e ogni operazione è annullabile.
 - **Equilibrio.** Distribuzione del tempo fra famiglie e parti; segnala preparazioni, compensazioni, lati e riposi mancanti, e ne permette l’inserimento.

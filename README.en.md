@@ -13,7 +13,7 @@ _Vinyāsa_ is ordered arrangement, _vidyā_ the knowledge of an art. Author: Mar
 - **Repertoire.** 222 entries in thirteen families, all drawn from the same model of the body, with study cards and, for 61 āsanas, the numbered movements for entering and leaving.
 - **Forces.** For thirty āsanas, weights, reactions of the ground and moments at the joints, calculated in static conditions and compared with published measurements and teaching descriptions.
 - **Disclaimer.** Access to the pages is subject to the reading and acceptance of the disclaimer, which states the theoretical nature of the calculations and the absence of prescriptive value.
-- **Lessons, texts and sources.** Twelve lessons, a guide to the works on which the site is based.
+- **Lessons, texts and sources.** Thirteen lessons, a guide to the works on which the site is based.
 - **Composer.** Parts, repetitions, breaths, sides and notes; balance of the sequence; vector PDF in four formats; LaTeX source; playback of the figures.
 
 The pairing rule, the reading of preparations as premises and the twelve comparisons are choices of this site and have no counterpart in the literature.

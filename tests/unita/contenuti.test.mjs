@@ -168,3 +168,36 @@ test('la versione delle avvertenze è la data scritta in fondo alla pagina, nell
 });
 
 export {esistePagina};
+
+test('la cronologia distribuisce tutte le posizioni, e i numeri della lezione sono quelli contati', async () => {
+  const {EPOCHE, collocazione, cronologia} = await import('../../js/contenuti/cronologia.mjs');
+  const {SIGLE} = await import('../../js/contenuti/lezioni.mjs');
+  for (const e of EPOCHE) for (const s of e.sigle) assert.ok(s in SIGLE, s);
+  assert.deepEqual(collocazione('V; VS 1.76–77; HYP 1.30'), {epoca: 'x', diversa: false});
+  assert.deepEqual(collocazione('GhS, fra le trentadue, in altra forma; LoY'), {epoca: 'xviii', diversa: true});
+  assert.deepEqual(collocazione(undefined), {epoca: 'assente', diversa: false});
+  const v = cronologia();
+  const quante = filtro => v.filter(filtro).flatMap(e => e.asana).length;
+  const antica = e => !e.moderna && !e.fuori;
+  assert.equal(
+    quante(() => true),
+    213,
+  );
+  assert.equal(
+    quante(e => !e.fuori),
+    151,
+  );
+  assert.equal(quante(antica), 53);
+  assert.equal(
+    quante(e => e.id === 'assente'),
+    61,
+  );
+  assert.deepEqual(
+    v.find(e => e.id === 'discussa').asana.map(a => a.k),
+    ['sukhasana'],
+  );
+  assert.equal(v.filter(antica).flatMap(e => e.asana.filter(a => a.diversa)).length, 12);
+  const inPiedi = filtro => v.filter(filtro).flatMap(e => e.asana.filter(a => a.gruppo === 0)).length;
+  assert.deepEqual([inPiedi(() => true), inPiedi(antica), inPiedi(e => e.id === 'mysore')], [48, 7, 20]);
+  assert.ok(v[0].asana.every(a => a.gruppo === 1) && v[0].asana.length === 5);
+});

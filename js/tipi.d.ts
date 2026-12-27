@@ -72,6 +72,8 @@ export interface Scheda {
   v?: [string, number, string];
   /** Attestations, with the abbreviations of SIGLE. */
   o?: string;
+  /** The same, always in Italian. */
+  fonti?: string;
   /** Cautions: keys of CAUTELE in pagine/asana.mjs. */
   x?: string;
   /** Asanas that prepare it. */

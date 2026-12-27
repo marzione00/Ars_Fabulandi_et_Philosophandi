@@ -240,6 +240,56 @@ body[data-vista='componi'] #sfondo-velo {
   line-height: 1.35;
   color: var(--muted);
 }
+/* The chronology of the asanas */
+.chronology {
+  margin: 22px 0;
+  max-width: 640px;
+}
+.chronology > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.chronology figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin-top: 10px;
+  color: var(--soft);
+}
+.chronology figcaption svg {
+  width: 0.75em;
+  height: 0.75em;
+  margin-right: 0.5em;
+}
+.periods details {
+  border-top: 1px solid var(--line);
+}
+.periods summary {
+  padding: 12px 0;
+  cursor: pointer;
+}
+.periods summary strong {
+  color: var(--bright);
+}
+.periods summary span {
+  margin-left: 0.8em;
+  color: var(--soft);
+}
+.periods summary small {
+  display: block;
+  color: var(--muted);
+}
+.periods .gallery {
+  margin: 0 0 18px;
+}
+.periods .gallery li {
+  margin: 0;
+}
+.periods .gallery li > .grade {
+  margin: 0 6px 8px;
+  text-align: center;
+}
 /* Credits */
 .credits {
   max-width: 900px;

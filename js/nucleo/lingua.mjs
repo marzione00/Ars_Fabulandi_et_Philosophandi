@@ -60,6 +60,8 @@ const NOMI = new Set([
   'temi',
   'esito',
   'studi',
+  'sigle',
+  'cronologia',
   'k',
   'u',
   'f',

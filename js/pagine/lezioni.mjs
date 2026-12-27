@@ -8,6 +8,7 @@ import {blocco} from '../contenuti/blocchi.mjs';
 import {FONTI} from '../contenuti/fonti.mjs';
 import {LEZIONI, SIGLE} from '../contenuti/lezioni.mjs';
 import {apriBlocco} from '../compositore/compositore.mjs';
+import {barreCronologia, elencoCronologia} from './cronologia.mjs';
 import {legendaEsiti, tabellaForze} from './forze.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
@@ -65,6 +66,7 @@ const PARTI = {
     ),
   tabella,
   forze: () => h('div', {}, tabellaForze(), h('h2', {}, tr`Significato dei giudizi`), legendaEsiti()),
+  cronologia: x => (x === 'barre' ? barreCronologia() : elencoCronologia()),
   sigle: () =>
     h(
       'dl',

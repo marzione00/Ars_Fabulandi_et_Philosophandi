@@ -1,4 +1,4 @@
-// The lessons. testo: paragraphs, {titolo}, {elenco}, {tabella}, {sigle}, {forze}; figure: shown under the title; sequenza: the ready
+// The lessons. testo: paragraphs, {titolo}, {elenco}, {tabella}, {sigle}, {forze}, {cronologia}; figure: shown under the title; sequenza: the ready
 // sequence offered at the end; fonti: [text, address].
 import {traduci} from '../nucleo/lingua.mjs';
 
@@ -371,12 +371,66 @@ export const LEZIONI = traduci([
     testo: [
       'Negli Yogasūtra di Patañjali l’āsana è definita in tre parole, sthira-sukham āsanam, la posizione è stabile e comoda (II, 46), con riferimento alla seduta per la meditazione. Il commento che accompagna i sūtra nomina dodici sedute, fra cui Padmāsana, Vīrāsana, Bhadrāsana, Svastikāsana e Daṇḍāsana, descritte poi nel Vivaraṇa dell’VIII secolo. Interpreti moderni come B. K. S. Iyengar estendono la definizione a ogni posizione, lettura che appartiene alla storia della pratica più che a quella del testo.',
       'La più antica posizione diversa dalla seduta finora individuata fra le āsana dello yoga è Mayūrāsana, il pavone, attestata nella Vimānārcanākalpa, del X secolo, mentre lo Yogaśāstra di Hemacandra, dell’XI o del XII, descrive una verticale sulla testa sotto il nome di Duryodhanāsana. Lo haṭhayoga comincia con un repertorio minimo, poiché il Vivekamārtaṇḍa, del XIII secolo, insegna due sole āsana; la Haṭhapradīpikā, del XV, ne descrive quindici, otto delle quali diverse dalla seduta; la Haṭharatnāvalī, del XVII, riporta un elenco di ottantaquattro nomi, numero di valore simbolico; la Gheraṇḍasaṃhitā, del XVIII, si limita a trentadue, e la Haṭhābhyāsapaddhati ne raccoglie centododici.',
-      'La maggior parte delle posizioni in piedi è priva di attestazioni nello haṭhayoga anteriore al Novecento, con l’eccezione di Vṛkṣāsana, descritta nella Gheraṇḍasaṃhitā, e della semplice stazione eretta dell’ascesi jaina, detta kāyotsarga. Il repertorio attuale si costituisce fra Ottocento e Novecento, nell’incontro fra testi come la Śrītattvanidhi, compilata alla corte di Mysore, la ginnastica internazionale e la didattica di maestri quali Krishnamacharya, e Light on Yoga di B. K. S. Iyengar, del 1966, ne stabilisce nomi e forme per il pubblico internazionale.',
+      'La maggior parte delle posizioni in piedi è priva di attestazioni nello haṭhayoga anteriore al Novecento, con poche eccezioni, fra le quali Vṛkṣāsana, descritta nella Gheraṇḍasaṃhitā, e la semplice stazione eretta dell’ascesi jaina, detta kāyotsarga. Il repertorio attuale si costituisce fra Ottocento e Novecento, nell’incontro fra testi come la Śrītattvanidhi, compilata alla corte di Mysore, la ginnastica internazionale e la didattica di maestri quali Krishnamacharya, e Light on Yoga di B. K. S. Iyengar, del 1966, ne stabilisce nomi e forme per il pubblico internazionale. La [[#lezione-cronologia|cronologia]] espone questi dati posizione per posizione.',
       {titolo: 'Sigle usate nelle schede'},
       {sigle: true},
       'La riga «Attestazione» indica le più antiche fonti registrate negli elenchi consultati, riviste sull’antologia di Mallinson e Singleton, dalla quale provengono anche le datazioni, e quando un’āsana ne è assente la sigla LoY segnala soltanto la sua presenza nel libro di Iyengar. Un nome antico può designare una forma diversa da quella attuale, circostanza che le schede riportano quando è indicata dalla fonte; la numerazione delle strofe segue le edizioni correnti e può differire di qualche unità da quella dell’edizione critica.',
     ],
     fonti: [F.roots, F.hyp, F.ghs, F.hyproj, F.singleton, F.makaranda, F.elenco],
+  },
+  {
+    id: 'cronologia',
+    titolo: 'Cronologia delle āsana',
+    sommario: 'La più antica fonte registrata per ciascuna posizione, dal commento agli Yogasūtra al Novecento.',
+    figure: ['padmasana', 'mayurasana', 'sirsasana', 'paschimottanasana', 'vrksasana', 'trikonasana'],
+    testo: [
+      'La cronologia ordina le duecentotredici posizioni del repertorio, escluse le tecniche del respiro e i saluti, secondo la più antica fonte che gli elenchi consultati registrano per ciascuna. Una data così ottenuta è un limite superiore: la posizione esisteva al più tardi in quel momento, e può essere più antica del testo che la nomina.',
+      {cronologia: 'barre'},
+      'Centocinquantuno posizioni hanno una fonte collocabile in un periodo, e fra queste cinquantatré ne hanno una anteriore al Novecento, il cui inizio è segnato nel disegno dalla linea tratteggiata. Sukhāsana compare per la prima volta in un testo di datazione discussa, e per le rimanenti sessantuno gli elenchi non indicano alcuna fonte.',
+      {titolo: 'Dalla seduta al repertorio'},
+      'Le cinque posizioni più antiche, enumerate nel commento agli Yogasūtra, sono tutte sedute, in quanto destinate alla meditazione. Fra il X e il XIV secolo si aggiungono altre sedute, i primi appoggi sulle mani, Mayūrāsana e Kukkuṭāsana, la verticale sulla testa, Viparīta Karaṇī e Paścimottānāsana. In seguito il numero delle āsana tende a crescere, pur con differenze notevoli da un testo all’altro, come risulta dal confronto fra le opere.',
+      {
+        tabella: [
+          ['Opera', 'Secolo', 'Āsana'],
+          ['Vivekamārtaṇḍa', 'XIII', '2'],
+          ['Vasiṣṭhasaṃhitā', 'XIII', '10'],
+          ['Śivasaṃhitā', 'XIV', '4'],
+          ['Haṭhapradīpikā', 'XV', '15'],
+          ['Haṭharatnāvalī', 'XVII', '84 nominate, 36 descritte'],
+          ['Gheraṇḍasaṃhitā', 'XVIII', '32'],
+          ['Haṭhābhyāsapaddhati', 'XVIII', '112'],
+        ],
+      },
+      'I conteggi sono quelli proposti da Jason Birch, mentre i secoli seguono Mallinson e Singleton. Le due cronologie divergono in alcuni casi, poiché Birch assegna al XV secolo la Śivasaṃhitā, qui collocata nel XIV.',
+      {titolo: 'Le posizioni in piedi'},
+      'Delle quarantotto posizioni in piedi e in equilibrio soltanto sette possiedono una fonte anteriore al Novecento, in alcuni casi con riserva: Tāḍāsana, come kāyotsarga, la stazione immobile dell’ascesi jaina; Utkaṭāsana, come accosciata; Adho Mukha Śvānāsana, con il nome di Gajāsana; Vṛkṣāsana e Garuḍāsana, nella Gheraṇḍasaṃhitā; Durvāsāsana e Trivikramāsana, nella Haṭhābhyāsapaddhati, la seconda in altra forma. Venti compaiono negli elenchi con la scuola di Mysore, a partire dagli anni Trenta, fra cui i triangoli e i guerrieri, in accordo con la tesi di Mark Singleton, che attribuisce al Novecento l’origine della maggior parte di esse.',
+      {titolo: 'Come leggere le date'},
+      {
+        elenco: [
+          'L’assenza di una fonte dagli elenchi consultati non prova che la posizione fosse sconosciuta, poiché molti manoscritti sono inediti e la pratica può precedere la scrittura.',
+          'Un nome antico può designare una forma diversa. In dodici casi anteriori al Novecento la fonte descrive un’altra forma, o una soltanto affine, oppure riporta il solo nome, e l’elenco lo segnala.',
+          'Per la scuola di Mysore e per Light on Yoga la data indica la presenza della posizione nell’opera, senza attribuirne l’invenzione all’autore.',
+          'Per Trivikramāsana sono note anche statue di danza datate fra il XIII e il XVIII secolo, estranee allo yoga.',
+          'Il commento agli Yogasūtra è collocato fra il IV e il V secolo secondo Philipp Maas, mentre altri studiosi hanno proposto date diverse.',
+        ],
+      },
+      {titolo: 'Le posizioni, periodo per periodo'},
+      {cronologia: 'elenco'},
+    ],
+    fonti: [
+      F.roots,
+      [
+        'J. Birch, Sanskrit Precursors to Modern Yoga, University of British Columbia, 2021',
+        'https://blogs.ubc.ca/yogatraditions/files/2021/04/Sanskrit-Precursors-to-Modern-Yoga-March-24-British-Columbia-Jason-Birch.pdf',
+      ],
+      [
+        'P. A. Maas, The Pātañjalayogaśāstra alias the Yogasūtra and the Yogabhāṣya, Sahapedia',
+        'https://www.sahapedia.org/patanjalayogasastra-alias-yogasutra-and-yogabhasya',
+      ],
+      F.singleton,
+      F.makaranda,
+      F.elenco,
+    ],
   },
   {
     id: 'pranayama',

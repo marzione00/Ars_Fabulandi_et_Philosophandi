@@ -156,7 +156,7 @@ def test_sequenze_esaminate(visita):
 def test_lezioni_e_testi(visita):
     p = visita.vai('lezioni')
     lezioni = indirizzi(p, '#indice')
-    assert len(lezioni) == 12
+    assert len(lezioni) == 13
     for k in lezioni:
         visita.vai(k)
         assert p.locator('#lezione .sources a').count() >= 1, k

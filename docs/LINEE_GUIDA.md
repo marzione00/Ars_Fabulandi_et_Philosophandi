@@ -334,6 +334,10 @@ A ogni modifica di `main`, `.github/workflows/controlli.yml` esegue tutti i cont
 3. `costruisci.py` e `meccanica.py`.
 4. La traduzione delle nuove voci in `lingue/en/repertorio.json`; in `alias.txt` il nome inglese, che serve alla ricerca.
 
+### Aggiungere o correggere una datazione
+
+La cronologia si ricava dal campo delle attestazioni in `tools/schede.txt`: ogni sigla appartiene a un periodo di `js/contenuti/cronologia.mjs`, e le parole «altra forma», «forma affine», «solo nome» e «altro nome» segnalano una fonte che non descrive la forma attuale. Una sigla nuova va aggiunta a `SIGLE` e al suo periodo; i numeri scritti nella lezione sono controllati da `tests/unita/contenuti.test.mjs`.
+
 ### Aggiungere una sequenza da esaminare
 
 Una voce in `js/contenuti/blocchi.mjs`, con la notazione spiegata all'inizio del file, e la sua lettura in `js/contenuti/corrispondenze.mjs`, con fondamento, limiti, indicazioni e grado di validità. Poi le traduzioni.
