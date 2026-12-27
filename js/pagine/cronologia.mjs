@@ -4,7 +4,13 @@ import {tesseraScheda} from '../interfaccia/figure.mjs';
 import {GRUPPI_CRONOLOGIA, cronologia} from '../contenuti/cronologia.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
-const COLORI = ['var(--gold)', 'var(--cyan)', 'var(--edge)'];
+// Two full colours and an empty bar, which stay distinct in both themes.
+const TINTE = [{fill: 'var(--gold)'}, {fill: 'var(--cyan)'}, {fill: 'var(--raised)', stroke: 'var(--soft)'}];
+const barra = (g, x, y, width, height) => {
+  const s = TINTE[g].stroke ? 0.7 : 0;
+  const misure = {x: x + s / 2, y: y + s / 2, width: width - s, height: height - s};
+  return el('rect', {...misure, 'stroke-width': s, ...TINTE[g]});
+};
 const quante = n => (n === 1 ? tr`1 posizione` : tr`${n} posizioni`);
 
 export function barreCronologia() {
@@ -23,9 +29,9 @@ export function barreCronologia() {
     const y = i * RIGA + 3;
     svg.append(scritta(X0 - 6, y + 9.6, e.quando, {'text-anchor': 'end'}));
     let x = X0;
-    COLORI.forEach((fill, g) => {
+    TINTE.forEach((_, g) => {
       const largo = (e.asana.filter(a => a.gruppo === g).length / max) * LARGO;
-      if (largo) svg.append(el('rect', {x, y, width: largo, height: RIGA - 5, fill}));
+      if (largo) svg.append(barra(g, x, y, largo, RIGA - 5));
       x += largo;
     });
     svg.append(scritta(x + 4, y + 9.6, String(e.asana.length), {fill: 'var(--bright)'}));
@@ -42,16 +48,7 @@ export function barreCronologia() {
       'figcaption',
       {},
       GRUPPI_CRONOLOGIA.map((nome, g) =>
-        h(
-          'span',
-          {},
-          el(
-            'svg',
-            {viewBox: '0 0 10 10', 'aria-hidden': 'true'},
-            el('rect', {width: 10, height: 10, fill: COLORI[g]}),
-          ),
-          nome,
-        ),
+        h('span', {}, el('svg', {viewBox: '0 0 10 10', 'aria-hidden': 'true'}, barra(g, 0, 0, 10, 10)), nome),
       ),
     ),
   );

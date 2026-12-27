@@ -228,7 +228,8 @@ abbr {
   background: var(--deep);
   border: 1px solid var(--line-2);
 }
-#lezione .figures li + li {
+#lezione .figures li + li,
+#lezione .gallery li + li {
   margin-top: 0;
 }
 .figures a {

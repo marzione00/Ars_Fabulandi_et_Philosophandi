@@ -283,9 +283,6 @@ body[data-vista='componi'] #sfondo-velo {
 .periods .gallery {
   margin: 0 0 18px;
 }
-.periods .gallery li {
-  margin: 0;
-}
 .periods .gallery li > .grade {
   margin: 0 6px 8px;
   text-align: center;
