@@ -150,7 +150,7 @@ def scheda(k):
     for n, parti in appoggi.items():
         s, lo, hi, p = quote[n]
         bordo = [terra(*c) for c in contatto(b, parti)]
-        limiti = [round(float(min(1, max(0, v))), 3) for v in (s, lo, hi)]
+        limiti = [round(float(min(1, max(0, v))), 4) for v in (s, lo, hi)]
         voci.append([n, *limiti, terra(*p), round(min(bordo) - ORLO * z, 1), round(max(bordo) + ORLO * z, 1)])
     return dict(
         g=pos(baricentro(b)),
