@@ -155,6 +155,24 @@ def test_distanza_fra_sequenze(visita):
     assert nota.inner_text().startswith('Distanza 14,9, ')
 
 
+def test_correzione_in_ritardo(visita):
+    p = visita.vai('idea-ritardo', 250)
+    nota = p.locator('.trial .reading-line')
+    assert nota.inner_text().startswith('La correzione è efficace') and '0,47' in nota.inner_text()
+    p.get_by_role('button', name='Bakāsana', exact=True).click()
+    assert nota.inner_text().startswith('La correzione è mal regolata') and 'Il corpo cade dopo' in nota.inner_text()
+    p.get_by_role('slider', name='Forza').fill('0.5')
+    assert nota.inner_text().startswith('La correzione è insufficiente')
+    p.get_by_role('slider', name='Ritardo').fill('0.4')
+    assert nota.inner_text().startswith('Il ritardo supera il limite di 0,32')
+    corpo = p.locator('.trial svg g g').last
+    fermo = corpo.get_attribute('transform')
+    p.get_by_role('button', name='Una spinta').click()
+    p.wait_for_function(
+        'f => document.querySelector(".trial svg g").lastChild.getAttribute("transform") !== f', arg=fermo
+    )
+
+
 def test_distanza_fra_distribuzioni(visita):
     p = visita.vai('idea-fisher', 250)
     nota = p.locator('.trial .reading-line')

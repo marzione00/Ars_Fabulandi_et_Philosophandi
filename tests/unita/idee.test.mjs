@@ -22,6 +22,63 @@ test('appoggio: angolo critico', async () => {
   vicino(critico(10, 109.2), 2.6, 0.05);
   vicino(critico(2, 1), 45);
 });
+test('ritardo: oltre il limite nessuna correzione è efficace, al di sotto la regione è quella calcolata', async () => {
+  const {confine, efficace, limite, nesso, rapidita, simula, testo} = await fisica('ritardo');
+  const caso = seme(5);
+  const ampiezza = v => v.reduce((m, x) => Math.max(m, Math.abs(x)), 0);
+  /** The ratio between the last oscillations and the previous ones, in the clock of the body. */
+  const crescita = (x, p, d, durata = 120) => {
+    const v = simula(1, x, p, d, durata, 1e9);
+    const n = Math.floor(v.length / 3);
+    return v.length * 0.002 < durata ? Infinity : ampiezza(v.slice(-n)) / ampiezza(v.slice(n, -n));
+  };
+  // The second derivative of (s² − ω²) exp(sτ) + P + D s contains neither P nor D.
+  const [w, t] = [3, 0.2];
+  const F = (s, P, D) => (s * s - w * w) * Math.exp(s * t) + P + D * s;
+  for (const [P, D] of [
+    [12, 4],
+    [50, 1],
+  ]) {
+    const e = 1e-3;
+    const seconda = (F(1 + e, P, D) - 2 * F(1, P, D) + F(1 - e, P, D)) / (e * e);
+    vicino(seconda, Math.exp(t) * (t * t + 4 * t + 2 - w * w * t * t), 1e-4);
+  }
+  // Beyond the limit every correction lets the body fall.
+  assert.deepEqual(confine(Math.SQRT2), []);
+  for (let i = 0; i < 40; i++) assert.ok(crescita(1.6, 4 * caso(), 4 * caso()) > 1.5);
+  // Below it, the corrections inside the region extinguish the motion and the others amplify it.
+  for (const x of [0.4, 0.8, 1.1]) {
+    const v = confine(x);
+    const alto = k => v.reduce((m, c) => Math.max(m, c[k]), 0);
+    assert.ok(v.length > 100 && Math.abs(v[0][0] - 1) < 1e-3 && Math.abs(v[0][1] - x) < 1e-3);
+    // On the boundary the oscillation neither grows nor dies out.
+    const [p, d] = v[Math.floor(v.length / 2)];
+    vicino(crescita(x, p, d), 1, 0.03);
+    const centro = [(1 + alto(0)) / 2, v.reduce((m, c) => (c[0] > m[0] ? c : m), [0, 0])[1]];
+    assert.ok(efficace(x, ...centro) && crescita(x, ...centro) < 0.5);
+    for (const [a, b] of [
+      [0.8, d],
+      [p * 1.15, d * (d > centro[1] ? 1.15 : 0.85)],
+      [p, 0.3 * x],
+    ])
+      assert.ok(!efficace(x, a, b) && crescita(x, a, b) > 1.02, `${x} ${a} ${b}`);
+  }
+  // The limit is the time of a free fall from the centre of mass, and the values of the page follow from it.
+  const secondi = k => limite(rapidita(k));
+  vicino(limite(Math.sqrt(L.G)), Math.sqrt(2 / L.G));
+  vicino(Math.sqrt(2 / L.G), 0.45, 0.005);
+  for (const [k, x] of Object.entries({vrksasana: 0.47, bakasana: 0.32, tittibhasana: 0.29}))
+    assert.ok(Math.abs(secondi(k) - x) < 0.005 && nesso[0].includes(String(x).replace('.', ',')), k);
+  const verticale = secondi('adho-mukha-vrksasana');
+  vicino(verticale, 0.43, 0.005);
+  assert.deepEqual(
+    [0.16, 0.24].map(x => Math.round((100 * x) / verticale)),
+    [37, 55],
+  );
+  assert.equal(Math.round((100 * 3 * L.G * 0.23 ** 2) / 4), 39);
+  assert.ok(testo.some(x => String(x).includes('39 centimetri')));
+  assert.ok(limite(Math.sqrt(0.2)) / limite(1) > 2);
+});
 test('uranio: ogni ordine dei passi porta al piombo 206', async () => {
   const {URANIO, nuclei} = await fisica('uranio');
   assert.deepEqual(nuclei(URANIO).at(-1), [82, 206]);

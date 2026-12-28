@@ -28,6 +28,15 @@ export const IDEE = traduci([
     sequenza: 'in-piedi',
   },
   {
+    id: 'ritardo',
+    campo: 'fisica',
+    tipo: 'Dimostrazione',
+    titolo: 'Il ritardo della correzione',
+    sommario: 'Il tempo di reazione oltre il quale la retroazione è incapace di mantenere un corpo in equilibrio.',
+    sequenza: 'appoggi',
+    altre: ['in-piedi'],
+  },
+  {
     id: 'uranio',
     campo: 'fisica',
     tipo: 'Dimostrazione',

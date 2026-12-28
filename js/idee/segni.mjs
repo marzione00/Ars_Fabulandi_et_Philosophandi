@@ -164,6 +164,13 @@ const SEGNI = {
       [50, 46],
     ].map(([cx, cy]) => el('circle', {cx, cy, r: 3, fill: 'currentColor'})),
   ],
+  ritardo: () => [
+    L('M8 44H56'),
+    L('M32 44V10', {'stroke-dasharray': '3 3', 'stroke-opacity': 0.55}),
+    L('M32 44L44 12', {'stroke-width': 3}),
+    L('M32 44L24 14', {'stroke-opacity': 0.45, 'stroke-width': 3}),
+    L('M47 24C54 28 55 34 52 39M56 34L52 39L47 36'),
+  ],
   noether: () => [
     L('M32 6A19 19 0 1 1 13 25', {'stroke-width': 2.4}),
     L('M8 30L13 24L19 29'),

@@ -1323,6 +1323,8 @@
   "La durata della caduta in funzione della lunghezza, e il margine che ne deriva per il controllo dell’equilibrio.": "The duration of the fall as a function of length, and the margin it leaves for controlling balance.",
   "La stabilità di un corpo appoggiato": "The stability of a supported body",
   "L’inclinazione massima di un corpo prima che il peso ne provochi il rovesciamento.": "The greatest inclination of a body before its weight causes it to overturn.",
+  "Il ritardo della correzione": "The delay of the correction",
+  "Il tempo di reazione oltre il quale la retroazione è incapace di mantenere un corpo in equilibrio.": "The reaction time beyond which feedback is unable to keep a body in balance.",
   "Dall’uranio al piombo in quattordici passi": "From uranium to lead in fourteen steps",
   "Il numero dei decadimenti di una catena radioattiva, dedotto dai soli nuclei estremi.": "The number of decays in a radioactive chain, deduced from the first and last nuclei alone.",
   "Algoritmo": "Algorithm",
