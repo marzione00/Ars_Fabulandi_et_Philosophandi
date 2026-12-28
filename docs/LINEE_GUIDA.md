@@ -338,6 +338,10 @@ A ogni modifica di `main`, `.github/workflows/controlli.yml` esegue tutti i cont
 
 La cronologia si ricava dal campo delle attestazioni in `tools/schede.txt`: ogni sigla appartiene a un periodo di `js/contenuti/cronologia.mjs`, e le parole «altra forma», «forma affine», «solo nome» e «altro nome» segnalano una fonte che non descrive la forma attuale. Una sigla nuova va aggiunta a `SIGLE` e al suo periodo; i numeri scritti nella lezione sono controllati da `tests/unita/contenuti.test.mjs`.
 
+### Aggiungere un mito
+
+Una voce in `js/contenuti/miti.mjs`, con le chiavi delle schede in cui compare. Il racconto è riformulato a partire da una traduzione del testo antico, della quale si indicano libro e sezione **[T]**; le versioni divergenti sono dichiarate; il paragrafo sul nome riferisce quando esso compare accanto alla posizione, e distingue il contenuto della fonte dalle interpretazioni moderne. I libri divulgativi sui «miti delle āsana» sono esclusi dalle fonti.
+
 ### Aggiungere una sequenza da esaminare
 
 Una voce in `js/contenuti/blocchi.mjs`, con la notazione spiegata all'inizio del file, e la sua lettura in `js/contenuti/corrispondenze.mjs`, con fondamento, limiti, indicazioni e grado di validità. Poi le traduzioni.

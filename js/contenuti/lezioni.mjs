@@ -403,12 +403,12 @@ export const LEZIONI = traduci([
       },
       'I conteggi sono quelli proposti da Jason Birch, mentre i secoli seguono Mallinson e Singleton; le due cronologie divergono in alcuni casi, poiché Birch assegna al XV secolo la Śivasaṃhitā, qui collocata nel XIV.',
       {titolo: 'Le posizioni in piedi'},
-      'Delle quarantotto posizioni in piedi e in equilibrio soltanto sette possiedono una fonte anteriore al Novecento, in alcuni casi con riserva: Tāḍāsana, come kāyotsarga, la stazione immobile dell’ascesi jaina; Utkaṭāsana, come accosciata; Adho Mukha Śvānāsana, con il nome di Gajāsana; Vṛkṣāsana e Garuḍāsana, nella Gheraṇḍasaṃhitā; Durvāsāsana e Trivikramāsana, nella Haṭhābhyāsapaddhati, la seconda in altra forma. Venti compaiono negli elenchi con la scuola di Mysore, a partire dagli anni Trenta, fra cui i triangoli e i guerrieri, in accordo con la tesi di Mark Singleton, che attribuisce al Novecento l’origine della maggior parte di esse.',
+      'Delle quarantotto posizioni in piedi e in equilibrio soltanto sette possiedono una fonte anteriore al Novecento, in alcuni casi con riserva: Tāḍāsana, come kāyotsarga, la stazione immobile dell’ascesi jaina; Utkaṭāsana, come accosciata; Adho Mukha Śvānāsana, con il nome di Gajāsana; Vṛkṣāsana, nella Gheraṇḍasaṃhitā; Garuḍāsana, nella stessa opera, ma come posizione seduta; Durvāsāsana e Trivikramāsana, nella Haṭhābhyāsapaddhati, la seconda in altra forma. Venti compaiono negli elenchi con la scuola di Mysore, a partire dagli anni Trenta, fra cui i triangoli e i guerrieri, in accordo con la tesi di Mark Singleton, che attribuisce al Novecento l’origine della maggior parte di esse.',
       {titolo: 'Come leggere le date'},
       {
         elenco: [
           'L’assenza di una fonte dagli elenchi consultati non prova che la posizione fosse sconosciuta, poiché molti manoscritti sono inediti e la pratica può precedere la scrittura.',
-          'Un nome antico può designare una forma diversa. In dodici casi anteriori al Novecento la fonte descrive un’altra forma, o una soltanto affine, oppure riporta il solo nome, e l’elenco lo segnala.',
+          'Un nome antico può designare una forma diversa. In tredici casi anteriori al Novecento la fonte descrive un’altra forma, o una soltanto affine, oppure riporta il solo nome, e l’elenco lo segnala.',
           'Per la scuola di Mysore e per Light on Yoga la data indica la presenza della posizione nell’opera, senza attribuirne l’invenzione all’autore.',
           'Per Trivikramāsana sono note anche statue di danza datate fra il XIII e il XVIII secolo, estranee allo yoga.',
           'Il commento agli Yogasūtra è collocato fra il IV e il V secolo secondo Philipp Maas, mentre altri studiosi hanno proposto date diverse.',

@@ -10,6 +10,7 @@ import {BLOCCHI, chiavi} from '../contenuti/blocchi.mjs';
 import {SIGLE} from '../contenuti/lezioni.mjs';
 import {NOTE, movimenti} from '../contenuti/vinyasa.mjs';
 import {sezioneForze} from './forze.mjs';
+import {allaSezione, sezioneMito} from './mito.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
 const CAUTELE = {
@@ -174,12 +175,14 @@ export function schedaAsana(k, {aggiungi, componi}) {
           'div',
           {class: 'tools'},
           h('button', {type: 'button', class: 'primary', onclick: aggiungi}, tr`Aggiungi alla sequenza`),
+          allaSezione(k),
         ),
       ),
     ),
     ...sezioneForze(k),
     ...entrareEUscire(k, componi),
     ...attenzioni(s.x),
+    ...sezioneMito(k),
     ...galleria(tr`Posizioni preparatorie`, s.p),
     ...galleria(tr`Posizioni di compensazione`, s.q),
     ...contenutaIn(k),

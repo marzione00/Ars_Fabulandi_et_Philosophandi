@@ -185,6 +185,19 @@ def test_lezioni_e_testi(visita):
     assert p.locator('.texts li').count() > 15
 
 
+def test_il_mito_nella_scheda(visita):
+    p = visita.vai('asana-garudasana')
+    p.locator('.card-head .tools button', has_text='Il mito e il nome').click()
+    assert p.evaluate('document.activeElement.id') == 'mito'
+    assert p.locator('#mito').is_visible() and p.locator('.myth .facts dt').count() == 4
+    assert 'Vinatā' in p.inner_text('.myth .tale')
+    p = visita.vai('asana-virabhadrasana-iii')
+    assert 'Bhāgavatapurāṇa' in p.inner_text('#asana')
+    p = visita.vai('asana-tadasana')
+    p.wait_for_function('document.querySelector("#asana h1")?.textContent === "Tāḍāsana"')
+    assert p.locator('#mito').count() == 0
+
+
 def test_le_forze_seguono_la_persona(visita):
     p = visita.vai('asana-phalakasana')
     valori = p.locator('.forces .facts')

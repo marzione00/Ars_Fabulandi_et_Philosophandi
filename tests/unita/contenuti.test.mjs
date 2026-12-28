@@ -196,8 +196,25 @@ test('la cronologia distribuisce tutte le posizioni, e i numeri della lezione so
     v.find(e => e.id === 'discussa').asana.map(a => a.k),
     ['sukhasana'],
   );
-  assert.equal(v.filter(antica).flatMap(e => e.asana.filter(a => a.diversa)).length, 12);
+  assert.equal(v.filter(antica).flatMap(e => e.asana.filter(a => a.diversa)).length, 13);
   const inPiedi = filtro => v.filter(filtro).flatMap(e => e.asana.filter(a => a.gruppo === 0)).length;
   assert.deepEqual([inPiedi(() => true), inPiedi(antica), inPiedi(e => e.id === 'mysore')], [48, 7, 20]);
   assert.ok(v[0].asana.every(a => a.gruppo === 1) && v[0].asana.length === 5);
+});
+
+test('ogni mito appartiene a schede esistenti e rinvia ai passi da cui è tratto', async () => {
+  const {MITI, mito} = await import('../../js/contenuti/miti.mjs');
+  const viste = MITI.flatMap(m => m.figure);
+  assert.equal(new Set(viste).size, viste.length);
+  for (const m of MITI) {
+    for (const k of m.figure) assert.ok(esiste(k) && mito(k) === m, k);
+    assert.ok(m.racconto.length === 2 && m.nome && m.personaggi.length > 2, m.titolo);
+    const indirizzi = m.fonti.map(f => f[1]);
+    assert.ok(indirizzi.length > 2 && indirizzi.every(i => i.startsWith('https:')), m.titolo);
+    assert.equal(new Set(indirizzi).size, indirizzi.length, m.titolo);
+    // Those who are listed beside the story appear in it, or in what follows it.
+    const testo = [...m.racconto, m.versioni ?? ''].join(' ');
+    for (const [nomi] of m.personaggi) for (const n of nomi.split(' e ')) assert.ok(testo.includes(n), n);
+  }
+  assert.equal(mito('tadasana'), undefined);
 });
