@@ -134,6 +134,14 @@ const SEGNI = {
     L('M27 16L20 25L27 34M37 16L44 25L37 34'),
     el('circle', {cx: 32, cy: 25, r: 2.6, fill: 'currentColor'}),
   ],
+  fisher: () => [
+    L('M32 6C48 14 57 28 58 42C42 49 22 49 6 42C7 28 16 14 32 6Z', {'stroke-width': 2.4}),
+    L('M21 34C27 25 36 20 45 21', {'stroke-width': 2.4}),
+    ...[
+      [21, 34],
+      [45, 21],
+    ].map(([cx, cy]) => el('circle', {cx, cy, r: 3.4, fill: 'currentColor'})),
+  ],
   distanza: () => [
     ...[10, 22, 46].map(x => L(`M${x} 10V18M${x} 32V40`, {'stroke-width': 3})),
     L('M34 32V40', {'stroke-width': 3}),

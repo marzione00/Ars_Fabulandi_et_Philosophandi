@@ -351,6 +351,88 @@ test('distanza: la tabella concorda con le letture, e i valori citati sono quell
     for (let j = 1; j < 20; j++) vie[i][j] = vie[i - 1][j] + vie[i][j - 1] + vie[i - 1][j - 1];
   assert.ok(vie[11][19] > 1e10 && vie[11][19] < 1.1e10);
 });
+test('fisher: la metrica diventa lunghezza sulla sfera, e i valori citati sono quelli calcolati', async () => {
+  const F = await matematica('fisher');
+  const {distanza, inGruppi, lunghezza, nesso, quote, testo} = F;
+  const caso = seme(7);
+  const legge = n => {
+    const v = interi(n).map(() => caso() ** 2);
+    const t = v.reduce((s, x) => s + x, 0);
+    return v.map(x => x / t);
+  };
+  const vicina = (p, passo) => {
+    const d = p.map(() => caso() - 0.5);
+    const m = d.reduce((s, x) => s + x, 0) / d.length;
+    return p.map((x, i) => x + passo * (d[i] - m));
+  };
+  for (let i = 0; i < 200; i++) {
+    // For small displacements the square of the distance is the sum of δ²/p, and the excess of the wrong code follows it.
+    const c = legge(5).map(x => 0.75 * x + 0.05);
+    const w = vicina(c, 1e-4);
+    const ds2 = c.reduce((s, x, j) => s + (w[j] - x) ** 2 / x, 0);
+    vicino(distanza(c, w) ** 2 / ds2, 1, 0.01);
+    const eccesso = c.reduce((s, x, j) => s + x * Math.log2(x / w[j]), 0);
+    vicino(eccesso / distanza(c, w) ** 2, 0.72, 0.01);
+    // It is a distance, no other path is shorter, and no grouping makes it grow.
+    const [p, q, r] = [legge(5), legge(5), legge(5)];
+    vicino(distanza(p, q), distanza(q, p));
+    assert.ok(distanza(p, r) <= distanza(p, q) + distanza(q, r) + 1e-9);
+    const unita = v => [v[0] + v[3], v[1], v[2] + v[4]];
+    assert.ok(distanza(unita(p), unita(q)) <= distanza(p, q) + 1e-9);
+    vicino(lunghezza(F.arco(p, q)), distanza(p, q), 1e-6);
+    assert.ok(lunghezza(F.segmento(p, q, 400)) >= distanza(p, q) - 1e-6);
+    for (const x of F.arco(p, q))
+      vicino(
+        x.reduce((s, y) => s + y, 0),
+        1,
+      );
+  }
+  vicino(distanza([1, 0], [0, 1]), Math.PI);
+  // Grouping outcomes divided in the same way changes nothing.
+  vicino(distanza([0.1, 0.3, 0.6], [0.2, 0.6, 0.2]), distanza([0.4, 0.6], [0.8, 0.2]));
+  // The coins of the beginning.
+  const moneta = p => [p, 1 - p];
+  vicino(distanza(moneta(0.5), moneta(0.51)), 0.02, 1e-4);
+  vicino(distanza(moneta(0), moneta(0.01)), 0.2, 1e-3);
+  const nessunaTesta = n => 0.99 ** n;
+  assert.ok(nessunaTesta(299) <= 0.05 && nessunaTesta(298) > 0.05);
+  const lanci = ((1.645 * (0.5 + Math.sqrt(0.51 * 0.49))) / 0.01) ** 2;
+  assert.equal(Math.round(lanci / 1000), 27);
+  assert.equal(Math.round(lanci / 299), 90);
+  for (const x of ['27.000', '299']) assert.ok(testo[0].includes(x));
+  // Every oval has the same radius on the sphere, and holds the frequencies of a hundred trials about 95 times in 100.
+  const centro = [0.45, 0.45, 0.1];
+  const raggi = F.cerchio(centro).map(p => distanza(centro, p));
+  for (const x of raggi) vicino(x, raggi[0], 1e-6);
+  const N = F.OSSERVATE;
+  const ln = [0];
+  for (let i = 1; i <= N; i++) ln.push(ln[i - 1] + Math.log(i));
+  let dentro = 0;
+  for (let a = 0; a <= N; a++)
+    for (let b = 0; a + b <= N; b++) {
+      const k = [a, b, N - a - b];
+      if (
+        distanza(
+          centro,
+          k.map(x => x / N),
+        ) <= raggi[0]
+      )
+        dentro += Math.exp(ln[N] + k.reduce((s, x, i) => s + x * Math.log(centro[i]) - ln[x], 0));
+    }
+  assert.ok(dentro > 0.935 && dentro < 0.955, String(dentro));
+  // What the page says of the sequences.
+  const d = (a, b, f = quote) => distanza(f(a), f(b));
+  vicino(d('serie-1', 'serie-2'), 1.53, 0.005);
+  vicino(d('sedute', 'hatha'), 1.92, 0.005);
+  assert.ok(d('sedute', 'hatha', inGruppi) < 0.02);
+  for (const id of ['sedute', 'hatha']) assert.equal(Math.round(100 * inGruppi(id)[2]), 96);
+  assert.equal(Math.round(300 * quote('sedute')[3]), 200);
+  assert.deepEqual(
+    [2, 9].map(f => Math.round(100 * quote('hatha')[f])),
+    [45, 30],
+  );
+  assert.ok(nesso[0].includes('1,53') && nesso[1].includes('1,92'));
+});
 test('nofree: in media su tutte le regole ogni metodo vale una moneta', async () => {
   const {METODI, REGOLE8, ordinate, precisione} = await informatica('nofree');
   for (const visti of [[1, 4, 6], [0], [2, 3, 7], interi(7)]) {

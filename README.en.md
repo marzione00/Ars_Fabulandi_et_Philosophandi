@@ -9,7 +9,7 @@ _Vinyāsa_ is ordered arrangement, _vidyā_ the knowledge of an art. Author: Mar
 ## Contents
 
 - **Readings.** Each of the twelve sequences examined is set beside an idea from physics, chemistry, mathematics or computer science. The page presents the foundation of the comparison, its limits and the elements to examine, and judges it exact, partial or a mere image. The same four readings apply to any sequence open in the composer.
-- **Proofs and algorithms.** Thirty-four pages for the general reader, each with a problem, an experiment, the proof carried out in full, the sources and the connection with a sequence.
+- **Proofs and algorithms.** Thirty-six pages for the general reader, each with a problem, an experiment, the proof carried out in full, the sources and the connection with a sequence.
 - **Repertoire.** 222 entries in thirteen families, all drawn from the same model of the body, with study cards and, for 61 āsanas, the numbered movements for entering and leaving.
 - **Forces.** For thirty āsanas, weights, reactions of the ground and moments at the joints, calculated in static conditions and compared with published measurements and teaching descriptions.
 - **Myths.** Thirty stories: twenty-three for the thirty-nine postures named after a god, a seer or a fabulous creature, seven for the fifteen that take their name from an animal, an object or the moon, drawn from the ancient texts with the reference to the passage and the history of the name beside the posture.

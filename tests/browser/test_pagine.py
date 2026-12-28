@@ -155,6 +155,23 @@ def test_distanza_fra_sequenze(visita):
     assert nota.inner_text().startswith('Distanza 14,9, ')
 
 
+def test_distanza_fra_distribuzioni(visita):
+    p = visita.vai('idea-fisher', 250)
+    nota = p.locator('.trial .reading-line')
+    esponente = p.locator('.trial input[type=range]')
+    lato = p.locator('.trial svg').first.locator('path').first
+    assert nota.inner_text().startswith('Distanza fra A e B: 1,53, ') and '0,727' in nota.inner_text()
+    piano = lato.get_attribute('d')
+    p.get_by_role('button', name='Passa alle radici').click()
+    p.get_by_role('button', name='Torna alle probabilità').wait_for()
+    assert esponente.input_value() == '100' and lato.get_attribute('d') != piano
+    esponente.fill('0')
+    assert lato.get_attribute('d') == piano
+    p.get_by_label('Sequenza A').select_option('sedute')
+    p.get_by_label('Sequenza B').select_option('hatha')
+    assert nota.inner_text().startswith('Distanza fra A e B: 1,92, ') and '0,015' in nota.inner_text()
+
+
 def test_sequenze_esaminate(visita):
     p = visita.vai('sequenze')
     righe = p.locator('#gruppi li')

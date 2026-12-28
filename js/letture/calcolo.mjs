@@ -3,7 +3,7 @@
 //              turn of the shoulders in degrees, 1 if the head is below the pelvis]   (tools/glifi/meccanica.py)
 import {leggiJson} from '../nucleo/config.mjs';
 import {asana, SCHEDE} from '../nucleo/repertorio.mjs';
-import {respiri} from '../nucleo/tempi.mjs';
+import {comeSequenza, respiri, RITMO} from '../nucleo/tempi.mjs';
 export let MECC;
 export let MOTO;
 export function installaMeccanica({p, moto}) {
@@ -177,6 +177,13 @@ export function somme(q) {
 }
 
 /* ---------- message ---------- */
+const MISURE = {istante: a => respiri(a, RITMO), passo: () => 1};
+/** The weight of every asana in the parts of a sequence: the time it takes, or the steps in which it occurs. */
+export function pesi(sezioni, modo) {
+  const m = new Map();
+  for (const a of distesa(comeSequenza(sezioni))) m.set(a.k, (m.get(a.k) ?? 0) + MISURE[modo](a));
+  return m;
+}
 const conta = v => v.reduce((m, x) => m.set(x, (m.get(x) ?? 0) + 1), new Map());
 /** The entropy, in bits, of a distribution given by weights that need not add up to one. */
 export function entropiaDi(pesi) {

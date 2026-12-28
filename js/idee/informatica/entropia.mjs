@@ -2,9 +2,8 @@
 import {h, el} from '../../interfaccia/dom.mjs';
 import {inBit, inCifre} from '../../nucleo/testo.mjs';
 import {asana} from '../../nucleo/repertorio.mjs';
-import {comeSequenza, respiri, RITMO} from '../../nucleo/tempi.mjs';
 import {BLOCCHI, blocco} from '../../contenuti/blocchi.mjs';
-import {distesa, entropiaDi} from '../../letture/calcolo.mjs';
+import {entropiaDi, pesi as pesiDi} from '../../letture/calcolo.mjs';
 import {cursore, figurina, pannello, scritta} from '../strumenti.mjs';
 import {tr, traduci} from '../../nucleo/lingua.mjs';
 
@@ -76,13 +75,7 @@ export const fonti = traduci([
 ]);
 
 /* ---------- frequencies, tree and words ---------- */
-const MISURE = {istante: a => respiri(a, RITMO), passo: () => 1};
-/** The weight of every asana of a ready sequence: the time it takes, or the steps in which it occurs. */
-export function pesi(id, modo) {
-  const m = new Map();
-  for (const a of distesa(comeSequenza(blocco(id).sezioni))) m.set(a.k, (m.get(a.k) ?? 0) + MISURE[modo](a));
-  return m;
-}
+export const pesi = (id, modo) => pesiDi(blocco(id).sezioni, modo);
 /** Huffman: the two rarest groups are joined until one remains. rami: the answer yes, then the answer no. */
 export function albero(frequenze) {
   let gruppi = [...frequenze].map(([k, n], i) => ({k, n, i}));

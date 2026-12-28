@@ -199,6 +199,15 @@ export const IDEE = traduci([
     sequenza: 'luna',
   },
   {
+    id: 'fisher',
+    campo: 'matematica',
+    tipo: 'Dimostrazione',
+    titolo: 'La distanza fra due distribuzioni',
+    sommario: 'La metrica di Fisher e Rao, che dispone le leggi del caso su una sfera.',
+    sequenza: 'serie-2',
+    altre: ['hatha'],
+  },
+  {
     id: 'cassetti',
     campo: 'informatica',
     tipo: 'Dimostrazione',
