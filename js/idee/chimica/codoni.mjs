@@ -4,7 +4,7 @@ import {cursore, pannello} from '../strumenti.mjs';
 import {tr, traduci} from '../../nucleo/lingua.mjs';
 
 export const testo = traduci([
-  'Nel 1953 la struttura del DNA era nota, mentre il codice in essa contenuto rimaneva ignoto: si sapeva che la molecola porta una lunga successione di quattro lettere e che le proteine sono composte di venti costituenti diversi, gli amminoacidi, e che la prima doveva in qualche modo determinare la struttura delle seconde. George Gamow, fisico fino ad allora attivo nello studio dei nuclei e nella cosmologia, comprese che una parte della risposta poteva essere ottenuta mediante un conteggio.',
+  'Nel 1953 la struttura del DNA era nota, mentre il codice in essa contenuto rimaneva ignoto: si sapeva che la molecola porta una lunga successione di quattro lettere e che le proteine sono composte di venti costituenti diversi, gli amminoacidi, e che la prima doveva in qualche modo determinare la struttura delle seconde. Nel 1954 George Gamow, fisico fino ad allora attivo nello studio dei nuclei e nella cosmologia, pose la questione in termini numerici, domandandosi come un lungo numero scritto con quattro cifre potesse tradursi in parole di un alfabeto di venti lettere, e una parte della risposta può essere ottenuta mediante un conteggio.',
   {titolo: 'Il conteggio'},
   'Si supponga che ogni amminoacido sia designato da una parola di lunghezza fissa, scritta con le quattro lettere A, U, G e C dell’RNA, la molecola che trascrive l’informazione del DNA: le parole di una lettera sono 4 e, poiché ogni lettera aggiuntiva moltiplica per quattro le possibilità, quelle di n lettere sono 4ⁿ.',
   'Con due lettere si dispone di 16 parole, a fronte di 20 amminoacidi: almeno quattro rimarrebbero privi di una designazione, oppure la condividerebbero con altri, rendendo ambigua la sintesi della proteina.',
@@ -27,11 +27,15 @@ export const nesso = traduci([
 
 export const fonti = traduci([
   [
+    'G. Gamow, Possible Relation between Deoxyribonucleic Acid and Protein Structures, Nature, 1954',
+    'https://www.nature.com/articles/173318a0',
+  ],
+  [
     'The Elaboration of the Central Dogma, Nature Education',
     'https://www.nature.com/scitable/ebooks/the-elaboration-of-the-central-dogma-16553173/126472289',
   ],
   [
-    'L’esperimento di Crick, Brenner, Barnett e Watts-Tobin, Nature Reviews',
+    'C. van Ooij, Nature of the genetic code finally revealed!, Nature Reviews Microbiology, 2011',
     'https://www.nature.com/articles/nrmicro2707',
   ],
   [

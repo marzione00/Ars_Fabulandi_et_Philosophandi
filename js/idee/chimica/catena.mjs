@@ -34,10 +34,6 @@ export const fonti = traduci([
     'More Complex Reactions, reazioni consecutive, LibreTexts',
     'https://chem.libretexts.org/Courses/Pacific_Union_College/Kinetics/08%3A_Chemical_Kinetics/8.04%3A_More_Complex_Reactions',
   ],
-  [
-    'Consecutive Reactions, JoVE Science Education',
-    'https://www.jove.com/science-education/v/15836/consecutive-reactions',
-  ],
 ]);
 
 /* ---------- A -> B -> C ---------- */

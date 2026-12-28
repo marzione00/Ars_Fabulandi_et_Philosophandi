@@ -46,7 +46,7 @@ export const nesso = traduci([
 export const fonti = traduci([
   ['Voce «Eulerian path», Wikipedia', 'https://en.wikipedia.org/wiki/Eulerian_path'],
   ['D. Eppstein, Graph Algorithms, lezione 4b: Euler tours', 'https://www.ics.uci.edu/~eppstein/163/lecture4b.pdf'],
-  ['S. Wild, Space-Efficient Hierholzer, 2025', 'https://arxiv.org/html/2508.05251v2'],
+  ['Z. Ismaili Alaoui, D. Plump, S. Wild, Space-Efficient Hierholzer, 2025', 'https://arxiv.org/html/2508.05251v2'],
 ]);
 
 /* ---------- every passage once ---------- */

@@ -373,7 +373,7 @@ export const RISCONTRI = traduci({
       'La verticale del baricentro cade all’interno del triangolo formato dal capo e dagli avambracci. La ripartizione del peso fra l’uno e gli altri dipende dalla spinta delle braccia, che il modello non può stabilire, e il disegno riporta perciò la sola reazione complessiva.',
     esito: 'misura',
     confronto:
-      'Le misure con pedane di forza assegnano al capo, durante la posizione stabile, fra il 40 e il 48 per cento del peso, e uno studio dell’università nazionale di Taiwan una ripartizione uguale fra capo e gomiti. Per una persona di 70 chilogrammi si tratta di un carico compreso fra 275 e 330 newton trasmesso dal tratto cervicale, ragione della cautela indicata nella scheda.',
+      'Le misure con pedane di forza assegnano al capo, durante la posizione stabile, fra il 40 e il 48 per cento del peso, mentre uno studio della National Taiwan Normal University, condotto su dodici praticanti esperti, ne attribuisce in media il 38 per cento al capo, il 29 e il 33 ai due gomiti, con differenze ampie da una persona all’altra. Per una persona di 70 chilogrammi il tratto cervicale trasmette dunque un carico compreso fra 260 e 330 newton, ragione della cautela indicata nella scheda.',
     studi: ['hector', 'capo', 'taiwan'],
   },
   'adho-mukha-vrksasana': {

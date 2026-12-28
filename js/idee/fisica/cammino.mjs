@@ -32,7 +32,10 @@ export const nesso = traduci([
 export const fonti = traduci([
   ['Voce «Fermat’s principle», Wikipedia', 'https://en.wikipedia.org/wiki/Fermat%27s_principle'],
   ['K. Brown, Stationary Paths, MathPages', 'https://www.mathpages.com/rr/s3-04/3-04.htm'],
-  ['A Brief Survey of the History of the Calculus of Variations', 'https://arxiv.org/pdf/math/0402357'],
+  [
+    'J. Ferguson, A Brief Survey of the History of the Calculus of Variations and its Applications',
+    'https://arxiv.org/pdf/math/0402357',
+  ],
 ]);
 
 /* ---------- the quickest way across the surface ---------- */

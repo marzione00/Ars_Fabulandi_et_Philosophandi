@@ -41,6 +41,7 @@ export const fonti = traduci([
     'Eugenio Beltrami, MacTutor, Università di St Andrews',
     'https://mathshistory.st-andrews.ac.uk/Biographies/Beltrami/',
   ],
+  ['Voce «Eugenio Beltrami», con i modelli del 1868, Wikipedia', 'https://en.wikipedia.org/wiki/Eugenio_Beltrami'],
 ]);
 
 /* ---------- the angles of a triangle on three surfaces ---------- */

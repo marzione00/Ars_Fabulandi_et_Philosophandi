@@ -26,6 +26,6 @@
   "Ogni sequenza che termini nella posizione iniziale costituisce un giro di questo tipo sui propri passaggi: il saluto alla luna, per esempio, comincia e termina nella stazione eretta, e in ciascuna delle sue posizioni le entrate sono tante quante le uscite, come si può verificare sul grafo della relativa lettura.": "Every sequence that ends in its initial posture constitutes a circuit of this type over its own transitions: the moon salutation, for example, begins and ends in the standing position, and at each of its postures the entrances are as many as the exits, as can be verified on the graph of the corresponding reading.",
   "Voce «Eulerian path», Wikipedia": "Entry “Eulerian path”, Wikipedia",
   "D. Eppstein, Graph Algorithms, lezione 4b: Euler tours": "D. Eppstein, Graph Algorithms, lecture 4b: Euler tours",
-  "S. Wild, Space-Efficient Hierholzer, 2025": true,
-  "Apri nel compositore": "Open in the composer"
+  "Apri nel compositore": "Open in the composer",
+  "Z. Ismaili Alaoui, D. Plump, S. Wild, Space-Efficient Hierholzer, 2025": true
 }

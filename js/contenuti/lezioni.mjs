@@ -15,7 +15,7 @@ const F = {
     'Elenchi delle serie, «Ashtanga Vinyasa Krama Yoga at Home»',
     'https://grimmly1997.blogspot.com/2012/12/lists-lists-and-more-lists-plus-tan.html',
   ],
-  drishti: ['Voce «Drishti», Wikipedia', 'https://en.wikipedia.org/wiki/Drishti'],
+  drishti: ['Voce «Drishti (yoga)», Wikipedia', 'https://en.wikipedia.org/wiki/Drishti_(yoga)'],
   hyp: [
     'Haṭhapradīpikā, edizione critica e traduzione inglese in rete, università di Oxford e Marburgo',
     'https://yoga.ames.ox.ac.uk/hp/',
@@ -441,7 +441,7 @@ export const LEZIONI = traduci([
       'Prāṇāyāma è la disciplina del respiro, che negli Yogasūtra segue l’āsana, della quale presuppone il conseguimento (II, 49), e precede il ritiro dei sensi. Il secondo capitolo della Haṭhapradīpikā tratta dapprima della respirazione a narici alterne ed elenca poi otto ritenzioni: Sūryabhedana, Ujjāyī, Sītkārī, Śītalī, Bhastrikā, Bhrāmarī, Mūrcchā, Plāvinī.',
       {
         elenco: [
-          'Ujjāyī. L’aria passa dal naso producendo un lieve suono nella gola, che nella pratica dinamica accompagna l’intera sequenza.',
+          'Ujjāyī. L’aria passa dal naso producendo un lieve suono nella gola. Il nome è spesso esteso alla respirazione sonora che accompagna le sequenze dinamiche; nell’Ashtanga, tuttavia, K. Pattabhi Jois raccomandava una respirazione piena e profonda, a bocca chiusa, senza chiamarla in questo modo, e Sharath Jois la distingueva dall’ujjāyī propriamente detto, che è una tecnica di prāṇāyāma.',
           'Nāḍī Śodhana. Si espira e si inspira alternativamente da ciascuna narice, inizialmente senza ritenzione e con durate uguali.',
           'Bhrāmarī. A orecchie chiuse l’espirazione produce un ronzio continuo.',
           'Dhyāna. L’attenzione è rivolta a un solo sostegno, per esempio il respiro, al quale viene ricondotta a ogni distrazione.',
@@ -449,7 +449,7 @@ export const LEZIONI = traduci([
       },
       'Le tecniche rapide e forzate, come Kapālabhāti e Bhastrikā, e le ritenzioni prolungate compaiono fra le pratiche associate a eventi avversi nella letteratura medica, e poiché il loro apprendimento richiede la presenza di un insegnante il sito si limita a menzionarle.',
     ],
-    fonti: [F.hyp, F.roots, F.cramer],
+    fonti: [F.hyp, F.roots, F.ashtanga, F.cramer],
   },
   {
     id: 'prudenza',
@@ -459,7 +459,7 @@ export const LEZIONI = traduci([
     testo: [
       'Una rassegna del 2013 ha raccolto settantasei casi clinici di eventi avversi attribuiti allo yoga, nei quali le pratiche citate con maggiore frequenza sono la verticale sulla testa, la candela, il loto e le respirazioni forzate, e gli autori consigliano ai principianti di evitare le pratiche estreme.',
       'In un’indagine del 2019 condotta fra praticanti, circa uno su cinque riferiva almeno un effetto avverso acuto, e le verticali sulle mani, sulle spalle e sulla testa ne costituivano quasi il trenta per cento; lo studio da autodidatti era associato a un rischio maggiore, ma, trattandosi di dati riferiti dai partecipanti stessi, è impossibile dedurne un rapporto di causa.',
-      'Poiché una rassegna di studi controllati del 2015 non ha rilevato differenze di rischio fra yoga, cure abituali ed esercizio fisico, lo yoga praticato con moderazione appare paragonabile ad altre attività, mentre il rischio si concentra in poche posizioni e in determinate condizioni personali.',
+      'Secondo una rassegna di studi controllati del 2015 il rischio dello yoga è paragonabile a quello delle cure abituali e dell’esercizio fisico, mentre gli eventi avversi risultano più frequenti che negli interventi psicologici o educativi, come i corsi di educazione alla salute. Anche lo yoga praticato con moderazione comporta pertanto un rischio, simile a quello di altre attività fisiche, che si concentra in poche posizioni e in determinate condizioni personali.',
       {titolo: 'Cautele riportate nelle schede'},
       {
         elenco: [

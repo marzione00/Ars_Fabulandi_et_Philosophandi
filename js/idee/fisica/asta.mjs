@@ -23,7 +23,7 @@ export const testo = traduci([
   },
   'A partire dalla quiete e da un’inclinazione di tre gradi, una matita di 18 centimetri raggiunge il suolo in 0,46 secondi e un manico di scopa di 1,30 metri in 1,23, cosicché un ritardo di due decimi equivale a quasi metà della caduta nel primo caso e a un sesto nel secondo.',
   {titolo: 'La verifica sperimentale'},
-  'Dal calcolo discende una previsione, poiché, se il controllo richiede che la caduta duri almeno un certo multiplo del ritardo di reazione, la lunghezza minima dell’asta deve crescere con il quadrato di tale ritardo. La proporzionalità è stata confermata da uno studio condotto con aste simulate al calcolatore, nelle quali il ritardo può essere aumentato a piacere.',
+  'Dal calcolo discende una previsione, poiché, se il controllo richiede che la caduta duri almeno un certo multiplo del ritardo di reazione, la lunghezza minima dell’asta deve crescere con il quadrato di tale ritardo. La previsione è stata messa alla prova con aste simulate al calcolatore, nelle quali il ritardo può essere aumentato a piacere, e i risultati sono in parte discordi: uno studio del 2019 ha trovato valori compatibili con il quadrato in gran parte dei soggetti, mentre in uno del 2022 l’esponente è salito con l’esercizio da uno a circa uno e mezzo, senza raggiungere il due previsto dal calcolo.',
 ]);
 
 export const nesso = traduci([
@@ -32,9 +32,12 @@ export const nesso = traduci([
 ]);
 
 export const fonti = traduci([
-  ['B. A. Kovacs, T. Insperger, Virtual stick balancing, 2022', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8889188'],
   [
-    'Lunghezza minima dell’asta e ritardo di reazione, studio con aste virtuali, 2019',
+    'B. A. Kovacs, T. Insperger, Virtual stick balancing: skill development, 2022',
+    'https://pmc.ncbi.nlm.nih.gov/articles/PMC8889188',
+  ],
+  [
+    'B. A. Kovacs, J. Milton, T. Insperger, Virtual stick balancing: sensorimotor uncertainties, 2019',
     'https://pmc.ncbi.nlm.nih.gov/articles/PMC6894588',
   ],
   [

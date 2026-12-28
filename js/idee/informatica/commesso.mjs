@@ -34,7 +34,7 @@ export const testo = traduci([
   },
   'Il procedimento termina, poiché la lunghezza diminuisce a ogni passo e gli ordini possibili sono in numero finito, ma può arrestarsi in un percorso che nessuna inversione migliora e che non è il più breve in assoluto, analogamente all’escursionista che, accettando le sole discese, si ferma nella [[ricottura|prima valle]].',
   {titolo: 'Una questione aperta'},
-  'Nel 1972 Richard Karp dimostrò che il problema appartiene alla classe detta NP-difficile. I problemi di questa famiglia sono centinaia, provengono da ambiti lontani e sono legati fra loro in modo tale che un metodo rapido per uno solo dei più studiati consentirebbe di risolverli tutti; un simile metodo non è stato trovato, né è stato dimostrato che sia impossibile, e la questione, nota come P contro NP, è fra i maggiori problemi aperti della matematica.',
+  'Nel 1972 Richard Karp dimostrò che appartiene ai problemi detti NP-completi quello del ciclo hamiltoniano, nel quale si domanda se una rete ammetta un giro chiuso che tocchi ogni punto una sola volta; e poiché un metodo rapido per il commesso viaggiatore risolverebbe anche questo, ne discende che il problema del commesso è NP-difficile, ossia difficile almeno quanto quelli. I problemi di questa famiglia sono centinaia, provengono da ambiti lontani e sono legati fra loro in modo tale che un metodo rapido per uno solo dei più studiati consentirebbe di risolverli tutti; un simile metodo non è stato trovato, né è stato dimostrato che sia impossibile, e la questione, nota come P contro NP, è fra i maggiori problemi aperti della matematica.',
 ]);
 
 export const nesso = traduci([
