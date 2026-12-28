@@ -123,6 +123,25 @@ def test_programma_che_scrive_se_stesso(visita):
     assert righe.nth(2).inner_text() == '21'
 
 
+def test_albero_delle_domande(visita):
+    p = visita.vai('idea-entropia', 250)
+    nota = p.locator('.trial .reading-line')
+    parole = p.locator('.trial svg text')
+    assert '2,33' in nota.inner_text() and '2,30' in nota.inner_text()
+    unioni = p.locator('.trial input[type=range]')
+    unioni.fill('0')
+    assert nota.inner_text().startswith('Nessuna unione')
+    assert 'codice in costruzione' in parole.all_text_contents()
+    unioni.press('ArrowRight')
+    assert '4,8% e 4,8%' in nota.inner_text()
+    p.get_by_role('button', name='Un passo a caso').click()
+    assert unioni.input_value() == '6' and '2,82' in nota.inner_text()
+    p.locator('.trial select').select_option('chiusura')
+    assert unioni.input_value() == '15'
+    lunghe = [len(x) for x in parole.all_text_contents() if len(x) > 1 and set(x) <= {'0', '1'}]
+    assert len(lunghe) == 16 and max(lunghe) == 5
+
+
 def test_distanza_fra_sequenze(visita):
     p = visita.vai('idea-distanza', 250)
     nota = p.locator('.trial .reading-line')

@@ -263,6 +263,54 @@ test('ricorsione: il programma scrive sé stesso, e con altri comandi dispone de
   const [, x] = /^(.*) «(.*)»$/.exec(frase);
   assert.equal(`${x} «${x}»`, frase);
 });
+test('entropia: nessun codice scende sotto il limite, e quello di Huffman è il migliore', async () => {
+  const {albero, condizionata, foglie, media, nesso, pesi, testo} = await informatica('entropia');
+  // The example of Huffman's article has frequencies in hundredths and an average length of 3.42.
+  const HUFFMAN = [20, 18, 10, 10, 10, 6, 6, 4, 4, 4, 4, 3, 1];
+  const codice = v => foglie(albero(new Map(v.map((n, i) => [i, n]))));
+  vicino(media(codice(HUFFMAN)), 3.42);
+  // Powers of one half: the limit is reached exactly.
+  vicino(media(codice([8, 4, 2, 1, 1])), L.entropiaDi([8, 4, 2, 1, 1]));
+  const caso = seme(5);
+  for (let giro = 0; giro < 200; giro++) {
+    const v = interi(2 + Math.floor(caso() * 14)).map(() => 1 + Math.floor(caso() * 40));
+    const [c, H] = [codice(v), L.entropiaDi(v)];
+    assert.ok(media(c) > H - 1e-9 && media(c) < H + 1);
+    vicino(
+      c.reduce((s, x) => s + 2 ** -x.parola.length, 0),
+      1,
+    );
+    for (const a of c) for (const b of c) assert.ok(a === b || !b.parola.startsWith(a.parola));
+    // The lengths of the proof: they respect the constraint and cost less than one bit more.
+    const n = v.reduce((s, x) => s + x, 0);
+    const lunghe = v.map(x => Math.ceil(Math.log2(n / x) - 1e-12));
+    assert.ok(lunghe.reduce((s, l) => s + 2 ** -l, 0) <= 1 + 1e-9);
+    assert.ok(media(c) <= v.reduce((s, x, i) => s + (x * lunghe[i]) / n, 0) + 1e-9);
+  }
+  // The values quoted in the page.
+  const dati = (id, modo) => {
+    const f = pesi(id, modo);
+    const totale = [...f.values()].reduce((s, x) => s + x, 0);
+    return {f, totale, H: L.entropiaDi([...f.values()]), c: foglie(albero(f))};
+  };
+  const virgola = x => x.toFixed(2).replace('.', ',');
+  const t = dati('surya-a', 'istante');
+  assert.equal(t.c[0].k, 'adho-mukha-svanasana');
+  assert.equal(t.c[0].parola, '1');
+  assert.equal(Math.round((100 * t.c[0].n) / t.totale), 48);
+  for (const x of [media(t.c), t.H]) assert.ok(nesso[0].includes(` ${virgola(x)}`), String(x));
+  const passi = L.distesa({sezioni: blocco('surya-a').sezioni}).map(a => a.k);
+  const seguenti = Map.groupBy(new Set(L.passaggi(passi).map(([x, y]) => `${x} ${y}`)), x => x.split(' ')[0]);
+  assert.equal(Math.max(...[...seguenti.values()].map(x => x.length)), 2);
+  const s = dati('surya-a', 'passo');
+  vicino(s.H, L.entropia(passi));
+  assert.ok(testo.some(x => String(x).includes(`da ${virgola(s.H)} a ${virgola(condizionata(passi))} bit`)));
+  const p = dati('serie-1', 'passo');
+  assert.ok(nesso[1].includes(`${p.totale} passi e ${p.f.size} figure`));
+  const bit = [7 * p.totale, media(p.c) * p.totale, p.H * p.totale].map(x => Math.round(x));
+  assert.deepEqual(bit, [1218, 875, 864]);
+  assert.equal(condizionata(['a', 'b', 'a', 'b', 'a']), 0);
+});
 test('distanza: la tabella concorda con le letture, e i valori citati sono quelli calcolati', async () => {
   const {allinea, figure, nesso, posizioni} = await informatica('distanza');
   const d = (a, b, costo) => allinea(posizioni(a), posizioni(b), costo).distanza;

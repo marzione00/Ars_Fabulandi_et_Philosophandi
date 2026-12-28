@@ -178,11 +178,12 @@ export function somme(q) {
 
 /* ---------- message ---------- */
 const conta = v => v.reduce((m, x) => m.set(x, (m.get(x) ?? 0) + 1), new Map());
-export function entropia(v) {
-  let h = 0;
-  for (const x of conta(v).values()) h -= (x / v.length) * Math.log2(x / v.length);
-  return h;
+/** The entropy, in bits, of a distribution given by weights that need not add up to one. */
+export function entropiaDi(pesi) {
+  const n = pesi.reduce((s, x) => s + x, 0);
+  return pesi.reduce((h, x) => h - (x / n) * Math.log2(x / n), 0);
 }
+export const entropia = v => entropiaDi([...conta(v).values()]);
 export function frasi(v) {
   // Lempel and Ziv 1976: how many new phrases are met while reading
   let c = 0;

@@ -207,6 +207,15 @@ export const IDEE = traduci([
     sequenza: 'hatha',
   },
   {
+    id: 'entropia',
+    campo: 'informatica',
+    tipo: 'Dimostrazione',
+    titolo: 'La misura dell’informazione',
+    sommario: 'L’entropia di Shannon, il numero medio di domande al di sotto del quale nessun codice può scendere.',
+    sequenza: 'surya-a',
+    altre: ['serie-1'],
+  },
+  {
     id: 'palindromo',
     campo: 'informatica',
     tipo: 'Dimostrazione',

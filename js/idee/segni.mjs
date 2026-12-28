@@ -48,6 +48,16 @@ const SEGNI = {
     ...[0, 1, 2, 3].map(i => el('circle', {cx: 14 + i * 12, cy: 12, r: 3.6, fill: 'currentColor'})),
     ...[0, 1, 2].map(i => L(`M${14 + i * 14} 28V42H${26 + i * 14}V28`)),
   ],
+  entropia: () => [
+    L('M6 25H16M16 10V40M16 10H54', {'stroke-width': 3}),
+    L('M16 40H28M28 28V46M28 46H42M28 28H40M40 22V34M40 22H54M40 34H54'),
+    ...[
+      [54, 10, 4],
+      [54, 22, 2.6],
+      [54, 34, 2.6],
+      [44, 46, 2.6],
+    ].map(([cx, cy, r]) => el('circle', {cx, cy, r, fill: 'currentColor'})),
+  ],
   appoggio: () => [
     L('M6 44H58'),
     L('M34 44L22 38L32 10L44 16Z'),
