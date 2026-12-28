@@ -12,8 +12,9 @@ _Vinyāsa_ is ordered arrangement, _vidyā_ the knowledge of an art. Author: Mar
 - **Proofs and algorithms.** Thirty-four pages for the general reader, each with a problem, an experiment, the proof carried out in full, the sources and the connection with a sequence.
 - **Repertoire.** 222 entries in thirteen families, all drawn from the same model of the body, with study cards and, for 61 āsanas, the numbered movements for entering and leaving.
 - **Forces.** For thirty āsanas, weights, reactions of the ground and moments at the joints, calculated in static conditions and compared with published measurements and teaching descriptions.
+- **Myths.** Twenty-three stories for the thirty-nine postures named after a god, a seer or a fabulous creature, drawn from the ancient texts with the reference to the passage and the history of the name beside the posture.
 - **Disclaimer.** Access to the pages is subject to the reading and acceptance of the disclaimer, which states the theoretical nature of the calculations and the absence of prescriptive value.
-- **Lessons, texts and sources.** Thirteen lessons, a guide to the works on which the site is based.
+- **Lessons, texts and sources.** Fourteen lessons, a guide to the works on which the site is based.
 - **Composer.** Parts, repetitions, breaths, sides and notes; balance of the sequence; vector PDF in four formats; LaTeX source; playback of the figures.
 
 The pairing rule, the reading of preparations as premises and the twelve comparisons are choices of this site and have no counterpart in the literature.

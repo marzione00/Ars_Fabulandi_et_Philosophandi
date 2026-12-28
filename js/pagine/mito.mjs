@@ -1,7 +1,8 @@
-// The story behind the name of an asana: a part of its card.
+// The story behind the name of an asana: a part of its card, and the list of the lesson.
 import {h} from '../interfaccia/dom.mjs';
+import {tesseraScheda} from '../interfaccia/figure.mjs';
 import {elencoFonti} from '../interfaccia/parti.mjs';
-import {mito} from '../contenuti/miti.mjs';
+import {MITI, OPERE, mito} from '../contenuti/miti.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
 /** The button that leads from the head of the card to the story, or nothing. */
@@ -28,7 +29,7 @@ export function sezioneMito(k) {
       h('div', {class: 'tale'}, paragrafi(m.racconto)),
       h(
         'dl',
-        {class: 'facts', 'aria-label': tr`Figure del racconto`},
+        {class: 'facts', 'aria-label': tr`Nomi del racconto`},
         m.personaggi.flatMap(([nome, chi]) => [h('dt', {}, nome), h('dd', {}, chi)]),
       ),
     ),
@@ -39,3 +40,29 @@ export function sezioneMito(k) {
     elencoFonti(m.fonti),
   ];
 }
+
+const quante = n => (n === 1 ? tr`1 posizione` : tr`${n} posizioni`);
+
+/** All the stories, work by work, each with the asanas that bear its name. */
+export const elencoMiti = () =>
+  h(
+    'div',
+    {class: 'periods'},
+    Object.entries(OPERE).flatMap(([k, opera]) => [
+      h('h3', {}, opera),
+      ...MITI.filter(m => m.opera === k).map(m =>
+        h(
+          'details',
+          {},
+          h(
+            'summary',
+            {},
+            h('strong', {}, m.titolo),
+            h('span', {}, quante(m.figure.length)),
+            h('small', {}, m.personaggi.map(([nome]) => nome).join(', ')),
+          ),
+          h('ul', {class: 'gallery'}, m.figure.map(tesseraScheda)),
+        ),
+      ),
+    ]),
+  );

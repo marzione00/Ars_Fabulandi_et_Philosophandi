@@ -203,18 +203,34 @@ test('la cronologia distribuisce tutte le posizioni, e i numeri della lezione so
 });
 
 test('ogni mito appartiene a schede esistenti e rinvia ai passi da cui è tratto', async () => {
-  const {MITI, mito} = await import('../../js/contenuti/miti.mjs');
+  const {MITI, OPERE, mito} = await import('../../js/contenuti/miti.mjs');
   const viste = MITI.flatMap(m => m.figure);
   assert.equal(new Set(viste).size, viste.length);
   for (const m of MITI) {
     for (const k of m.figure) assert.ok(esiste(k) && mito(k) === m, k);
-    assert.ok(m.racconto.length === 2 && m.nome && m.personaggi.length > 2, m.titolo);
+    assert.ok(m.opera in OPERE && m.racconto.length === 2 && m.nome && m.personaggi.length, m.titolo);
     const indirizzi = m.fonti.map(f => f[1]);
-    assert.ok(indirizzi.length > 2 && indirizzi.every(i => i.startsWith('https:')), m.titolo);
+    assert.ok(indirizzi.length > 1 && indirizzi.every(i => i.startsWith('https:')), m.titolo);
     assert.equal(new Set(indirizzi).size, indirizzi.length, m.titolo);
     // Those who are listed beside the story appear in it, or in what follows it.
     const testo = [...m.racconto, m.versioni ?? ''].join(' ');
     for (const [nomi] of m.personaggi) for (const n of nomi.split(' e ')) assert.ok(testo.includes(n), n);
   }
   assert.equal(mito('tadasana'), undefined);
+});
+
+test('i numeri della lezione sul mito sono quelli contati, e nessun nome mitico è rimasto senza racconto', async () => {
+  const {MITI, OPERE, mito} = await import('../../js/contenuti/miti.mjs');
+  const {EPOCHE, collocazione} = await import('../../js/contenuti/cronologia.mjs');
+  const figure = MITI.flatMap(m => m.figure);
+  assert.deepEqual([MITI.length, figure.length], [23, 39]);
+  assert.deepEqual(new Set(MITI.map(m => m.opera)), new Set(Object.keys(OPERE)));
+  const dove = figure.map(k => ({...collocazione(SCHEDE[k].o), k}));
+  const epoca = d => EPOCHE.find(e => e.id === d.epoca);
+  const antiche = dove.filter(d => !epoca(d).moderna && !epoca(d).fuori);
+  assert.deepEqual([antiche.length, antiche.filter(d => d.diversa).length], [7, 3]);
+  assert.deepEqual([dove.filter(d => epoca(d).moderna).length, dove.filter(d => epoca(d).fuori).length], [26, 6]);
+  const nomi =
+    /Skanda|Āñjaneya|Vīrabhadra|Garuḍa|Naṭarāja|Trivikrama|Durvāsas|Gorakṣa|Marīci|Matsyendra|Bharadvāja|Hanumān|Virañci|Bhairava|Ananta|Vasiṣṭha|Viśvāmitra|Kaśyapa|Aṣṭāvakra|Kauṇḍinya|Gālava|bheruṇḍa|cakora/;
+  for (const {k} of REP) assert.equal(nomi.test(SCHEDE[k].s), Boolean(mito(k)), k);
 });

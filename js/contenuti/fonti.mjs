@@ -79,6 +79,31 @@ export const FONTI = traduci([
     ],
   },
   {
+    titolo: 'Epica e Purāṇa',
+    presentazione:
+      'Le opere dalle quali sono tratti i racconti legati ai nomi delle posizioni, nelle traduzioni di pubblico dominio e nei testi sanscriti consultati.',
+    opere: [
+      [
+        'Mahābhārata',
+        'fra il IV secolo a.C. e il IV d.C.',
+        'Il poema dal quale provengono Garuḍa, Ananta, Skanda, Gālava e Aṣṭāvakra, letto nella traduzione integrale di K. M. Ganguli.',
+        'https://www.gutenberg.org/ebooks/15474',
+      ],
+      [
+        'Rāmāyaṇa',
+        'in più fasi, fino al III secolo d.C.',
+        'Il poema di Hanumān e di Viśvāmitra, letto nelle traduzioni di R. T. H. Griffith e di M. N. Dutt.',
+        'https://www.gutenberg.org/ebooks/24869',
+      ],
+      [
+        'Viṣṇupurāṇa, Bhāgavatapurāṇa, Kūrmapurāṇa, Agnipurāṇa',
+        'in gran parte primo millennio d.C.',
+        'Le raccolte che narrano di Durvāsas, Vasiṣṭha, Virañci, Bhairava e Marīci, lette nei testi sanscriti dell’archivio GRETIL.',
+        'https://gretil.sub.uni-goettingen.de/gretil.html',
+      ],
+    ],
+  },
+  {
     titolo: 'Studi',
     presentazione: 'Ricerche accademiche sulla storia dello yoga fisico.',
     opere: [

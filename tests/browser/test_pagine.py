@@ -175,7 +175,7 @@ def test_sequenze_esaminate(visita):
 def test_lezioni_e_testi(visita):
     p = visita.vai('lezioni')
     lezioni = indirizzi(p, '#indice')
-    assert len(lezioni) == 13
+    assert len(lezioni) == 14
     for k in lezioni:
         visita.vai(k)
         assert p.locator('#lezione .sources a').count() >= 1, k
@@ -193,6 +193,14 @@ def test_il_mito_nella_scheda(visita):
     assert 'Vinatā' in p.inner_text('.myth .tale')
     p = visita.vai('asana-virabhadrasana-iii')
     assert 'Bhāgavatapurāṇa' in p.inner_text('#asana')
+    # The lesson gathers all the stories, and its figures lead to the cards.
+    p = visita.vai('lezione-mitologia')
+    voci = p.locator('#lezione .periods details')
+    assert voci.count() == 23
+    p.get_by_text('I tre passi di Viṣṇu').click()
+    voci.first.locator('.gallery a').first.click()
+    p.wait_for_selector('#mito')
+    assert 'Trivikramāsana' in p.inner_text('#asana h1')
     p = visita.vai('asana-tadasana')
     p.wait_for_function('document.querySelector("#asana h1")?.textContent === "Tāḍāsana"')
     assert p.locator('#mito').count() == 0

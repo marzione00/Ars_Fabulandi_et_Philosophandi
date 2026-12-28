@@ -1,4 +1,4 @@
-// The lessons. testo: paragraphs, {titolo}, {elenco}, {tabella}, {sigle}, {forze}, {cronologia}; figure: shown under the title; sequenza: the ready
+// The lessons. testo: paragraphs, {titolo}, {elenco}, {tabella}, {sigle}, {forze}, {cronologia}, {miti}; figure: shown under the title; sequenza: the ready
 // sequence offered at the end; fonti: [text, address].
 import {traduci} from '../nucleo/lingua.mjs';
 
@@ -429,6 +429,49 @@ export const LEZIONI = traduci([
       ],
       F.singleton,
       F.makaranda,
+      F.elenco,
+    ],
+  },
+  {
+    id: 'mitologia',
+    titolo: 'Il mito nei nomi delle āsana',
+    sommario:
+      'Ventitré racconti tratti dal Veda, dall’epica, dai Purāṇa e dalle leggende dei nātha, e la storia dei nomi che ne derivano.',
+    figure: [
+      'garudasana',
+      'natarajasana',
+      'virabhadrasana-ii',
+      'hanumanasana',
+      'ardha-matsyendrasana',
+      'astavakrasana',
+    ],
+    testo: [
+      'Trentanove posizioni del repertorio portano il nome di un dio, di un veggente, di un maestro o di una creatura favolosa. Le rispettive schede ne espongono il racconto, ricondotto a ventitré episodi, con l’indicazione dei passi da cui è tratto e delle versioni divergenti, quando esse modificano il significato della vicenda.',
+      {titolo: 'Il racconto e la forma'},
+      'Il mito spiega il nome e lascia aperta l’origine della forma. Delle trentanove posizioni soltanto sette possiedono una fonte anteriore al Novecento, e per tre di esse la fonte descrive una forma diversa o soltanto affine; ventisei compaiono con la scuola di Mysore, in Light on Yoga o in seguito, e per le rimanenti sei gli elenchi consultati non indicano alcuna fonte. Nei trattati di haṭhayoga prevalgono infatti nomi di animali e di oggetti, mentre la consuetudine di intitolare le posizioni ai veggenti vedici e agli eroi dell’epica si afferma, per quanto risulta dagli elenchi, con i maestri del Novecento.',
+      'Un caso distinto è costituito dai due maestri dei nātha, Matsyendra e Gorakṣa, che la Haṭhapradīpikā nomina fra i primi conoscitori della disciplina: il nome della posizione indica allora un insegnamento attribuito a un maestro, secondo un uso che precede di secoli la dedica ai personaggi dell’epica.',
+      {titolo: 'Una genealogia comune'},
+      'Molti personaggi appartengono a una medesima trama. Marīci, nato dalla mente di Brahmā, è padre di Kaśyapa, dal quale discendono Garuḍa, i serpenti e, in forma di nano, lo stesso Viṣṇu dei tre passi; Vasiṣṭha è l’avversario di Viśvāmitra, che è a sua volta maestro di Gālava, soccorso da Garuḍa; Ananta, il serpente che sorregge la terra, assiste alla danza di Śiva e rinasce, secondo la leggenda, come Patañjali, al quale sono attribuiti gli Yogasūtra. La lettura dei racconti nel loro insieme rende così visibili legami che l’elenco dei nomi nasconde.',
+      {titolo: 'I testi e i loro limiti'},
+      'I racconti dell’epica sono tratti dalle traduzioni integrali del Mahābhārata di Kisari Mohan Ganguli e del Rāmāyaṇa di Ralph T. H. Griffith, opere dell’Ottocento di pubblico dominio, e quelli dei Purāṇa dalla versione di Horace Hayman Wilson e dai testi sanscriti dell’archivio GRETIL dell’università di Gottinga. Le traduzioni ottocentesche precedono le edizioni critiche, dalle quali differiscono nella numerazione dei passi e talvolta nel contenuto: per l’episodio di Vīrabhadra, che l’edizione critica relega in appendice, la scheda segnala la circostanza. Le leggende dei nātha, trasmesse soprattutto per via orale, sono invece attinte a opere di consultazione.',
+      {titolo: 'I racconti, opera per opera'},
+      {miti: true},
+    ],
+    fonti: [
+      [
+        'Mahābhārata, traduzione di K. M. Ganguli, 1883–1896, libri I–III, Project Gutenberg',
+        'https://www.gutenberg.org/ebooks/15474',
+      ],
+      [
+        'Rāmāyaṇa, traduzione di R. T. H. Griffith, 1870–1874, Project Gutenberg',
+        'https://www.gutenberg.org/ebooks/24869',
+      ],
+      ['Viṣṇupurāṇa, traduzione di H. H. Wilson, 1840', 'https://sacred-texts.com/hin/vp/index.htm'],
+      [
+        'GRETIL, archivio di testi sanscriti, università di Gottinga',
+        'https://gretil.sub.uni-goettingen.de/gretil.html',
+      ],
+      F.roots,
       F.elenco,
     ],
   },
