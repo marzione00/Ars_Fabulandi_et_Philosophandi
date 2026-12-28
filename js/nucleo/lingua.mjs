@@ -63,6 +63,7 @@ const NOMI = new Set([
   'sigle',
   'cronologia',
   'opera',
+  'cosa',
   'k',
   'u',
   'f',

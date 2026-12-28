@@ -15,7 +15,7 @@ _Vinyāsa_ è la disposizione ordinata, _vidyā_ il sapere di un’arte. Il nome
 - **Ingresso e uscita.** Per 61 āsana delle prime due serie, i movimenti numerati del vinyāsa in forma di partitura, trasferibili nel compositore.
 - **Testi e fonti.** Testi premoderni, studi, manuali ed elenchi, distinti per natura.
 - **Forze.** Per trenta āsana, pesi, reazioni del suolo e momenti alle articolazioni, calcolati in condizioni statiche e confrontati con misure pubblicate e descrizioni didattiche, con un giudizio sul grado di accordo.
-- **Miti.** Ventitré racconti per le trentanove posizioni che portano il nome di un dio, di un veggente o di una creatura favolosa, tratti dai testi antichi con il rinvio al passo e la storia del nome accanto alla posizione.
+- **Miti.** Trenta racconti: ventitré per le trentanove posizioni che portano il nome di un dio, di un veggente o di una creatura favolosa, sette per le quindici che prendono il nome da un animale, da un oggetto o dalla luna, tratti dai testi antichi con il rinvio al passo e la storia del nome accanto alla posizione.
 - **Avvertenze.** L’accesso alle pagine è subordinato alla lettura e all’accettazione delle avvertenze, che dichiarano la natura teorica dei calcoli e l’assenza di valore prescrittivo.
 - **Lezioni.** Quattordici, con le fonti: lettura di una sequenza come processo, forze, respiro, dṛṣṭi, bandha, serie, composizione, saluti, nomi, storia, cronologia, mitologia, prāṇāyāma, prudenza.
 - **Sequenze esaminate.** Dodici, tutte attestate nelle scuole o nei testi, con filtri per tema e per lettura: la prima serie completa e la serie intermedia, con alcune loro parti, i saluti al sole e alla luna della Scuola di Bihar, le āsana della Haṭhapradīpikā.

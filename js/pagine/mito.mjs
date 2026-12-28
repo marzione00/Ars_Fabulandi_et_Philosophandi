@@ -5,15 +5,26 @@ import {elencoFonti} from '../interfaccia/parti.mjs';
 import {MITI, OPERE, mito} from '../contenuti/miti.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
+/** What the name denotes, when it is no character. */
+const COSE = {
+  animale: tr`Il nome indica un animale.`,
+  oggetto: tr`Il nome indica un oggetto.`,
+  luna: tr`Il nome indica la luna.`,
+};
+
+/** An animal or a thing has a story beside its name; a character has a myth behind it. */
+const titoloParte = m => (m.cosa ? tr`Il racconto e il nome` : tr`Il mito e il nome`);
+
 /** The button that leads from the head of the card to the story, or nothing. */
 export function allaSezione(k) {
-  if (!mito(k)) return null;
+  const m = mito(k);
+  if (!m) return null;
   const vai = () => {
     const titolo = document.getElementById('mito');
     titolo.scrollIntoView({block: 'start'});
     titolo.focus({preventScroll: true});
   };
-  return h('button', {type: 'button', onclick: vai}, tr`Il mito e il nome`);
+  return h('button', {type: 'button', onclick: vai}, titoloParte(m));
 }
 
 export function sezioneMito(k) {
@@ -21,7 +32,18 @@ export function sezioneMito(k) {
   if (!m) return [];
   const paragrafi = testi => testi.map(x => h('p', {}, x));
   return [
-    h('h2', {id: 'mito', tabindex: '-1'}, tr`Il mito e il nome`),
+    h('h2', {id: 'mito', tabindex: '-1'}, titoloParte(m)),
+    ...(m.cosa
+      ? [
+          h(
+            'p',
+            {class: 'note'},
+            COSE[m.cosa],
+            ' ',
+            tr`Il racconto ne illustra la fortuna letteraria, e i trattati antichi consultati tacciono su un suo rapporto con la posizione.`,
+          ),
+        ]
+      : []),
     h('h3', {}, m.titolo),
     h(
       'div',
@@ -60,6 +82,7 @@ export const elencoMiti = () =>
             h('strong', {}, m.titolo),
             h('span', {}, quante(m.figure.length)),
             h('small', {}, m.personaggi.map(([nome]) => nome).join(', ')),
+            m.cosa && h('small', {}, COSE[m.cosa]),
           ),
           h('ul', {class: 'gallery'}, m.figure.map(tesseraScheda)),
         ),

@@ -340,7 +340,7 @@ La cronologia si ricava dal campo delle attestazioni in `tools/schede.txt`: ogni
 
 ### Aggiungere un mito
 
-Una voce in uno dei file di `js/contenuti/miti/` (epica, Veda e Purāṇa, leggende), con l'opera e le chiavi delle schede in cui compare; i campi sono spiegati in `js/contenuti/miti.mjs`. Ogni posizione che porta il nome di un personaggio ha un racconto, e i numeri scritti nella lezione `mitologia` sono quelli contati **[T]**. Il racconto è riformulato a partire da una traduzione del testo antico, della quale si indicano libro e sezione **[T]**; le versioni divergenti sono dichiarate; il paragrafo sul nome riferisce quando esso compare accanto alla posizione, e distingue il contenuto della fonte dalle interpretazioni moderne. I libri divulgativi sui «miti delle āsana» sono esclusi dalle fonti.
+Una voce in uno dei file di `js/contenuti/miti/` (epica, Veda e Purāṇa, leggende, natura), con l'opera e le chiavi delle schede in cui compare; i campi sono spiegati in `js/contenuti/miti.mjs`. Ogni posizione che porta il nome di un personaggio ha un racconto; per le posizioni intitolate a un animale, a un oggetto o alla luna il racconto accompagna il nome, porta il campo `cosa` e la scheda lo dichiara. I numeri scritti nella lezione `mitologia` sono quelli contati **[T]**. Il racconto è riformulato a partire da una traduzione del testo antico, della quale si indicano libro e sezione **[T]**; le versioni divergenti sono dichiarate; il paragrafo sul nome riferisce quando esso compare accanto alla posizione, e distingue il contenuto della fonte dalle interpretazioni moderne. I libri divulgativi sui «miti delle āsana» sono esclusi dalle fonti.
 
 ### Aggiungere una sequenza da esaminare
 

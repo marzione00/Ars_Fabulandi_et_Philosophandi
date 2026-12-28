@@ -222,15 +222,33 @@ test('ogni mito appartiene a schede esistenti e rinvia ai passi da cui è tratto
 test('i numeri della lezione sul mito sono quelli contati, e nessun nome mitico è rimasto senza racconto', async () => {
   const {MITI, OPERE, mito} = await import('../../js/contenuti/miti.mjs');
   const {EPOCHE, collocazione} = await import('../../js/contenuti/cronologia.mjs');
-  const figure = MITI.flatMap(m => m.figure);
-  assert.deepEqual([MITI.length, figure.length], [23, 39]);
+  // The characters, whose name the posture bears, and the animals and things, which have a story beside the name.
+  const figure = MITI.filter(m => !m.cosa).flatMap(m => m.figure);
+  const cose = MITI.filter(m => m.cosa).flatMap(m => m.figure);
+  assert.deepEqual([MITI.length, figure.length, cose.length], [30, 39, 15]);
   assert.deepEqual(new Set(MITI.map(m => m.opera)), new Set(Object.keys(OPERE)));
-  const dove = figure.map(k => ({...collocazione(SCHEDE[k].o), k}));
   const epoca = d => EPOCHE.find(e => e.id === d.epoca);
-  const antiche = dove.filter(d => !epoca(d).moderna && !epoca(d).fuori);
-  assert.deepEqual([antiche.length, antiche.filter(d => d.diversa).length], [7, 3]);
-  assert.deepEqual([dove.filter(d => epoca(d).moderna).length, dove.filter(d => epoca(d).fuori).length], [26, 6]);
+  const conta = chiavi => {
+    const dove = chiavi.map(k => collocazione(SCHEDE[k].o));
+    const antiche = dove.filter(d => !epoca(d).moderna && !epoca(d).fuori);
+    const moderne = dove.filter(d => epoca(d).moderna);
+    return [
+      antiche.length,
+      antiche.filter(d => d.diversa).length,
+      moderne.length,
+      dove.filter(d => epoca(d).fuori).length,
+    ];
+  };
+  assert.deepEqual(conta(figure), [7, 3, 26, 6]);
+  assert.deepEqual(conta(cose), [6, 2, 1, 8]);
+  assert.equal(cose.filter(k => /, come /.test(SCHEDE[k].o)).length, 2);
   const nomi =
     /Skanda|Āñjaneya|Vīrabhadra|Garuḍa|Naṭarāja|Trivikrama|Durvāsas|Gorakṣa|Marīci|Matsyendra|Bharadvāja|Hanumān|Virañci|Bhairava|Ananta|Vasiṣṭha|Viśvāmitra|Kaśyapa|Aṣṭāvakra|Kauṇḍinya|Gālava|bheruṇḍa|cakora/;
-  for (const {k} of REP) assert.equal(nomi.test(SCHEDE[k].s), Boolean(mito(k)), k);
+  const animali = /krauñca|setu bandha|setu, ponte|matsya, pesce|kūrma|vajra|ṭiṭṭibha|candra/;
+  for (const {k, f} of REP) {
+    if (FAMIGLIE[f] === 'Marcatori') continue;
+    const m = mito(k);
+    assert.equal(nomi.test(SCHEDE[k].s), Boolean(m && !m.cosa), k);
+    assert.equal(animali.test(SCHEDE[k].s), Boolean(m?.cosa), k);
+  }
 });

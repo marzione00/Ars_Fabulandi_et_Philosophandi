@@ -196,11 +196,16 @@ def test_il_mito_nella_scheda(visita):
     # The lesson gathers all the stories, and its figures lead to the cards.
     p = visita.vai('lezione-mitologia')
     voci = p.locator('#lezione .periods details')
-    assert voci.count() == 23
+    assert voci.count() == 30
     p.get_by_text('I tre passi di Viṣṇu').click()
     voci.first.locator('.gallery a').first.click()
     p.wait_for_selector('#mito')
     assert 'Trivikramāsana' in p.inner_text('#asana h1')
+    # An animal has a story beside its name, and the card says so.
+    p = visita.vai('asana-kurmasana')
+    p.wait_for_function('document.querySelector("#asana h1")?.textContent === "Kūrmāsana"')
+    assert p.inner_text('#mito') == 'Il racconto e il nome'
+    assert 'Il nome indica un animale. ' in p.inner_text('#mito + .note')
     p = visita.vai('asana-tadasana')
     p.wait_for_function('document.querySelector("#asana h1")?.textContent === "Tāḍāsana"')
     assert p.locator('#mito').count() == 0
