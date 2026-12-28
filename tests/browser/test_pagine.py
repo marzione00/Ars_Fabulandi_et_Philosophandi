@@ -210,7 +210,7 @@ def test_sequenze_esaminate(visita):
 def test_lezioni_e_testi(visita):
     p = visita.vai('lezioni')
     lezioni = indirizzi(p, '#indice')
-    assert len(lezioni) == 14
+    assert len(lezioni) == 15
     for k in lezioni:
         visita.vai(k)
         assert p.locator('#lezione .sources a').count() >= 1, k
@@ -262,3 +262,16 @@ def test_le_forze_seguono_la_persona(visita):
     assert 'non è un maestro' in p.inner_text('#avvertenze')
     visita.vai('asana-savasana')
     assert p.locator('.forces').count() == 0
+
+
+def test_i_nomi_antichi_accanto_alle_forme_odierne(visita):
+    p = visita.vai('lezione-nomi-antichi')
+    assert p.locator('.names li').count() == 27
+    assert p.locator('.shifts li').count() == 15
+    # Vajrāsana has been the name of two other forms.
+    vajra = p.locator('.shifts li', has=p.locator('h3', has_text='Vajrāsana'))
+    assert vajra.locator('.form').count() == 3
+    assert p.locator('.graph > svg line').count() == 15
+    p.locator('.names a', has_text='Paryaṅkāsana').click()
+    p.wait_for_selector('#asana h1')
+    assert p.inner_text('#asana h1') == 'Ūrdhva Dhanurāsana'

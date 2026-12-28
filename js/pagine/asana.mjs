@@ -7,10 +7,10 @@ import {REP, FAMIGLIE, SCHEDE, DRSTI, LIVELLI, SERIE, asana, serie} from '../nuc
 import {comeSequenza} from '../nucleo/tempi.mjs';
 import {maiuscola} from '../nucleo/testo.mjs';
 import {BLOCCHI, chiavi} from '../contenuti/blocchi.mjs';
-import {SIGLE} from '../contenuti/lezioni.mjs';
 import {NOTE, movimenti} from '../contenuti/vinyasa.mjs';
 import {sezioneForze} from './forze.mjs';
 import {allaSezione, sezioneMito} from './mito.mjs';
+import {sigle} from './sigle.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
 const CAUTELE = {
@@ -106,13 +106,6 @@ function entrareEUscire(k, componi) {
 }
 
 /* ---------- the facts ---------- */
-const TROVA_SIGLE = new RegExp(
-  `(?<![\\p{L}])(${Object.keys(SIGLE)
-    .sort((a, b) => b.length - a.length)
-    .join('|')})(?![\\p{L}])`,
-  'u',
-);
-const sigle = testo => testo.split(TROVA_SIGLE).map((x, i) => (i % 2 ? h('abbr', {title: SIGLE[x]}, x) : x));
 
 function conteggio([, quanti, posizione]) {
   if (!posizione) return tr`${quanti} in tutto`;

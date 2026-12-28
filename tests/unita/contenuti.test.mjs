@@ -196,7 +196,7 @@ test('la cronologia distribuisce tutte le posizioni, e i numeri della lezione so
     v.find(e => e.id === 'discussa').asana.map(a => a.k),
     ['sukhasana'],
   );
-  assert.equal(v.filter(antica).flatMap(e => e.asana.filter(a => a.diversa)).length, 31);
+  assert.equal(v.filter(antica).flatMap(e => e.asana.filter(a => a.diversa)).length, 32);
   const inPiedi = filtro => v.filter(filtro).flatMap(e => e.asana.filter(a => a.gruppo === 0)).length;
   assert.deepEqual([inPiedi(() => true), inPiedi(antica), inPiedi(e => e.id === 'mysore')], [48, 13, 17]);
   const inPiediDiverse = v.filter(antica).flatMap(e => e.asana.filter(a => a.gruppo === 0 && a.diversa));
@@ -272,4 +272,49 @@ test('i numeri della lezione sul mito sono quelli contati, e nessun nome mitico 
     assert.equal(nomi.test(SCHEDE[k].s), Boolean(m && !m.cosa), k);
     assert.equal(animali.test(SCHEDE[k].s), Boolean(m?.cosa), k);
   }
+});
+
+test('ogni lezione ha un indirizzo proprio', () => {
+  assert.ok(unici(LEZIONI.map(l => l.id)));
+});
+
+test('i nomi antichi della lezione sono quelli delle schede, e i suoi numeri quelli contati', async () => {
+  const {FORME_PERDUTE, NOMI_ANTICHI, componenti, relazione} = await import('../../js/contenuti/nomi.mjs');
+  const {EPOCHE, collocazione} = await import('../../js/contenuti/cronologia.mjs');
+  const antica = parte => {
+    const e = EPOCHE.find(x => x.id === collocazione(parte).epoca);
+    return !e.moderna && !e.fuori;
+  };
+  for (const x of NOMI_ANTICHI) {
+    assert.ok(esiste(x.forma) && (!x.oggi || esiste(x.oggi)) && Boolean(x.senso) !== Boolean(x.oggi), x.antico);
+    if (x.oggi) assert.equal(REP.find(a => a.k === x.oggi).n, x.antico);
+  }
+  const perdute = new Set(FORME_PERDUTE.map(x => x.k));
+  const spostati = new Set(NOMI_ANTICHI.map(x => x.oggi));
+  const conta = {insieme: 0, forma: 0, altro: 0};
+  for (const {k, f} of REP) {
+    if (f > 10) continue;
+    const parti = (SCHEDE[k].o ?? '')
+      .split(';')
+      .map(x => x.trim())
+      .filter(antica);
+    for (const p of parti) {
+      const nome = /, come (?!altro nome|accosciata)([^,]+)/.exec(p)?.[1];
+      if (nome) {
+        const x = NOMI_ANTICHI.find(y => y.antico === nome && y.forma === k);
+        assert.ok(x, `${k}: ${nome}`);
+        assert.equal(Boolean(x.affine), /forma affine/.test(p), `${k}: ${nome}`);
+      }
+      if (/altra forma/.test(p)) assert.ok(perdute.has(k) || spostati.has(k), k);
+    }
+    const stessaForma = parti.filter(p => !collocazione(p).diversa);
+    if (stessaForma.some(p => !/, come /.test(p))) conta.insieme++;
+    else if (stessaForma.length) conta.forma++;
+    else if (parti.length) conta.altro++;
+  }
+  assert.deepEqual(conta, {insieme: 29, forma: 14, altro: 28});
+  const quanti = x => new Set(relazione().map(c => c[x])).size;
+  const v = componenti();
+  assert.deepEqual([quanti('nome'), quanti('forma'), v.length], [72, 46, 28]);
+  assert.deepEqual([v[0].nomi.size, v[0].forme.size], [9, 7]);
 });

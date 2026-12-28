@@ -291,6 +291,85 @@ body[data-vista='componi'] #sfondo-velo {
   margin: 0 6px 8px;
   text-align: center;
 }
+/* The ancient names and the forms of today */
+.gallery.names li {
+  padding-bottom: 14px;
+}
+.names a {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  max-width: 100%;
+  text-decoration: none;
+}
+.names q {
+  font-size: 0.9rem;
+  line-height: 1.35;
+  color: var(--soft);
+}
+.source {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.source .grade {
+  display: block;
+  width: max-content;
+  margin: 5px auto 0;
+  padding: 0 6px;
+  font-size: 0.72rem;
+}
+.shifts {
+  list-style: none;
+  padding: 0;
+  margin-top: 14px;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+}
+.shifts li {
+  padding: 14px 12px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.shifts h3 {
+  margin: 0 0 8px;
+  text-align: center;
+}
+.forms {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 8px;
+}
+.form {
+  flex: 0 1 112px;
+  min-width: 0;
+  display: grid;
+  justify-items: center;
+  gap: 3px;
+  text-align: center;
+  font-size: 0.85rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.form .k {
+  font: 500 0.75rem var(--mono);
+  color: var(--soft);
+}
+.form svg {
+  display: block;
+  width: 84px;
+  height: 96px;
+  color: var(--gold);
+}
+.forms .arrow {
+  margin-top: 78px;
+  color: var(--cyan);
+  font-size: 1.3rem;
+}
+.graph figcaption svg {
+  width: 1.8em;
+}
 /* Credits */
 .credits {
   max-width: 900px;

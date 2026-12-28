@@ -259,7 +259,8 @@ abbr {
   border: 1px solid var(--line-2);
 }
 #lezione .figures li + li,
-#lezione .gallery li + li {
+#lezione .gallery li + li,
+#lezione .shifts li + li {
   margin-top: 0;
 }
 .figures a {

@@ -1,4 +1,4 @@
-// The lessons. testo: paragraphs, {titolo}, {elenco}, {tabella}, {sigle}, {forze}, {cronologia}, {miti}; figure: shown under the title; sequenza: the ready
+// The lessons. testo: paragraphs, {titolo}, {elenco}, {tabella}, {sigle}, {forze}, {cronologia}, {nomi}, {miti}; figure: shown under the title; sequenza: the ready
 // sequence offered at the end; fonti: [text, address].
 import {traduci} from '../nucleo/lingua.mjs';
 import {RINVII} from './rinvii.mjs';
@@ -412,7 +412,7 @@ export const LEZIONI = traduci([
       {
         elenco: [
           'L’assenza di una fonte dagli elenchi consultati non prova che la posizione fosse sconosciuta, poiché molti manoscritti sono inediti e la pratica può precedere la scrittura.',
-          'Un nome antico può designare una forma diversa. In trentuno casi anteriori al Novecento la fonte descrive un’altra forma, o una soltanto affine, oppure riporta il solo nome, e l’elenco lo segnala.',
+          'Un nome antico può designare una forma diversa. In trentadue casi anteriori al Novecento la fonte descrive un’altra forma, o una soltanto affine, oppure riporta il solo nome, e l’elenco lo segnala.',
           'Per la scuola di Mysore e per Light on Yoga la data indica la presenza della posizione nell’opera, senza attribuirne l’invenzione all’autore.',
           'Per Trivikramāsana sono note anche statue di danza datate fra il XIII e il XVIII secolo, estranee allo yoga.',
           'Il computo comprende i trattati di yoga e i testi che ne espongono le sedute. Il canone jaina nomina già nel III o nel IV secolo, nello Sthānāṅgasūtra, alcune posture ascetiche, fra le quali vīrāsana e l’accosciata.',
@@ -440,6 +440,37 @@ export const LEZIONI = traduci([
       RINVII.indice,
       F.elenco,
     ],
+  },
+  {
+    id: 'nomi-antichi',
+    titolo: 'Nomi antichi e forme odierne',
+    sommario: 'La stessa figura sotto nomi diversi, lo stesso nome per figure diverse, e il grafo che ne risulta.',
+    figure: [
+      'urdhva-dhanurasana',
+      'tittibhasana',
+      'bhairavasana',
+      'durvasasana',
+      'akarna-dhanurasana',
+      'baddha-padmasana',
+    ],
+    testo: [
+      'La [[#lezione-cronologia|cronologia]] attribuisce a ogni posizione la più antica fonte registrata, e una difficoltà rimane in essa implicita: un trattato trasmette tanto un nome quanto la descrizione di una forma, e nel corso dei secoli l’uno può essersi separato dall’altra. Mālāsana, «la ghirlanda», designa nella Haṭhābhyāsapaddhati l’equilibrio sulle braccia oggi detto Ṭiṭṭibhāsana, mentre l’accosciata che porta attualmente quel nome ha il proprio corrispettivo, nello Śrītattvanidhi, in Kāñcyāsana, «la cintura».',
+      {titolo: 'La stessa forma, un altro nome'},
+      'Le figure seguenti sono quelle odierne, ciascuna accompagnata dal nome che ne dà la fonte antica. Alcuni nomi si equivalgono, come Lāṅgalāsana e Halāsana, nei quali due parole diverse designano l’aratro; altri conservano un’immagine ormai abbandonata, come Paryaṅkāsana, «il giaciglio», per l’arco sulle mani e sui piedi, o Aṅkuśāsana, «il pungolo», lo strumento con il quale si guida l’elefante.',
+      {nomi: 'sinonimi'},
+      {titolo: 'Lo stesso nome, un’altra forma'},
+      'Il caso opposto è più insidioso, poiché l’identità del nome induce a supporre una continuità che la descrizione smentisce. A sinistra compare la forma alla quale la fonte antica riferisce il nome, a destra quella che lo porta oggi. I due usi possono inoltre avere convissuto, come accade per Padmāsana, che la Haṭhapradīpikā descrive tanto con le mani agli alluci, dietro la schiena, quanto con le mani in grembo.',
+      {nomi: 'omonimi'},
+      'Per altre posizioni la forma antica è priva di una figura nel repertorio, e se ne riporta la sola descrizione.',
+      {nomi: 'perdute'},
+      {titolo: 'Una relazione fra due insiemi'},
+      'La tradizione stabilisce fra l’insieme dei nomi e quello delle forme una relazione, ossia un insieme di coppie, che in nessuno dei due versi è una funzione, poiché a un nome possono corrispondere più forme e a una forma più nomi. Una relazione di questo genere si rappresenta con un grafo bipartito, nel quale ogni coppia attestata è un arco che unisce un nome a una forma, e due forme appartengono alla medesima componente connessa quando si può passare dall’una all’altra percorrendo gli archi. Le coppie raccolte in questa pagina, unite a quelle in uso oggi per le stesse figure, comprendono settantadue nomi e quarantasei forme, distribuiti in ventotto componenti. La più ampia riunisce nove nomi e sette forme, tutte sedute, fra le quali il nome Vajrāsana ha designato il loto con le braccia incrociate dietro la schiena, la posizione detta Siddhāsana e la seduta sui talloni.',
+      {nomi: 'grafo'},
+      'Il grafo chiarisce la cautela richiesta dalle datazioni, poiché una data appartiene a un arco, cioè alla coppia formata da un nome e da una forma: essa garantisce che a quell’epoca esistessero l’uno e l’altra, e lascia indeterminato da quanto tempo fossero uniti. Delle settantuno posizioni con una fonte anteriore al Novecento, ventinove sono attestate con il nome e con la forma odierni nella medesima fonte, quattordici nella forma, ma con un altro nome, e per le rimanenti ventotto le fonti offrono una forma affine, una diversa o il solo nome.',
+      {titolo: 'Limiti del confronto'},
+      'Le descrizioni antiche sono brevi, spesso limitate a una frase, e la loro identificazione con una figura odierna è un’interpretazione. Le corrispondenze contrassegnate come affini riguardano forme che concordano nei tratti principali e differiscono in altri, come l’appoggio sui gomiti in Naukāsana o la deambulazione in Pādukāsana. La traduzione dei nomi segue Norman Sjoman per lo Śrītattvanidhi, e James Mallinson e Mark Singleton per gli altri trattati.',
+    ],
+    fonti: [F.roots, RINVII.hap, RINVII.st, F.hyp, F.elenco],
   },
   {
     id: 'mitologia',

@@ -11,6 +11,7 @@ import {apriBlocco} from '../compositore/compositore.mjs';
 import {barreCronologia, elencoCronologia} from './cronologia.mjs';
 import {legendaEsiti, tabellaForze} from './forze.mjs';
 import {elencoMiti} from './mito.mjs';
+import {parteNomi} from './nomi.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
 export const eLezione = id => LEZIONI.some(l => l.id === id);
@@ -69,6 +70,7 @@ const PARTI = {
   forze: () => h('div', {}, tabellaForze(), h('h2', {}, tr`Significato dei giudizi`), legendaEsiti()),
   cronologia: x => (x === 'barre' ? barreCronologia() : elencoCronologia()),
   miti: elencoMiti,
+  nomi: parteNomi,
   sigle: () =>
     h(
       'dl',
