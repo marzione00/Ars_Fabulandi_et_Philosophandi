@@ -336,7 +336,7 @@ A ogni modifica di `main`, `.github/workflows/controlli.yml` esegue tutti i cont
 
 ### Aggiungere o correggere una datazione
 
-La cronologia si ricava dal campo delle attestazioni in `tools/schede.txt`: ogni sigla appartiene a un periodo di `js/contenuti/cronologia.mjs`, e le parole «altra forma», «forma affine», «solo nome» e «altro nome» segnalano una fonte che non descrive la forma attuale. Una sigla nuova va aggiunta a `SIGLE` e al suo periodo; i numeri scritti nella lezione sono controllati da `tests/unita/contenuti.test.mjs`.
+La cronologia si ricava dal campo delle attestazioni in `tools/schede.txt`: ogni sigla appartiene a un periodo di `js/contenuti/cronologia.mjs`, e le parole «altra forma», «forma affine», «solo nome» e «altro nome» segnalano una fonte che non descrive la forma attuale. Una sigla nuova va aggiunta a `SIGLE` e al suo periodo; i numeri scritti nella lezione sono controllati da `tests/unita/contenuti.test.mjs`. Un elenco riassuntivo, come la voce «List of asanas» di Wikipedia, è un punto di partenza insufficiente: prima di scrivere che una posizione è assente da un'epoca si consultano gli elenchi completi indicati in `js/contenuti/rinvii.mjs` (Haṭhābhyāsapaddhati, Śrītattvanidhi, Yoga Makaranda e Yogāsanagaḷu, Light on Yoga) e l'antologia Roots of Yoga.
 
 ### Aggiungere un mito
 

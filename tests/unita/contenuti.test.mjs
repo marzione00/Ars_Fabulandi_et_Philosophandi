@@ -185,21 +185,29 @@ test('la cronologia distribuisce tutte le posizioni, e i numeri della lezione so
   );
   assert.equal(
     quante(e => !e.fuori),
-    151,
+    170,
   );
-  assert.equal(quante(antica), 53);
+  assert.equal(quante(antica), 71);
   assert.equal(
     quante(e => e.id === 'assente'),
-    61,
+    42,
   );
   assert.deepEqual(
     v.find(e => e.id === 'discussa').asana.map(a => a.k),
     ['sukhasana'],
   );
-  assert.equal(v.filter(antica).flatMap(e => e.asana.filter(a => a.diversa)).length, 13);
+  assert.equal(v.filter(antica).flatMap(e => e.asana.filter(a => a.diversa)).length, 31);
   const inPiedi = filtro => v.filter(filtro).flatMap(e => e.asana.filter(a => a.gruppo === 0)).length;
-  assert.deepEqual([inPiedi(() => true), inPiedi(antica), inPiedi(e => e.id === 'mysore')], [48, 7, 20]);
-  assert.ok(v[0].asana.every(a => a.gruppo === 1) && v[0].asana.length === 5);
+  assert.deepEqual([inPiedi(() => true), inPiedi(antica), inPiedi(e => e.id === 'mysore')], [48, 13, 17]);
+  const inPiediDiverse = v.filter(antica).flatMap(e => e.asana.filter(a => a.gruppo === 0 && a.diversa));
+  assert.equal(inPiediDiverse.length, 8);
+  // The seats of the commentary on the Yogasūtra: five, and two that share the name alone.
+  assert.deepEqual(
+    [false, true].map(d => v[0].asana.filter(a => a.diversa === d).length),
+    [5, 2],
+  );
+  const nellaPaddhati = v.find(e => e.id === 'xviii').asana.filter(a => !/GhS/.test(SCHEDE[a.k].o));
+  assert.equal(nellaPaddhati.length, 18);
 });
 
 test('ogni mito appartiene a schede esistenti e rinvia ai passi da cui è tratto', async () => {
@@ -239,9 +247,22 @@ test('i numeri della lezione sul mito sono quelli contati, e nessun nome mitico 
       dove.filter(d => epoca(d).fuori).length,
     ];
   };
-  assert.deepEqual(conta(figure), [7, 3, 26, 6]);
-  assert.deepEqual(conta(cose), [6, 2, 1, 8]);
-  assert.equal(cose.filter(k => /, come /.test(SCHEDE[k].o)).length, 2);
+  assert.deepEqual(conta(figure), [9, 6, 26, 4]);
+  assert.deepEqual(conta(cose), [7, 4, 5, 3]);
+  // The names, each of which counts once, that a source earlier than the twentieth century already bears.
+  const antico = k =>
+    (SCHEDE[k].o ?? '').split(';').some(parte => {
+      const e = epoca(collocazione(parte));
+      return !e.moderna && !e.fuori && !/, come (?!altro nome)/.test(parte);
+    });
+  const nomiAntichi = cosa => MITI.filter(m => Boolean(m.cosa) === cosa).map(m => m.figure.some(antico));
+  assert.deepEqual(
+    [false, true].map(c => [nomiAntichi(c).filter(Boolean).length, nomiAntichi(c).length]),
+    [
+      [7, 23],
+      [5, 7],
+    ],
+  );
   const nomi =
     /Skanda|Āñjaneya|Vīrabhadra|Garuḍa|Naṭarāja|Trivikrama|Durvāsas|Gorakṣa|Marīci|Matsyendra|Bharadvāja|Hanumān|Virañci|Bhairava|Ananta|Vasiṣṭha|Viśvāmitra|Kaśyapa|Aṣṭāvakra|Kauṇḍinya|Gālava|bheruṇḍa|cakora/;
   const animali = /krauñca|setu bandha|setu, ponte|matsya, pesce|kūrma|vajra|ṭiṭṭibha|candra/;

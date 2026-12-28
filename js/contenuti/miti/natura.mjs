@@ -1,4 +1,6 @@
 // The stories of animals, of the moon and of things whose names some asanas bear. The fields are explained in ../miti.mjs.
+import {RINVII} from '../rinvii.mjs';
+
 export const NATURA = [
   {
     opera: 'ram',
@@ -13,7 +15,7 @@ export const NATURA = [
       ['Vālmīki', 'veggente, autore del poema'],
       ['Brahmā', 'dio creatore'],
     ],
-    nome: 'Il nome è fra i più antichi. Il commento agli Yogasūtra, fra il IV e il V secolo, menziona la seduta del krauñca, che il Vivaraṇa, nell’VIII, invita a intendere per somiglianza con l’uccello, senza descriverla. La Haṭhābhyāsapaddhati, nel XVIII, e lo Śrītattvanidhi, nel XIX, chiamano invece Krauñcāsana esercizi con la corda, nei quali i denti sorreggono un peso o la corda stessa, e la forma attuale è documentata nel Novecento. Krauñca è inoltre il monte che Skanda spacca con le proprie frecce, cosicché il termine rinvia a più di un’immagine.',
+    nome: 'Il nome è fra i più antichi. Il commento agli Yogasūtra, fra il IV e il V secolo, menziona la seduta del krauñca, che il Vivaraṇa, nell’VIII, invita a intendere per somiglianza con l’uccello, senza descriverla. La Haṭharatnāvalī, nel XVII, lo comprende fra le ottantaquattro posizioni; la Haṭhābhyāsapaddhati, nel XVIII, e lo Śrītattvanidhi, nel XIX, chiamano invece Krauñcāsana la salita lungo due corde con un peso trattenuto fra i denti, e la forma attuale è documentata nel Novecento. Krauñca è inoltre il monte che Skanda spacca con le proprie frecce, cosicché il termine rinvia a più di un’immagine.',
     fonti: [
       [
         'Rāmāyaṇa, I, canto 2, traduzione di R. T. H. Griffith, Project Gutenberg',
@@ -21,10 +23,11 @@ export const NATURA = [
       ],
       ['Mahābhārata, III, sezione 224, per il monte Krauñca', 'https://sacred-texts.com/hin/m03/m03224.htm'],
       [
-        'J. Mallinson, M. Singleton, Roots of Yoga, 2017, passi 3.2 e 3.14',
+        'J. Mallinson, M. Singleton, Roots of Yoga, 2017, passi 3.2, 3.11 e 3.14',
         'https://www.penguin.co.uk/books/254332/roots-of-yoga-by-james-mallinson-mark-singleton/9780241253045',
       ],
       ['Voce «Kraunchasana», Wikipedia', 'https://en.wikipedia.org/wiki/Kraunchasana'],
+      RINVII.st,
     ],
   },
   {
@@ -41,7 +44,7 @@ export const NATURA = [
       ['Nala', 'costruttore del ponte'],
       ['Viśvakarman', 'artefice divino, padre di Nala'],
     ],
-    nome: 'Il poema stesso chiama l’impresa setubandhana, e Setubandha, «costruzione del ponte», è il titolo con il quale è noto un poema pracrito del V secolo sul medesimo argomento, attribuito a Pravarasena. Il termine conserva tuttavia il significato comune, sufficiente a descrivere l’arco del corpo sorretto alle due estremità. Lo Śrītattvanidhi, nel XIX secolo, raffigura la forma che segue la candela con il nome di Kāmapīṭhāsana.',
+    nome: 'Il poema stesso chiama l’impresa setubandhana, e Setubandha, «costruzione del ponte», è il titolo con il quale è noto un poema pracrito del V secolo sul medesimo argomento, attribuito a Pravarasena. Il termine conserva tuttavia il significato comune, sufficiente a descrivere l’arco del corpo sorretto alle due estremità. Lo Śrītattvanidhi, nel XIX secolo, raffigura la forma che segue la candela con il nome di Kāmapīṭhāsana, mentre Setu Bandhāsana figura nella tavola che Krishnamacharya pubblica a Mysore nel 1941.',
     fonti: [
       [
         'Rāmāyaṇa, VI, canto 22, traduzione di R. T. H. Griffith, 1870–1874',
@@ -56,6 +59,7 @@ export const NATURA = [
         'https://jainqq.org/pagetext/Setubandha/001384/36',
       ],
       ['Voce «Setu Bandha Sarvangasana», Wikipedia', 'https://en.wikipedia.org/wiki/Setu_Bandha_Sarvangasana'],
+      RINVII.mysore,
     ],
   },
   {
@@ -70,7 +74,7 @@ export const NATURA = [
     personaggi: [['Manu', 'progenitore degli uomini']],
     versioni:
       'L’identità del pesce varia con l’epoca dei testi. Nello Śatapathabrāhmaṇa, che conserva la redazione più antica, l’animale tace il proprio nome; nel Mahābhārata si rivela come Brahmā, e nel Bhāgavatapurāṇa è una discesa di Viṣṇu, secondo la versione divenuta consueta, che ne fa il primo degli avatāra.',
-    nome: 'Nel XVIII secolo il nome designa due forme lontane fra loro: la Gheraṇḍasaṃhitā descrive una posizione supina con le gambe nel loto e il capo cinto dai gomiti, mentre la Haṭhābhyāsapaddhati prescrive un sollevamento ripetuto del corpo prono. Il riferimento all’animale è sufficiente a spiegarlo, e la dedica all’avatāra, frequente nell’insegnamento odierno, manca nei trattati. Matsya Krīḍāsana, «il pesce che guizza», è una forma di riposo assente dagli elenchi consultati.',
+    nome: 'Nel XVIII secolo il nome designa due forme lontane fra loro: la Gheraṇḍasaṃhitā descrive una posizione supina con le gambe nel loto e il capo cinto dai gomiti, mentre la Haṭhābhyāsapaddhati prescrive un sollevamento ripetuto del corpo prono. Il riferimento all’animale è sufficiente a spiegarlo, e la dedica all’avatāra, frequente nell’insegnamento odierno, manca nei trattati. Matsya Krīḍāsana, «il gioco del pesce», è una forma di riposo assente dagli elenchi consultati.',
     fonti: [
       ['Mahābhārata, III, sezione 186, traduzione di K. M. Ganguli', 'https://sacred-texts.com/hin/m03/m03186.htm'],
       [
@@ -141,9 +145,10 @@ export const NATURA = [
       ['Indra', 're degli dèi'],
       ['Vṛtra', 'avversario degli dèi'],
     ],
-    nome: 'Nei trattati il termine, che designa tanto la folgore quanto il diamante, qualifica la saldezza della seduta. La Haṭhapradīpikā, nel XV secolo, riferisce che alcuni maestri chiamano Vajrāsana la posizione Siddhāsana, mentre la Gheraṇḍasaṃhitā, nel XVIII, prescrive di rendere le gambe simili a un vajra, con i piedi ai lati del bacino, indicazione compatibile tanto con la seduta sui talloni, alla quale il nome è oggi riservato, quanto con quella fra i talloni, detta Vīrāsana. Il veggente, con il nome di Dadhīci, compare anche nel racconto di Vīrabhadra, nel quale ammonisce Dakṣa.',
+    nome: 'Il termine designa tanto la folgore quanto il diamante, e nella fonte più antica fra quelle consultate, lo Yogaśāstra di Hemacandra, fra l’XI e il XII secolo, il legame fra il nome e la forma è esplicito: a gambe incrociate nel loto, le braccia passano dietro la schiena, disposte in croce al modo di un vajra, e le mani afferrano gli alluci, figura oggi detta Baddha Padmāsana. La Haṭhapradīpikā, nel XV secolo, riferisce che alcuni maestri chiamano Vajrāsana la posizione Siddhāsana, mentre la Gheraṇḍasaṃhitā, nel XVIII, prescrive di rendere le gambe simili a un vajra, con i piedi ai lati del bacino, indicazione compatibile tanto con la seduta sui talloni, alla quale il nome è oggi riservato, quanto con quella fra i talloni, detta Vīrāsana. Il veggente, con il nome di Dadhīci, compare anche nel racconto di Vīrabhadra, nel quale ammonisce Dakṣa.',
     fonti: [
       ['Mahābhārata, III, sezione 100, traduzione di K. M. Ganguli', 'https://sacred-texts.com/hin/m03/m03100.htm'],
+      ['Mahābhārata, III, sezione 101, la morte di Vṛtra', 'https://sacred-texts.com/hin/m03/m03101.htm'],
       ['Ṛgveda, I, 84, traduzione di R. T. H. Griffith, 1896', 'https://sacred-texts.com/hin/rigveda/rv01084.htm'],
       [
         'Haṭhapradīpikā, I, edizione critica in rete, università di Oxford e Marburgo',
@@ -152,6 +157,10 @@ export const NATURA = [
       [
         'Gheraṇḍasaṃhitā, II, 12, testo sanscrito, GRETIL',
         'https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/yoga/ghers_bu.htm',
+      ],
+      [
+        'J. Mallinson, M. Singleton, Roots of Yoga, 2017, passo 3.5, per la Vajrāsana di Hemacandra',
+        'https://www.penguin.co.uk/books/254332/roots-of-yoga-by-james-mallinson-mark-singleton/9780241253045',
       ],
       ['Voce «Vajrasana (yoga)», Wikipedia', 'https://en.wikipedia.org/wiki/Vajrasana_(yoga)'],
     ],
@@ -170,10 +179,14 @@ export const NATURA = [
       ['Dakṣa', 'padre delle ventisette spose'],
       ['Rohiṇī', 'la sposa prediletta'],
     ],
-    nome: 'Il nome descrive una figura, la mezza luna, e il racconto riguarda l’astro. Le fonti lo attribuiscono inoltre a posizioni diverse: lo Śrītattvanidhi, nel XIX secolo, a quella oggi detta Vṛkṣāsana, la scuola di Sivananda all’affondo Āñjaneyāsana, e Light on Yoga, nel 1966, all’equilibrio laterale qui raffigurato, dal quale deriva la variante in torsione.',
+    nome: 'Il nome descrive una figura, la mezza luna, e il racconto riguarda l’astro. Una «mezza luna», ardhacandra, priva di descrizione, figura già fra le otto sedute raccomandate per la meditazione dalla Niśvāsatattvasaṃhitā, forse il più antico dei tantra conservati, del V o del VI secolo. Le fonti successive attribuiscono il nome a posizioni diverse: lo Śrītattvanidhi, nel XIX secolo, a quella oggi detta Vṛkṣāsana, la scuola di Sivananda all’affondo Āñjaneyāsana, e Light on Yoga, nel 1966, all’equilibrio laterale qui raffigurato, dal quale deriva la variante in torsione.',
     fonti: [
       ['Mahābhārata, IX, sezione 35, traduzione di K. M. Ganguli', 'https://sacred-texts.com/hin/m09/m09035.htm'],
       ['Voce «Ardha Chandrasana», Wikipedia', 'https://en.wikipedia.org/wiki/Ardha_Chandrasana'],
+      [
+        'J. Mallinson, M. Singleton, Roots of Yoga, 2017, passo 3.3',
+        'https://www.penguin.co.uk/books/254332/roots-of-yoga-by-james-mallinson-mark-singleton/9780241253045',
+      ],
     ],
   },
   {
@@ -182,7 +195,7 @@ export const NATURA = [
     figure: ['tittibhasana', 'tittibhasana-b'],
     titolo: 'La ṭiṭṭibha che sfida l’oceano',
     racconto: [
-      'Il Pañcatantra narra di una coppia di ṭiṭṭibha, piccoli uccelli di riva, che vive presso il mare. La femmina teme la marea del plenilunio e chiede un luogo più sicuro per le uova; il maschio, persuaso che l’oceano non oserà recargli offesa, la trattiene, e il mare, incuriosito da tanta superbia, porta via il nido per mettere alla prova chi la ostenta.',
+      'Il Pañcatantra narra di una coppia di ṭiṭṭibha, piccoli uccelli di riva, che vive presso il mare. La femmina teme la marea del plenilunio e chiede un luogo più sicuro per le uova; il maschio, persuaso che l’oceano non oserà recargli offesa, la trattiene, e il mare, incuriosito da tanta superbia, sottrae le uova per mettere alla prova chi la ostenta.',
       'Gli uccelli riuniti riconoscono di non poter prosciugare le acque e si appellano a Garuḍa, loro signore, il quale rifiuta a Viṣṇu i propri servigi finché l’offesa non sia riparata. Il dio punta contro il mare una freccia di fuoco, e l’oceano, intimorito, restituisce le uova. La favola insegna a valutare la forza di un avversario, comprese le sue alleanze, prima di sfidarlo, e a non abbandonare un’impresa giusta.',
     ],
     personaggi: [
@@ -190,13 +203,14 @@ export const NATURA = [
       ['Garuḍa', 're degli uccelli'],
       ['Viṣṇu', 'il dio servito da Garuḍa'],
     ],
-    nome: 'Nel medesimo passo l’oceano cita un proverbio, secondo il quale la ṭiṭṭibha riposa con le zampe levate, per timore che il cielo precipiti. L’immagine si accorda con la forma, nella quale le gambe si protendono lontano dal suolo, e offre un riscontro testuale che manca alla resa «lucciola», diffusa dai manuali moderni. Manca tuttavia una fonte che colleghi il proverbio alla posizione, raffigurata nel XIX secolo dallo Śrītattvanidhi con il nome di Mālāsana.',
+    nome: 'Nel medesimo passo l’oceano cita un proverbio, secondo il quale la ṭiṭṭibha riposa con le zampe levate, per timore che il cielo precipiti. L’immagine si accorda con la forma, nella quale le gambe si protendono lontano dal suolo, e offre un riscontro testuale che manca alla resa «lucciola», diffusa dai manuali moderni. Manca tuttavia una fonte che colleghi il proverbio alla posizione, descritta già nel XVIII secolo dalla Haṭhābhyāsapaddhati, e poi dallo Śrītattvanidhi, con il nome di Mālāsana.',
     fonti: [
       [
         'Pañcatantra, I, la coppia di ṭiṭṭibha, testo sanscrito, GRETIL',
         'https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/5_poetry/4_narr/vispancu.htm',
       ],
       ['Voce «Tittibhasana», Wikipedia', 'https://en.wikipedia.org/wiki/Tittibhasana'],
+      RINVII.hap,
     ],
   },
 ];

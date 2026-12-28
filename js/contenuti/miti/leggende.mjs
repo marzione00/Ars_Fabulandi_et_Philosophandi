@@ -1,4 +1,6 @@
 // The legends of the nāthas, the fables and the images of the poets. The fields are explained in ../miti.mjs.
+import {RINVII} from '../rinvii.mjs';
+
 export const LEGGENDE = [
   {
     opera: 'nath',
@@ -69,13 +71,14 @@ export const LEGGENDE = [
     personaggi: [['bhāruṇḍa', 'l’uccello con un ventre e due colli']],
     versioni:
       'Con il nome di Gaṇḍabheruṇḍa l’uccello assume nella tradizione viṣṇuita un rango divino: è la forma in cui Narasiṃha, l’avatāra dal volto leonino, affronta Śarabha, manifestazione di Śiva, in un episodio che riflette la rivalità fra i due culti. La figura compare sulle monete di Vijayanagara e nei templi del Karnataka, e fu adottata come emblema dai sovrani di Mysore.',
-    nome: 'Gaṇḍa Bheruṇḍāsana è descritta in Light on Yoga, nel 1966. La circostanza che B. K. S. Iyengar si sia formato a Mysore, nella scuola di Krishnamacharya protetta dai sovrani che portavano l’uccello come insegna, rende plausibile un legame con l’emblema, del quale tuttavia manca una testimonianza.',
+    nome: 'Gaṇḍa Bheruṇḍāsana figura nello Yoga Makaranda di Krishnamacharya, del 1934, e B. K. S. Iyengar, suo allievo, la descrive in Light on Yoga. La circostanza che il nome compaia proprio a Mysore, in una scuola protetta dai sovrani che portavano l’uccello come insegna, rende plausibile un legame con l’emblema, del quale tuttavia manca una testimonianza.',
     fonti: [
       [
         'Pañcatantra, V, racconto 13, testo sanscrito, GRETIL',
         'https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/5_poetry/4_narr/vispancu.htm',
       ],
       ['Voce «Gandabherunda», Wikipedia', 'https://en.wikipedia.org/wiki/Gandabherunda'],
+      RINVII.mysore,
     ],
   },
   {
@@ -90,7 +93,7 @@ export const LEGGENDE = [
       ['cakora', 'pernice che si nutre di luce lunare'],
       ['Mandāravatī', 'la giovane contesa dai tre brahmani'],
     ],
-    nome: 'Cakorāsana è descritta in Light on Yoga, nel 1966, e manca negli elenchi anteriori consultati. Le fonti tacciono sulla ragione del nome, e l’accostamento fra la gamba levata verso l’alto e l’uccello che contempla la luna rimane un’ipotesi.',
+    nome: 'Cakorāsana compare nello Yoga Makaranda di Krishnamacharya, del 1934, e poi in Light on Yoga. Le fonti tacciono sulla ragione del nome, e l’accostamento fra la gamba levata verso l’alto e l’uccello che contempla la luna rimane un’ipotesi.',
     fonti: [
       [
         'Kathāsaritsāgara, XII, 9, 11, testo sanscrito, GRETIL',
@@ -100,6 +103,7 @@ export const LEGGENDE = [
         'Gītagovinda, I, 23, testo sanscrito, GRETIL',
         'https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/5_poetry/2_kavya/jaygit1u.htm',
       ],
+      RINVII.mysore,
     ],
   },
 ];

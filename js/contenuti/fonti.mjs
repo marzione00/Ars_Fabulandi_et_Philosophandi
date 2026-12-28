@@ -14,6 +14,12 @@ export const FONTI = traduci([
         null,
       ],
       [
+        'Niśvāsatattvasaṃhitā',
+        'V o VI secolo',
+        'Fra i più antichi tantra conservati, nomina otto sedute per la meditazione, una delle quali è detta mezza luna.',
+        null,
+      ],
+      [
         'Vimānārcanākalpa',
         'X secolo',
         'La più antica attestazione finora individuata di una posizione diversa dalla seduta, Mayūrāsana.',
@@ -145,11 +151,12 @@ export const FONTI = traduci([
         'https://terebess.hu/english/Yoga-Makaranda.pdf',
       ],
       [
-        'Theos Bernard, Hatha Yoga',
-        '1944',
-        'Il resoconto illustrato di un praticante occidentale, più antica fonte registrata per Karṇapīḍāsana.',
-        null,
+        'T. Krishnamacharya, Yogāsanagaḷu',
+        '1941',
+        'Il secondo manuale, con una tavola delle āsana in tre gruppi di difficoltà crescente.',
+        'https://grimmly1997.blogspot.com/p/yogasanagalu-translation-project.html',
       ],
+      ['Theos Bernard, Hatha Yoga', '1944', 'Il resoconto illustrato di un praticante occidentale.', null],
       [
         'B. K. S. Iyengar, Light on Yoga',
         '1966',

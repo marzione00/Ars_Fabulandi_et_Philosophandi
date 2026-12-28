@@ -6,6 +6,7 @@ import {traduci} from '../nucleo/lingua.mjs';
 // that the attestation uses in the place of a source. Of two periods named in the same attestation the first in this list counts.
 export const EPOCHE = traduci([
   {id: 'iv', quando: 'IV–V secolo', opere: 'Pātañjalayogaśāstra', sigle: ['PYŚ']},
+  {id: 'vi', quando: 'V–VI secolo', opere: 'Niśvāsatattvasaṃhitā', sigle: ['NTS']},
   {id: 'x', quando: 'X secolo', opere: 'Vimānārcanākalpa', sigle: ['V']},
   {id: 'xii', quando: 'XI–XII secolo', opere: 'Yogaśāstra di Hemacandra, con il commento', sigle: ['YŚ']},
   {
@@ -29,9 +30,9 @@ export const EPOCHE = traduci([
   },
   {
     id: 'iyengar',
-    quando: '1944–1966',
-    opere: 'Hatha Yoga di Theos Bernard, Light on Yoga di B. K. S. Iyengar',
-    sigle: ['TB', 'LoY'],
+    quando: '1966',
+    opere: 'Light on Yoga di B. K. S. Iyengar',
+    sigle: ['LoY'],
     moderna: true,
   },
   {
@@ -67,7 +68,7 @@ export function collocazione(attestazione = '') {
 /** The groups of the drawing, by family: standing, seated, all the others. */
 export const GRUPPO = f => (f < 2 ? 0 : f === 2 ? 1 : 2);
 export const GRUPPI_CRONOLOGIA = traduci(['In piedi e in equilibrio', 'Sedute e loto', 'Tutte le altre']);
-/** Every period with its asanas: [{...epoca, asana: [{k, gruppo, diversa}]}]. */
+/** Every period in which some asana is first attested: [{...epoca, asana: [{k, gruppo, diversa}]}]. */
 export function cronologia() {
   const v = new Map(EPOCHE.map(e => [e.id, {...e, asana: []}]));
   for (const a of REP) {
@@ -75,5 +76,5 @@ export function cronologia() {
     const {epoca, diversa} = collocazione(SCHEDE[a.k].fonti);
     v.get(epoca).asana.push({k: a.k, gruppo: GRUPPO(a.f), diversa});
   }
-  return [...v.values()];
+  return [...v.values()].filter(e => e.asana.length);
 }

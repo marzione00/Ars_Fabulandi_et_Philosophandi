@@ -1,6 +1,7 @@
 // The lessons. testo: paragraphs, {titolo}, {elenco}, {tabella}, {sigle}, {forze}, {cronologia}, {miti}; figure: shown under the title; sequenza: the ready
 // sequence offered at the end; fonti: [text, address].
 import {traduci} from '../nucleo/lingua.mjs';
+import {RINVII} from './rinvii.mjs';
 
 const F = {
   elenco: [
@@ -371,12 +372,12 @@ export const LEZIONI = traduci([
     testo: [
       'Negli Yogasūtra di Patañjali l’āsana è definita in tre parole, sthira-sukham āsanam, la posizione è stabile e comoda (II, 46), con riferimento alla seduta per la meditazione. Il commento che accompagna i sūtra nomina dodici sedute, fra cui Padmāsana, Vīrāsana, Bhadrāsana, Svastikāsana e Daṇḍāsana, descritte poi nel Vivaraṇa dell’VIII secolo. Interpreti moderni come B. K. S. Iyengar estendono la definizione a ogni posizione, lettura che appartiene alla storia della pratica più che a quella del testo.',
       'La più antica posizione diversa dalla seduta finora individuata fra le āsana dello yoga è Mayūrāsana, il pavone, attestata nella Vimānārcanākalpa, del X secolo, mentre lo Yogaśāstra di Hemacandra, dell’XI o del XII, descrive una verticale sulla testa sotto il nome di Duryodhanāsana. Lo haṭhayoga comincia con un repertorio minimo, poiché il Vivekamārtaṇḍa, del XIII secolo, insegna due sole āsana; la Haṭhapradīpikā, del XV, ne descrive quindici, otto delle quali diverse dalla seduta; la Haṭharatnāvalī, del XVII, riporta un elenco di ottantaquattro nomi, numero di valore simbolico; la Gheraṇḍasaṃhitā, del XVIII, si limita a trentadue, e la Haṭhābhyāsapaddhati ne raccoglie centododici.',
-      'La maggior parte delle posizioni in piedi è priva di attestazioni nello haṭhayoga anteriore al Novecento, con poche eccezioni, fra le quali Vṛkṣāsana, descritta nella Gheraṇḍasaṃhitā, e la semplice stazione eretta dell’ascesi jaina, detta kāyotsarga. Il repertorio attuale si costituisce fra Ottocento e Novecento, nell’incontro fra testi come la Śrītattvanidhi, compilata alla corte di Mysore, la ginnastica internazionale e la didattica di maestri quali Krishnamacharya, e Light on Yoga di B. K. S. Iyengar, del 1966, ne stabilisce nomi e forme per il pubblico internazionale. La [[#lezione-cronologia|cronologia]] espone questi dati posizione per posizione.',
+      'La maggior parte delle posizioni in piedi è priva di attestazioni nello haṭhayoga anteriore al Novecento, con poche eccezioni, fra le quali Vṛkṣāsana, descritta nella Gheraṇḍasaṃhitā, e la semplice stazione eretta dell’ascesi jaina, detta kāyotsarga. Il repertorio attuale si costituisce fra Ottocento e Novecento, nell’incontro fra testi come lo Śrītattvanidhi, compilato alla corte di Mysore, la ginnastica internazionale e la didattica di maestri quali Krishnamacharya, e Light on Yoga di B. K. S. Iyengar, del 1966, ne stabilisce nomi e forme per il pubblico internazionale. La [[#lezione-cronologia|cronologia]] espone questi dati posizione per posizione.',
       {titolo: 'Sigle usate nelle schede'},
       {sigle: true},
-      'La riga «Attestazione» indica le più antiche fonti registrate negli elenchi consultati, riviste sull’antologia di Mallinson e Singleton, dalla quale provengono anche le datazioni, e quando un’āsana ne è assente la sigla LoY segnala soltanto la sua presenza nel libro di Iyengar. Un nome antico può designare una forma diversa da quella attuale, circostanza che le schede riportano quando è indicata dalla fonte; la numerazione delle strofe segue le edizioni correnti e può differire di qualche unità da quella dell’edizione critica.',
+      'La riga «Attestazione» indica le più antiche fonti registrate negli elenchi consultati, riviste sull’antologia di Mallinson e Singleton, dalla quale provengono anche le datazioni, sulle descrizioni della Haṭhābhyāsapaddhati e dello Śrītattvanidhi e sugli elenchi di Krishnamacharya; la sigla LoY segnala la presenza di un’āsana nel libro di Iyengar quando mancano fonti anteriori. Un nome antico può designare una forma diversa da quella attuale, circostanza che le schede riportano quando è indicata dalla fonte; la numerazione delle strofe segue le edizioni correnti e può differire di qualche unità da quella dell’edizione critica.',
     ],
-    fonti: [F.roots, F.hyp, F.ghs, F.hyproj, F.singleton, F.makaranda, F.elenco],
+    fonti: [F.roots, F.hyp, F.ghs, F.hyproj, RINVII.hap, F.singleton, F.makaranda, F.elenco],
   },
   {
     id: 'cronologia',
@@ -386,9 +387,9 @@ export const LEZIONI = traduci([
     testo: [
       'La cronologia ordina le duecentotredici posizioni del repertorio, escluse le tecniche del respiro e i saluti, secondo la più antica fonte che gli elenchi consultati registrano per ciascuna. Una data così ottenuta è un limite superiore, poiché la posizione, purché il nome designi la stessa forma, esisteva al più tardi in quel momento e può essere più antica del testo che la nomina.',
       {cronologia: 'barre'},
-      'Centocinquantuno posizioni hanno una fonte collocabile in un periodo, e fra queste cinquantatré ne hanno una anteriore al Novecento, il cui inizio è segnato nel disegno dalla linea tratteggiata. Sukhāsana compare per la prima volta in un testo di datazione discussa, e per le rimanenti sessantuno gli elenchi non indicano alcuna fonte.',
+      'Centosettanta posizioni hanno una fonte collocabile in un periodo, e fra queste settantuno ne hanno una anteriore al Novecento, il cui inizio è segnato nel disegno dalla linea tratteggiata. Sukhāsana compare per la prima volta in un testo di datazione discussa, e per le rimanenti quarantadue gli elenchi non indicano alcuna fonte.',
       {titolo: 'Dalla seduta al repertorio'},
-      'Il commento agli Yogasūtra enumera dodici sedute, destinate alla meditazione, cinque delle quali sono comprese nel repertorio e ne costituiscono le posizioni più antiche. Fra il X e il XIV secolo si aggiungono altre sedute, i primi appoggi sulle mani, Mayūrāsana e Kukkuṭāsana, la verticale sulla testa, Viparīta Karaṇī e Paścimottānāsana, mentre in seguito il numero delle āsana tende a crescere, pur con differenze notevoli da un testo all’altro, come risulta dal confronto fra le opere.',
+      'Il commento agli Yogasūtra enumera dodici sedute, destinate alla meditazione, cinque delle quali sono comprese nel repertorio e ne costituiscono le posizioni più antiche, mentre quelle del krauñca e del cammello condividono con le āsana odierne soltanto il nome. Fra il X e il XIV secolo si aggiungono altre sedute, i primi appoggi sulle mani, Mayūrāsana e Kukkuṭāsana, la verticale sulla testa, Viparīta Karaṇī e Paścimottānāsana, mentre in seguito il numero delle āsana tende a crescere, pur con differenze notevoli da un testo all’altro, come risulta dal confronto fra le opere.',
       {
         tabella: [
           ['Opera', 'Secolo', 'Āsana'],
@@ -403,14 +404,18 @@ export const LEZIONI = traduci([
       },
       'I conteggi sono quelli proposti da Jason Birch, mentre i secoli seguono Mallinson e Singleton; le due cronologie divergono in alcuni casi, poiché Birch assegna al XV secolo la Śivasaṃhitā, qui collocata nel XIV.',
       {titolo: 'Le posizioni in piedi'},
-      'Delle quarantotto posizioni in piedi e in equilibrio soltanto sette possiedono una fonte anteriore al Novecento, in alcuni casi con riserva: Tāḍāsana, come kāyotsarga, la stazione immobile dell’ascesi jaina; Utkaṭāsana, come accosciata; Adho Mukha Śvānāsana, con il nome di Gajāsana; Vṛkṣāsana, nella Gheraṇḍasaṃhitā; Garuḍāsana, nella stessa opera, ma come posizione seduta; Durvāsāsana e Trivikramāsana, nella Haṭhābhyāsapaddhati, la seconda in altra forma. Venti compaiono negli elenchi con la scuola di Mysore, a partire dagli anni Trenta, fra cui i triangoli e i guerrieri, in accordo con la tesi di Mark Singleton, che attribuisce al Novecento l’origine della maggior parte di esse.',
+      'Delle quarantotto posizioni in piedi e in equilibrio tredici possiedono una fonte anteriore al Novecento, che per otto di esse descrive una forma diversa o soltanto affine, oppure riporta il solo nome. Le altre cinque sono Tāḍāsana, come kāyotsarga, la stazione immobile dell’ascesi jaina; Utkaṭāsana, come accosciata; Vṛkṣāsana, nella Gheraṇḍasaṃhitā; Adho Mukha Śvānāsana e Durvāsāsana, nella Haṭhābhyāsapaddhati, con i nomi di Gajāsana e di Trivikramāsana. Diciassette compaiono con la scuola di Mysore, a partire dagli anni Trenta, fra cui i triangoli e i guerrieri, in accordo con la tesi di Mark Singleton, che attribuisce al Novecento l’origine della maggior parte di esse.',
+      {titolo: 'I manoscritti e la corte di Mysore'},
+      'La Haṭhābhyāsapaddhati, composta probabilmente nel XVIII secolo, occupa in questa storia un posto particolare, poiché lo Śrītattvanidhi, compilato nell’Ottocento alla corte di Mysore, ne riprende le descrizioni. Diciotto posizioni del repertorio vi trovano la fonte più antica, spesso con un altro nome: Ūrdhva Dhanurāsana vi è chiamata Paryaṅkāsana, «il giaciglio», e Ṭiṭṭibhāsana Mālāsana, «la ghirlanda».',
+      'Alla medesima corte insegna Krishnamacharya, che nello Yoga Makaranda, del 1934, e nello Yogāsanagaḷu, del 1941, nomina già numerose posizioni comunemente attribuite a Light on Yoga: il secondo libro le distribuisce in tre gruppi di difficoltà crescente, e l’opera di Iyengar, venticinque anni più tardi, ne precisa la forma e le rende note al pubblico internazionale.',
       {titolo: 'Come leggere le date'},
       {
         elenco: [
           'L’assenza di una fonte dagli elenchi consultati non prova che la posizione fosse sconosciuta, poiché molti manoscritti sono inediti e la pratica può precedere la scrittura.',
-          'Un nome antico può designare una forma diversa. In tredici casi anteriori al Novecento la fonte descrive un’altra forma, o una soltanto affine, oppure riporta il solo nome, e l’elenco lo segnala.',
+          'Un nome antico può designare una forma diversa. In trentuno casi anteriori al Novecento la fonte descrive un’altra forma, o una soltanto affine, oppure riporta il solo nome, e l’elenco lo segnala.',
           'Per la scuola di Mysore e per Light on Yoga la data indica la presenza della posizione nell’opera, senza attribuirne l’invenzione all’autore.',
           'Per Trivikramāsana sono note anche statue di danza datate fra il XIII e il XVIII secolo, estranee allo yoga.',
+          'Il computo comprende i trattati di yoga e i testi che ne espongono le sedute. Il canone jaina nomina già nel III o nel IV secolo, nello Sthānāṅgasūtra, alcune posture ascetiche, fra le quali vīrāsana e l’accosciata.',
           'Il commento agli Yogasūtra è collocato fra il IV e il V secolo secondo Philipp Maas, mentre altri studiosi hanno proposto date diverse.',
         ],
       },
@@ -427,8 +432,12 @@ export const LEZIONI = traduci([
         'P. A. Maas, The Pātañjalayogaśāstra alias the Yogasūtra and the Yogabhāṣya, Sahapedia',
         'https://www.sahapedia.org/patanjalayogasastra-alias-yogasutra-and-yogabhasya',
       ],
+      RINVII.hap,
+      RINVII.st,
       F.singleton,
       F.makaranda,
+      RINVII.mysore,
+      RINVII.indice,
       F.elenco,
     ],
   },
@@ -448,22 +457,19 @@ export const LEZIONI = traduci([
     testo: [
       'Trentanove posizioni del repertorio portano il nome di un dio, di un veggente, di un maestro o di una creatura favolosa. Le rispettive schede ne espongono il racconto, ricondotto a ventitré episodi, con l’indicazione dei passi da cui è tratto e delle versioni divergenti, quando esse modificano il significato della vicenda.',
       {titolo: 'Il racconto e la forma'},
-      'Il mito spiega il nome e lascia aperta l’origine della forma. Delle trentanove posizioni soltanto sette possiedono una fonte anteriore al Novecento, e per tre di esse la fonte descrive una forma diversa o soltanto affine; ventisei compaiono con la scuola di Mysore, in Light on Yoga o in seguito, e per le rimanenti sei gli elenchi consultati non indicano alcuna fonte. Nei trattati di haṭhayoga prevalgono infatti nomi di animali e di oggetti, mentre la consuetudine di intitolare le posizioni ai veggenti vedici e agli eroi dell’epica si afferma, per quanto risulta dagli elenchi, con i maestri del Novecento.',
+      'Il mito spiega il nome e lascia aperta l’origine della forma. Delle trentanove posizioni soltanto nove possiedono una fonte anteriore al Novecento, e per sei di esse la fonte più antica descrive una forma diversa o riporta il solo nome; ventisei compaiono con la scuola di Mysore, in Light on Yoga o in seguito, e per le rimanenti quattro gli elenchi consultati non indicano alcuna fonte. Nei trattati di haṭhayoga prevalgono infatti nomi di animali e di oggetti, mentre la consuetudine di intitolare le posizioni ai veggenti vedici e agli eroi dell’epica si afferma, per quanto risulta dagli elenchi, con Krishnamacharya, nei cui libri del 1934 e del 1941 figura già la maggior parte di tali nomi.',
       'Un caso distinto è costituito dai due maestri dei nātha, Matsyendra e Gorakṣa, che la Haṭhapradīpikā nomina fra i primi conoscitori della disciplina: il nome della posizione indica allora un insegnamento attribuito a un maestro, secondo un uso che precede di secoli la dedica ai personaggi dell’epica.',
       {titolo: 'Gli animali, gli oggetti e la luna'},
-      'Altre quindici posizioni prendono il nome da un animale, da un oggetto o dalla luna, che i testi antichi hanno reso celebri in sette racconti ulteriori: il krauñca, il ponte, il pesce, la tartaruga, la folgore, la luna e la ṭiṭṭibha. Il nome basta qui a descrivere la forma del corpo o una sua qualità, e il racconto ne documenta la risonanza letteraria. La distribuzione delle fonti conferma la differenza fra i due gruppi: sei delle quindici sono attestate prima del Novecento, benché due in una forma diversa e due con un altro nome, in una proporzione più che doppia rispetto alle prime trentanove; una compare in Light on Yoga, e le rimanenti otto, in prevalenza varianti, mancano dagli elenchi consultati.',
+      'Altre quindici posizioni prendono il nome da un animale, da un oggetto o dalla luna, che i testi antichi hanno reso celebri in sette racconti ulteriori: il krauñca, il ponte, il pesce, la tartaruga, la folgore, la luna e la ṭiṭṭibha. Il nome basta qui a descrivere la forma del corpo o una sua qualità, e il racconto ne documenta la risonanza letteraria. La differenza fra i due gruppi si valuta meglio contando i nomi, poiché molte posizioni sono varianti di una sola: cinque dei sette nomi di questo gruppo ricorrono in una fonte anteriore al Novecento, spesso per una forma diversa, contro sette dei ventitré del primo. I numeri sono esigui, e la sproporzione è soltanto indicativa; essa concorda tuttavia con la prevalenza degli animali e degli oggetti nella nomenclatura antica. Fanno eccezione il ponte e la ṭiṭṭibha, le cui forme erano già descritte, ma con altri nomi.',
       {titolo: 'Una genealogia comune'},
       'Molti personaggi appartengono a una medesima trama. Marīci, nato dalla mente di Brahmā, è padre di Kaśyapa, dal quale discendono Garuḍa, i serpenti e, in forma di nano, lo stesso Viṣṇu dei tre passi; Vasiṣṭha è l’avversario di Viśvāmitra, che è a sua volta maestro di Gālava, soccorso da Garuḍa; Ananta, il serpente che sorregge la terra, assiste alla danza di Śiva e rinasce, secondo la leggenda, come Patañjali, al quale sono attribuiti gli Yogasūtra. Dakṣa, il cui sacrificio è distrutto da Vīrabhadra, è anche il suocero che condanna la luna a calare, mentre la maledizione di Durvāsas è, nel Viṣṇupurāṇa, la causa del rimescolamento dell’oceano, al quale la tartaruga presta il dorso. La lettura dei racconti nel loro insieme rende così visibili legami che l’elenco dei nomi nasconde.',
       {titolo: 'I testi e i loro limiti'},
-      'I racconti dell’epica sono tratti dalle traduzioni integrali del Mahābhārata di Kisari Mohan Ganguli e del Rāmāyaṇa di Ralph T. H. Griffith, opere dell’Ottocento di pubblico dominio, e quelli dei Purāṇa dalla versione di Horace Hayman Wilson e dai testi sanscriti dell’archivio GRETIL dell’università di Gottinga. Le traduzioni ottocentesche precedono le edizioni critiche, dalle quali differiscono nella numerazione dei passi e talvolta nel contenuto: per l’episodio di Vīrabhadra, che l’edizione critica relega in appendice, la scheda segnala la circostanza. Le leggende dei nātha, trasmesse soprattutto per via orale, sono invece attinte a opere di consultazione, e la favola della ṭiṭṭibha è riassunta dal testo sanscrito del Pañcatantra.',
+      'I racconti dell’epica sono tratti dalla traduzione integrale del Mahābhārata di Kisari Mohan Ganguli e da quella del Rāmāyaṇa di Ralph T. H. Griffith, che comprende i primi sei libri con l’omissione di alcuni canti, opere dell’Ottocento di pubblico dominio, e quelli dei Purāṇa dalla versione di Horace Hayman Wilson e dai testi sanscriti dell’archivio GRETIL dell’università di Gottinga. Le traduzioni ottocentesche precedono le edizioni critiche, dalle quali differiscono nella numerazione dei passi e talvolta nel contenuto: per l’episodio di Vīrabhadra, che l’edizione critica relega in appendice, la scheda segnala la circostanza. Le leggende dei nātha, trasmesse soprattutto per via orale, sono invece attinte a opere di consultazione, e la favola della ṭiṭṭibha è riassunta dal testo sanscrito del Pañcatantra.',
       {titolo: 'I racconti, opera per opera'},
       {miti: true},
     ],
     fonti: [
-      [
-        'Mahābhārata, traduzione di K. M. Ganguli, 1883–1896, libri I–III, Project Gutenberg',
-        'https://www.gutenberg.org/ebooks/15474',
-      ],
+      ['Mahābhārata, traduzione integrale di K. M. Ganguli, 1883–1896', 'https://sacred-texts.com/hin/maha/index.htm'],
       [
         'Rāmāyaṇa, traduzione di R. T. H. Griffith, 1870–1874, Project Gutenberg',
         'https://www.gutenberg.org/ebooks/24869',
@@ -474,6 +480,7 @@ export const LEZIONI = traduci([
         'https://gretil.sub.uni-goettingen.de/gretil.html',
       ],
       F.roots,
+      RINVII.mysore,
       F.elenco,
     ],
   },
@@ -532,6 +539,7 @@ export const SIGLE = traduci({
   PYŚ: 'Pātañjalayogaśāstra, gli Yogasūtra con il commento, a II, 46',
   PŚV: 'Pātañjalayogaśāstravivaraṇa, VIII secolo',
   AS: 'Ahirbudhnya Saṃhitā, di datazione discussa',
+  NTS: 'Niśvāsatattvasaṃhitā, Nayasūtra 4.14, V o VI secolo',
   V: 'Vimānārcanākalpa, X secolo',
   YŚ: 'Yogaśāstra di Hemacandra, XI o XII secolo',
   VS: 'Vasiṣṭhasaṃhitā, XIII secolo',
@@ -546,7 +554,7 @@ export const SIGLE = traduci({
   HAP: 'Haṭhābhyāsapaddhati, XVIII secolo',
   ŚT: 'Śrītattvanidhi, XIX secolo',
   YS: 'Yogasūtra di Patañjali',
-  TK: 'scuola di T. Krishnamacharya, dagli anni Trenta',
+  TK: 'scuola di T. Krishnamacharya, a Mysore, dagli anni Trenta',
   TB: 'Theos Bernard, Hatha Yoga, 1944',
   LoY: 'B. K. S. Iyengar, Light on Yoga, 1966',
 });

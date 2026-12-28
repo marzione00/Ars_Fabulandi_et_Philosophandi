@@ -1,4 +1,6 @@
 // The myths told in the Veda and in the Purāṇas. The fields are explained in ../miti.mjs.
+import {RINVII} from '../rinvii.mjs';
+
 export const VEDA = [
   {
     opera: 'ved',
@@ -15,7 +17,7 @@ export const VEDA = [
     ],
     versioni:
       'Una nota di Griffith alla propria traduzione ricorda l’interpretazione solare del mito, secondo la quale i tre passi corrispondono al sorgere, al culmine e al tramonto dell’astro.',
-    nome: 'Una figura affine compare fra le statue di danza dei templi, databili dal XIII al XVIII secolo, mentre la Haṭhābhyāsapaddhati, nel XVIII, attribuisce il nome Trivikramāsana alla posizione con la gamba dietro la nuca oggi detta Durvāsāsana. La gamba levata in verticale riproduce il passo che raggiunge il cielo, motivo consueto nella scultura dedicata a questa forma di Viṣṇu; la variante supina è di uso recente.',
+    nome: 'Una figura affine compare fra le statue di danza dei templi, databili dal XIII al XVIII secolo, mentre la Haṭhābhyāsapaddhati, nel XVIII, attribuisce il nome Trivikramāsana alla posizione con la gamba dietro la nuca oggi detta Durvāsāsana. La gamba levata in verticale riproduce il passo che raggiunge il cielo, motivo consueto nella scultura dedicata a questa forma di Viṣṇu; la variante supina è annoverata nel 1941 fra le posizioni insegnate da Krishnamacharya.',
     fonti: [
       ['Ṛgveda, I, 154, traduzione di R. T. H. Griffith, 1896', 'https://sacred-texts.com/hin/rigveda/rv01154.htm'],
       [
@@ -23,6 +25,7 @@ export const VEDA = [
         'https://sacred-texts.com/hin/rama/ry033.htm',
       ],
       ['Voce «Durvasasana», Wikipedia, per i due nomi', 'https://en.wikipedia.org/wiki/Durvasasana'],
+      RINVII.mysore,
     ],
   },
   {
@@ -37,7 +40,7 @@ export const VEDA = [
       ['Indra', 're degli dèi, che istruisce il veggente'],
       ['Sāvitra', 'altare del fuoco che contiene la conoscenza'],
     ],
-    nome: 'Le due Bharadvājāsana sono descritte in Light on Yoga, nel 1966, e gli elenchi consultati tacciono sull’epoca precedente. Il veggente è ricordato nel Mahābhārata come padre di Droṇa, il maestro d’armi, ed è annoverato fra i sette ṛṣi, come Vasiṣṭha, Viśvāmitra e Kaśyapa, ai quali sono intitolate altre posizioni del repertorio.',
+    nome: 'Nella Haṭhābhyāsapaddhati, del XVIII secolo, e nello Śrītattvanidhi, del XIX, il nome Bhāradvājāsana designa un equilibrio sulle mani con le gambe nel loto, che Norman Sjoman intende intitolato a un uccello, il bhāradvāja; le due torsioni qui raffigurate sono documentate nel Novecento, dalla scuola di Krishnamacharya e da Light on Yoga. Il veggente è ricordato nel Mahābhārata come padre di Droṇa, il maestro d’armi, ed è annoverato fra i sette ṛṣi, come Vasiṣṭha, Viśvāmitra e Kaśyapa, ai quali sono intitolate altre posizioni del repertorio.',
     fonti: [
       [
         'Taittirīyabrāhmaṇa, III, 10, 11, riassunto di S. Saxena, Advaita-L',
@@ -47,6 +50,8 @@ export const VEDA = [
         'V. Mani, Purāṇic Encyclopaedia, voce «Bharadvāja», università di Colonia',
         'https://images.dh.uni-koeln.de/sanskrit/pes/pg_123.pdf',
       ],
+      RINVII.st,
+      RINVII.mysore,
     ],
   },
   {
@@ -83,13 +88,14 @@ export const VEDA = [
       ['Brahmā', 'dio creatore'],
       ['Viṣṇu', 'il dio dal quale nasce il loto'],
     ],
-    nome: 'Virañcyāsana è descritta in Light on Yoga, nel 1966, e manca negli elenchi anteriori consultati. Il nome appartiene alla serie delle posizioni intitolate agli dèi e ai veggenti, e il mezzo loto di una delle gambe è il solo elemento che rammenti il racconto, coincidenza priva di conferma nelle fonti.',
+    nome: 'Virañcyāsana è compresa nella tavola che Krishnamacharya pubblica nel 1941, fra le posizioni destinate ai praticanti più esperti, e Light on Yoga ne descrive due forme. Il nome appartiene alla serie delle posizioni intitolate agli dèi e ai veggenti, e il mezzo loto di una delle gambe è il solo elemento che rammenti il racconto, coincidenza priva di conferma nelle fonti.',
     fonti: [
       [
         'Bhāgavatapurāṇa, III, 8, 10–22, testo sanscrito, GRETIL',
         'https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/bhagp/bhp1-12u.htm',
       ],
-      ['B. K. S. Iyengar, Light on Yoga, 1966, voce di Wikipedia', 'https://en.wikipedia.org/wiki/Light_on_Yoga'],
+      RINVII.mysore,
+      RINVII.indice,
     ],
   },
   {
@@ -127,14 +133,14 @@ export const VEDA = [
     titolo: 'La ghirlanda di Durvāsas',
     racconto: [
       'Il Viṣṇupurāṇa presenta Durvāsas come una parte di Śiva che percorre la terra in atteggiamento di folle. Ricevuta in dono da una ninfa una ghirlanda di fiori celesti, egli la offre a Indra, che incontra sull’elefante Airāvata; il dio la depone sul capo dell’animale, il quale, attratto dal profumo, la afferra con la proboscide e la getta a terra.',
-      'Il veggente, offeso, annuncia che la prosperità dei tre mondi andrà perduta come la ghirlanda, e respinge le scuse dichiarando che l’indulgenza appartiene ad altri e che la propria essenza è l’intolleranza. Gli dèi, indeboliti e vinti dagli asura, si rivolgono a Viṣṇu, che prescrive loro di frullare l’oceano di latte per ottenerne l’amṛta: dalla collera di un asceta prende così avvio uno dei grandi miti cosmologici dell’India.',
+      'Il veggente, offeso, annuncia che la prosperità dei tre mondi andrà perduta come la ghirlanda, e respinge le scuse dichiarando che l’indulgenza appartiene ad altri e che la propria essenza è l’intolleranza. Gli dèi, indeboliti e vinti dagli asura, si rivolgono a Viṣṇu, che prescrive loro di rimescolare l’oceano di latte per ottenerne l’amṛta: dalla collera di un asceta prende così avvio uno dei grandi miti cosmologici dell’India.',
     ],
     personaggi: [
       ['Indra', 're degli dèi'],
       ['Airāvata', 'elefante di Indra'],
-      ['Viṣṇu', 'il dio che consiglia di frullare l’oceano'],
+      ['Viṣṇu', 'il dio che consiglia di rimescolare l’oceano'],
     ],
-    nome: 'La Haṭhābhyāsapaddhati descrive la posizione, nel XVIII secolo, con il nome di Trivikramāsana, e il nome attuale compare nello Śrītattvanidhi, nel XIX. Le fonti consultate tacciono sulla scelta del veggente, cosicché ogni accostamento fra la sua indole e la difficoltà della forma rimane una congettura.',
+    nome: 'La Haṭhābhyāsapaddhati, nel XVIII secolo, e lo Śrītattvanidhi, nel XIX, descrivono la posizione con il nome di Trivikramāsana, mentre versioni della figura sono scolpite nei templi del Karnataka e del Tamil Nadu a partire dall’VIII. Il nome attuale compare nello Yoga Makaranda di Krishnamacharya, del 1934. Le fonti consultate tacciono sulla scelta del veggente, cosicché ogni accostamento fra la sua indole e la difficoltà della forma rimane una congettura.',
     fonti: [
       ['Viṣṇupurāṇa, I, 9, traduzione di H. H. Wilson, 1840', 'https://sacred-texts.com/hin/vp/vp044.htm'],
       [
@@ -142,6 +148,7 @@ export const VEDA = [
         'https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/vipce_au.htm',
       ],
       ['Voce «Durvasasana», Wikipedia', 'https://en.wikipedia.org/wiki/Durvasasana'],
+      RINVII.mysore,
     ],
   },
   {
@@ -157,7 +164,7 @@ export const VEDA = [
       ['Nārāyaṇa', 'Viṣṇu, che contende il primato a Brahmā'],
       ['Kālabhairava', 'forma terribile di Śiva'],
     ],
-    nome: 'Bhairavāsana è attestata nello Śrītattvanidhi, nel XIX secolo, mentre la Haṭhapradīpikā, nel XV, annovera un Bhairava fra i maestri della disciplina; Kāla Bhairavāsana compare in Light on Yoga, nel 1966. Le due forme hanno in comune la gamba portata dietro la testa, in posizione supina nella prima e in appoggio laterale nella seconda.',
+    nome: 'Il nome Bhairavāsana è compreso nell’elenco della Haṭharatnāvalī, nel XVII secolo, mentre la forma supina qui raffigurata è descritta dalla Haṭhābhyāsapaddhati, nel XVIII, e dallo Śrītattvanidhi, nel XIX, come Aṅkuśāsana, «posizione del pungolo»; il nome attuale compare nello Yoga Makaranda di Krishnamacharya, del 1934, e Kāla Bhairavāsana compare in Light on Yoga, nel 1966. La Haṭhapradīpikā, nel XV secolo, annovera inoltre un Bhairava fra i maestri della disciplina. Le due forme hanno in comune la gamba portata dietro la testa, in posizione supina nella prima e in appoggio laterale nella seconda.',
     fonti: [
       [
         'Kūrmapurāṇa, II, 31, testo sanscrito, GRETIL',
@@ -167,6 +174,12 @@ export const VEDA = [
         'Haṭhapradīpikā, I, edizione critica in rete, università di Oxford e Marburgo',
         'https://yoga.ames.ox.ac.uk/hp/',
       ],
+      [
+        'J. Mallinson, M. Singleton, Roots of Yoga, 2017, passo 3.11',
+        'https://www.penguin.co.uk/books/254332/roots-of-yoga-by-james-mallinson-mark-singleton/9780241253045',
+      ],
+      RINVII.st,
+      RINVII.mysore,
     ],
   },
   {
@@ -209,11 +222,12 @@ export const VEDA = [
     ],
     versioni:
       'Il racconto è riferito tanto al Bhaviṣyottarapurāṇa quanto al Mahābhārata. Il nome Kauṇḍinya designa inoltre una stirpe di brahmani, il cui capostipite è ascritto alla famiglia di Vasiṣṭha, e uno dei primi cinque discepoli del Buddha, cosicché l’identità del personaggio è incerta.',
-    nome: 'Le tre Kauṇḍinyāsana sono descritte in Light on Yoga, nel 1966, e insegnate nella scuola Ashtanga, mentre i testi medievali ne tacciono. Quale Kauṇḍinya avessero in mente i maestri del Novecento è questione che le fonti consultate lasciano aperta, e il racconto qui riportato è il più noto fra quelli legati al nome.',
+    nome: 'Le tre Kauṇḍinyāsana sono descritte in Light on Yoga, nel 1966, e insegnate nella scuola Ashtanga; il nome ricorre inoltre nella seconda parte dello Yoga Makaranda di Krishnamacharya, di data incerta, mentre i testi medievali ne tacciono. Quale Kauṇḍinya avessero in mente i maestri del Novecento è questione che le fonti consultate lasciano aperta, e il racconto qui riportato è il più noto fra quelli legati al nome.',
     fonti: [
       ['Voce «Ananta Chaturdashi», Wikipedia', 'https://en.wikipedia.org/wiki/Ananta_Chaturdashi'],
       ['Voce «Kaundinya», Wikipedia, per gli omonimi', 'https://en.wikipedia.org/wiki/Kaundinya'],
       ['Voce «Koundinyasana», Wikipedia', 'https://en.wikipedia.org/wiki/Koundinyasana'],
+      RINVII.mysore,
     ],
   },
 ];
