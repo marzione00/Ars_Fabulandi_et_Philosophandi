@@ -9,10 +9,23 @@ import {LEZIONI} from '../../js/contenuti/lezioni.mjs';
 import {cronologia, collocazione} from '../../js/contenuti/cronologia.mjs';
 import {installa, esiste, REP, SCHEDE, trova, asana} from '../../js/nucleo/repertorio.mjs';
 import {destinazione} from '../../js/pagine/instradamento.mjs';
+import {RACCOLTE, RACCONTI, racconto} from '../../js/contenuti/racconti/indice.mjs';
+import {CICLI} from '../../js/contenuti/racconti/cicli.mjs';
+import {EDIZIONI} from '../../js/contenuti/racconti/opere.mjs';
+import {PERSONAGGI} from '../../js/contenuti/racconti/personaggi.mjs';
 const file = f => new URL('../../' + f, import.meta.url);
 const leggi = f => JSON.parse(readFileSync(file(f), 'utf8'));
 const repertorio = leggi('dati/repertorio.json');
 const schede = leggi('dati/schede.json');
+/** The texts of the stories written for their cycles, cycle by cycle. */
+const TESTI = Object.fromEntries(
+  await Promise.all(
+    readdirSync(file('js/racconti/')).map(async f => [
+      f.slice(0, -4),
+      (await import(`../../js/racconti/${f}`)).RACCONTI,
+    ]),
+  ),
+);
 installa(structuredClone({repertorio, schede}));
 
 test('only the cultural fields survive serialisation', () => {
@@ -27,8 +40,9 @@ test('only the cultural fields survive serialisation', () => {
   assert.ok(trova(asana('garudasana'), ['aquila']));
 });
 test('bilingual corpus excludes procedural material and tutorial links', () => {
-  const testi = ['sito', 'pagina', 'repertorio'].map(k => leggi('lingue/en/' + k + '.json'));
-  const corpus = JSON.stringify([testi, schede, repertorio, LEZIONI, MITI, RISCONTRI, DIALOGHI]);
+  const dizionari = ['sito', 'pagina', 'repertorio', ...Object.keys(TESTI).map(k => 'racconti/' + k)];
+  const testi = dizionari.map(k => leggi('lingue/en/' + k + '.json'));
+  const corpus = JSON.stringify([testi, schede, repertorio, LEZIONI, MITI, RACCONTI, TESTI, RISCONTRI, DIALOGHI]);
   assert.doesNotMatch(
     corpus,
     /\b(?:inspirare|espirare|inspirando|espirando|inspira|espira|inhale|exhale|inhaling|exhaling|ripetizioni|repetitions|allineamento|alignment|preparatory poses|counterposes|sequenze guidate|guided sequences|come si configura|how to perform|come eseguire la posizione|mantieni|trattieni)\b|\/how-to\/|\d+ (?:respiri|breaths)/iu,
@@ -128,4 +142,40 @@ test('historical name comparisons agree with the lexicon', () => {
   assert.deepEqual(riferimenti.map(x => x.forma).sort(), ['baddha-padmasana', 'siddhasana']);
   const esempio = DIALOGHI.find(s => s.id === 'nomi').esempio;
   for (const {forma} of riferimenti) assert.ok(esempio.includes(asana(forma).n), asana(forma).n);
+});
+test('every story is complete, and its links stay within the archive', () => {
+  const unici = v => new Set(v).size === v.length;
+  assert.ok(unici(RACCONTI.map(r => r.id)) && unici(CICLI.map(c => c.id)));
+  // The stories of the lexicon are all here. The others have a text of their own in the file of their cycle.
+  assert.deepEqual(RACCONTI.flatMap(r => r.della?.id ?? []).sort(), MITI.map(m => m.id).sort());
+  for (const [ciclo, suoi] of Object.entries(TESTI)) {
+    const voci = RACCONTI.filter(r => r.ciclo === ciclo && !r.della);
+    assert.deepEqual(Object.keys(suoi).sort(), voci.map(r => r.id).sort());
+  }
+  // A cycle appears with its first story, a character with the second.
+  assert.deepEqual(new Set(RACCONTI.map(r => r.ciclo)), new Set(CICLI.map(c => c.id)));
+  for (const k of Object.keys(PERSONAGGI)) {
+    assert.ok(RACCONTI.filter(r => r.presenti.includes(k)).length > 1, `${k}: one story only`);
+    assert.ok(destinazione('personaggio-' + k));
+  }
+  for (const r of RACCONTI) {
+    assert.match(r.id, /^[a-z]+(-[a-z]+)*$/);
+    assert.ok(destinazione('mito-' + r.id) && destinazione('miti-' + r.ciclo));
+    assert.ok(r.sommario.endsWith('.') && r.sommario.length < 140, r.sommario);
+    assert.ok(r.raccolte.length && r.raccolte.every(k => Object.hasOwn(RACCOLTE, k)), r.id);
+    assert.ok(unici(r.presenti) && r.presenti.every(k => Object.hasOwn(PERSONAGGI, k)), r.id);
+    assert.ok(r.vedi.length && unici(r.vedi) && r.vedi.every(v => v !== r.id && racconto(v)), r.id);
+    if (r.della) continue;
+    const x = TESTI[r.ciclo][r.id];
+    assert.ok(x.racconto.length >= 2 && x.racconto.length <= 4 && x.versioni.length && x.luoghi.length, r.id);
+    // Whoever is named beside the story is named in it.
+    const scritto = [r.titolo, r.sommario, ...x.racconto, ...x.versioni].join(' ');
+    const nomi = [...x.personaggi.flatMap(([n]) => n.split(' e ')), ...(r.altri ?? [])];
+    for (const n of nomi) assert.ok(scritto.includes(n), `${r.id}: ${n}`);
+    for (const l of x.luoghi) {
+      if (Array.isArray(l)) assert.equal(new URL(l[1]).protocol, 'https:');
+      else assert.ok(l.luogo && Object.hasOwn(EDIZIONI, l.edizione), l.luogo);
+    }
+  }
+  for (const id of ['mito-__proto__', 'miti-x', 'personaggio-constructor']) assert.equal(destinazione(id), null);
 });

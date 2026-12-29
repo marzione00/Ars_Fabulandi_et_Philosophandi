@@ -3,6 +3,7 @@ import {RINVII} from '../rinvii.mjs';
 
 export const LEGGENDE = [
   {
+    id: 'matsyendra',
     opera: 'nath',
     figure: ['ardha-matsyendrasana', 'paripurna-matsyendrasana', 'supta-matsyendrasana'],
     titolo: 'Matsyendra nel ventre del pesce',
@@ -27,6 +28,7 @@ export const LEGGENDE = [
     ],
   },
   {
+    id: 'goraksa',
     opera: 'nath',
     figure: ['gorakshasana'],
     titolo: 'Gorakṣa e il risveglio del maestro',
@@ -61,6 +63,7 @@ export const LEGGENDE = [
     ],
   },
   {
+    id: 'due-teste',
     opera: 'fav',
     figure: ['ganda-bherundasana'],
     titolo: 'L’uccello con due teste',
@@ -82,6 +85,7 @@ export const LEGGENDE = [
     ],
   },
   {
+    id: 'cakora',
     opera: 'fav',
     figure: ['chakorasana'],
     titolo: 'La cakora e il chiaro di luna',

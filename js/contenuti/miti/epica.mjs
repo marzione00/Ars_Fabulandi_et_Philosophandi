@@ -3,6 +3,7 @@ import {RINVII} from '../rinvii.mjs';
 
 export const EPICA = [
   {
+    id: 'virabhadra',
     opera: 'mbh',
     figure: [
       'virabhadrasana-i',
@@ -54,6 +55,7 @@ export const EPICA = [
     ],
   },
   {
+    id: 'garuda',
     opera: 'mbh',
     figure: ['garudasana'],
     titolo: 'Garuḍa e il riscatto della madre',
@@ -89,6 +91,7 @@ export const EPICA = [
     ],
   },
   {
+    id: 'ananta',
     opera: 'mbh',
     figure: ['anantasana'],
     titolo: 'Ananta, il serpente che sorregge la terra',
@@ -116,6 +119,7 @@ export const EPICA = [
     ],
   },
   {
+    id: 'kasyapa',
     opera: 'mbh',
     figure: ['kasyapasana'],
     titolo: 'Kaśyapa e la terra ricevuta in dono',
@@ -135,6 +139,7 @@ export const EPICA = [
     ],
   },
   {
+    id: 'skanda',
     opera: 'mbh',
     figure: ['skandasana'],
     titolo: 'Skanda, il comandante degli dèi',
@@ -166,6 +171,7 @@ export const EPICA = [
     ],
   },
   {
+    id: 'galava',
     opera: 'mbh',
     figure: ['galavasana'],
     titolo: 'Gālava e gli ottocento cavalli',
@@ -191,6 +197,7 @@ export const EPICA = [
     ],
   },
   {
+    id: 'astavakra',
     opera: 'mbh',
     figure: ['astavakrasana'],
     titolo: 'Aṣṭāvakra e la disputa sui numeri',
@@ -216,6 +223,7 @@ export const EPICA = [
     ],
   },
   {
+    id: 'hanuman',
     opera: 'ram',
     figure: ['hanumanasana', 'ardha-hanumanasana'],
     titolo: 'Il balzo di Hanumān',
@@ -244,6 +252,7 @@ export const EPICA = [
     ],
   },
   {
+    id: 'anjana',
     opera: 'ram',
     figure: ['anjaneyasana', 'parivrtta-anjaneyasana'],
     titolo: 'Il figlio di Añjanā',
@@ -267,6 +276,7 @@ export const EPICA = [
     ],
   },
   {
+    id: 'visvamitra',
     opera: 'ram',
     figure: ['visvamitrasana'],
     titolo: 'Viśvāmitra, da re a veggente',

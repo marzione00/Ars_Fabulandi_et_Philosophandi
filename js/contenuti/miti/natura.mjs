@@ -3,6 +3,7 @@ import {RINVII} from '../rinvii.mjs';
 
 export const NATURA = [
   {
+    id: 'kraunca',
     opera: 'ram',
     cosa: 'animale',
     figure: ['krounchasana'],
@@ -31,6 +32,7 @@ export const NATURA = [
     ],
   },
   {
+    id: 'ponte',
     opera: 'ram',
     cosa: 'oggetto',
     figure: ['setu-bandhasana', 'setu-bandha-sarvangasana', 'eka-pada-setu-bandhasana'],
@@ -63,6 +65,7 @@ export const NATURA = [
     ],
   },
   {
+    id: 'diluvio',
     opera: 'mbh',
     cosa: 'animale',
     figure: ['matsyasana', 'matsya-kridasana'],
@@ -96,6 +99,7 @@ export const NATURA = [
     ],
   },
   {
+    id: 'tartaruga',
     opera: 'mbh',
     cosa: 'animale',
     figure: ['kurmasana', 'supta-kurmasana'],
@@ -131,6 +135,7 @@ export const NATURA = [
     ],
   },
   {
+    id: 'folgore',
     opera: 'mbh',
     cosa: 'oggetto',
     figure: ['vajrasana', 'supta-vajrasana', 'laghu-vajrasana'],
@@ -166,6 +171,7 @@ export const NATURA = [
     ],
   },
   {
+    id: 'luna',
     opera: 'mbh',
     cosa: 'luna',
     figure: ['ardha-chandrasana', 'parivrtta-ardha-chandrasana'],
@@ -190,6 +196,7 @@ export const NATURA = [
     ],
   },
   {
+    id: 'tittibha',
     opera: 'fav',
     cosa: 'animale',
     figure: ['tittibhasana', 'tittibhasana-b'],

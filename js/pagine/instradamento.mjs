@@ -7,12 +7,18 @@ import {lessico} from './repertorio.mjs';
 import {saggio, bibliografia} from './lezioni.mjs';
 import {indiceForze} from './forze.mjs';
 import {schedaAsana} from './asana.mjs';
+import {CICLI} from '../contenuti/racconti/cicli.mjs';
+import {PERSONAGGI} from '../contenuti/racconti/personaggi.mjs';
+import {RACCONTI} from '../contenuti/racconti/indice.mjs';
+import {indiceRacconti, paginaPersonaggio, paginaRacconto} from './racconti.mjs';
 
 const statica = id => () => Array.from(document.getElementById(id).children, x => x.cloneNode(true));
+/** @type {Map<string, () => Node[] | Promise<Node[]>>} */
 const pagine = new Map([
   ['home', home],
   ['dialoghi', indiceDialoghi],
   ['repertorio', lessico],
+  ['miti', () => indiceRacconti()],
   ['forze', indiceForze],
   ['fonti', bibliografia],
   ['crediti', statica('crediti')],
@@ -20,6 +26,10 @@ const pagine = new Map([
 ]);
 for (const l of LEZIONI) pagine.set(`lezione-${l.id}`, () => saggio(l));
 for (const s of DIALOGHI) pagine.set(`dialogo-${s.id}`, () => dialogo(s));
+for (const c of CICLI) pagine.set(`miti-${c.id}`, () => indiceRacconti(c.id));
+for (const r of RACCONTI) pagine.set(`mito-${r.id}`, () => paginaRacconto(r));
+for (const k of Object.keys(PERSONAGGI)) pagine.set(`personaggio-${k}`, () => paginaPersonaggio(k));
+/** The function that builds a page: its elements, or a promise of them if its text has yet to be loaded. */
 export function destinazione(id) {
   if (pagine.has(id)) return pagine.get(id);
   if (id.startsWith('asana-') && esiste(id.slice(6))) return () => schedaAsana(id.slice(6));

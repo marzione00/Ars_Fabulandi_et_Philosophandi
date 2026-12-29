@@ -1,4 +1,5 @@
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -118,13 +119,23 @@ def test_tutte_le_pagine(nuova_visita, lang, width):
         'forze',
         'crediti',
         'avvertenze',
+        'miti',
     ]
+    sorgente = {
+        k: (ROOT / f'js/contenuti/racconti/{k}.mjs').read_text(encoding='utf8')
+        for k in ('indice', 'cicli', 'personaggi')
+    }
+    ids += ['mito-' + k for k in re.findall(r"^    id: '([^']+)'", sorgente['indice'], re.M)]
+    ids += ['miti-' + k for k in re.findall(r"^    id: '([^']+)'", sorgente['cicli'], re.M)]
+    ids += ['personaggio-' + k for k in re.findall(r'^  (\w+): \{', sorgente['personaggi'], re.M)]
+    assert len(ids) > 90
     ids += ['asana-' + a['k'] for a in json.loads((ROOT / 'dati/repertorio.json').read_text(encoding='utf8'))['asana']]
     errors = p.evaluate(
         r"""async ids=>{
     const errors=[];
     for(const id of ids){
        if(location.hash!=='#'+id)await new Promise(r=>{addEventListener('hashchange',r,{once:true});location.hash=id});
+       for(let i=0;i<200&&document.body.dataset.pronto!==id;i++)await new Promise(r=>setTimeout(r,10));
        const q=document.querySelector('main');
        q.querySelectorAll('details').forEach(e=>e.open=true);
        if(document.body.dataset.pronto!==id||!document.getElementById('guasto').hidden||document.documentElement.scrollWidth>innerWidth||!q.innerText||/undefined|\[object Object\]/.test(q.innerText))errors.push(id);
@@ -200,3 +211,46 @@ def test_dialoghi(visita):
     p.locator('#lingua').click()
     expect(p.locator('main h1')).to_have_text('Origine dipendente e grafi causali')
     expect(p.locator('main')).to_contain_text('Fonte in pāli')
+
+
+def test_racconti(visita):
+    p = visita.vai('home')
+    p.locator('.numbers a[href="#miti"]').click()
+    expect(p.locator('#menu [aria-current]')).to_have_text('Mitologia')
+    cicli = p.locator('.cycles details')
+    voci = p.locator('.cycles .dialogue-list a')
+    tutti = voci.count()
+    assert cicli.count() >= 11 and tutti >= 42
+    expect(p.locator('.cycles details[open]')).to_have_count(0)
+    # The search reaches a character named in one story; the menus narrow the list and open the cycles.
+    p.get_by_role('searchbox').fill('narada')
+    expect(voci.locator('strong')).to_have_text(['L’ascesi di Pārvatī e le nozze'])
+    p.get_by_role('searchbox').fill('')
+    p.get_by_label('Personaggio').select_option('kama')
+    expect(voci).to_have_count(3)
+    expect(p.locator('.cycles details:not([open])')).to_have_count(0)
+    p.get_by_label('Personaggio').select_option('')
+    p.get_by_label('Ciclo').select_option('siva')
+    voci.filter(has_text='La morte di Satī').click()
+    expect(p.locator('main h1')).to_have_text('La morte di Satī')
+    expect(p.locator('main h1')).to_be_focused()
+    expect(p.locator('.turn a')).to_have_count(2)
+    p.locator('.cast a', has_text='Durvāsas').click()
+    expect(p.locator('main .dialogue-list a')).to_have_count(2)
+    # From the lexicon to the story and back, then in the other language.
+    visita.vai('asana-garudasana')
+    p.locator('main a[href="#mito-garuda"]').click()
+    expect(p.locator('.gallery a[href="#asana-garudasana"]')).to_have_count(1)
+    visita.vai('mito-sthanu')
+    p.locator('#lingua').click()
+    expect(p.locator('main')).to_contain_text('He held his own power within himself')
+    assert p.url.endswith('/en/#mito-sthanu')
+
+
+def test_racconto_non_raggiungibile(visita):
+    p = visita.vai('miti')
+    p.route('**/racconti/siva.mjs', lambda r: r.abort())
+    p.locator('.cycles summary').nth(4).click()
+    p.locator('a[href="#mito-sthanu"]').first.click()
+    expect(p.locator('#guasto')).to_be_visible()
+    visita.errori.clear()

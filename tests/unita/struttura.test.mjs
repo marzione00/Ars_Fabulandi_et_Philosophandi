@@ -23,7 +23,8 @@ const PERMESSI = {
   nucleo: [],
   contenuti: ['nucleo'],
   interfaccia: ['nucleo', 'contenuti'],
-  pagine: ['nucleo', 'contenuti', 'interfaccia'],
+  racconti: ['nucleo', 'contenuti'],
+  pagine: ['nucleo', 'contenuti', 'interfaccia', 'racconti'],
 };
 
 test('ogni modulo importa file che esistono', () => {

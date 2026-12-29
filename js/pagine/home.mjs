@@ -1,7 +1,7 @@
 import {h, el} from '../interfaccia/dom.mjs';
 import {LEZIONI} from '../contenuti/lezioni.mjs';
 import {REP} from '../nucleo/repertorio.mjs';
-import {MITI} from '../contenuti/miti.mjs';
+import {RACCONTI} from '../contenuti/racconti/indice.mjs';
 import {RISCONTRI} from '../contenuti/forze.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
@@ -48,7 +48,7 @@ export function home() {
       'nav',
       {class: 'numbers'},
       collegamento('#repertorio', REP.length, tr`Voci del lessico`),
-      collegamento('#lezione-mitologia', MITI.length, tr`Racconti`),
+      collegamento('#miti', RACCONTI.length, tr`Racconti`),
       collegamento('#forze', Object.keys(RISCONTRI).length, tr`Modelli teorici`),
     ),
     h(

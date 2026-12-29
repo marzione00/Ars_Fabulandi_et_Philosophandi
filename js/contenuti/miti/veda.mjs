@@ -3,6 +3,7 @@ import {RINVII} from '../rinvii.mjs';
 
 export const VEDA = [
   {
+    id: 'tre-passi',
     opera: 'ved',
     figure: ['trivikramasana', 'supta-trivikramasana'],
     titolo: 'I tre passi di Viṣṇu',
@@ -29,6 +30,7 @@ export const VEDA = [
     ],
   },
   {
+    id: 'bharadvaja',
     opera: 'ved',
     figure: ['bharadvajasana', 'bharadvajasana-ii'],
     titolo: 'Bharadvāja e i tre monti',
@@ -55,6 +57,7 @@ export const VEDA = [
     ],
   },
   {
+    id: 'marici',
     opera: 'pur',
     figure: ['marichyasana-a', 'marichyasana-b', 'marichyasana-c', 'marichyasana-d'],
     titolo: 'Marīci e la pietra di Dharmavratā',
@@ -77,6 +80,7 @@ export const VEDA = [
     ],
   },
   {
+    id: 'brahma-loto',
     opera: 'pur',
     figure: ['viranchyasana'],
     titolo: 'Brahmā nello stelo del loto',
@@ -99,6 +103,7 @@ export const VEDA = [
     ],
   },
   {
+    id: 'vasistha',
     opera: 'pur',
     figure: ['vasisthasana'],
     titolo: 'Vasiṣṭha e il re senza corpo',
@@ -128,6 +133,7 @@ export const VEDA = [
     ],
   },
   {
+    id: 'durvasas',
     opera: 'pur',
     figure: ['durvasasana'],
     titolo: 'La ghirlanda di Durvāsas',
@@ -152,6 +158,7 @@ export const VEDA = [
     ],
   },
   {
+    id: 'bhairava',
     opera: 'pur',
     figure: ['bhairavasana', 'kala-bhairavasana'],
     titolo: 'Bhairava e il cranio di Brahmā',
@@ -183,6 +190,7 @@ export const VEDA = [
     ],
   },
   {
+    id: 'danza-siva',
     opera: 'pur',
     figure: ['natarajasana'],
     titolo: 'La danza di Śiva davanti ai veggenti',
@@ -209,6 +217,7 @@ export const VEDA = [
     ],
   },
   {
+    id: 'kaundinya',
     opera: 'pur',
     figure: ['eka-pada-koundinyasana-i', 'eka-pada-koundinyasana-ii', 'dwi-pada-koundinyasana'],
     titolo: 'Kauṇḍinya in cerca dell’Infinito',

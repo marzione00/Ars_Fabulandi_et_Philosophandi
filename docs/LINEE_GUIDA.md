@@ -13,6 +13,30 @@ Sono ammessi storia, filologia, mitologia, filosofia indiana e yogica e studi te
 
 I nove saggi in `js/contenuti/dialoghi.mjs` presentano il passo originale in sanscrito o pāli, la traduzione, il contesto, il confronto e le fonti.
 
+## Racconti
+
+`js/contenuti/racconti/indice.mjs` elenca tutti i racconti con ciclo, opere, personaggi ricorrenti e racconti vicini. I trenta legati a una voce del lessico conservano il testo in `js/contenuti/miti/`. Gli altri hanno il testo in `js/racconti/<ciclo>.mjs`, caricato all’apertura della pagina, e la traduzione in `lingue/en/racconti/<ciclo>.json`.
+
+Per aggiungere un racconto:
+
+1. rileggere il passo nella fonte e annotarne luogo ed edizione. Le edizioni sono in `opere.mjs`;
+2. scrivere racconto, versioni, personaggi e luoghi nel file del ciclo. Il testo è una nuova narrazione, senza frasi riprese dalle traduzioni consultate;
+3. aggiungere la voce all’indice. Un personaggio entra in `personaggi.mjs` quando compare in almeno due racconti;
+4. se il ciclo è nuovo, dichiararlo in `cicli.mjs` e aggiungerne il file di testi a `js/pagine/racconti.mjs`;
+5. eseguire `node tools/parole.mjs --scrivi`, tradurre, rileggere l’inglese come testo autonomo.
+
+## Prosa
+
+Il modello è la maniera di Roberto Calasso nelle _Nozze di Cadmo e Armonia_, in _K._ e nell’_Ardore_. Se ne adotta l’andamento. Frasi, immagini e formule sue non vengono riprese.
+
+- Un testo comincia da una scena, da un oggetto o da un’affermazione.
+- Periodi brevi e periodi ampi si alternano. La mediana di riferimento è di 14 o 15 parole. Un periodo su otto ne conta al più sei, uno su dieci supera le trenta.
+- Prevale la coordinazione, e il nesso nasce dalla vicinanza dei fatti. Un particolare concreto tratto dalla fonte vale più di un aggettivo.
+- Passato remoto e imperfetto per ciò che accade, presente per ciò che il racconto significa.
+- Le varianti hanno pari dignità, ciascuna attribuita alla propria opera.
+- Un’osservazione generale è breve e giunge dopo i fatti. Morali e riepiloghi finali sono esclusi.
+- Sono esclusi antitesi di maniera, trattini d’inciso, terne ornamentali, tono promozionale o colloquiale e calchi da un’altra lingua.
+
 ## Dati e traduzioni
 
 `tools/repertorio.txt` raccoglie chiavi e nomi. I primi tre gruppi sono usati nel grafico storico. Il quarto comprende gli altri termini. `tools/schede.txt` contiene chiave, glossa e fonti. Le sigle in `js/contenuti/lezioni.mjs` e i periodi in `js/contenuti/cronologia.mjs` devono restare coerenti. La classificazione usa il testo italiano anche nell’edizione inglese.
@@ -39,3 +63,5 @@ La pubblicazione genera una cartella dedicata con una sola versione di codice, r
 The archive covers history, philology, mythology, Indian and yogic philosophy, and theoretical biomechanics. Apply the same scope to source data, translations, images, metadata and exports. Keep glosses linguistic. Exclude instructions, demonstrations, routines, timings, personal advice and safety thresholds. Distinguish model estimates from measured results.
 
 The nine essays present the original Sanskrit or Pāli passage, its translation, context, comparison and references.
+
+Stories are told anew from the passages cited: scenes before comments, short and long sentences in alternation, variants of equal standing, no closing moral.

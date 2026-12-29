@@ -85,14 +85,20 @@ export const FONTI = traduci([
     ],
   },
   {
-    titolo: 'Epica e Purāṇa',
+    titolo: 'Miti e racconti',
     presentazione:
-      'Le opere dalle quali sono tratti i racconti legati ai nomi delle posizioni, nelle traduzioni di pubblico dominio e nei testi sanscriti consultati.',
+      'Le opere dalle quali provengono i racconti, nelle traduzioni e nei testi sanscriti consultati, e gli studi che ne confrontano le versioni.',
     opere: [
+      [
+        'Ṛgveda',
+        'intorno al 1200 a.C.',
+        'La più antica raccolta di inni, letta nella traduzione di S. W. Jamison e J. P. Brereton, del 2014, e in quella di R. T. H. Griffith.',
+        'https://sacred-texts.com/hin/rigveda/index.htm',
+      ],
       [
         'Mahābhārata',
         'fra il IV secolo a.C. e il IV d.C.',
-        'Il poema dal quale provengono Garuḍa, Ananta, Skanda, Gālava e Aṣṭāvakra, letto nella traduzione integrale di K. M. Ganguli.',
+        'Il poema dal quale provengono Garuḍa, Ananta, Skanda, Gālava e Aṣṭāvakra, letto nella traduzione integrale di K. M. Ganguli e, per l’edizione critica, in quella di B. Debroy, del 2010–2014.',
         'https://www.gutenberg.org/ebooks/15474',
       ],
       [
@@ -106,6 +112,30 @@ export const FONTI = traduci([
         'in gran parte primo millennio d.C.',
         'Le raccolte che narrano di Durvāsas, Vasiṣṭha, Virañci, Bhairava e Marīci, lette nei testi sanscriti dell’archivio GRETIL.',
         'https://gretil.sub.uni-goettingen.de/gretil.html',
+      ],
+      [
+        'Somadeva, Kathāsaritsāgara',
+        'XI secolo',
+        'L’Oceano dei fiumi dei racconti, composto in versi nel Kashmir. La traduzione consultata è quella di C. H. Tawney, 1880–1884.',
+        'https://www.gutenberg.org/ebooks/40588',
+      ],
+      [
+        'W. Doniger O’Flaherty, Hindu Myths',
+        '1975',
+        'Settantacinque miti tradotti dal sanscrito, dal Ṛgveda ai Purāṇa, con le loro varianti.',
+        null,
+      ],
+      [
+        'W. Doniger, Śiva, l’asceta erotico',
+        '1973, edizione italiana 1997',
+        'Studio comparato delle versioni del ciclo di Śiva, con l’indicazione dei passi sanscriti.',
+        null,
+      ],
+      [
+        'R. Calasso, L’ardore',
+        '2010',
+        'Lettura dei Veda e dei Brāhmaṇa. Vi sono narrati i miti del Progenitore e del sacrificio.',
+        null,
       ],
     ],
   },

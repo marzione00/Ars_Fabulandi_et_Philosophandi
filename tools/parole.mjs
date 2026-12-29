@@ -46,7 +46,7 @@ export function dimenticate(file) {
   return trovate;
 }
 
-/** The keys of each dictionary: «sito», «repertorio». */
+/** The keys of each dictionary: «sito», «repertorio» and one for each cycle of tales with a file of texts. */
 export async function raccogli() {
   // An English page without words: every text asked for is noted as missing.
   Object.assign(globalThis, {
@@ -63,13 +63,18 @@ export async function raccogli() {
   const moduli = readdirSync(new URL('js/', RADICE), {recursive: true})
     .filter(f => f.endsWith('.mjs'))
     .sort();
-  const sito = new Set(moduli.flatMap(f => scritte(`js/${f}`)));
+  const cicli = moduli.filter(f => f.startsWith('racconti/'));
+  const sito = new Set(moduli.filter(f => !cicli.includes(f)).flatMap(f => scritte(`js/${f}`)));
   for (const f of moduli.filter(x => x.startsWith('contenuti/'))) await carica(f.slice(0, -4));
   const {installa} = await carica('nucleo/repertorio');
   chieste().forEach(k => sito.add(k));
   const [repertorio, schede] = ['repertorio', 'schede'].map(n => JSON.parse(leggi(`dati/${n}.json`)));
   installa({repertorio, schede});
   const gruppi = {sito, repertorio: new Set(chieste())};
+  for (const f of cicli) {
+    await carica(f.slice(0, -4));
+    gruppi[f.slice(0, -4)] = new Set([...scritte(`js/${f}`), ...chieste()]);
+  }
   for (const [nome, chiavi] of Object.entries(gruppi)) {
     if (nome !== 'sito') for (const k of chiavi) if (sito.has(k)) chiavi.delete(k);
   }

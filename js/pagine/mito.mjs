@@ -27,68 +27,73 @@ export function allaSezione(k) {
   return h('button', {type: 'button', onclick: vai}, titoloParte(m));
 }
 
+/** The tale, then those who appear in it. */
+export const narrazione = m => [
+  ...m.racconto.map(x => h('p', {}, x)),
+  h(
+    'dl',
+    {class: 'facts', 'aria-label': tr`Nomi del racconto`},
+    m.personaggi.flatMap(([nome, chi]) => [h('dt', {}, nome), h('dd', {}, chi)]),
+  ),
+];
+/** For an animal or a thing: that the tale accompanies the name and does not explain it. */
+const avvertenza = m =>
+  m.cosa
+    ? [
+        h(
+          'p',
+          {class: 'note'},
+          COSE[m.cosa],
+          ' ',
+          tr`Il racconto ne illustra la fortuna letteraria, e i trattati antichi consultati tacciono su un suo rapporto con la posizione.`,
+        ),
+      ]
+    : [];
+
 export function sezioneMito(k) {
   const m = mito(k);
   if (!m) return [];
-  return [h('h2', {id: 'mito', tabindex: '-1'}, titoloParte(m)), h('h3', {}, m.titolo), ...racconto(m)];
-}
-function racconto(m) {
-  const paragrafi = testi => testi.map(x => h('p', {}, x));
   return [
-    ...(m.cosa
-      ? [
-          h(
-            'p',
-            {class: 'note'},
-            COSE[m.cosa],
-            ' ',
-            tr`Il racconto ne illustra la fortuna letteraria, e i trattati antichi consultati tacciono su un suo rapporto con la posizione.`,
-          ),
-        ]
-      : []),
-    h(
-      'div',
-      {class: 'myth'},
-      h('div', {class: 'tale'}, paragrafi(m.racconto)),
-      h(
-        'dl',
-        {class: 'facts', 'aria-label': tr`Nomi del racconto`},
-        m.personaggi.flatMap(([nome, chi]) => [h('dt', {}, nome), h('dd', {}, chi)]),
-      ),
-    ),
-    ...(m.versioni ? [h('h3', {}, tr`Le versioni`), h('p', {class: 'tale'}, m.versioni)] : []),
+    h('h2', {id: 'mito', tabindex: '-1'}, titoloParte(m)),
+    h('h3', {}, m.titolo),
+    ...avvertenza(m),
+    ...narrazione(m),
+    ...(m.versioni ? [h('h3', {}, tr`Le versioni`), h('p', {}, m.versioni)] : []),
     h('h3', {}, tr`Storia del nome`),
-    h('p', {class: 'tale'}, m.nome),
+    h('p', {}, m.nome),
     h('h3', {}, tr`Testi e riferimenti`),
     elencoFonti(m.fonti),
+    h('p', {}, h('a', {href: `#mito-${m.id}`}, tr`Il racconto nel suo ciclo, con i personaggi e gli episodi vicini`)),
   ];
 }
 
-const quante = n => (n === 1 ? tr`1 voce` : tr`${n} voci`);
+/** On the page of a tale: the name in the lexicon and the entries that bear it. */
+export const storiaDelNome = m => [
+  h('h2', {}, tr`Storia del nome`),
+  ...avvertenza(m),
+  h('p', {}, m.nome),
+  h('ul', {class: 'gallery'}, m.figure.map(tesseraScheda)),
+];
 
-/** All the stories, work by work, each with the asanas that bear its name. */
+/** The stories of the lexicon, work by work, each with the link to its page. */
 export const elencoMiti = () =>
   h(
     'div',
-    {class: 'periods'},
+    {},
     Object.entries(OPERE).flatMap(([k, opera]) => [
       h('h3', {}, opera),
-      ...MITI.filter(m => m.opera === k).map(m =>
-        h(
-          'details',
-          {},
+      h(
+        'div',
+        {class: 'dialogue-list'},
+        MITI.filter(m => m.opera === k).map(m =>
           h(
-            'summary',
-            {},
-            h('strong', {}, m.titolo),
-            h('span', {}, quante(m.figure.length)),
+            'a',
+            {href: `#mito-${m.id}`},
             h('small', {}, m.personaggi.map(([nome]) => nome).join(', ')),
-            m.cosa && h('small', {}, COSE[m.cosa]),
+            h('strong', {}, m.titolo),
           ),
-          ...racconto(m),
-          h('h3', {}, tr`Voci del lessico`),
-          h('ul', {class: 'gallery'}, m.figure.map(tesseraScheda)),
         ),
       ),
     ]),
+    h('p', {}, h('a', {href: '#miti'}, tr`Tutti i racconti, ordinati per cicli`)),
   );
