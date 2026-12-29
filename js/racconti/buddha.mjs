@@ -1,0 +1,64 @@
+// The tales of the cycle «buddha». The fields are explained in ../contenuti/racconti/indice.mjs.
+import {traduci} from '../nucleo/lingua.mjs';
+import {passo} from '../contenuti/racconti/opere.mjs';
+
+export const RACCONTI = traduci({
+  'parco-murato': {
+    racconto: [
+      'Prima che nascesse, sua madre Māyā aveva sognato un elefante bianco che le entrava nel fianco. Lo partorì in un boschetto, in piedi, aggrappata a un ramo, e morì dopo sette giorni. I sapienti di corte dissero al padre, Śuddhodana, che il bambino avrebbe regnato sul mondo oppure se ne sarebbe liberato. Śuddhodana era re di una piccola gente di confine, gli Śākya, e preferiva la prima eventualità. Costruì tre palazzi, uno per ogni stagione, e intorno al parco un muro, che nascose dietro gli alberi.',
+      'Siddhārtha crebbe fra stagni di loti e musiciste, sotto un parasole che lo riparava anche dalla rugiada. Sposò Gopā. Gli sembrava strano che tutti avessero la sua età, e che i sentieri, giunti al limite del parco, curvassero sempre dalla stessa parte. A ventinove anni, uscendo con il carro, vide un uomo piegato in due, senza denti. È vecchio, spiegò l’auriga. È una malattia sua? No, è di tutti. Un altro giorno vide un malato, e un altro ancora un corpo portato a spalla. Al quarto angolo del parco un mendicante camminava con una ciotola in mano, e i suoi occhi erano tranquilli.',
+      'Al ritorno una cugina, Kṛśā Gautamī, cantava dalla terrazza che felice era la madre, e con lei il padre, e la sposa di un tale uomo. Egli udì soltanto una parola, e si domandò che cosa volesse dire. Si tolse la collana e gliela mandò. La ragazza credette a una dichiarazione d’amore. Era il compenso per una lezione. La sera stessa gli annunciarono la nascita di un figlio. È nato un laccio, disse, e il bambino fu chiamato così, Rāhula.',
+      'Si svegliò nel cuore della notte. Le musiciste dormivano sul pavimento, con la bocca aperta, abbracciate agli strumenti; il chiarore della luna le faceva somigliare a un campo dopo la battaglia. Andò alla stanza di Gopā e socchiuse la porta. Ella teneva la mano sul capo del neonato. Per vederlo in viso avrebbe dovuto spostare quella mano, e svegliarla. Rimase sulla soglia, poi richiuse. Il cavallo uscì dalla città senza rumore: quattro spiriti gli reggevano gli zoccoli con il palmo.',
+    ],
+    personaggi: [
+      ['Siddhārtha', 'principe degli Śākya, il futuro Buddha'],
+      ['Śuddhodana', 'suo padre'],
+      ['Gopā', 'sua sposa'],
+      ['Kṛśā Gautamī', 'la cugina che canta'],
+      ['Rāhula', 'il figlio appena nato'],
+    ],
+    versioni: [
+      'Nei discorsi più antichi il Buddha ricorda i tre palazzi e gli stagni, e dice soltanto di avere riflettuto sulla vecchiaia, sulla malattia e sulla morte. Gli incontri in quattro uscite appartengono alle biografie posteriori, in versi e in prosa.',
+      'Attraverso versioni persiane, arabe e georgiane la vicenda giunse in Grecia e in Occidente con il nome di Barlaam e Iosafat. Il principe rinunciante, il cui nome deriva da «bodhisattva», fu venerato per secoli come santo cristiano.',
+    ],
+    luoghi: [passo('La vita del principe', 'ka', 'cap. XIV')],
+  },
+
+  'rami-secchi': {
+    racconto: [
+      'Nella foresta vivevano allora molti cercatori, e i maestri erano in disaccordo su tutto. Siddhārtha ne seguì due, poi nessuno. Per sei anni trattenne il fiato finché le orecchie gli rombarono, e ridusse il cibo a un chicco di riso. Toccandosi il ventre sentiva le vertebre. Cinque compagni lo ammiravano, e aspettavano che capisse per primo. Quando scorgeva un pastore o una donna che raccoglieva legna, correva a nascondersi fra i cespugli, come una gazzella.',
+      'Un giorno gli venne in mente un’immagine. Qualcuno cercava di accendere il fuoco sfregando due rami verdi, e otteneva soltanto acqua. Poi altri due, asciutti di fuori e pieni di linfa. Occorrono rami secchi, pensò, e l’ovvietà della frase lo rallegrò. Subito dopo si rivide bambino, all’ombra di una melarosa, mentre il padre tracciava il primo solco dell’anno. Nessuno si occupava di lui. L’aria era fresca, ed egli non desiderava niente. Era stato felice, e quella felicità non dipendeva da alcuna cosa. Ho paura di una gioia simile? si domandò. Si accorse che per sei anni ne aveva avuto paura.',
+      'Riprese a mangiare, e i cinque compagni lo abbandonarono con disgusto. La mattina della luna piena una ragazza del villaggio, Sujātā, gli portò del riso cotto nel latte in una ciotola d’oro. Egli mangiò sulla riva e gettò la ciotola nel fiume: se risale la corrente, questa è la notte. La ciotola risalì, veloce, fino a un gorgo, e affondò nella casa di un serpente che dormiva sul fondo. Si udì un tintinnio. Ne aveva urtate altre tre, lasciate là dai Buddha delle età precedenti.',
+      'Sedette sotto un fico, con il viso a oriente. Māra, che regna sul desiderio e sulla morte, gli mandò contro un esercito, poi gli domandò con quale diritto occupasse quel posto. Siddhārtha toccò la terra con la mano destra, e la terra rispose per lui. Nella prima parte della notte vide le proprie vite, migliaia, con i nomi e i cibi. Nella seconda vide quelle degli altri, e la differenza gli parve piccola. Nella terza vide come il dolore sorge e come cessa. All’alba, disse più tardi, era stato fatto ciò che andava fatto. Rimase seduto sette giorni, poi si alzò e guardò a lungo l’albero.',
+    ],
+    personaggi: [
+      ['Siddhārtha', 'l’asceta che diventa il Buddha'],
+      ['Sujātā', 'la ragazza della ciotola'],
+      ['Māra', 'signore del desiderio e della morte'],
+    ],
+    versioni: [
+      'R. Calasso ha notato che i rami da sfregare sono la coppia di legni del rito vedico, dai quali nasce Agni. Il Buddha adopera l’immagine e tace sulla provenienza. Per il ṛṣi la parola decisiva era ardore; per lui è estinzione, nirvāṇa, che si dice di un fuoco.',
+      'Le fonti collocano in momenti diversi le visioni della notte. In alcune la prima veglia è dedicata alle vite passate, in altre, seguite da Ka, la seconda. Il gesto della mano che tocca la terra, assente nei discorsi antichi, è quello che l’arte ha preferito.',
+    ],
+    luoghi: [passo('Il risveglio', 'ka', 'cap. XIV')],
+  },
+
+  ananda: {
+    racconto: [
+      'Ānanda, cugino del Buddha, era fuggito da casa alla vigilia delle nozze per seguirlo. Divenne il suo servitore. Gli rammendava il mantello, gli cercava l’acqua, decideva chi potesse vederlo, e la sera gli preparava il giaciglio. Udì tutto ciò che il maestro disse in venticinque anni. Intorno a lui altri raggiungevano il risveglio e lo annunciavano. Egli non lo raggiungeva, e se ne consolava pensando che nessuno abitava così vicino alla meta. Portava ancora l’abito bianco dei laici fra centinaia di vesti color ocra.',
+      'Quando il Buddha ebbe ottant’anni, sedettero un pomeriggio sotto un mango. La vita degli uomini è dolce, disse il vecchio, guardando lontano. Ānanda non chiese perché. Chi possiede certi poteri, disse un’altra volta, potrebbe rimanere fino alla fine di quest’età del mondo; e io li possiedo. Fece una pausa. Ānanda guardava fisso davanti a sé. Lo ripeté tre volte. Tre mesi dopo il Buddha si distese fra due alberi e morì, e i due alberi fiorirono fuori stagione. Prima aveva detto che i monaci avrebbero potuto trascurare i precetti minori. Ānanda dimenticò di domandare quali fossero.',
+      'I monaci si riunirono per raccogliere la dottrina, e intanto cercavano un colpevole. Sedettero in semicerchio, quattrocentonovantanove, e lasciarono Ānanda in piedi davanti a loro. Mahākāśyapa, severo, contò le accuse. Le più gravi erano silenzi. Perché non lo hai pregato di rimanere? Māra mi possedeva, rispose Ānanda; e poi, se fosse rimasto, quando sarebbe venuto il Buddha futuro? Perché non hai chiesto dei precetti? Non volevo disturbarlo. Vattene, disse Mahākāśyapa, e chiuse la porta. Un monaco osservò sottovoce che senza di lui nessuno conosceva le parole.',
+      'Per tutta la notte Ānanda camminò avanti e indietro, meditando con ostinazione, senza alcun frutto. Verso l’alba fu troppo stanco per insistere. Si lasciò andare sul letto; i piedi avevano lasciato il suolo, il capo non aveva ancora toccato il cuscino, e in quell’intervallo si risvegliò. Tornò a bussare. Chi è? Ānanda. Per te non si apre, disse Mahākāśyapa, passa dalla serratura. Ānanda passò dalla serratura. Allora lo fecero sedere al centro ed egli cominciò: così ho udito.',
+    ],
+    personaggi: [
+      ['Ānanda', 'cugino e servitore del Buddha'],
+      ['Buddha', 'il maestro, a ottant’anni'],
+      ['Mahākāśyapa', 'l’accusatore, che presiede l’assemblea'],
+    ],
+    versioni: [
+      'Con quelle parole si aprono ancora tutti i discorsi del Buddha. La raccolta è dunque una testimonianza resa in un processo, e il nome del testimone significa gioia.',
+      'Nel canone pāli l’istante del risveglio, fra il pavimento e il cuscino, è narrato nello stesso modo, e la porta manca. Il buco della serratura appartiene alla tradizione tramandata in cinese. R. Calasso accosta il nome di Ānanda a quello di Ananta, il serpente che fa da letto a Viṣṇu.',
+    ],
+    luoghi: [passo('Ānanda e il concilio di Rājagṛha', 'ka', 'cap. XIV')],
+  },
+});

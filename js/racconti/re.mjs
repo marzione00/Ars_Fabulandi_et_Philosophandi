@@ -66,4 +66,44 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Mahābhārata, I, 62–69', 'debroy')],
   },
+
+  yayati: {
+    racconto: [
+      'Le figlie degli asura si bagnavano, e il vento confuse le vesti sulla riva. Śarmiṣṭhā, figlia del re, indossò quella di Devayānī, figlia del sacerdote Śukra. Litigarono. Tuo padre loda e riceve, disse la prima, il mio è lodato e dona; e la gettò in un pozzo asciutto. Il re Yayāti, che cercava acqua per i cavalli, vide fra l’erba del fondo una ragazza. Le prese la mano destra e la trasse fuori. Devayānī non volle più rientrare in città. Śukra sapeva risuscitare i morti, e gli asura senza di lui erano perduti: per trattenerlo il loro re concesse ciò che ella chiedeva. Śarmiṣṭhā divenne la sua serva, con mille ancelle.',
+      'Yayāti sposò colei alla quale aveva preso la mano. Il suocero gli raccomandò una cosa sola: onora Śarmiṣṭhā, e non chiamarla mai nel tuo letto. Passarono gli anni. In un boschetto di aśoka la serva regale lo fermò, e lo persuase con argomenti di diritto: il marito di un’amica è quasi il proprio. Più tardi Devayānī incontrò nella foresta tre bambini bellissimi, che le ricordavano qualcuno. Chi è vostro padre? Indicarono il re con il dito e gli corsero incontro. Egli non osò abbracciarli, e i bambini se ne andarono piangendo. Quando Śukra lo seppe, pronunciò poche parole, e Yayāti fu vecchio.',
+      'Non sono ancora sazio, protestò. Il sacerdote ammise che la vecchiaia si poteva cedere, a chi l’accettasse. Il re convocò i figli e propose uno scambio, per mille anni. La barba bianca, disse il maggiore, le rughe, i giovani che ti vincono, i servi che ti abbandonano: rifiuto. Il secondo temeva per l’intelligenza. Il terzo osservò che un vecchio non gode di carri, di cavalli, di donne, e parla male. Il quarto, che mangia come un bambino e versa l’offerta quando il fuoco è già spento. Ognuno ebbe in risposta una profezia sgradevole. Pūru, l’ultimo, disse: farò ciò che desideri. I suoi capelli diventarono bianchi.',
+      'Per mille anni Yayāti visse con la giovinezza del figlio, senza trascurare i doveri. Era felice, e teneva il conto degli istanti. Il giorno stabilito restituì ciò che aveva avuto, riprese le rughe, diede il regno a Pūru e si ritirò nella foresta. Salì in cielo. Là Indra gli domandò chi lo eguagliasse nell’ascesi. Nessuno, rispose, e cominciò a cadere. Sotto di lui quattro re sacrificavano, e il fumo del burro lo guidò verso di loro. Gli offrirono i propri meriti. Non prendo ciò che è di altri, disse l’uomo che aveva preso mille anni. Allora si videro nell’aria cinque carri d’oro. I quattro re erano figli di sua figlia.',
+    ],
+    personaggi: [
+      ['Yayāti', 're, figlio di Nahuṣa'],
+      ['Devayānī', 'figlia del sacerdote degli asura'],
+      ['Śarmiṣṭhā', 'principessa degli asura, divenuta serva'],
+      ['Śukra', 'il sacerdote che risuscita i morti'],
+      ['Pūru', 'il figlio che accetta la vecchiaia'],
+    ],
+    versioni: [
+      'Una strofa famosa, che la redazione diffusa del poema mette in bocca a Yayāti e che si legge anche nelle Leggi di Manu, dice che il desiderio non si placa con il godimento: cresce, come il fuoco sul quale si versa il burro.',
+      'Da Yadu, che rifiutò, discende la gente di Kṛṣṇa; da Pūru, che accettò, i Kuru e i Pāṇḍava. L’intero Mahābhārata si svolge dunque fra i posteri di un rifiuto e quelli di un consenso.',
+    ],
+    luoghi: [passo('Mahābhārata, I, 73–80: lo scambio', 'debroy'), passo('Mahābhārata, I, 81–88: la caduta', 'debroy')],
+  },
+
+  sibi: {
+    racconto: [
+      'Il re Śibi sacrificava, quando una colomba gli cadde sulla coscia e vi si strinse. Dietro di lei scese un falco. Quella è la mia cena, disse il falco. Il re guardò l’uccello, che tremava. È venuta da me perché aveva paura di te, rispose; chi restituisce un supplice non ha più nome fra gli uomini.',
+      'Il falco argomentò con calma. Alle cose care si può rinunciare, e si vive ancora per molte notti; al cibo, per poche. Se muoio io, muoiono la mia compagna e i miei piccoli. Per proteggere una vita ne spegni parecchie. Una legge che ne contrasta un’altra è una legge guasta. Quando sono in conflitto bisogna pesarle, e seguire quella che pesa di più. Il re ammirò il discorso, e domandò se per caso stesse parlando con il re degli uccelli. Gli offrì un bue, un cinghiale, un cervo, un bufalo. I falchi mangiano colombe, disse l’altro, è una regola antica. Gli offrì il regno. Se le vuoi tanto bene, concluse il falco, tagliati della carne, e dammene quanta ne pesa lei.',
+      'Lo considero un favore, disse il re, e fece portare una bilancia. Posò la colomba su un piatto e sull’altro un pezzo di sé. La colomba pesava di più. Tagliò ancora. Era un uccello piccolo, e il suo piatto rimaneva in basso. Tagliò dalle cosce, dalle braccia, dai fianchi, e a ogni taglio la colomba diventava più pesante. Quando non trovò altro da togliere, salì egli stesso sul piatto. Soltanto allora i due bracci furono pari.',
+      'Il falco parlò con un’altra voce. Sono Indra, disse, e quella è Agni, il fuoco che porta le offerte. Volevamo conoscerti. Finché gli uomini racconteranno storie, racconteranno la tua. E volarono via insieme, il cacciatore e la preda.',
+    ],
+    personaggi: [
+      ['Śibi', 'il re che si pone sulla bilancia'],
+      ['Indra', 'il falco'],
+      ['Agni', 'la colomba'],
+    ],
+    versioni: [
+      'Nel terzo libro del Mahābhārata il protagonista è Uśīnara, padre di Śibi, e il poeta tace su ciò che rimase del suo corpo. In Somadeva la colomba è Dharma, il re è Śibi, e gli dèi lo ricompongono intero.',
+      'I buddhisti riconobbero nel re una delle vite anteriori del Buddha. All’inizio del V secolo il pellegrino cinese Faxian visitò, nella valle dello Swat, il monumento eretto nel punto in cui la carne era stata pesata.',
+    ],
+    luoghi: [passo('Mahābhārata, III, 130–131', 'debroy'), passo('Oceano dei fiumi dei racconti, 7', 'oceano')],
+  },
 });

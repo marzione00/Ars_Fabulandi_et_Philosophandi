@@ -77,6 +77,20 @@ export const CICLI = traduci([
     sommario: 'La guerra fra i cugini, dalle nascite divine dei cinque fratelli alla salita verso il cielo.',
   },
   {
+    id: 'dharma',
+    tradizione: 'india',
+    nome: 'Dharma, legge e origini delle cose',
+    sommario:
+      'Le parabole con le quali il Mahābhārata spiega la regalità, il castigo, il dono, la morte e la liberazione.',
+  },
+  {
+    id: 'buddha',
+    tradizione: 'india',
+    nome: 'Il Buddha e Ānanda',
+    sommario:
+      'La vita del principe degli Śākya, dal sogno dell’elefante bianco al concilio che interrogò il suo servitore.',
+  },
+  {
     id: 'rama',
     tradizione: 'india',
     nome: 'Rāmāyaṇa e Oceano dei fiumi dei racconti',

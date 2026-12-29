@@ -20,12 +20,14 @@ export const MITI = traduci([
     titolo: 'Yayāti e lo scambio della vecchiaia',
     testo:
       'Due amiche litigarono per una veste, e la figlia del re gettò in un pozzo la figlia del sacerdote. Devayānī, salvata da Yayāti, lo sposò e pretese l’altra come serva. Yayāti ebbe figli da entrambe, di nascosto dalla prima, e il suocero lo maledisse a invecchiare in un istante. Poteva però cedere la vecchiaia. Quattro figli la rifiutarono; il più giovane, Pūru, la prese su di sé e diede al padre la propria giovinezza. Passati mille anni di piaceri, il re gliela restituì. Il desiderio, disse, non si spegne godendo: cresce, come il fuoco con il burro.',
+    esteso: 'yayati',
     sigle: 'M 1.73–80',
   },
   {
     titolo: 'Yayāti cade dal cielo',
     testo:
       'Yayāti viveva fra gli dèi. Indra gli domandò chi gli fosse pari nell’ascesi, e il re rispose di non vedere nessuno, né fra gli uomini né fra i veggenti. Per quella frase i suoi meriti finirono. Ottenne almeno di cadere fra persone buone. Precipitava, luminoso, a testa in giù, quando quattro re che sacrificavano lo scorsero e gli chiesero chi fosse. Erano i figli di sua figlia. Gli offrirono i propri mondi, l’uno dopo l’altro, ed egli non accettava ciò che non aveva guadagnato. Apparvero infine cinque carri d’oro, e risalirono insieme.',
+    esteso: 'yayati',
     sigle: 'M 1.81–88',
   },
   {esteso: 'galava', sigle: 'M 5.104–121'},
@@ -45,6 +47,7 @@ export const MITI = traduci([
     titolo: 'Śibi, il falco e la colomba',
     testo:
       'Una colomba si rifugiò in grembo al re, inseguita da un falco. Rendimela, disse il falco, o mi togli il cibo e moriranno i miei piccoli: è virtù quella che ne offende un’altra? Il re offrì buoi, cervi, il regno. Il falco volle un peso di carne del re uguale a quello della colomba. Egli tagliò e pose sulla bilancia, e la colomba pesava sempre di più; allora vi salì lui stesso, intero. Erano Indra e Agni. Nel Mahābhārata il re si chiama Uśīnara; l’Oceano dei racconti e i buddhisti lo chiamano Śibi, e la scena fu scolpita dall’India alla Cina.',
+    esteso: 'sibi',
     sigle: 'M 3.130–131; OS 7',
   },
   {

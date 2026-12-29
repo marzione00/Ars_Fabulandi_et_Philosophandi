@@ -53,6 +53,8 @@ export const PERSONAGGI = traduci({
     nome: 'Aśvatthāman',
     chi: 'Figlio di Droṇa, il maestro d’armi, che compie la strage notturna del Mahābhārata.',
   },
+  bhisma: {nome: 'Bhīṣma', chi: 'Figlio della Gaṅgā, che rinunciò al regno e alla discendenza per amore del padre.'},
+  buddha: {nome: 'Buddha', chi: 'Siddhārtha Gautama, principe degli Śākya, che divenne il Risvegliato.'},
   vyasa: {nome: 'Vyāsa', chi: 'Veggente, autore e personaggio del Mahābhārata.'},
   ganga: {nome: 'Gaṅgā', chi: 'Fiume del cielo e della terra, che scorre fra i capelli di Śiva.'},
   himalaya: {nome: 'Himālaya', chi: 'Re dei monti, padre di Pārvatī.'},

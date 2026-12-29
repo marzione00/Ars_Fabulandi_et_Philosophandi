@@ -1,0 +1,84 @@
+// The tales of the cycle «veggenti». The fields are explained in ../contenuti/racconti/indice.mjs.
+import {traduci} from '../nucleo/lingua.mjs';
+import {passo} from '../contenuti/racconti/opere.mjs';
+
+export const RACCONTI = traduci({
+  lopamudra: {
+    racconto: [
+      'Agastya vide i suoi antenati appesi a testa in giù in una caverna. Aspettiamo un tuo figlio, gli dissero, altrimenti cadremo. Non trovando una donna adatta, prese da ogni creatura la parte che ammirava di più, ne compose una bambina e la fece nascere in casa del re dei Vidarbha. Si chiamava Lopāmudrā. Quando fu cresciuta, nessuno osava chiederla, per timore di lui, ed egli venne a prenderla. Il re perdette la voce. Dammi a lui, disse la figlia, e mettiti in salvo.',
+      'Butta quelle vesti, furono le prime parole del marito. Si vestì di corteccia e di pelli, e praticò l’ascesi quanto lui. Passarono anni. Un giorno egli la vide uscire dal bagno, la trovò bella, e la chiamò. Ella rispose con le mani giunte e gli occhi bassi. So che un marito prende moglie per avere figli. Ma vieni da me come io vorrei: su un letto simile a quello che avevo nella casa di mio padre, con una ghirlanda al collo, e io con i miei gioielli. Non possiedo queste cose, disse l’asceta. Potresti ottenerle in un istante, con il tuo potere. Lo consumerei. Allora procurale in un altro modo, concluse Lopāmudrā; e non tardare, perché la mia stagione volge al termine.',
+      'Agastya andò a chiedere denaro ai re. Tre gli mostrarono i conti: quanto entrava, tanto usciva, e prendere qualcosa avrebbe significato toglierlo ad altri. Si recarono tutti insieme da un demone ricco, Ilvala. Costui aveva un modo suo di ricevere i brahmani. Trasformava in montone il fratello Vātāpi, lo cuoceva, lo serviva; poi lo chiamava per nome, e il fratello usciva dal fianco dell’ospite, ridendo. I re riconobbero la carne e impallidirono. Lasciate, disse Agastya, mangio io. Mangiò tutto. Vātāpi, chiamò il demone, vieni fuori. Si udì un rutto. L’ho digerito, spiegò il veggente, e domandò dell’oro.',
+      'Tornò con un carro pieno. Lopāmudrā ebbe il letto e i gioielli. Mille figli, le domandò, o cento che ne valgano dieci ciascuno, o uno che ne valga mille? Uno, rispose. Nacque dopo sette anni, recitando i Veda, e da piccolo portava la legna per il fuoco del padre.',
+    ],
+    personaggi: [
+      ['Lopāmudrā', 'principessa composta con le parti di ogni creatura'],
+      ['Agastya', 'suo artefice e suo sposo'],
+      ['Ilvala', 'il demone che cucina il fratello'],
+      ['Vātāpi', 'il fratello, in forma di montone'],
+    ],
+    versioni: [
+      'Un inno del Ṛgveda, di sei strofe, contiene il loro dialogo. Ho faticato per molti autunni, di notte e di giorno, dice lei, e la vecchiaia consuma la bellezza: anche gli antichi, che parlavano con gli dèi, a un certo punto si fermarono. Egli propone di combattere insieme, poi cede. La strofa finale lo dice forte, perché aveva coltivato entrambe le vie.',
+      'S. W. Jamison e J. P. Brereton vedono nell’inno anche una disputa fra sacerdoti: se ammettere la moglie del sacrificante sul terreno del rito, dove la sua presenza era una novità e un rischio.',
+    ],
+    luoghi: [passo('Mahābhārata, III, 94–97', 'debroy'), passo('Ṛgveda, I, 179', 'rigveda')],
+  },
+
+  rsyasrnga: {
+    racconto: [
+      'L’asceta Vibhāṇḍaka si lavava in un lago quando vide passare una ninfa, e il suo seme finì nell’acqua. Una cerva bevve. Nacque un bambino con un piccolo corno sulla fronte, e fu chiamato Ṛśyaśṛṅga, Corno d’antilope. Crebbe nella foresta, e in tutta la vita vide un solo essere umano, suo padre. Nel regno di Aṅga, intanto, non pioveva più. Il re Lomapāda aveva mentito ai brahmani, i brahmani se n’erano andati, e con loro le nuvole. Gli dissero che la pioggia sarebbe tornata insieme a un uomo che non sapesse che cosa sia una donna.',
+      'Le cortigiane, convocate, ebbero paura. Accettò una vecchia. Fece costruire su una barca un eremo finto, con alberi finti e frutti veri, lo ormeggiò vicino a quello autentico, e aspettò che il padre uscisse. Allora mandò la figlia. Come procede la vostra ascesi, domandò la ragazza, avete radici a sufficienza? Ṛśyaśṛṅga la salutò con rispetto e le offrì l’acqua per i piedi, i frutti, la stuoia. Ella rifiutò: il mio voto è diverso. Gli diede invece dolci, vino, ghirlande; giocò con una palla, spezzò rami fioriti, lo strinse più volte. Poi disse che era l’ora del fuoco sacro, e si allontanò voltandosi a guardarlo.',
+      'Il padre trovò la legna da tagliare e la vacca da mungere. Chi è venuto? Uno studente, rispose il figlio. Né alto né basso, con la pelle d’oro e gli occhi lunghi. Aveva i capelli scuri, legati con fili d’oro, e profumavano. Sotto la gola portava due globi senza un pelo, bellissimi. Era stretto in mezzo e largo più giù. Dai piedi veniva un suono come di cigni ubriachi. Colpiva un frutto rotondo, e quello tornava nella sua mano. Mi ha preso per i capelli, ha posato la bocca sulla mia e ha prodotto un rumore che mi ha fatto tremare. I suoi frutti non hanno buccia, la sua acqua fa muovere la terra. Vorrei conoscere quel voto, padre, e osservarlo insieme con lui.',
+      'Sono demoni, disse Vibhāṇḍaka, e per tre giorni li cercò invano. Appena si allontanò di nuovo il ragazzo corse alla barca, e la barca si mosse. Quando posò il piede nella città cominciò a piovere. Il re gli diede in moglie la figlia Śāntā, e dispose lungo la strada mandrie e campi arati, con l’ordine di rispondere a chiunque che appartenevano a Ṛśyaśṛṅga. Il padre arrivò deciso a bruciare il regno. A ogni villaggio gli offrivano latte e gli dicevano: è tutto di vostro figlio. Quando giunse a corte era quasi contento.',
+    ],
+    personaggi: [
+      ['Ṛśyaśṛṅga', 'Corno d’antilope, figlio di un asceta e di una cerva'],
+      ['Vibhāṇḍaka', 'suo padre'],
+      ['Lomapāda', 're di Aṅga, senza pioggia'],
+      ['Śāntā', 'la principessa data in premio'],
+    ],
+    versioni: [
+      'Il Rāmāyaṇa ricorda la stessa vicenda perché fu questo asceta a celebrare il rito dal quale nacque Rāma. W. Doniger la pone all’origine di un intero genere di racconti, nei quali la castità di un uomo trattiene la pioggia e la sua caduta la libera.',
+      'Con il buddhismo la novella giunse in Cina e in Giappone, dove un dramma del teatro nō, Ikkaku Sennin, porta in scena l’eremita con un corno solo. Là egli ha imprigionato i draghi della pioggia, e una dama lo fa ubriacare.',
+    ],
+    luoghi: [passo('Mahābhārata, III, 110–113', 'debroy'), passo('Ṛśyaśṛṅga e la pioggia', 'asceta', 'cap. II')],
+  },
+
+  suka: {
+    racconto: [
+      'Vyāsa aveva chiesto a Śiva un figlio puro come gli elementi. Un giorno sfregava due legni per accendere il fuoco, e la ninfa Ghṛtācī passò di lì. Vedendo il suo turbamento ella prese la forma di un pappagallo e volò via, ma il desiderio era già sceso nel corpo. Il seme cadde sui legni, ed egli continuò a sfregarli, senza interrompersi. Dalla fiamma uscì un ragazzo, luminoso come un fuoco privo di fumo. Lo chiamò Śuka, che vuol dire pappagallo. Il fiume Gaṅgā venne a lavarlo, e Śiva stesso gli mise il cordone sacro.',
+      'Śuka sapeva i Veda dalla nascita, e nessuna delle età della vita gli piaceva. Voleva la liberazione. Il padre lo mandò da Janaka, un re che la conosceva: va’ a piedi, gli raccomandò, tu che potresti volare. Attraversò montagne, città, mercati, e vedeva ogni cosa senza vederla. I guardiani lo lasciarono al sole davanti alla porta, e non se ne accorse. Lo condussero poi fra cinquanta donne esperte in tutto, che gli lavarono i piedi, risero, cantarono, gli prepararono un letto. Ringraziò, meditò, dormì un poco. Il giorno seguente il re gli disse che non aveva niente da insegnargli.',
+      'Un mattino salutò il padre e salì sulla montagna. Sedette rivolto a oriente, raccolse in sé il respiro dai piedi in su, guardò il sole e rise. Poi si alzò nell’aria. Gli alberi, i fiumi, le ninfe lo videro passare. Se mio padre mi chiama, disse a tutte le cose, rispondetegli voi. Due vette gli sbarravano la strada, una d’argento e una d’oro, e si aprirono. In un lago le ninfe facevano il bagno, e non si coprirono.',
+      'Vyāsa lo seguì. Trovò la montagna spaccata, e gridò: Śuka! Il figlio era ormai in tutte le cose, e tutte le cose risposero con una sillaba sola, come si risponde a chi ci chiama. Da allora nelle gole e nelle grotte la voce ritorna. Il vecchio si sedette sulla riva del lago. Appena lo videro, le ninfe si tuffarono, afferrarono le vesti, si nascosero fra i rampicanti. Egli comprese, e ne ebbe orgoglio e vergogna. Śiva venne a consolarlo e gli concesse un’ombra simile al figlio, che gli sarebbe rimasta accanto. La guardava camminare, e ne era felice.',
+    ],
+    personaggi: [
+      ['Śuka', 'Pappagallo, figlio di Vyāsa e di due legni'],
+      ['Vyāsa', 'suo padre, autore del poema'],
+      ['Janaka', 'il re che conosce la liberazione'],
+      ['Ghṛtācī', 'la ninfa mutata in pappagallo'],
+    ],
+    versioni: [
+      'Vyāsa è l’autore del Mahābhārata e uno dei suoi personaggi. Nel poema la morte di un figlio è narrata molte volte; questa volta il padre che rimane indietro è colui che racconta.',
+      'Nel Bhāgavatapurāṇa Śuka ha sedici anni, va nudo, ed è lui a recitare l’opera intera al re Parikṣit, che ha sette giorni di vita. La scena delle ninfe vi è riferita all’inizio. Alcuni commentatori si domandano come un’eco abbia potuto insegnare.',
+    ],
+    luoghi: [passo('Mahābhārata, XII, 310–320', 'debroy')],
+  },
+
+  mandavya: {
+    racconto: [
+      'Māṇḍavya, seduto sotto un albero davanti alla sua capanna, teneva le braccia levate e osservava il silenzio. Passarono dei ladri inseguiti dalle guardie. Nascosero la refurtiva nell’eremo, e vi si nascosero anche loro. Da che parte sono andati, brahmano? Le guardie ripeterono la domanda. Egli non rispose, né bene né male. Frugarono la capanna, trovarono gli uomini e i sacchi, e portarono tutti davanti al re. Il re pronunciò una sentenza sola per l’intero gruppo.',
+      'I ladri morirono. Māṇḍavya, sul palo, continuò l’ascesi. Non mangiava, e il respiro non lo lasciava. Di notte altri asceti, addolorati, scesero a visitarlo in forma di uccelli, si posarono intorno e gli chiesero quale colpa avesse commesso. Di chi dovrei lagnarmi, disse: nessun altro è responsabile. La voce arrivò al re, che venne con i ministri e si gettò a terra. Lo fece calare. Il legno era penetrato tanto a fondo che nessuno riuscì a estrarlo, e lo segarono. L’asceta si alzò e riprese il cammino con un pezzo di palo nel corpo. La gente lo chiamò Aṇīmāṇḍavya, Māṇḍavya della punta.',
+      'Più tardi si presentò nella casa di Dharma, il dio che assegna a ogni atto il suo frutto. Che cosa ho fatto, domandò, per meritare questo? Dharma consultò la propria memoria. Da bambino hai infilato un filo d’erba nella coda di un insetto. Il conto tornava. L’asceta ci pensò. Per una colpa piccola, disse, mi hai dato una pena grande. Stabilisco dunque una legge: ciò che si compie prima dei quattordici anni non è colpa. E tu, che misuri male, nascerai fra gli uomini, nel ventre di una serva.',
+      'La Giustizia nacque così alla corte dei Kuru, figlio di una schiava, e si chiamò Vidura. Era il più saggio dei fratelli e non poteva regnare. Vide arrivare la partita a dadi, l’esilio, la guerra; ogni volta disse ciò che era giusto, e ogni volta lo ascoltarono con rispetto e fecero il contrario.',
+    ],
+    personaggi: [
+      ['Māṇḍavya', 'l’asceta silenzioso'],
+      ['Dharma', 'la Giustizia, il dio che retribuisce gli atti'],
+      ['Vidura', 'Dharma nato fra gli uomini'],
+    ],
+    versioni: [
+      'Il racconto risponde a una domanda che il poema si pone presto: perché la Legge, in quella famiglia, parli con la voce di un uomo senza diritti. Yudhiṣṭhira, figlio di Dharma, e Vidura, che è Dharma, si riconosceranno alla fine, quando il secondo morirà passando nel corpo del primo.',
+      'Altre leggende collocano sullo stesso palo un secondo incontro. Una donna che di notte portava sulle spalle il marito lebbroso urtò l’asceta nel buio; egli lo condannò a morire all’alba, ed ella impedì al sole di sorgere. Gli dèi dovettero mandarle un’altra sposa fedele, Anasūyā, perché cedesse.',
+    ],
+    luoghi: [passo('Mahābhārata, I, 101', 'debroy'), passo('Mahābhārata, XV, 33: la morte di Vidura', 'debroy')],
+  },
+});

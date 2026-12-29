@@ -7,24 +7,28 @@ export const MITI = traduci([
     testo:
       'Māyā dormiva sul fianco quando un piccolo elefante bianco scese dal soffitto e le entrò nel costato. Il figlio rimase per mesi seduto in contemplazione, visibile attraverso la pelle della madre come in una teca. Avvicinandosi il parto ella volle tornare dai genitori, e a metà del cammino si fermò nel boschetto di Lumbinī. Partorì in piedi, aggrappata a un ramo di śāla. Il bambino fu posato su una pelle di antilope, poi sulla seta, infine sulla terra, e un parasole bianco gli fu aperto sopra. Dopo sette giorni Māyā morì.',
     sigle: 'KA XIV',
+    esteso: 'parco-murato',
   },
   {
     titolo: 'Il principe e il parco murato',
     testo:
       'Tre palazzi, uno per stagione; stoffe di Vārāṇasī; ottantamila ragazze nate nel suo stesso giorno. Nel parco il principe Siddhārtha incontrava soltanto coetanei, e ogni sentiero, giunto vicino al muro, piegava fra piante fitte e lo riportava indietro. Il padre Śuddhodana conosceva la profezia: signore del mondo, o rinunciante. Aveva perciò tolto dal mondo ciò che poteva indurre a rinunciarvi. Da vecchio il Buddha parlò di quegli anni in poche righe, senza rimpianto né disprezzo. Ero delicato, disse ai monaci, delicatissimo; e passò oltre.',
     sigle: 'KA XIV',
+    esteso: 'parco-murato',
   },
   {
     titolo: 'I quattro incontri e la collana',
     testo:
       'A ventinove anni, in tre angoli del parco, vide un vecchio, un malato e un morto. Nel quarto vide un mendicante sereno. Mentre rientrava, dal tetto del palazzo una compagna di giochi, Kṛśā Gautamī, gridò: felici la madre, il padre, la sposa di un uomo simile. Di tutta la frase Siddhārtha udì una parola, felice, e gli parve di incontrarla per la prima volta. Si tolse la collana e la mandò alla ragazza. Ella pianse di gioia e credette a una dichiarazione. Era il compenso dovuto a chi gli aveva insegnato un vocabolo, ed era un congedo.',
     sigle: 'KA XIV',
+    esteso: 'parco-murato',
   },
   {
     titolo: 'La notte della partenza',
     testo:
       'Si svegliò, e la luna era sulle musicanti addormentate, scomposte fra i liuti e i cuscini. Quella sera gli era nato un figlio, che chiamò Rāhula, vincolo. Volle vederlo prima di andare. La sposa dormiva con la mano sulla fronte del bambino; per scoprirne il viso avrebbe dovuto spostarla, e svegliarla. Richiuse la porta. Fuori lo aspettava il cavallo, e gli zoccoli non fecero alcun rumore, perché sotto ciascuno uno yakṣa offriva le spalle. Suo padre, avvertito, pensò che molti ci avevano già provato.',
     sigle: 'KA XIV',
+    esteso: 'parco-murato',
   },
   {
     titolo: 'I sei maestri e l’anguilla',
@@ -37,18 +41,21 @@ export const MITI = traduci([
     testo:
       'Dopo sei anni di digiuni la pelle del capo gli si era raggrinzita come una zucca al vento, e non aveva visto nulla. Pensò a due legni verdi, che per quanto si sfreghino non danno fuoco. Poi gli ritornò un pomeriggio dell’infanzia: il padre arava, ed egli sedeva sotto una melarosa, senza volere alcuna cosa, contento. Hai paura di quella felicità, si domandò. Non ne aveva. Vide che anche nella penitenza scorreva linfa, il desiderio di riuscire. Si alzò, andò nel villaggio più vicino e mangiò ciò che mangiavano tutti.',
     sigle: 'KA XIV',
+    esteso: 'rami-secchi',
   },
   {
     titolo: 'Sujātā e la ciotola controcorrente',
     testo:
       'All’alba della luna piena di maggio, dopo cinque sogni, una ragazza di nome Sujātā gli porse una ciotola d’oro. Egli mangiò sulla riva, poi la gettò nel fiume: se risale la corrente, oggi mi sveglierò. La ciotola prese il largo, si voltò e corse contro l’acqua come un cavallo. Più in alto un gorgo la inghiottì. Sul fondo, nella dimora di un serpente, urtò tre ciotole coperte di alghe, appartenute ai tre Buddha precedenti, e si adagiò accanto a loro. Il serpente, che dormiva da un Buddha all’altro, ne riconobbe il suono.',
     sigle: 'KA XIV',
+    esteso: 'rami-secchi',
   },
   {
     titolo: 'La notte del risveglio',
     testo:
       'Seduto sotto il fico, nel secondo quarto della notte ricordò le proprie vite. Prima ne vide una, poi cinque, poi non le contò: nomi, città, agonie, e di ciascuno diceva che era stato lui. A un certo punto si accorse di guardare le vite degli altri. Il passaggio era avvenuto senza che avvertisse una differenza. La gioia era la stessa, e così il dolore. Rimase seduto sette giorni; poi si alzò e osservò a lungo l’albero, girando tutto il corpo, come fanno gli elefanti. Bodhi, la parola che di solito traduciamo con illuminazione, significa risveglio.',
     sigle: 'KA XIV',
+    esteso: 'rami-secchi',
   },
   {
     titolo: 'Le figlie di Māra',
@@ -91,6 +98,7 @@ export const MITI = traduci([
     testo:
       'Ānanda, cugino del Buddha, lo servì per venticinque anni: gli rammendava il mantello, gli cercava l’acqua, decideva chi potesse vederlo. Udì ottantaduemila discorsi e ne imparò altri duemila da chi li aveva uditi. Intorno a lui i monaci contavano i propri progressi; egli rimaneva indietro, e non se ne curava. Fu per la sua insistenza che le donne vennero ammesse nell’ordine. Da mille anni, disse il maestro, la vita della dottrina scende così a cinquecento; e tuttavia aveva acconsentito. La memoria del buddhismo è affidata all’unico che non aveva raggiunto la meta.',
     sigle: 'KA XIV',
+    esteso: 'ananda',
   },
   {
     titolo: 'Ānanda e le cinquecento apsaras',
@@ -115,12 +123,14 @@ export const MITI = traduci([
     testo:
       'Chi possiede certi poteri, disse il Buddha, può vivere fino alla fine di un’età del mondo; e io li possiedo. Aspettò. Ānanda, seduto accanto a lui, non chiese nulla. Era Māra, si spiegò poi, che gli era entrato nel ventre. Di tutte le colpe che gli vennero attribuite questa fu la più grave: una frase non pronunciata aveva privato il mondo del maestro. Davanti ai giudici egli trovò una difesa. Se fosse rimasto, domandò, come potrebbe giungere un giorno Maitreya, il Buddha che viene dopo di lui? Nessuno seppe rispondergli.',
     sigle: 'KA XIV',
+    esteso: 'ananda',
   },
   {
     titolo: 'I precetti minori e minimi',
     testo:
       'Dopo la mia morte, disse il Buddha, potrete tralasciare i precetti minori e minimi. Ānanda non domandò quali fossero. I monaci riuniti se ne accorsero troppo tardi: se ne avessero abolito qualcuno, tutti avrebbero detto che l’ordine si rilassava; mantenendoli, disubbidivano a un’ultima volontà. Non volli importunarlo, si giustificò il cugino. Decisero di osservarli tutti con lo stesso zelo, anche i più oscuri. Una parte dell’austerità di mezzo continente discende così da una domanda che nessuno fece, e da una leggerezza che era stata promessa.',
     sigle: 'KA XIV',
+    esteso: 'ananda',
   },
   {
     titolo: 'I due śāla e il ventaglio di Upavāṇa',
@@ -139,6 +149,7 @@ export const MITI = traduci([
     testo:
       'Morto il maestro, quattrocentonovantanove monaci sedettero a semicerchio e Mahākāśyapa accusò Ānanda, l’unico vestito di bianco: aveva taciuto, si era lasciato intenerire dalle donne, era ancora impuro. Lo cacciarono. Subito dopo capirono che senza di lui nessuno conosceva le parole da tramandare. Ānanda camminò tutta la notte cercando la liberazione e non la trovò; esausto si lasciò cadere, e la ebbe mentre cadeva, con il capo a un palmo dal cuscino. Tornò a bussare. Entra dalla serratura, gli risposero. Entrò. Poi cominciò a recitare ciò che aveva udito.',
     sigle: 'KA XIV',
+    esteso: 'ananda',
   },
   {
     titolo: 'Gavāṃpati lascia il mantello e la ciotola',

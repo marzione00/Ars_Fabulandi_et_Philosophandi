@@ -21,6 +21,7 @@ export const MITI = traduci([
     titolo: 'Guṇāḍhya brucia la Grande Narrazione',
     testo:
       'Guṇāḍhya aveva perduto una scommessa, e con essa il diritto di usare le lingue degli uomini. Imparò nella foresta quella dei demoni, vi udì la grande storia, e la scrisse con il proprio sangue, in settecentomila distici. Il re Sātavāhana la rifiutò: è lunga, è nella lingua dei demoni, è scritta col sangue. Guṇāḍhya accese un fuoco su un’altura e cominciò a leggere ad alta voce, bruciando ogni foglio appena letto; gli animali lo ascoltavano piangendo e non mangiavano più. Il re si ammalò per la carne magra, volle saperne la causa, e accorse. Rimaneva un settimo.',
+    esteso: 'gunadhya',
     sigle: 'OS 8',
   },
   {
@@ -51,6 +52,7 @@ export const MITI = traduci([
     titolo: 'I venticinque racconti del vetāla',
     testo:
       'Un mendicante aveva donato al re Trivikramasena un frutto al giorno, per anni, e in ogni frutto vi era una gemma. In cambio gli chiese di andare di notte in un campo crematorio, staccare da un albero un cadavere e portarglielo in silenzio. Nel cadavere abitava un vetāla, che per ingannare la strada raccontava storie e alla fine poneva un quesito: se sai la risposta e taci, la testa ti scoppierà. Il re rispondeva, il silenzio era rotto, e il corpo tornava sull’albero. Accadde ventiquattro volte. All’ultima il re non seppe che dire, e il vetāla gli svelò che cosa volesse da lui il mendicante.',
+    esteso: 'vetala',
     sigle: 'OS 75–99',
   },
   {

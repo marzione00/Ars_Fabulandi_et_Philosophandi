@@ -71,6 +71,7 @@ export const MITI = traduci([
       'Śibi offre la propria carne al falco per salvare la colomba. Guṇāḍhya scrive la Grande Narrazione con il sangue, la vede respinta dal re e ne brucia sei parti su sette, leggendole agli animali in lacrime.',
     sigle: 'OS 7',
     libro: 'I',
+    esteso: 'sibi',
   },
   {
     titolo: 'Udayana, re dei Vatsa',
@@ -273,6 +274,7 @@ export const MITI = traduci([
       'Jīmūtavāhana dona al mondo l’albero dei desideri della propria casa, perché scompaia la povertà, e si ritira nella foresta con i genitori.',
     sigle: 'OS 22',
     libro: 'IV',
+    esteso: 'jimutavahana',
   },
   {
     titolo: 'Le vicende di Jīmūtavāhana in una nascita anteriore',
@@ -711,6 +713,7 @@ export const MITI = traduci([
       'Sītā, ripudiata, attraversa il lago che prova la sua innocenza. Vālmīki crea un secondo figlio con l’erba kuśa; i due fanciulli combattono Lakṣmaṇa e riportano la madre a Rāma.',
     sigle: 'OS 51',
     libro: 'IX',
+    esteso: 'sita-rifiutata',
   },
   {
     titolo: 'Il bel re Pṛthvīrūpa',
@@ -2062,6 +2065,7 @@ export const MITI = traduci([
       'Jīmūtavāhana offre il corpo a Garuḍa in luogo di Śaṅkhacūḍa. Il più nobile, secondo il re, è il serpente, che rifiutò di lasciarsi sostituire.',
     sigle: 'OS 90',
     libro: 'XII',
+    esteso: 'jimutavahana',
   },
   {
     titolo: 'Vetāla 17. Unmādinī',

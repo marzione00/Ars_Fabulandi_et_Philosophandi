@@ -66,6 +66,7 @@ export const MITI = traduci([
     titolo: 'L’uomo nel pozzo',
     testo:
       'Un uomo si perse in una foresta piena di belve, chiusa da reti, stretta fra le braccia di una donna orribile. Correndo cadde in un pozzo nascosto dalle liane, e vi rimase appeso con i piedi in alto. Sotto di lui vi era un serpente; sull’orlo un elefante con sei teste e dodici zampe; alcuni topi bianchi e neri rodevano la liana. Fra i rami le api avevano fatto un favo, e il miele gli gocciolava in bocca. Egli lo cercava, e non era mai sazio. Vidura spiega ogni figura al re che ha perduto cento figli. La parabola ha viaggiato fino all’Europa, con il nome di Barlaam.',
+    esteso: 'pozzo',
     sigle: 'M 11.5–6',
   },
   {

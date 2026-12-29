@@ -6,12 +6,14 @@ export const MITI = traduci([
     titolo: 'Gaṅgā, Śaṃtanu e i Vasu maledetti',
     testo:
       'Otto dèi, i Vasu, avevano rubato la vacca di un veggente per far piacere a una moglie, e furono condannati a nascere fra gli uomini. Pregarono la Gaṅgā di essere loro madre, e di liberarli subito. Ella sposò il re Śaṃtanu a patto che non le facesse domande. Partorì sette figli, e li gettò nel fiume a uno a uno, dicendo a ciascuno: questo ti rallegra. All’ottavo il re la fermò, e così la perdette. Il bambino, che era il più colpevole, dovette vivere una vita intera, lunghissima e senza figli. Fu Bhīṣma.',
+    esteso: 'bhisma',
     sigle: 'M 1.91–93',
   },
   {
     titolo: 'Il voto di Bhīṣma',
     testo:
       'Śaṃtanu sentì un profumo lungo la Yamunā, ne cercò l’origine, e trovò la figlia di un pescatore. Il padre la concedeva soltanto se il figlio di lei avesse regnato. Il re aveva già un erede, tacque e si ammalò. L’erede lo seppe, e andò egli stesso dal pescatore. Rinunciò al trono. Ma i tuoi figli, obiettò l’altro, lo rivorranno. Allora rinunciò anche ad averne. Dal cielo caddero fiori, e una voce disse: bhīṣma, terribile. Il padre gli concesse di morire quando avesse voluto. Da quella generosità, nella generazione successiva, dipendono tutte le sventure.',
+    esteso: 'bhisma',
     sigle: 'M 1.94',
   },
   {
@@ -30,6 +32,7 @@ export const MITI = traduci([
     titolo: 'Il mantra di Kuntī',
     testo:
       'Da ragazza Kuntī aveva servito Durvāsas, e ne ebbe una formula capace di chiamare qualunque dio. La provò per curiosità. Il Sole venne, e ne nacque Karṇa, con una corazza d’oro sulla pelle; ella lo affidò al fiume in un cesto. Molti anni dopo, poiché il marito non poteva avvicinarla, la formula tornò utile. Chiamò Dharma, ed ebbe Yudhiṣṭhira; il Vento, ed ebbe Bhīma; Indra, ed ebbe Arjuna. Alla seconda sposa la prestò una volta sola, e quella chiamò i gemelli Aśvin, avendone due. Kuntī tacque del primo figlio. Lo avrebbe detto troppo tardi.',
+    esteso: 'karna',
     sigle: 'M 1.113–115; OS 16; KA XIII',
   },
   {
@@ -114,6 +117,7 @@ export const MITI = traduci([
     titolo: 'Karṇa e gli orecchini',
     testo:
       'Karṇa era nato con una corazza e due orecchini che lo rendevano invulnerabile. Il Sole gli apparve in sogno: domani verrà Indra, travestito da brahmano, a chiederteli; rifiuta. Karṇa rispose che preferiva la fama alla vita. Almeno, disse il Sole, chiedi qualcosa in cambio. Il giorno dopo si staccò la corazza dal corpo con un coltello, sorridendo, e la diede sanguinante. Ne ebbe una lancia che uccide un solo nemico, una volta sola. Indra gli concesse che la pelle non rimanesse sfigurata. Da allora si chiamò Karṇa, colui che taglia. Aveva saputo chi fosse, e perché, fin dal principio.',
+    esteso: 'karna',
     sigle: 'M 3.284–294',
   },
   {
@@ -132,12 +136,14 @@ export const MITI = traduci([
     titolo: 'Ambā e Śikhaṇḍin',
     testo:
       'Bhīṣma rapì tre principesse per il fratello, e una, Ambā, gli disse di avere già scelto un altro. La lasciò andare. L’altro non la volle più, poiché era stata presa; Bhīṣma non poteva sposarla, per il voto. Ambā cercò chi lo uccidesse. Rāma con la scure combatté per lei ventitré giorni senza vincere. Allora praticò l’ascesi in piedi, ottenne da Śiva di ucciderlo lei in un’altra vita, e si gettò nel fuoco. Rinacque figlia di Drupada, allevata come un maschio, e un demone le prestò il proprio sesso. Bhīṣma avrebbe abbassato l’arco davanti a chi era stato donna.',
+    esteso: 'amba',
     sigle: 'M 5.170–193; KA XIII',
   },
   {
     titolo: 'Le maledizioni di Karṇa',
     testo:
       'Respinto da Droṇa, Karṇa si finse brahmano e imparò le armi da Rāma. Un giorno il maestro dormiva con la testa sul suo grembo, e un insetto gli trapassò la coscia. Egli non si mosse, per non svegliarlo. Il sangue lo svegliò. Nessun brahmano sopporta tanto, disse Rāma, chi sei? La formula che ti ho insegnato ti sfuggirà quando ne avrai bisogno. Altri giorni, tirando per esercizio, Karṇa aveva ucciso la vacca di un asceta, e questi gli aveva augurato che la terra, nel momento del terrore, gli inghiottisse una ruota.',
+    esteso: 'karna',
     sigle: 'M 8.29, 12.2–3',
   },
   {
@@ -223,6 +229,7 @@ export const MITI = traduci([
     titolo: 'Karṇa nell’arena',
     testo:
       'Finita la dimostrazione dei principi, uno sconosciuto con una corazza d’oro entrò nell’arena e ripeté una a una le imprese di Arjuna. Kuntī, fra le dame, lo riconobbe e svenne. Kṛpa chiese allo straniero la sua stirpe, poiché un principe non combatte con chiunque. Egli abbassò la testa, come un loto bagnato dalla pioggia. Duryodhana lo fece re all’istante. Arrivò allora un vecchio cocchiere, con il bastone, e lo chiamò figlio; Karṇa gli si inchinò, con i capelli ancora bagnati dalla consacrazione. Bhīma rise. Il sole tramontò sulla sfida, e rimase un’amicizia.',
+    esteso: 'karna',
     sigle: 'M 1.126–127',
   },
   {
@@ -356,6 +363,7 @@ export const MITI = traduci([
     titolo: 'Karṇa apprende di chi è figlio',
     testo:
       'Tornando dall’ambasceria Kṛṣṇa fece salire Karṇa sul carro e gli disse la verità: sei il figlio maggiore di Kuntī, i Pāṇḍava sono tuoi fratelli, vieni e regnerai. Lo so, rispose Karṇa. Mi ha nutrito la moglie di un cocchiere, e tredici anni di amicizia non si cancellano per un trono. Non dirlo a Yudhiṣṭhira: mi cederebbe il regno, e io lo darei a Duryodhana. Descrisse poi la guerra come un sacrificio, assegnando a ognuno la sua parte. Venne anche la madre, a mezzogiorno. Le promise che avrebbe conservato cinque figli, contando lui oppure Arjuna.',
+    esteso: 'karna',
     sigle: 'M 5.138–144',
   },
   {
@@ -428,6 +436,7 @@ export const MITI = traduci([
     titolo: 'La terra inghiotte la ruota di Karṇa',
     testo:
       'Karṇa scoccò una freccia nella quale si era nascosto un serpente, nemico di Arjuna; Kṛṣṇa premette il carro nel suolo, e la freccia portò via soltanto il diadema. Poi le maledizioni si compirono. La ruota sinistra affondò, la formula gli sfuggì dalla memoria. Karṇa scese a sollevarla e chiese una tregua, in nome della legge. Dov’era la tua legge, domandò Kṛṣṇa, quando Draupadī era in mezzo alla sala? Arjuna tirò mentre l’altro aveva le mani sulla ruota. La testa cadde come il sole dietro il monte, e dal corpo si levò una luce che andò verso il sole.',
+    esteso: 'karna',
     sigle: 'M 8.66–67',
   },
   {

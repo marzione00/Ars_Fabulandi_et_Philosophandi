@@ -6,6 +6,7 @@ export const MITI = traduci([
     titolo: 'Agni si nasconde nelle acque',
     testo:
       'Agni aveva tre fratelli maggiori, consumati uno dopo l’altro dal compito di portare agli dèi le offerte. Quando venne il suo turno ebbe paura, ed entrò nelle acque. Un pesce lo tradì, e il dio lo maledisse: gli uomini lo uccideranno quando ne avranno voglia. Gli dèi lo ritrovarono e trattarono. Agni chiese una vita lunga, e che quanto cade fuori dal recinto durante l’oblazione tocchi ai fratelli morti. Nel Ṛgveda si odono ancora le voci: il dio che esce dall’acqua, avvolto in una membrana spessa come un neonato, e Varuṇa che lo ha riconosciuto dal chiarore.',
+    esteso: 'agni-acque',
     sigle: 'ṚV 10.51–53; HM 29–31; OS 20; KA X',
   },
   {
@@ -49,18 +50,21 @@ export const MITI = traduci([
     titolo: 'L’incendio della foresta Khāṇḍava',
     testo:
       'Un brahmano color dell’oro si presentò a Kṛṣṇa e ad Arjuna, che oziavano sulla riva della Yamunā, e chiese da mangiare. Era Agni, malato per il troppo burro ingerito in un sacrificio di dodici anni; soltanto la foresta Khāṇḍava, con tutti i suoi animali, poteva guarirlo, e Indra la proteggeva con la pioggia. I due cugini ebbero in cambio un arco, un carro e un disco. Coprirono il cielo di frecce, fermarono l’acqua, e respinsero nel fuoco chi tentava di uscirne. Si salvarono in sei. Agni bruciò per giorni, e guarì.',
+    esteso: 'khandava',
     sigle: 'M 1.214–219; KA XIII',
   },
   {
     titolo: 'Agastya e il monte Vindhya',
     testo:
       'Il monte Vindhya era geloso del Meru, intorno al quale gira il sole, e chiese al sole di girare anche intorno a lui. Non ottenendolo cominciò a crescere, per sbarrargli la strada. Gli dèi si rivolsero ad Agastya. Il veggente andò dalla montagna con la moglie, le annunciò che doveva recarsi a sud, e la pregò di fargli passo: si abbassasse, e aspettasse il suo ritorno prima di rialzarsi. Il Vindhya obbedì. Agastya vive ancora a sud, dove si vede brillare la sua stella, e il monte è rimasto chino.',
+    esteso: 'agastya-mare',
     sigle: 'M 3.102',
   },
   {
     titolo: 'Agastya beve l’oceano',
     testo:
       'I Kāleya, demoni superstiti dell’esercito di Vṛtra, si erano rifugiati in fondo al mare, e di notte ne uscivano a uccidere gli asceti, poiché su di loro si regge il mondo. Al mattino si trovavano ossa e mestoli rotti. Gli dèi non potevano combattere sott’acqua. Agastya si mise davanti all’oceano, in presenza di tutti, e lo bevve. I demoni furono uccisi all’asciutto. Quando gli chiesero di restituire l’acqua, il veggente rispose di averla digerita. Occorse aspettare la Gaṅgā per riempire di nuovo il mare.',
+    esteso: 'agastya-mare',
     sigle: 'M 3.102–103',
   },
   {

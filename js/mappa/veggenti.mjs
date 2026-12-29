@@ -25,6 +25,7 @@ export const MITI = traduci([
     titolo: 'Agastya e Lopāmudrā',
     testo:
       'Lopāmudrā parlò al marito, che da molti anni viveva in castità. Mi affatico giorno e notte, disse, e la vecchiaia guasta la bellezza dei corpi; anche i saggi di un tempo, che conversavano con gli dèi, smisero prima di essere giunti alla fine. Agastya cedette. Uno scolaro che aveva udito tutto si bevve un po’ di soma per purificarsi, poiché l’uomo ha molti desideri. L’inno conclude lodando il veggente, che con la vanga cercava figli e forza, e alimentò entrambi i colori, l’ascesi e la discendenza. Nel poema è lei a chiedere, prima, un letto e dei gioielli.',
+    esteso: 'lopamudra',
     sigle: 'M 3.94–97; ṚV 1.179; Ś II',
   },
   {
@@ -74,6 +75,7 @@ export const MITI = traduci([
     titolo: 'Ṛśyaśṛṅga, l’asceta che ignorava le donne',
     testo:
       'Era figlio di un asceta e di una cerva, portava un corno sulla fronte, e in vita sua aveva visto soltanto il padre. Nel paese di Aṅga non pioveva, e serviva un uomo così. Una cortigiana giunse al suo eremo su una zattera coperta di alberi. Gli offrì dolci, giocò con una palla, lo abbracciò. Al padre, la sera, il ragazzo descrisse un giovane studente mai visto, con due globi senza peli sotto la gola e un modo di posare la bocca sulla bocca. Voleva rivederlo. Quando mise piede nella città cominciò a piovere, e il re gli diede la figlia.',
+    esteso: 'rsyasrnga',
     sigle: 'M 3.110–113; Ś II',
   },
   {esteso: 'astavakra', sigle: 'M 3.132–134'},
@@ -124,6 +126,7 @@ export const MITI = traduci([
     titolo: 'Māṇḍavya sul palo',
     testo:
       'Alcuni ladri nascosero la refurtiva nell’eremo di Māṇḍavya, che taceva per voto. Le guardie lo impalarono con loro. Non morì. Il re, saputo chi era, chiese perdono e tentò di estrarre il palo; dovettero segarlo, e una punta gli rimase nel corpo. Più tardi Māṇḍavya domandò al dio Dharma quale colpa avesse scontato. Da bambino, gli fu risposto, infilavi steli d’erba nella coda degli insetti. Una pena così grande per una colpa così piccola, disse l’asceta, e lo maledisse a nascere da una serva. Dharma fu Vidura, il più giusto e il meno ascoltato alla corte dei Kuru.',
+    esteso: 'mandavya',
     sigle: 'M 1.101',
   },
   {
@@ -142,12 +145,14 @@ export const MITI = traduci([
     titolo: 'La nascita di Śuka',
     testo:
       'Vyāsa desiderava un figlio che avesse la purezza dei cinque elementi. Śiva glielo promise. Un giorno, mentre faceva ruotare i legni per accendere il fuoco, passò l’apsaras Ghṛtācī; vedendolo turbato, ella prese la forma di una femmina di pappagallo e volò via. Il seme di Vyāsa cadde sul legno, ed egli continuò a sfregare. Ne balzò fuori un bambino, come una fiamma senza fumo, e la Gaṅgā venne a lavarlo. Si chiamò Śuka, Pappagallo. Conosceva i Veda già nascendo, e fin dal principio desiderò una cosa sola, andarsene.',
+    esteso: 'suka',
     sigle: 'M 12.310–312',
   },
   {
     titolo: 'Śuka si dissolve nel sole',
     testo:
       'Śuka si congedò dal padre senza voltarsi. Salì sul Kailāsa, si sedette, raccolse il respiro, poi si alzò in volo; attraversò due cime unite, che si aprirono al suo passaggio. Le apsaras che si bagnavano nude nel fiume non si coprirono. Vyāsa lo seguiva gridando il suo nome, e gli rispondevano gli alberi, l’acqua e i monti, poiché il figlio era divenuto il sé di ogni cosa. Al passaggio del vecchio le ragazze cercarono le vesti. Egli capì, e provò insieme gioia e vergogna. Śiva gli lasciò un’ombra che somigliava al figlio, e che lo accompagna.',
+    esteso: 'suka',
     sigle: 'M 12.318–320',
   },
   {

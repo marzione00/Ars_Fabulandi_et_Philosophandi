@@ -22,6 +22,12 @@ const TESTI = {
   visnu: () => import('../racconti/visnu.mjs'),
   re: () => import('../racconti/re.mjs'),
   bharata: () => import('../racconti/bharata.mjs'),
+  fuoco: () => import('../racconti/fuoco.mjs'),
+  veggenti: () => import('../racconti/veggenti.mjs'),
+  animali: () => import('../racconti/animali.mjs'),
+  dharma: () => import('../racconti/dharma.mjs'),
+  buddha: () => import('../racconti/buddha.mjs'),
+  rama: () => import('../racconti/rama.mjs'),
   titani: () => import('../racconti/titani.mjs'),
   platone: () => import('../racconti/platone.mjs'),
 };

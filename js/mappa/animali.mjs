@@ -20,12 +20,14 @@ export const MITI = traduci([
     titolo: 'Parikṣit e il serpente Takṣaka',
     testo:
       'Il re Parikṣit, stanco e assetato, domandò a un vecchio se avesse visto un cervo ferito. Il vecchio taceva per voto. Il re gli appese al collo un serpente morto. Il figlio dell’asceta, saputolo, lo maledisse a morire in sette giorni per il morso di Takṣaka, e il padre se ne rammaricò. Il re si chiuse in un palazzo sopra una colonna sola. Un medico capace di resuscitare un albero incenerito fu pagato perché tornasse indietro. L’ultima sera Parikṣit aprì un frutto e vi trovò un verme. Che mi morda, disse ridendo, così la maledizione sarà vera. Era Takṣaka.',
+    esteso: 'sarpasattra',
     sigle: 'M 1.36–46',
   },
   {
     titolo: 'Il sacrificio dei serpenti',
     testo:
       'Per vendicare il padre, Janamejaya fece accendere un fuoco nel quale i serpenti di tutta la terra venivano a cadere, attratti dalle formule, contorcendosi e chiamandosi per nome. Ne morirono a migliaia. Takṣaka si era avvolto al seggio di Indra, e i sacerdoti trascinavano verso il fuoco anche Indra; il dio lo lasciò. Il serpente era già sopra le fiamme quando un ragazzo, Āstīka, figlio di un asceta e di una nāginī, lodò il re così bene da ottenere un dono. Chiese che il rito cessasse. Durante quel rogo interrotto fu recitato per la prima volta il Mahābhārata.',
+    esteso: 'sarpasattra',
     sigle: 'M 1.47–53',
   },
   {
@@ -38,6 +40,7 @@ export const MITI = traduci([
     titolo: 'Jīmūtavāhana si offre a Garuḍa',
     testo:
       'Jīmūtavāhana, principe dei vidyādhara, aveva donato ai poveri l’albero dei desideri. In riva al mare udì piangere una madre: ogni giorno i serpenti mandavano a Garuḍa uno di loro, e quel giorno toccava a suo figlio Śaṅkhacūḍa. Il principe si distese al suo posto sulla roccia. Garuḍa cominciò a divorarlo, e si fermò, perché la vittima era contenta. Arrivò di corsa il vero serpente a reclamare la propria morte. L’uccello si vergognò, versò dal cielo una pioggia di amṛta, e con il principe si rialzarono anche le ossa di tutti i serpenti che aveva mangiato.',
+    esteso: 'jimutavahana',
     sigle: 'OS 22, 90',
   },
   {
@@ -50,6 +53,7 @@ export const MITI = traduci([
     titolo: 'Gautamī, il serpente e la Morte',
     testo:
       'Un serpente aveva ucciso il figlio della vecchia Gautamī, e un cacciatore glielo portò legato, chiedendole come preferiva che lo ammazzasse. Lascialo, disse la donna, non renderà la vita a nessuno. Il serpente si difese: sono stato mandato dalla Morte. Venne la Morte: sono stata mandata dal Tempo. Venne il Tempo: nessuno di noi è colpevole, il ragazzo è stato ucciso dalle proprie azioni, come l’argilla prende la forma che il vasaio vuole. Gautamī annuì, e disse di avere perduto il figlio anche per le proprie. Il cacciatore sciolse la corda.',
+    esteso: 'gautami',
     sigle: 'M 13.1',
   },
   {

@@ -50,6 +50,7 @@ export const MITI = traduci([
     titolo: 'Sītā respinta e il riconoscimento di Rāma',
     testo:
       'Vinta la guerra, Rāma fece venire Sītā e le disse di avere combattuto per il proprio onore; a lei, vissuta nella casa di un altro, concedeva di andare dove volesse. Ella chiese un rogo e vi entrò. Il Fuoco la riportò indietro fra le braccia, intatta come un’alba. In quel momento gli dèi discesero, e domandarono a Rāma perché si comportasse come un uomo qualunque. «Credo di essere un uomo», rispose, «Rāma, figlio di Daśaratha. Ditemi voi chi sono.» Brahmā gli disse che era Viṣṇu.',
+    esteso: 'sita-rifiutata',
     sigle: 'HM 56',
   },
   {

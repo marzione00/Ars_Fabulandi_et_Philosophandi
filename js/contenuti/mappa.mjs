@@ -42,18 +42,6 @@ export const LIBRI = traduci({
 
 const PROPRI = traduci([
   {
-    id: 'dharma',
-    nome: 'Dharma, legge e origini delle cose',
-    sommario:
-      'Le parabole con le quali il Mahābhārata spiega la regalità, il castigo, il dono, la morte e la liberazione.',
-  },
-  {
-    id: 'buddha',
-    nome: 'Il Buddha e Ānanda',
-    sommario:
-      'La vita del principe degli Śākya, dal sogno dell’elefante bianco al concilio che interrogò il suo servitore.',
-  },
-  {
     id: 'oceano',
     nome: 'Oceano dei fiumi dei racconti',
     sommario: 'Le trecentocinquantadue storie dell’opera di Somadeva, libro per libro.',
