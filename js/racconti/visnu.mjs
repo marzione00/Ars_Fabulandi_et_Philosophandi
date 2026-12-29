@@ -84,4 +84,23 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Mahābhārata, III, 115–117; XII, 49', 'debroy'), passo('Reṇukā', 'asceta', 'cap. II')],
   },
+
+  radha: {
+    racconto: [
+      'Mancava, e nessuna l’aveva visto andarsene. Domandarono all’albero di fico, al gelsomino, alla cerva. Poi, per non sentire il vuoto, cominciarono a imitarlo: una camminava dondolando come lui, un’altra sollevava un velo e diceva che era la montagna. Infine una vide sulla terra le orme, con i segni del loto e del fulmine. Le seguirono. Dopo un poco le orme erano due serie, e le seconde erano leggere.',
+      'Le lessero come si legge una lettera. Qui i piedi di lei scompaiono, e quelli di lui affondano: l’ha portata in braccio. Qui restano solo le punte: si è alzato a cogliere un fiore dal ramo. Qui si è seduto, e le ha intrecciato i capelli. Camminavano furiose. Quella che era stata scelta, più avanti, aveva pensato: ha lasciato tutte per me. E gli aveva detto: non posso più camminare, portami. Salimi sulla spalla, aveva risposto Kṛṣṇa. Ella tese il piede, e la spalla non c’era più.',
+      'La trovarono in una radura, rannicchiata, con la faccia sulle ginocchia. Il nome che molti le danno è Rādhā. Le altre non le dissero nulla. La alzarono, e cercarono insieme, finché la luna fu coperta dagli alberi; allora tornarono sulla riva e cantarono, per lui, che non era presente. Egli riapparve ridendo. Vi sono quelli che amano chi li ama, spiegò quando lo interrogarono, e quelli che non amano nessuno. Io mi nascondo perché chi mi ama continui a pensarmi, come un povero che abbia trovato un tesoro e l’abbia perduto.',
+      'Più tardi Kṛṣṇa lasciò il bosco per una città e per otto regine, e non tornò. Le pastore rimasero con le vacche. Di Rādhā si raccontò molto: che era sposata, che era più vecchia di lui, che aveva preteso di udirne tutti i nomi e ne aveva riconosciuto uno solo, ladro di burro. Un’altra storia dice che una notte gli dèi sedettero intorno ai due che danzavano, e che Śiva cantò. Quando il canto finì al centro del cerchio non vi era nessuno. Correva un filo d’acqua, che andava verso la Gaṅgā.',
+    ],
+    personaggi: [
+      ['Rādhā', 'la prediletta, e la prima a essere lasciata'],
+      ['Kṛṣṇa', 'che si nasconde'],
+      ['Śiva', 'che una volta cantò per loro'],
+    ],
+    versioni: [
+      'Il Bhāgavatapurāṇa racconta le orme e non fa il nome della donna. I lettori lo trovarono nascosto in un verbo, e dal XII secolo il Gītagovinda di Jayadeva la rese più celebre delle regine.',
+      'Jayadeva, si narra, non osava scrivere un verso nel quale il dio chiede a Rādhā di posargli i piedi sul capo, e uscì a bagnarsi. Al ritorno il verso era scritto. La moglie si meravigliò: sei appena rientrato, hai scritto, hai mangiato e sei uscito di nuovo.',
+    ],
+    luoghi: [['Bhāgavatapurāṇa, X, 30–32', 'https://vedabase.io/en/library/sb/10/30/'], passo('Ka, XII', 'ka')],
+  },
 });

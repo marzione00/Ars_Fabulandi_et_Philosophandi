@@ -105,4 +105,25 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Mahābhārata, XIV, 92–96', 'debroy')],
   },
+
+  uttanka: {
+    racconto: [
+      'Finiti gli studi, Uttaṅka volle fare un dono al maestro. Non mi serve nulla, disse questi, domanda a mia moglie. La moglie sapeva che cosa chiedere: gli orecchini della regina, la sposa di Pauṣya. Fra quattro giorni vi è una festa, e voglio servire a tavola i brahmani con quelli alle orecchie. Portameli in tempo, oppure guai a te. Uttaṅka si mise in cammino.',
+      'Incontrò un uomo immenso su un toro immenso. Mangiane lo sterco, gli disse l’uomo. Uttaṅka rifiutò. Lo ha mangiato anche il tuo maestro. Allora ne mangiò, in fretta, e in fretta si sciacquò la bocca, camminando. Alla reggia lo mandarono dalla regina, e nelle stanze non c’era nessuno. C’è, disse il re, ma chi è impuro non può vederla. Egli ricordò, si lavò di nuovo, seduto, in silenzio, rivolto a oriente. Rientrò, e la regina era lì. Si tolse gli orecchini. Sta’ attento, gli disse, li vuole Takṣaka, il re dei serpenti.',
+      'Sulla strada del ritorno un mendicante nudo gli veniva dietro, e a tratti non si vedeva. Uttaṅka posò gli orecchini in terra per bere. Il mendicante li afferrò, corse, e quando fu raggiunto riprese la propria forma e scivolò in una fessura del suolo. Uttaṅka lo seguì. Laggiù vi erano palazzi e torri. Lodò i serpenti in versi, e nessuno gli rese nulla. Vide due donne al telaio, con fili bianchi e fili neri; sei ragazzi che facevano girare una ruota; un uomo, e un cavallo. Soffia nel posteriore del cavallo, gli consigliò l’uomo. Soffiò. Da tutte le aperture dell’animale uscirono fumo e fiamme, che riempirono il mondo di sotto, e Takṣaka riportò gli orecchini tossendo.',
+      'Il cavallo lo riportò in un attimo. La moglie del maestro si pettinava, e intanto preparava la maledizione; gli sorrise. Il maestro spiegò. Le donne sono Colui che dispone e Colui che ordina, i fili la notte e il giorno, i sei ragazzi le stagioni, la ruota l’anno. Il cavallo era Agni. L’uomo sul toro era Indra, che è mio amico, e lo sterco era ambrosia: altrimenti dai serpenti non saresti tornato vivo. Uttaṅka ringraziò. Poi andò dal re Janamejaya, che era occupato in altre guerre. Takṣaka ha ucciso tuo padre, gli disse. E gli suggerì un sacrificio.',
+    ],
+    personaggi: [
+      ['Uttaṅka', 'l’allievo che non dimentica'],
+      ['Takṣaka', 'il re dei serpenti'],
+      ['Indra', 'l’uomo sul toro'],
+      ['Agni', 'il cavallo che soffia fiamme'],
+      ['Janamejaya', 'il re che ancora non sa'],
+    ],
+    versioni: [
+      'Nel libro XIV la storia ricomincia con altri nomi: la moglie del maestro è Ahalyā, il re è diventato un orco per una maledizione, e gli orecchini, avvolti in una pelle d’antilope, cadono da un albero mentre l’allievo raccoglie frutti.',
+      'Tutto il Mahābhārata viene recitato durante il sacrificio dei serpenti, e il sacrificio dei serpenti è suggerito da Uttaṅka. Centomila strofe dipendono dunque, in un certo senso, dalla vanità di una padrona di casa.',
+    ],
+    luoghi: [passo('Mahābhārata, I, 3', 'debroy'), passo('Mahābhārata, XIV, 55–57', 'debroy')],
+  },
 });

@@ -20,12 +20,14 @@ export const MITI = traduci([
     titolo: 'Satyavatī, Parāśara e la nascita di Vyāsa',
     testo:
       'Un seme regale, caduto nella Yamunā, era stato inghiottito da un’apsaras mutata in pesce. I pescatori vi trovarono dentro due gemelli, e il re si prese il maschio. La femmina, che sapeva di pesce, crebbe manovrando un traghetto. Un giorno trasportò il veggente Parāśara. Ella gli fece notare che dalle due rive si vedeva tutto, ed egli creò la nebbia. Le lasciò la verginità, e un profumo che si avvertiva a miglia di distanza. Il figlio nacque quello stesso giorno su un’isola, e si allontanò subito nella foresta. Era Vyāsa, che avrebbe raccontato questa storia.',
+    esteso: 'satyavati',
     sigle: 'M 1.57; KA XIII',
   },
   {
     titolo: 'Pāṇḍu e il cervo',
     testo:
       'Cacciando, il re Pāṇḍu colpì con cinque frecce due cervi che si accoppiavano. Il maschio parlò con voce umana: era un asceta, che si univa alla moglie in quella forma per pudore. Uccidere un cervo è lecito a un re, disse, ma dovevi aspettare. Lo maledisse a morire nel momento in cui avesse abbracciato una donna. Pāṇḍu lasciò il regno e visse nella foresta con le due spose, casto. Un giorno di primavera guardò Mādrī, che portava una veste leggera. Ella cercò di respingerlo. Morì fra le sue braccia, e lei salì sul rogo con lui.',
+    esteso: 'pandu',
     sigle: 'M 1.109; KA XIII',
   },
   {
@@ -58,6 +60,7 @@ export const MITI = traduci([
     titolo: 'Bhīma, Hiḍimba e Hiḍimbā',
     testo:
       'La madre e i fratelli dormivano in un bosco, e Bhīma vegliava. Un rākṣasa ne sentì l’odore e mandò la sorella a ucciderli. Hiḍimbā vide Bhīma e se ne innamorò; prese un bell’aspetto e gli offrì di portarlo via in volo. Egli rispose che non avrebbe svegliato i suoi per un mostro. Il fratello, stanco di aspettare, arrivò di persona; Bhīma lo trascinò lontano, perché il rumore non li disturbasse, e lo spezzò. Hiḍimbā ottenne di vivere con lui finché non avesse avuto un figlio. Fu Ghaṭotkaca, calvo come una pentola, che sarebbe accorso a ogni richiamo.',
+    esteso: 'casa-lacca',
     sigle: 'M 1.139–143',
   },
   {
@@ -164,6 +167,7 @@ export const MITI = traduci([
     titolo: 'I morti emergono dalla Gaṅgā',
     testo:
       'I vecchi sovrani vivevano nella foresta e pensavano ai figli. Vyāsa li condusse la sera alla riva della Gaṅgā, con le vedove e i superstiti, ed entrò nell’acqua chiamando i caduti per nome. Dal fiume salì un rumore di eserciti. Emersero Bhīṣma e Droṇa, Karṇa accanto agli altri Pāṇḍava, i cento fratelli, Abhimanyu, vestiti di luce, senza rancore. Dhṛtarāṣṭra ebbe occhi per vederli. Passarono la notte a parlare, contenti come a una festa. All’alba tornarono nell’acqua; e le vedove che lo vollero si tuffarono per seguirli.',
+    esteso: 'notte-morti',
     sigle: 'M 15.39–42',
   },
   {
@@ -204,12 +208,14 @@ export const MITI = traduci([
     titolo: 'Gāndhārī si benda gli occhi',
     testo:
       'Bhīṣma aveva sentito dire che la principessa di Gandhāra avrebbe avuto cento figli, e la chiese per il nipote. Il padre esitò, poiché lo sposo era cieco; poi pensò alla famiglia, e acconsentì. Gāndhārī lo venne a sapere, prese una stoffa, la piegò più volte e si coprì gli occhi. Non avrebbe goduto di nulla che al marito fosse negato. La portò per tutta la vita. Il fratello Śakuni la accompagnò alle nozze, e poi tornò, per restare. Una volta sola, dopo la guerra, lo sguardo le filtrò sotto la benda, e bruciò le unghie di Yudhiṣṭhira.',
+    esteso: 'gandhari',
     sigle: 'M 1.103',
   },
   {
     titolo: 'Gāndhārī e i cento vasi',
     testo:
       'Gāndhārī portava in grembo i figli da due anni quando seppe che Kuntī ne aveva partorito uno. Per il dolore si percosse il ventre, e ne uscì una palla di carne dura come il ferro. Fu sul punto di gettarla via. Vyāsa le ordinò di far preparare cento vasi di burro, bagnò la massa con acqua fredda, ed essa si divise in cento parti grandi come un pollice, e una in più: la madre aveva desiderato una figlia. Il primo vaso fu aperto dopo un anno. Duryodhana ragliò, e gli sciacalli gli risposero. Abbandonalo, consigliarono al re; te ne rimangono novantanove.',
+    esteso: 'gandhari',
     sigle: 'M 1.107',
   },
   {
@@ -241,18 +247,21 @@ export const MITI = traduci([
     titolo: 'La casa di lacca',
     testo:
       'Duryodhana fece costruire per i cugini un palazzo a Vāraṇāvata, bello e pieno di lacca, burro, canapa e canne. Vidura, congedandosi, disse a Yudhiṣṭhira in una lingua che altri non intendevano che esistono armi di altro metallo, e che il fuoco non raggiunge chi vive in una tana. Un minatore scavò una galleria. Vissero là un anno, dormendo con le armi. Una notte una donna del popolo, con i suoi cinque figli, si addormentò ubriaca nella casa. Bhīma appiccò il fuoco e i sei uscirono sottoterra. La città pianse su sei corpi carbonizzati, e i conti tornavano.',
+    esteso: 'casa-lacca',
     sigle: 'M 1.132–137; KA XIII',
   },
   {
     titolo: 'Lo svayaṃvara di Draupadī',
     testo:
       'Drupada voleva Arjuna per genero, e fece fabbricare un arco che soltanto lui potesse tendere, con un bersaglio sospeso e un congegno attraverso il quale colpirlo. I re ci provarono, e l’arco li gettava a terra. Dalla fila dei brahmani si alzò uno sconosciuto; i suoi compagni temevano di fare tutti brutta figura. Girò intorno all’arma, si inchinò, tirò cinque frecce. Draupadī gli pose al collo la ghirlanda bianca. I guerrieri, offesi, assalirono il padre della sposa, e Bhīma strappò un albero. Kṛṣṇa, fra il pubblico, disse piano al fratello chi fossero quei brahmani.',
+    esteso: 'svayamvara',
     sigle: 'M 1.176–181; KA XIII',
   },
   {
     titolo: 'Una sposa per cinque fratelli',
     testo:
       'Guarda che elemosina abbiamo avuto, dissero i figli entrando. Kuntī, che era di spalle, rispose come sempre: dividetela fra voi. Poi si voltò e vide Draupadī. La parola di una madre non può essere falsa. I cinque guardarono la ragazza, ciascuno guardò gli altri, e Yudhiṣṭhira decise che sarebbe stata la sposa di tutti, per evitare che i fratelli si dividessero. Il padre inorridì. Vyāsa lo prese in disparte e gli raccontò altre due ragioni, un dono chiesto cinque volte a Śiva e cinque Indra in una caverna. Il poema ne offre dunque tre, e una sarebbe bastata.',
+    esteso: 'svayamvara',
     sigle: 'M 1.182–191; KA XIII',
   },
   {
@@ -271,6 +280,7 @@ export const MITI = traduci([
     titolo: 'Bhīma spezza Jarāsandha',
     testo:
       'Jarāsandha teneva ottantasei re in una fortezza fra i monti, e gliene mancavano quattordici per offrirli tutti a Śiva. Kṛṣṇa, Arjuna e Bhīma entrarono nella sua città da un’altura, vestiti da studenti, e a mezzanotte si fecero ricevere. Il re notò i segni dell’arco sulle loro braccia. Gli fu offerto di scegliere con chi battersi, e scelse Bhīma. Lottarono molti giorni, fermandosi la notte. Il quattordicesimo Jarāsandha era stanco; Bhīma lo sollevò, lo fece girare cento volte e lo spezzò in due, come era nato. I re furono liberati.',
+    esteso: 'jarasandha',
     sigle: 'M 2.18–22',
   },
   {
@@ -344,6 +354,7 @@ export const MITI = traduci([
     titolo: 'Kīcaka e la sala della danza',
     testo:
       'Kīcaka, fratello della regina e generale, voleva la nuova cameriera. Respinto, la prese a calci davanti al re, e due dei mariti presenti dovettero fingere di essere un cuoco e un giocatore. Di notte Draupadī svegliò Bhīma in cucina. L’indomani diede appuntamento a Kīcaka nella sala della danza, che di notte è vuota. Egli vi andò profumato, si avvicinò al letto nel buio e accarezzò un braccio. Bhīma gli lodò la bellezza, poi lo ridusse a una palla di carne, con le mani, i piedi e la testa rientrati nel tronco. Al mattino nessuno capiva dove fossero il collo e le gambe.',
+    esteso: 'kicaka',
     sigle: 'M 4.13–23',
   },
   {
@@ -393,6 +404,7 @@ export const MITI = traduci([
     titolo: 'Abhimanyu entra nella ruota',
     testo:
       'Droṇa schierò l’esercito in forma di ruota. Fra i Pāṇḍava, assente Arjuna, soltanto suo figlio Abhimanyu, sedicenne, sapeva come aprirla; aveva imparato a entrare, a uscire no. Va’, gli dissero gli zii, ti seguiremo. Entrò, e Jayadratha chiuse il varco dietro di lui. Combatté solo nel mezzo, e uccise un figlio di Duryodhana. Gli tolsero l’arco, i cavalli, l’auriga, la spada, sei guerrieri insieme, contro ogni regola; prese una ruota del carro e la alzò come un disco. Una mazza lo colpì mentre si rialzava. Quella sera il cielo, dice il poema, sembrava una donna spettinata.',
+    esteso: 'abhimanyu',
     sigle: 'M 7.32–48',
   },
   {
@@ -417,6 +429,7 @@ export const MITI = traduci([
     titolo: 'Ghaṭotkaca e la lancia di Indra',
     testo:
       'La quattordicesima notte si continuò a combattere alla luce delle torce, e di notte i rākṣasa sono più forti. Ghaṭotkaca, figlio di Bhīma, faceva piovere dal cielo pietre, serpenti, ruote. I Kaurava gridarono a Karṇa di usare la lancia, quella di Indra, che egli lucidava ogni giorno per Arjuna. La scagliò. Trafitto al cuore, Ghaṭotkaca si fece grande come una montagna, e cadendo schiacciò un’intera divisione. I Pāṇḍava piangevano; Kṛṣṇa danzava. Ora Karṇa è un uomo come gli altri, disse. Ogni giorno, prima, aveva condotto il carro in modo che quei due non si incontrassero.',
+    esteso: 'ghatotkaca',
     sigle: 'M 7.147–155',
   },
   {
@@ -448,12 +461,14 @@ export const MITI = traduci([
     titolo: 'Duryodhana nel lago',
     testo:
       'Perduti undici eserciti, Duryodhana lasciò il campo a piedi, con la mazza sulla spalla, e pianse. Entrò in un lago, ne solidificò l’acqua con un incantesimo e si nascose sul fondo a riposare. Alcuni cacciatori che portavano carne a Bhīma lo udirono parlare con i tre superstiti e andarono a venderne la notizia. Yudhiṣṭhira gli parlò dalla riva. Prendi la terra, rispose la voce, non la voglio più, è una vedova. Non puoi donare ciò che non hai, disse il re; esci, e scegli con chi di noi batterti. Kṛṣṇa si adirò per quella generosità. Il lago si aprì.',
+    esteso: 'duello-mazza',
     sigle: 'M 9.28–31',
   },
   {
     titolo: 'Il duello con la mazza',
     testo:
       'Si batterono davanti a Balarāma, che aveva insegnato la mazza a entrambi. Bhīma era più forte, Duryodhana più abile, poiché per tredici anni si era esercitato contro un Bhīma di ferro. Se combatte secondo le regole perderà, disse Kṛṣṇa ad Arjuna. Arjuna si batté la coscia. Bhīma ricordò, e quando l’altro spiccò un salto lo colpì sotto la vita. Balarāma alzò l’aratro per ucciderlo, e il fratello lo trattenne; partì per Dvārakā senza salutare. A terra, con le cosce spezzate, Duryodhana enumerò gli inganni dell’avversario, a uno a uno. Dal cielo caddero fiori, e nessuno seppe su chi.',
+    esteso: 'duello-mazza',
     sigle: 'M 9.54–60',
   },
   {
@@ -478,13 +493,14 @@ export const MITI = traduci([
     titolo: 'Dhṛtarāṣṭra stringe il Bhīma di ferro',
     testo:
       'A guerra finita i Pāṇḍava andarono a salutare il re cieco. Dhṛtarāṣṭra abbracciò Yudhiṣṭhira, freddo, e chiese di Bhīma, che gli aveva ucciso cento figli. Kṛṣṇa, che gli leggeva sul volto, scostò Bhīma con un gesto e mise fra le braccia del vecchio una statua di ferro. Egli la strinse, credendola viva, e la frantumò; sangue gli uscì dalla bocca, e cadde come un albero in fiore. Poi, passata la collera, gridò: Bhīma! È vivo, gli disse Kṛṣṇa, hai rotto la statua sulla quale tuo figlio si esercitava. Allora poté abbracciarlo davvero.',
+    esteso: 'gandhari',
     sigle: 'M 11.11',
   },
   {
     titolo: 'Gāndhārī maledice Kṛṣṇa',
     testo:
       'Gāndhārī, che non si era mai tolta la benda, ebbe da Vyāsa la vista del campo. Vide le nuore cercare i mariti, ricomporre teste e corpi che non combaciavano, i corvi, il figlio Vikarṇa ancora bello, Duryodhana. Descrisse a Kṛṣṇa ogni cosa, per nome. Tu potevi impedirlo, disse infine, e non hai voluto. Fra trentasei anni la tua stirpe si ucciderà da sola, tu morirai in un bosco, senza nessuno, e le vostre donne piangeranno come queste. Kṛṣṇa sorrise appena. Lo sapevo già, rispose; hai deciso ciò che era deciso.',
-    esteso: 'fine-yadava',
+    esteso: 'gandhari',
     sigle: 'M 11.16–25',
   },
   {

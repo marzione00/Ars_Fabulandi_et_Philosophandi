@@ -77,7 +77,7 @@ export const RACCONTI = traduci({
       ['Manu', 'il primo a sacrificare'],
     ],
     versioni: [
-      'La gara dei metri è narrata nei Brāhmaṇa. L’Aitareya vi trova la ragione delle otto sillabe della Gāyatrī, delle undici della Triṣṭubh, delle dodici della Jagatī, e dunque dell’architettura di tutti gli inni.',
+      'La gara dei metri è narrata nei Brāhmaṇa. L’Aitareya vi trova la ragione delle otto sillabe della Gāyatrī, delle undici della Triṣṭubh, delle dodici della Jagatī, e dunque dell’architettura di tutti gli inni; e la freccia dell’arciere vi recide un’unghia, dalla quale nasce il porcospino.',
       'Nel Mahābhārata il ladro è Garuḍa, e riscatta con la bevanda la madre schiava. Nel Nord un’aquila porta via da una montagna l’idromele dei poeti: è Odino, e anche allora qualche goccia cade durante il volo.',
     ],
     luoghi: [passo('Ṛgveda, IV, 26–27', 'rigveda')],

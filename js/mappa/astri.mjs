@@ -38,6 +38,7 @@ export const MITI = traduci([
     titolo: 'Nāciketa nella casa di Yama',
     testo:
       'Uddālaki, distratto e affamato, rimproverò il figlio Nāciketa per una dimenticanza e gli disse: va’ da Yama. Il ragazzo cadde morto. Per una notte il padre lo bagnò di lacrime; all’alba si mosse, come il grano sotto la pioggia, e raccontò. Yama lo aveva accolto con onore, gli aveva detto che non era morto, che il padre aveva soltanto parlato, e gli aveva mostrato i mondi di chi dona vacche. Nella Kaṭha Upaniṣad lo stesso ragazzo aspetta tre giorni alla porta, e chiede alla Morte se dopo di lei vi sia qualcosa.',
+    esteso: 'naciketas',
     sigle: 'M 13.70; ṚV 10.135',
   },
   {
@@ -90,6 +91,7 @@ export const MITI = traduci([
     titolo: 'Tapatī, figlia del Sole',
     testo:
       'Il re Saṃvaraṇa cacciava sulla montagna, il cavallo gli morì di sete, e proseguendo a piedi vide una donna che gli parve d’oro, e d’oro parevano, accanto a lei, le rocce. Ella disparve. Egli cadde a terra. Era Tapatī, la figlia del Sole, che tornò a dirgli di chiederla al padre. Per dodici giorni il re guardò in alto senza mangiare; Vasiṣṭha salì dal Sole e la ottenne. Vissero dodici anni sui monti, e per dodici anni nel regno abbandonato non cadde pioggia. Da loro discende Kuru, e gli eroi del poema con lui.',
+    esteso: 'tapati',
     sigle: 'M 1.160–163',
   },
   {
@@ -126,6 +128,7 @@ export const MITI = traduci([
     titolo: 'Dadhyañc rivela il miele con una testa di cavallo',
     testo:
       'Dadhyañc conosceva il miele, la dottrina che completa il sacrificio, e Indra aveva giurato di tagliargli la testa se l’avesse rivelata. Gli Aśvin volevano impararla. Trovarono un espediente: gli staccarono la testa, la misero in serbo, e gli posero sul collo quella di un cavallo. Con la bocca di cavallo Dadhyañc insegnò. Indra mantenne la minaccia e decapitò il cavallo; i gemelli rimisero la testa vera al suo posto. L’altra giacque in un lago fra i monti, e con le sue ossa il dio abbatté novantanove nemici.',
+    esteso: 'testa-cavallo',
     sigle: 'ṚV 1.84, 1.116, 1.117; HM 13; KA IX',
   },
   {

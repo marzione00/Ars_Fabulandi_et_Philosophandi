@@ -63,7 +63,7 @@ export const CAPITOLI = Object.entries({
   bharata: 86,
   dharma: 65,
   buddha: 24,
-  rama: 12,
+  rama: 13,
   oceano: 352,
 }).map(([id, numero]) => ({...[...CICLI, ...PROPRI].find(c => c.id === id), id, numero}));
 

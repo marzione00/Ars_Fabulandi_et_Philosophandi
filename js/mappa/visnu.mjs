@@ -45,6 +45,7 @@ export const MITI = traduci([
     titolo: 'Il racconto di Rāma',
     testo:
       'A Yudhiṣṭhira, che nella foresta si crede il più sventurato dei re, Mārkaṇḍeya racconta di Rāma. Vi sono l’esilio, il cervo d’oro, il rapimento di Sītā, il vecchio avvoltoio che muore per lei, le scimmie, il ponte, Rāvaṇa dalle dieci teste e la sua uccisione. In settecento strofe il poema più lungo del mondo ne riassume un altro. Vi mancano cose celebri, e la prova del fuoco è appena un discorso: davanti a tutti Sītā chiama gli elementi a testimoni, ed essi rispondono. La versione narrata dall’Oceano dei racconti prosegue, e la fa ripudiare.',
+    esteso: 'ratto-sita',
     sigle: 'M 3.257–275; OS 51, 107',
   },
   {
@@ -123,12 +124,14 @@ export const MITI = traduci([
     testo:
       'Nel mezzo della danza Kṛṣṇa era scomparso. Alcune pastore ne recitavano le imprese, una faceva l’orchessa e un’altra il bambino che la prosciuga; altre, chine, cercavano le orme. Ne trovarono due serie, e le seconde erano leggere. Le seguirono con ira. In una radura Rādhā, la preferita, era raccolta su sé stessa, le braccia intorno alle ginocchia, il volto bagnato: anche lei era stata lasciata, un momento prima. L’ira finì. Per i teologi del Bengala la separazione è il sapore più intenso dell’amore, e chi è scelta ne riceve la parte maggiore.',
     sigle: 'KA XII',
+    esteso: 'radha',
   },
   {
     titolo: 'Gli amanti disciolti in una sorgente',
     testo:
       'Una notte di Kārttika gli dèi sedettero in cerchio a guardare Kṛṣṇa e Rādhā danzare. Śiva cantava, cosa rara. Il canto e la danza crebbero insieme, finché gli spettatori perdettero i sensi. Quando riaprirono gli occhi non vi era più nessuno: dal luogo dove i due si erano stretti sgorgava un filo d’acqua, che scendeva senza rumore a unirsi alla Gaṅgā. Altre storie fanno nascere il fiume dal piede di Viṣṇu o dalla chioma di Śiva. Qui esso è ciò che rimane di due corpi ai quali la danza ha tolto il contorno.',
     sigle: 'KA XII',
+    esteso: 'radha',
   },
   {
     titolo: 'Se l’amore di Rādhā fosse legittimo',

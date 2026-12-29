@@ -109,6 +109,7 @@ export const MITI = traduci([
       'Śiva dona a due sposi due loti rossi, che appassiranno se uno dei due tradisce. Quattro mercanti assediano Devasmitā, e ne ripartono con un marchio impresso sulla fronte.',
     sigle: 'OS 13',
     libro: 'II',
+    esteso: 'devasmita',
   },
   {
     titolo: 'L’astuta Siddhikarī',
@@ -647,6 +648,7 @@ export const MITI = traduci([
       'Due fratelli artigiani fanno rubare il tesoro reale da cigni meccanici tenuti da corde. Scoperti, fuggono su carri volanti, e l’uno abita da solo una città di automi.',
     sigle: 'OS 43',
     libro: 'VII',
+    esteso: 'automi',
   },
   {
     titolo: 'Arthalobha e la sua bella sposa',

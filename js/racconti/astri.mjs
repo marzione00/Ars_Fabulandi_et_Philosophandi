@@ -107,4 +107,62 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Mahābhārata, I, 8–12', 'debroy'), passo('Oceano dei fiumi dei racconti, 14', 'oceano')],
   },
+
+  'testa-cavallo': {
+    racconto: [
+      'Al sacrificio mancava la testa. Lo celebravano, e non dava frutto, perché nessuno sapeva come rimetterla al suo posto. Il segreto si chiamava miele, e lo conosceva un sacerdote, Dadhyañc. Se lo insegni a qualcuno, gli disse Indra, ti taglio la testa.',
+      'Gli Aśvin vennero a saperlo. Sono gemelli, sono medici, viaggiano, hanno curato ciechi e zoppi, e fra gli dèi erano tenuti in poco conto perché frequentavano gli uomini. Si presentarono a Dadhyañc. Prendici come allievi. Che cosa volete imparare? Quel miele. Indra ha promesso di tagliarmi la testa, rispose. Ti proteggeremo. E come? I due avevano pensato a tutto. Te la tagliamo noi.',
+      'Gli staccarono la testa con cura e la misero al sicuro. Sul collo gli applicarono quella di un cavallo. Con la bocca del cavallo Dadhyañc insegnò il miele: come tutte le cose siano l’una il nutrimento dell’altra, la terra per gli esseri e gli esseri per la terra. Quando ebbe finito Indra mantenne la promessa, e una testa di cavallo rotolò via. Gli Aśvin andarono a riprendere l’altra e la rimisero al suo posto.',
+      'La testa di cavallo cadde in un lago fra le montagne, a Śaryaṇāvat. Molto tempo dopo Dadhyañc morì, e i demoni, che prima si tenevano lontani al solo vederlo, riempirono la terra. Rimane qualcosa di lui? domandò Indra. Gli parlarono di quella testa. La cercò, la trovò nell’acqua, e con le ossa uccise novantanove nemici. Il segreto che aveva voluto difendere gli tornò così fra le mani in forma di arma, e gli fu utile.',
+    ],
+    personaggi: [
+      ['Dadhyañc', 'il sacerdote che conosce il miele'],
+      ['Aśvin', 'i gemelli medici'],
+      ['Indra', 'il custode del segreto'],
+    ],
+    versioni: [
+      'Due versi del Ṛgveda accennano alla testa di cavallo e al miele; lo Śatapathabrāhmaṇa racconta l’episodio, e la Bṛhadāraṇyakopaniṣad riporta l’insegnamento. La fine si legge nel commento di Sāyaṇa, del XIV secolo.',
+      'Nell’epopea il personaggio si chiama Dadhīca, e dona vivo le proprie ossa. Le teste scambiate sono il modo indiano di dire che una conoscenza ha un prezzo: ne ebbero una d’elefante Gaṇeśa e una di capro Dakṣa.',
+    ],
+    luoghi: [passo('Ṛgveda, Śatapathabrāhmaṇa e Sāyaṇa', 'hindu', 'n. 13')],
+  },
+
+  naciketas: {
+    racconto: [
+      'Uddālaki aveva terminato un rito, ed era sfinito, affamato, assetato. Ho dimenticato sulla riva la legna, l’erba, la brocca, disse al figlio; va’ a prenderle. Nāciketa andò. Il fiume era cresciuto e aveva portato via ogni cosa. Non le ho viste, riferì. Il padre lo guardò. Va’ a vedere Yama, gli disse. Sono espressioni che si usano. Il ragazzo giunse le mani per chiedere scusa, e cadde morto.',
+      'Uddālaki cadde accanto a lui. Passò il giorno, e una notte terribile. Il figlio giaceva sull’erba del sacrificio, e il padre vi piangeva sopra. All’alba il corpo si mosse, come il grano quando arriva la pioggia. Aveva un profumo che non era di questo mondo, ed era debole, come chi si sveglia da un lungo sonno. Che cosa hai visto? domandò il padre, davanti ai veggenti riuniti.',
+      'Sono andato dove mi avevi mandato, raccontò Nāciketa. Vi è una sala d’oro, larga mille leghe. Appena mi vide, Yama ordinò di portarmi un sedile e l’acqua per i piedi. Gli dissi: sono nel tuo regno, assegnami il mondo che mi spetta. Non sei morto, rispose. Tuo padre ti ha detto di vedermi, e la parola di un uomo come lui non può essere falsa. Mi hai visto. Adesso torna, perché chi ha fatto il tuo corpo si dispera. Prima però chiedi qualcosa, sei un ospite caro.',
+      'Chiesi di vedere i mondi dei giusti. Mi fece salire su un carro. Vi erano case di ogni forma, che si spostavano come la luna, con campanelli alle finestre; alberi che davano ciò che uno desiderava; e fiumi, di latte e di burro chiaro. Di chi sono questi fiumi? Di chi ha donato una vacca, disse Yama, con il suo vitello, a qualcuno che ne aveva bisogno. E mi spiegò come si dona. Uddālaki tenne il figlio per mano fino a sera, e misurò le parole per il resto della vita.',
+    ],
+    personaggi: [
+      ['Nāciketa', 'il figlio obbediente'],
+      ['Uddālaki', 'il padre che parla senza pensare'],
+      ['Yama', 'il re dei morti, ospite cortese'],
+    ],
+    versioni: [
+      'Nella Kaṭhopaniṣad il ragazzo, Naciketas, vede il padre donare vacche vecchie e gli domanda: e me, a chi mi dai? Alla Morte. Yama è assente, ed egli aspetta tre notti digiuno. Per riparare la scortesia gli vengono offerti tre doni, e il terzo è una domanda: che cosa accade a chi muore? Yama gli propone oro, elefanti, ninfe, purché ne scelga un altro.',
+      'Un inno del Ṛgveda, fra i più oscuri, parla di un bambino, di un padre e di un carro senza ruote che va verso la casa di Yama, dove si suona il flauto. La tradizione vi ha riconosciuto la stessa storia.',
+    ],
+    luoghi: [passo('Mahābhārata, XIII, 70', 'debroy'), passo('Ṛgveda, X, 135', 'rigveda')],
+  },
+
+  tapati: {
+    racconto: [
+      'Il Sole aveva una figlia, Tapatī, sorella minore di Sāvitrī, e non trovava un marito degno di lei. Ogni mattina, quando sorgeva, vedeva un re che lo venerava, Saṃvaraṇa, sempre allo stesso posto, con le stesse ghirlande. Finì per abituarsi a lui.',
+      'Un giorno, a caccia sui monti, il cavallo del re morì di sete, ed egli proseguì a piedi. Su un’altura vide una ragazza, sola. Pensò che fosse caduto un raggio. Le domandò chi fosse, e lei scomparve, come un lampo in una nuvola. Il re si accasciò. Allora la ragazza tornò indietro. Alzati, gli disse, non sta bene che un re giaccia a terra. Egli parlò confusamente. Non dispongo di me stessa, rispose Tapatī; se mi ami, chiedimi a mio padre. E salì in cielo. Saṃvaraṇa cadde di nuovo, e lo trovò il ministro, che gli bagnò la testa.',
+      'Rimase sulla montagna, con le mani levate, rivolto al Sole, e pensava al sacerdote della sua casa. Il dodicesimo giorno Vasiṣṭha arrivò, e senza chiedere nulla si alzò in volo. Presentò la domanda al Sole. È il migliore dei re, disse quello, tu sei il migliore dei veggenti, lei la migliore delle donne: a chi altri dovrei darla? Tapatī scese in terra con Vasiṣṭha. Si sposarono lì, fra i boschi, e il re mandò a dire al ministro di occuparsi del regno.',
+      'Trascorsero dodici anni. Sulla città non pioveva. La gente si aggirava magra come i morti nella città dei morti, e abbandonava i bambini. Vasiṣṭha comprese, tornò sulla montagna, prese il re per un braccio e lo ricondusse a casa insieme alla sposa. Quando passarono la porta cominciò a piovere. Ebbero un figlio, Kuru, dal quale prese nome la stirpe che si sarebbe distrutta nella grande guerra.',
+    ],
+    personaggi: [
+      ['Tapatī', 'figlia minore del Sole'],
+      ['Saṃvaraṇa', 'il re che lo venera'],
+      ['Vasiṣṭha', 'il sacerdote che sale fino al Sole'],
+      ['Sole', 'il padre, che la vede da lontano ogni giorno'],
+    ],
+    versioni: [
+      'Lo racconta ad Arjuna un gandharva sconfitto, per spiegargli perché lo abbia chiamato discendente di Tapatī. I Pāṇḍava, e con loro i cugini, hanno dunque il Sole fra gli antenati, come Karṇa.',
+      'Un re deve trovarsi al suo posto perché piova: la stessa regola muove la storia di Ṛśyaśṛṅga. Tapatī è anche un fiume, la Tapti, che scorre verso occidente, cosa rara in India.',
+    ],
+    luoghi: [passo('Mahābhārata, I, 160–163', 'debroy')],
+  },
 });

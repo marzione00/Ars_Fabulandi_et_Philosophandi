@@ -34,6 +34,7 @@ export const MITI = traduci([
     titolo: 'Prāṇadhara, Rājyadhara e gli automi di legno',
     testo:
       'Due fratelli carpentieri avevano imparato l’arte di Maya. Prāṇadhara, per mantenere una donna, faceva volare due cigni di legno nel tesoro del re, con una corda, a prendere gioielli. Scoperto, fuggì su un carro volante. Rājyadhara trovò in riva al mare una città vuota e la popolò: soldati, bottegai, cortigiane, un re, tutti di legno, tutti in moto, e lui solo a dare loro il respiro. Quando il principe Naravāhanadatta vi arrivò, credette di essere accolto da una folla, e si accorse del silenzio. È una delle prime città automatiche della letteratura, e il suo unico abitante vi regna senza compagnia.',
+    esteso: 'automi',
     sigle: 'OS 43',
   },
   {
@@ -60,5 +61,12 @@ export const MITI = traduci([
     testo:
       'Un vetāla dagli occhi di fiamma, Agniśikha, uscito affamato da un pozzo, aveva afferrato un viandante. Questi gridò il nome di Vikramāditya, e il re accorse come una vampa. Ancora lontano, disegnò in terra la figura di un uomo e le tagliò la gola: il collo del vetāla si coprì di sangue. Da allora Agniśikha obbedisce. Lo racconta egli stesso, vantandosene, a un altro vetāla che gli contende il cadavere di un mago ucciso per ordine del re. Nell’ultimo libro dell’Oceano il sovrano dei racconti ha per servo uno di quegli spiriti che, altrove, interrogavano i re.',
     sigle: 'OS 121',
+  },
+  {
+    titolo: 'Rāma colpisce Vālin da un nascondiglio',
+    testo:
+      'Vālin e Sugrīva, re delle scimmie, si combattevano per un trono e per una moglie, e Rāma aveva promesso di uccidere il primo. Erano così simili che non poté mirare, finché Hanumān non mise una ghirlanda al collo del secondo. Il ferito vide allora due uomini uscire dagli alberi, e rivolse a Rāma un rimprovero al quale i commentatori rispondono ancora. In cambio di quella freccia le scimmie cercarono Sītā in ogni parte del mondo.',
+    sigle: 'M 3.264',
+    esteso: 'valin',
   },
 ]);

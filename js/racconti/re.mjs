@@ -102,7 +102,7 @@ export const RACCONTI = traduci({
     ],
     versioni: [
       'Nel terzo libro del Mahābhārata il protagonista è Uśīnara, padre di Śibi, e il poeta tace su ciò che rimase del suo corpo. In Somadeva la colomba è Dharma, il re è Śibi, e gli dèi lo ricompongono intero.',
-      'I buddhisti riconobbero nel re una delle vite anteriori del Buddha. All’inizio del V secolo il pellegrino cinese Faxian visitò, nella valle dello Swat, il monumento eretto nel punto in cui la carne era stata pesata.',
+      'I buddhisti riconobbero nel re una delle vite anteriori del Buddha. All’inizio del V secolo il pellegrino cinese Faxian visitò, nella regione dello Swat, il monumento eretto nel punto in cui la carne era stata pesata.',
     ],
     luoghi: [passo('Mahābhārata, III, 130–131', 'debroy'), passo('Oceano dei fiumi dei racconti, 7', 'oceano')],
   },
@@ -124,5 +124,83 @@ export const RACCONTI = traduci({
       'La maledizione si compì. Il primo dei figli, Śala, prese in prestito da un veggente, Vāmadeva, due cavalli meravigliosi e rifiutò di restituirli, finché dei demoni non lo fecero a pezzi.',
     ],
     luoghi: [passo('Mahābhārata, III, 190', 'debroy')],
+  },
+
+  mandhatr: {
+    racconto: [
+      'Yuvanāśva aveva celebrato mille sacrifici del cavallo e non aveva figli. Affidò il regno ai ministri e si ritirò nella foresta. Una notte la gola gli bruciava. Entrò in un eremo, chiese da bere, e la voce gli uscì sottile come quella di un uccello. Nessuno rispose. Gli asceti, che avevano vegliato a lungo per una cerimonia, dormivano a terra. Sull’altare vi era una brocca piena. La svuotò, gettò via il resto, si sentì felice, e si addormentò anche lui.',
+      'Al risveglio trovarono la brocca vuota. Chi è stato? Io, disse il re. Il più anziano, della stirpe di Bhṛgu, scosse il capo. Quell’acqua l’avevamo preparata per te, spiegò, con le formule e con anni di ascesi. Doveva berla tua moglie, e ne sarebbe nato un figlio capace di vincere Indra. L’hai bevuta tu. Ciò che è fatto non si disfa. Dovrai partorire. Cercheremo che accada senza troppo dolore.',
+      'Passarono cento anni. Il fianco sinistro del re si aprì e ne uscì un bambino, luminoso come il sole. Yuvanāśva non morì, e la cosa parve a tutti ancora più straordinaria della nascita. Gli dèi vennero a vedere. Il bambino piangeva. Che cosa succhierà? domandarono, guardando il re. Succhierà me, disse Indra, māṃ dhāsyati, e gli mise in bocca il dito indice. Ne colava ambrosia.',
+      'Da quelle parole ebbe nome Māndhātṛ. Crebbe in un giorno, apprese i Veda e le armi con il solo pensarci. Ebbe tutta la terra in un giorno solo, sacrificò in ogni luogo, e quando per dodici anni non piovve fece piovere lui, sotto gli occhi del dio che lo aveva allattato. Si diceva che il sole sorgesse e tramontasse nel campo di Māndhātṛ.',
+    ],
+    personaggi: [
+      ['Yuvanāśva', 'il re assetato'],
+      ['Māndhātṛ', 'il figlio nato dal suo fianco'],
+      ['Indra', 'che lo allatta con un dito'],
+    ],
+    versioni: [
+      'Nel poema il veggente è chiamato soltanto figlio di Bhṛgu; altre tradizioni ne fanno Cyavana, lo stesso che la giovane Sukanyā aveva trovato in un formicaio.',
+      'Zeus portò Atena nel capo e Dioniso nella coscia, dopo averne inghiottita o bruciata la madre. In India la gravidanza del re nasce da una svista e da una brocca, e la madre assiste.',
+    ],
+    luoghi: [passo('Mahābhārata, III, 126', 'debroy')],
+  },
+
+  jantu: {
+    racconto: [
+      'Somaka aveva cento mogli, tutte uguali per grado, e fu vecchio prima di avere un figlio. Lo chiamarono Jantu, creatura. Cento madri gli sedevano intorno giorno e notte. Una formica lo punse, il bambino strillò, e strillarono in cento. Il grido attraversò il palazzo e giunse nella sala dove il re teneva consiglio.',
+      'Somaka andò, consolò il figlio, tornò a sedersi. Che disgrazia, disse, un figlio solo: meglio nessuno. La mia vita e quella delle mie mogli sono appese a questo. Non esiste un rito, facile o difficile, giusto o ingiusto, che me ne dia cento? Esiste, rispose il sacerdote. Offriremo Jantu. Le madri respireranno il fumo e concepiranno tutte. Anche lui rinascerà, dalla stessa madre, con un segno d’oro sul fianco sinistro. Fa’ ciò che occorre, disse il re.',
+      'Le madri lo tenevano per la mano destra, il sacerdote lo tirava per la sinistra. Era più forte di loro. Quando il fumo si levò caddero a terra, e dopo dieci mesi il palazzo fu pieno di neonati. Il più grande aveva un segno d’oro sul fianco. Le cento donne lo amarono più dei propri figli, e nessuna parlò mai di quel giorno.',
+      'Il sacerdote morì, e qualche tempo dopo morì il re. Passando vide il primo che cuoceva in un fuoco terribile. Perché ti trovi qui? Perché ho sacrificato per te. Lascialo andare, disse Somaka al signore dei morti, entro io al suo posto. Yama rispose che nessuno gode o soffre dell’atto di un altro, e gli indicò i mondi luminosi che lo attendevano. Allora non li voglio, disse il re. L’abbiamo fatto insieme. Entrarono insieme nel fuoco, e vi rimasero lo stesso tempo; e insieme ne uscirono.',
+    ],
+    personaggi: [
+      ['Somaka', 'il re con cento mogli'],
+      ['Jantu', 'il figlio unico'],
+      ['Yama', 'il signore dei morti'],
+    ],
+    versioni: [
+      'Il Mahābhārata non giudica. Il veggente Lomaśa indica a Yudhiṣṭhira l’eremo di Somaka, luminoso sulla riva di un fiume, e gli consiglia di passarvi sei notti: chi le trascorre in pace raggiunge una buona condizione. In Somadeva dei sacerdoti citano il caso a un mercante, come prova di efficacia, e i ripensamenti del re mancano.',
+      'Abramo fu fermato in tempo. Agamennone ebbe il vento, e poi ciò che la moglie gli preparò. Śunaḥśepa, venduto dal padre al posto di un principe, si salvò recitando inni, che si leggono nel Ṛgveda.',
+    ],
+    luoghi: [passo('Mahābhārata, III, 127–128', 'debroy'), passo('Oceano dei fiumi dei racconti, 13', 'oceano')],
+  },
+
+  jarasandha: {
+    racconto: [
+      'Bṛhadratha, re di Magadha, aveva sposato due gemelle e promesso di non fare fra loro alcuna differenza. Non venivano figli. Un asceta di passaggio si era seduto sotto un mango, e gliene cadde uno in grembo, intatto, che nessun uccello aveva beccato. Lo consacrò e lo diede al re. Fedele alla promessa, egli lo tagliò in due.',
+      'Le regine partorirono lo stesso giorno. Ciascuna mise al mondo un occhio, un braccio, una gamba, mezza bocca e mezzo ventre. Le due metà erano vive. Le sorelle si guardarono, tremando, e le levatrici le avvolsero in un panno, uscirono da una porta secondaria e le lasciarono a un crocicchio.',
+      'Vi passava ogni notte un’orchessa in cerca di carne. Si chiamava Jarā, Vecchiaia. Raccolse i due pezzi, e per portarli più comodamente li accostò. Si saldarono. Fra le mani si trovò un bambino solo, pesante come un masso, che si mise in bocca il pugno rosso e urlò come una nuvola carica. Tutto il palazzo accorse, le regine con il latte che scendeva. L’orchessa avrebbe potuto fuggire. Vivo da tempo nella tua città, disse al re, e mi rispettano; ecco tuo figlio. Fu chiamato Jarāsandha, unito da Jarā.',
+      'Divenne il più potente dei re. Ne aveva imprigionati ottantasei in una fortezza fra i monti, e aspettava di arrivare a cento per offrirli a Śiva. Tre uomini vestiti da brahmani, con le ghirlande e le mani segnate dalla corda dell’arco, entrarono nella sua città scavalcando un muro. Erano Kṛṣṇa, Arjuna e Bhīma. Jarāsandha scelse di lottare con il più grosso. Durò tredici giorni e tredici notti. La quattordicesima notte era stanco, e Kṛṣṇa osservò ad alta voce che non bisogna premere un avversario sfinito, perché potrebbe morirne. Bhīma capì. Lo fece girare in aria cento volte e gli spezzò la schiena sul ginocchio. Lo lasciarono davanti alla porta, come se dormisse.',
+    ],
+    personaggi: [
+      ['Jarāsandha', 're di Magadha, nato in due pezzi'],
+      ['Bṛhadratha', 'il padre, equo fino all’errore'],
+      ['Jarā', 'l’orchessa dei crocicchi'],
+      ['Bhīma', 'il lottatore'],
+      ['Kṛṣṇa', 'che dà un consiglio obliquo'],
+    ],
+    versioni: [
+      'Nelle versioni più popolari Bhīma lo strappa in due lungo la vecchia giuntura, ma le metà si ricongiungono, finché Kṛṣṇa non spezza un filo d’erba e ne getta i pezzi in direzioni opposte. L’edizione critica non conosce questo particolare.',
+      'Jarā è anche il nome del cacciatore che ucciderà Kṛṣṇa. La Vecchiaia, nel poema, compare dunque due volte di persona: la prima volta cuce un uomo, la seconda scioglie un dio.',
+    ],
+    luoghi: [passo('Mahābhārata, II, 16–22', 'debroy')],
+  },
+
+  prthu: {
+    racconto: [
+      'Vena regnava seguendo le proprie passioni. I veggenti lo pregarono, lo ammonirono, e alla fine presero dei fili d’erba kuśa, vi mormorarono sopra una formula, e lo uccisero. Una terra senza re, tuttavia, è peggio di una terra con un cattivo re: i pesci grandi mangiano i piccoli. Occorreva un altro sovrano, e l’unica materia di cui disponevano era quel corpo.',
+      'Gli sfregarono la coscia destra. Ne venne fuori un essere piccolo e deforme, nero come un palo bruciato, con gli occhi rossi. Siedi, gli dissero, niṣīda, e da lui discendono i niṣāda, che abitano nelle foreste e sulle montagne. Aveva portato via con sé tutto il male. Sfregarono allora la mano destra. Ne uscì un uomo armato, bello come Indra, che conosceva già i Veda e la scienza del castigo. Giunse le mani. Che cosa devo fare?',
+      'Giura, gli dissero, che tratterai tutti nello stesso modo, chi ti piace e chi non ti piace, e che non seguirai mai il tuo capriccio. Giurò. Fu il primo re consacrato, e si chiamò Pṛthu. La terra a quel tempo era tutta gobbe e avvallamenti. Egli la spianò con la punta dell’arco, ammassando le pietre in montagne. Ma la gente aveva fame, perché durante il regno di Vena la terra aveva inghiottito i semi.',
+      'Pṛthu prese una freccia. La Terra, spaventata, si mutò in vacca e fuggì attraverso i mondi, e ovunque si voltasse lo vedeva dietro di sé con l’arco teso. Se mi uccidi, disse infine, su che cosa vivrà la tua gente? Portami un vitello, e un secchio, e mungimi. Pṛthu la munse, e ne vennero diciassette specie di grano. Vennero anche gli altri, ognuno con il suo vitello e la sua ciotola: i serpenti ne trassero veleno, gli dèi vigore, gli alberi la linfa. Da allora la chiamiamo Pṛthivī, figlia di Pṛthu.',
+    ],
+    personaggi: [
+      ['Vena', 'il tiranno ucciso con l’erba'],
+      ['Pṛthu', 'il primo re consacrato'],
+      ['Terra', 'la vacca che si lascia mungere'],
+    ],
+    versioni: [
+      'Bhīṣma racconta l’episodio per spiegare da dove venga la parola re, rājan: da colui che rende contenti, rañjana. La caccia alla vacca e la mungitura sono appena accennate nel libro XII, e narrate per esteso nei Purāṇa.',
+      'Il gesto con il quale dal cadavere si estraggono prima il male e poi il re è quello che produce il fuoco e il burro. Nella tradizione vedica quasi tutto ciò che ha valore si ottiene agitando qualcosa a lungo.',
+    ],
+    luoghi: [passo('Mahābhārata, XII, 59', 'debroy')],
   },
 });

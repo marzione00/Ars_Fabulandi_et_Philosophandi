@@ -56,4 +56,42 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Mahābhārata, XII, 263', 'debroy')],
   },
+
+  sudarsana: {
+    racconto: [
+      'Agni si era innamorato di una principessa, e dal matrimonio nacque Sudarśana. Costui non si ritirò nella foresta. Prese in moglie Oghavatī, visse in una capanna come vivono tutti, e fece un voto singolare: avrebbe vinto la Morte rimanendo a casa. Il modo era uno solo. Non rifiutare mai nulla a un ospite, raccomandò alla moglie, nemmeno te stessa, che io ci sia o che non ci sia. Ella portò le mani giunte alla fronte. La Morte lo seppe, e cominciò a seguirlo per le stanze, la mazza di ferro in mano, in cerca di una fessura.',
+      'Un giorno Sudarśana andò a fare legna. Alla porta si presentò un brahmano. Oghavatī gli offrì il sedile e l’acqua per i piedi. Di che cosa hai bisogno? Di te, disse. Ella propose ogni altra cosa che vi fosse in casa. Quello scuoteva il capo. Oghavatī ricordò le parole del marito, si vergognò, e disse di sì.',
+      'Sudarśana tornò con il suo fascio. Dove sei? chiamò. Perché non mi vieni incontro sorridendo, come sempre? Dalla stanza chiusa ella non rispondeva. Rispose l’altro. Sono un ospite, figlio di Agni. Tua moglie mi ha offerto molte cose e io ho voluto lei. Fa’ quello che ti sembra giusto. La Morte, alle spalle dell’uomo, sollevò la mazza.',
+      'Sudarśana sorrise. Che tu possa goderne, disse; per chi ha una casa non vi è dovere più alto. La mia vita, mia moglie, quello che possiedo appartengono a chi arriva. Lo dico davanti alla terra, al vento, all’acqua: se mento mi brucino. Da ogni direzione una voce gridò che era vero. Allora il brahmano uscì, e la sua figura copriva il cielo. Sono Dharma, disse. Non l’ho toccata. Hai vinto la Morte, che ti segue da tanto tempo. Metà di Oghavatī sarebbe diventata un fiume, per purificare chi vi si bagna, e l’altra metà avrebbe accompagnato il marito dove si va con il proprio corpo. La Morte abbassò la mazza, e per quella volta se ne andò senza nessuno.',
+    ],
+    personaggi: [
+      ['Sudarśana', 'il figlio di Agni, padrone di casa'],
+      ['Oghavatī', 'la moglie, poi fiume'],
+      ['Dharma', 'l’ospite'],
+      ['Morte', 'che aspetta un’incoerenza'],
+    ],
+    versioni: [
+      'Yudhiṣṭhira aveva domandato se qualcuno avesse mai vinto la morte senza lasciare la famiglia, e questa è la risposta di Bhīṣma. Del consenso della donna il poema dà una sola notizia, la vergogna, e il lettore di oggi vi si ferma.',
+      'Zeus ed Ermes, travestiti, bussano alla capanna di Filemone e Bauci, e si accontentano di un’oca, che poi risparmiano. L’ospite indiano chiede sempre la cosa più difficile, e anch’egli, all’ultimo momento, la restituisce.',
+    ],
+    luoghi: [passo('Mahābhārata, XIII, 2', 'debroy')],
+  },
+
+  'figlio-fretta': {
+    racconto: [
+      'Un brahmano recitava i Veda. Aveva un figlio di nome Medhāvin, l’Intelligente, che lo ascoltò per qualche tempo e poi lo interruppe. Padre, la vita passa in fretta. Un uomo che lo abbia capito, che cosa deve fare? Dimmelo in ordine, così comincio.',
+      'L’ordine era noto. Si studia, disse il padre, da scolari. Poi ci si sposa, e si mettono al mondo dei figli, perché gli antenati abbiano da mangiare. Si accendono i fuochi, si celebrano i sacrifici. Da vecchi si entra nella foresta, e allora si pensa alla liberazione. Il ragazzo lo guardò. Il mondo è assalito, disse, è circondato, e cadono senza sosta quelle che non falliscono; e tu parli con questa calma?',
+      'Da chi è assalito? domandò il padre. Da che cosa è circondato? Perché vuoi spaventarmi? Dalla morte, rispose Medhāvin. Lo circonda la vecchiaia. Quelle che cadono sono le notti, e ognuna porta via un poco di vita: siamo pesci in un’acqua che si abbassa. Un uomo raccoglie fiori e pensa ad altro, e la morte lo prende come una lupa prende un montone che bruca. Fa’ oggi quello che è per domani, e stamattina quello che è per stasera. Essa non chiede se hai finito.',
+      'Questo l’ho fatto, questo è da fare, questo è a metà: mentre un uomo ragiona così lo portano via, con il campo, la bottega e la casa ancora in mente. Morte e immortalità abitano nello stesso corpo; l’una viene dall’illusione, l’altra dalla verità. Io non farò sacrifici con gli animali, né avrò figli che mi salvino. A che ti servono le ricchezze, i parenti, una moglie, padre, se devi morire? Cerca il Sé, che è entrato nella grotta. Dove sono andati tuo padre e tuo nonno? Il padre, riferisce Bhīṣma, fece ciò che il figlio gli aveva detto.',
+    ],
+    personaggi: [
+      ['Medhāvin', 'il figlio che ha fretta'],
+      ['Bhīṣma', 'che riferisce il dialogo a Yudhiṣṭhira'],
+    ],
+    versioni: [
+      'Il dialogo appartiene a un patrimonio comune: lo stesso discorso, con le notti che cadono e il pesce nell’acqua bassa, si legge in un jātaka buddhista e nell’Uttarādhyayanasūtra dei Jaina. Ciascuna tradizione vi ha cambiato la conclusione.',
+      'M. Winternitz vi riconobbe un esempio di quella che chiamò poesia degli asceti, nata fuori dalle scuole sacerdotali e accolta nell’epopea insieme con tutto il resto. Nel suo quadro il sapiente è un ragazzo, e lo scolaro il padre.',
+    ],
+    luoghi: [passo('Mahābhārata, XII, 169', 'debroy')],
+  },
 });

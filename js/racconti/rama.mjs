@@ -81,7 +81,7 @@ export const RACCONTI = traduci({
     ],
     versioni: [
       'Vararuci è il servitore di Śiva che aveva origliato la Grande Narrazione, nato fra gli uomini. Nella stessa cornice Somadeva colloca Pāṇini, allievo tardo di mente, al quale Śiva regalò la grammatica che si studia ancora.',
-      'La novella è fra le più fortunate del mondo. C. H. Tawney ne raccolse in nota i paralleli. In un fabliau francese il prete, il prevosto e il guardaboschi finiscono insieme in un tino pieno di piume.',
+      'La novella è fra le più fortunate del mondo. C. H. Tawney ne raccolse in nota i paralleli. Le somigliano, in Europa, il fabliau di Constant du Hamel e una novella aggiunta al Libro dei sette savi.',
     ],
     luoghi: [passo('Oceano dei fiumi dei racconti, 4', 'oceano')],
   },
@@ -104,5 +104,94 @@ export const RACCONTI = traduci({
       'I buddhisti ricordavano Udayana come un re che fece scolpire in legno di sandalo la prima immagine del Buddha. L’elefante pieno di soldati ha un parente famoso sotto le mura di Troia; quale dei due sia più antico non si può dire.',
     ],
     luoghi: [passo('Oceano dei fiumi dei racconti, 11–16', 'oceano')],
+  },
+
+  'ratto-sita': {
+    racconto: [
+      'Rāvaṇa trovò Mārīca in un eremo, che viveva di radici. Era un orco anche lui, e un tempo aveva divorato asceti; poi una freccia di Rāma lo aveva scagliato oltre il mare. Da allora, confessò, se una parola comincia per R, io tremo. Lascia in pace quell’uomo. Rāvaṇa voleva sua moglie. O mi aiuti, disse, o ti uccido adesso. Mārīca rifletté che, dovendo morire, era preferibile la mano del migliore. Versò l’acqua dei defunti per sé stesso, e lo seguì.',
+      'Sītā coglieva fiori davanti alla capanna. Fra gli alberi passò un cervo dal manto d’oro, con le corna tempestate di gemme. Brucava, si voltava, si allontanava di qualche passo. Sītā chiamò il marito. Lo voglio vivo, disse, e se non si può voglio la pelle, per sedermici sopra. È un inganno, avvertì Lakṣmaṇa. Rāma prese l’arco, affidò la moglie al fratello, e andò dietro all’animale, che appariva e scompariva, sempre un poco più lontano. Quando ebbe capito lo colpì. Morendo, Mārīca gridò con la voce di Rāma: Sītā! Lakṣmaṇa!',
+      'Va’ ad aiutarlo, disse Sītā. Nessuno può fargli del male, rispose Lakṣmaṇa, e non si mosse. Allora ella gli disse che aspettava la morte del fratello per prendersi la moglie. Lakṣmaṇa si coprì le orecchie, e seguì le tracce. Poco dopo si presentò un asceta, con il capo rasato e il bastone a tre punte. Sītā gli offrì radici, frutti, acqua per i piedi, come si deve. L’ospite lodò i suoi occhi. Poi crebbe, ebbe dieci teste, la prese per i capelli e per le ginocchia, e salì in aria.',
+      'La vide passare Jaṭāyus, il vecchio avvoltoio, che era stato amico del suocero. Si alzò dal ramo e lottò con il becco e con gli artigli, e Rāvaṇa gli tagliò le ali. Dall’alto Sītā si toglieva i gioielli e li lasciava cadere, uno sopra ogni stagno, uno sopra ogni eremo. Su una montagna vi erano cinque scimmie, sedute. Una stoffa gialla scese in mezzo a loro, come un lampo in una nuvola. Rāma incontrò il fratello nella foresta. L’hai lasciata sola? domandò, e cominciò a correre.',
+    ],
+    personaggi: [
+      ['Mārīca', 'l’orco che diventa cervo'],
+      ['Rāvaṇa', 'il re di Laṅkā, in veste di asceta'],
+      ['Sītā', 'che desidera il cervo'],
+      ['Rāma', 'attirato lontano'],
+      ['Lakṣmaṇa', 'il fratello offeso'],
+      ['Jaṭāyus', 'l’avvoltoio, amico di famiglia'],
+    ],
+    versioni: [
+      'Il cerchio che Lakṣmaṇa traccia intorno alla capanna, e che Sītā oltrepassa per fare l’elemosina, manca in Vālmīki e nel Mahābhārata. Appartiene ai Rāmāyaṇa più recenti, e oggi in India indica ogni limite da non superare.',
+      'Alcuni teologi non sopportarono che l’orco avesse toccato Sītā. In certe versioni egli solleva tutta la zolla sulla quale ella si trova; in altre rapisce un’ombra, e la vera Sītā rimane nascosta nel fuoco. Stesicoro fece lo stesso per Elena, e mandò a Troia un fantasma.',
+    ],
+    luoghi: [
+      passo('Mahābhārata, III, 261–263', 'debroy'),
+      ['Rāmāyaṇa, III, 31–52', 'https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424136.html'],
+    ],
+  },
+
+  valin: {
+    racconto: [
+      'Vālin e Sugrīva regnavano sulle scimmie, a Kiṣkindhā. Una notte Vālin inseguì un demone dentro una caverna, e ordinò al fratello di aspettarlo fuori. Sugrīva aspettò un anno. Poi dalla grotta uscì del sangue, e un urlo che non era quello del fratello. Chiuse l’ingresso con una rupe, tornò in città piangendo, e lo misero sul trono. Vālin aveva vinto. Tornò, trovò la rupe, la spostò, trovò il fratello sul suo seggio, e non volle ascoltare. Lo cacciò, e si tenne la moglie di lui.',
+      'Sugrīva viveva su una montagna con quattro amici, e un giorno dal cielo era caduta loro una stoffa gialla. Arrivarono due uomini con l’arco. Mi hanno rapito la moglie, disse il più grande. Anche a me, rispose la scimmia, e gli mostrò la stoffa. Rāma la riconobbe. Accesero un fuoco e vi girarono intorno: io uccido tuo fratello, tu ritrovi Sītā. Sugrīva scese sotto le mura e gridò. Non andare, disse Tārā al marito; ieri è fuggito, e oggi ritorna così sicuro: qualcuno lo protegge. Vālin la sospettò di amare l’altro, e uscì, con la collana d’oro che gli aveva dato Indra.',
+      'Lottarono con i pugni, con i denti, con gli alberi. Rāma, dietro un tronco, teneva la freccia incoccata e non tirava. Erano uguali. Allora Hanumān mise al collo di Sugrīva una ghirlanda di fiori, e tornò indietro. L’arco risuonò come una macchina. Vālin cadde. Cercò con gli occhi chi l’avesse colpito, e vide due uomini che uscivano dalla boscaglia.',
+      'Dicevano che eri giusto, disse. Io combattevo con un altro, e tu mi hai tirato da un nascondiglio. Non ho fatto nulla contro di te. La mia pelle non si indossa, la mia carne non si mangia. Se cercavi tua moglie, te l’avrei riportata io in un giorno, con quell’orco legato per il collo. Rāma rispose che un re castiga chi prende la moglie del fratello minore, e che per cacciare una scimmia non occorre farsi vedere. Il poeta riferisce entrambi i discorsi. Vālin tacque, diede la collana d’oro al fratello, gli affidò il figlio e Tārā, e morì. Poi vennero le piogge, e per quattro mesi nessuno cercò Sītā.',
+    ],
+    personaggi: [
+      ['Vālin', 'il re delle scimmie'],
+      ['Sugrīva', 'il fratello esiliato'],
+      ['Rāma', 'l’arciere nascosto'],
+      ['Hanumān', 'che porta la ghirlanda'],
+      ['Tārā', 'la moglie che aveva capito'],
+    ],
+    versioni: [
+      'In Vālmīki i duelli sono due: al primo Rāma non interviene, e Sugrīva torna pesto a chiedergliene ragione. Il Mahābhārata ne racconta uno soltanto, e riduce il rimprovero del morente a una riga.',
+      'La difesa di Rāma non ha persuaso tutti, nemmeno fra i devoti. Una leggenda ripara: il cacciatore Jarā, la cui freccia ferirà Kṛṣṇa nella foresta, sarebbe Vālin rinato, e il conto fra i due si chiuderebbe così.',
+    ],
+    luoghi: [
+      passo('Mahābhārata, III, 264', 'debroy'),
+      ['Rāmāyaṇa, IV, 9–25', 'https://www.wisdomlib.org/hinduism/book/the-ramayana-of-valmiki/d/doc424190.html'],
+    ],
+  },
+
+  devasmita: {
+    racconto: [
+      'Guhasena doveva partire per l’isola di Kaṭāha, a commerciare in gioielli, e Devasmitā non voleva: temeva un’altra donna. Digiunarono tutti e due nel tempio di Śiva. Il dio apparve loro in sogno e porse a ciascuno un loto rosso. Tenetelo in mano, disse. Se uno di voi tradirà, quello dell’altro appassirà. Si svegliarono, e ognuno vide il fiore nella mano dell’altro, come se si fossero scambiati il cuore.',
+      'A Kaṭāha quattro giovani mercanti notarono quel loto sempre fresco. Fecero bere Guhasena, ed egli raccontò. Salparono di nascosto per Tāmraliptī, e presero per mezzana una monaca, Yogakaraṇḍikā. La monaca entrò nella casa con un pezzo di carne cosparso di pepe e lo diede alla cagna legata alla porta. La cagna lacrimò. Piangeva anche la monaca. Che hai? chiese Devasmitā. Quella cagna mi ha riconosciuta. In un’altra vita eravamo mogli dello stesso uomo, che viaggiava molto. Io non negai nulla ai miei sensi, e sono rinata donna, con il ricordo di tutto. Ella pensò solo a serbarsi fedele: guarda.',
+      'È una dottrina nuova, rifletté Devasmitā. Dunque ho sbagliato fino a oggi, disse; trovami un bell’uomo. E alle ancelle ordinò del vino con lo stramonio, e un piede di cane di ferro. La prima sera venne il primo mercante, con le vesti di una discepola. Un’ancella vestita da padrona gli versò il vino. Si svegliò all’alba in un fosso di liquami, nudo, con una zampa impressa sulla fronte. Agli amici disse che lo avevano derubato, e che aveva mal di testa, e si fasciò. Andò il secondo, poi il terzo, poi il quarto. Al quarto giorno erano fasciati tutti, e nessuno faceva domande.',
+      'Se tornano là, pensò Devasmitā, si vendicheranno su mio marito. Si vestì da mercante e salpò. A Kaṭāha si presentò al re: quattro miei schiavi sono fuggiti, e si trovano fra i tuoi sudditi. Cercali, disse il re, e fece riunire la città. Guhasena, nella folla, guardava quel giovane mercante che somigliava tanto a sua moglie. Ella indicò i quattro con la testa fasciata. Ma sono figli di famiglia! Togliete le bende, rispose; i miei li marchio con un piede di cane. Risero tutti, anche il re, quando seppe la storia. I mercanti pagarono il riscatto, ed ella riprese la nave con il denaro e con il marito, e il loto era ancora rosso.',
+    ],
+    personaggi: [
+      ['Devasmitā', 'la moglie che non si lascia persuadere'],
+      ['Guhasena', 'il marito che parla quando beve'],
+      ['Yogakaraṇḍikā', 'la monaca con il pepe'],
+      ['Śiva', 'che dona i due loti'],
+    ],
+    versioni: [
+      'La cagna che piange ha viaggiato. Pietro Alfonsi la racconta nella Disciplina clericalis, all’inizio del XII secolo, e di lì passò nei Gesta Romanorum: in quella versione la giovane ci crede, e per non diventare cagna cede.',
+      'La scommessa sulla fedeltà di una moglie lontana, e la moglie che si veste da uomo per ristabilire la verità, ritornano nel Decameron, II, 9, e nel Cimbelino di Shakespeare. Il fiore che non appassisce si trova in un poemetto inglese del Quattrocento, La casta moglie del carpentiere, dove è una ghirlanda di rose.',
+    ],
+    luoghi: [passo('Oceano dei fiumi dei racconti, 13', 'oceano')],
+  },
+
+  automi: {
+    racconto: [
+      'Naravāhanadatta cercava una principessa che detestava gli uomini. Camminò con un amico fino al mare, e vi trovò una città che non conosceva, con torri alte come montagne. Entrarono per la via del mercato. I mercanti sedevano davanti alle botteghe, le donne passavano, qualcuno portava un carico. Muovevano le braccia, voltavano la testa. Non facevano rumore. Il principe si fermò davanti a uno di loro e lo guardò da vicino. Era di legno.',
+      'Erano di legno anche gli elefanti e i cavalli, e le guardie del palazzo, e le donne che agitavano i ventagli. In fondo alla settima sala, su un trono di gemme, sedeva un uomo. Si alzò, e la voce parve al principe fortissima. Era il solo essere vivo in quel luogo, e muoveva tutto, come fa l’anima con i sensi. Mi chiamo Rājyadhara, disse, e di mestiere faccio il falegname.',
+      'Eravamo due fratelli, a Kāñcī, e costruivamo macchine secondo l’arte di Maya. Mio fratello Prāṇadhara amava una donna che costava molto. Quando ebbe finito il denaro nostro fece due cigni di legno, legati a una corda, che di notte entravano dalla finestra nel tesoro del re, prendevano i gioielli nel becco e tornavano. Il tesoriere trovava le porte chiuse e i cesti vuoti. Si nascose, vide i cigni, tagliò la corda. Mio fratello sentì che non tirava più. Aveva un carro che volava per ottocento leghe; ci caricò la famiglia e partì. Io ne avevo un altro, più piccolo, e scesi qui.',
+      'La città era vuota. Vi erano letti, vestiti, gioielli, e nessuno. Pensavo di andarmene, ma un dio seduto su un pavone mi disse in sogno di rimanere. A mezzogiorno, se penso a un cibo, il cibo cade nel piatto. Pensai anche a una moglie, a degli amici, a dei servitori, e non arrivò nessuno. Allora presi gli attrezzi. Dormi pure tranquillo, concluse, qui non viene mai anima viva. Gli prestò il carro, e il principe attraversò il mare. Nella città della principessa trovò Prāṇadhara, che nel frattempo aveva costruito un carro da mille persone, e gli diede notizie del fratello.',
+    ],
+    personaggi: [
+      ['Rājyadhara', 'il falegname che ha popolato una città'],
+      ['Prāṇadhara', 'il fratello, inventore dei cigni'],
+      ['Naravāhanadatta', 'il principe in viaggio'],
+      ['Maya', 'l’architetto dei demoni, primo costruttore di macchine'],
+    ],
+    versioni: [
+      'La parola è yantra, congegno. I trattati indiani ne descrivono di legno e di ferro, musici, portinai, uccelli volanti; il Samarāṅgaṇasūtradhāra, attribuito nell’XI secolo al re Bhoja, ne elenca le meraviglie e avverte che il segreto della costruzione viene taciuto di proposito.',
+      'Efesto aveva ancelle d’oro che lo sostenevano mentre camminava, e possedevano voce e intelletto. Quelle di Rājyadhara si muovono e tacciono. Descartes, alla finestra, si chiedeva se sotto i cappelli e i mantelli che passavano vi fossero uomini.',
+    ],
+    luoghi: [passo('Oceano dei fiumi dei racconti, 43', 'oceano')],
   },
 });

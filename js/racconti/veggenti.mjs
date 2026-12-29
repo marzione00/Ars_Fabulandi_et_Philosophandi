@@ -118,4 +118,44 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Mahābhārata, XII, 258', 'debroy')],
   },
+
+  yavakri: {
+    racconto: [
+      'Bharadvāja e Raibhya erano amici, e vivevano nella stessa foresta. Raibhya e i suoi due figli erano dotti, e i brahmani li onoravano; Bharadvāja era un asceta, e nessuno veniva a trovarlo. Yavakrīta, suo figlio, ne soffriva. Dai maestri occorrono anni, pensò, e accese un grande fuoco, e vi si espose, perché i Veda gli apparissero da soli. Non è questa la strada, gli disse Indra. Se non mi accontenti, rispose il ragazzo, mi taglio le membra a una a una e le brucio.',
+      'Il giorno dopo, dove Yavakrīta andava a bagnarsi, un brahmano vecchissimo e malato raccoglieva sabbia e la gettava nella Gaṅgā, un pugno dopo l’altro. Che cosa fai? domandò ridendo. Un ponte, così la gente passerà comodamente. Non puoi fermare questa corrente con le mani. E tu, rispose Indra, non puoi avere i Veda in quel modo. Yavakrīta lo riconobbe, e non cambiò idea. Se è davvero impossibile, disse, dammi qualcosa di possibile, purché sia superiore agli altri. Indra era stanco, e gli concesse tutto.',
+      'Diventerai arrogante, disse il padre, e chi è arrogante si rompe presto. Tieniti lontano da Raibhya. Yavakrīta promise. In primavera passò dal suo eremo, vide la nuora di lui che camminava sotto gli alberi fioriti, e le ordinò di seguirlo. Raibhya la trovò in lacrime. Si strappò una ciocca di capelli e la gettò nel fuoco, e ne sorse una donna identica a lei; ne strappò un’altra, e ne sorse un demone con una lancia. La donna portò via a Yavakrīta la brocca dell’acqua. Senz’acqua egli era impuro, e indifeso. Corse allo stagno, ed era asciutto. Corse ai fiumi, ed erano asciutti. Corse verso il fuoco del padre, e il guardiano, che era cieco, lo tenne fermo sulla porta.',
+      'Bharadvāja tornò con la legna. I fuochi, che di solito si alzavano per salutarlo, rimasero bassi. Pianse, maledisse l’amico, si pentì di averlo maledetto ed entrò nel rogo del figlio. La maledizione camminò da sola. Una notte il maggiore dei figli di Raibhya scambiò il padre per una belva, nel buio, e lo uccise; poi incolpò il fratello, Arvāvasu, che aveva fatto penitenza al posto suo. Ma agli dèi Arvāvasu piacque, e gli offrirono un dono. Chiese che tutti tornassero in vita e che la colpa del fratello fosse cancellata. Mentre si rialzavano, Yavakrīta domandò: anch’io conoscevo i Veda, come ha potuto uccidermi? Egli li ha imparati da un maestro, risposero gli dèi, a fatica, in molto tempo.',
+    ],
+    personaggi: [
+      ['Yavakrīta', 'lo studente che ha fretta'],
+      ['Indra', 'il vecchio che costruisce un ponte'],
+      ['Raibhya', 'il dotto collerico'],
+      ['Bharadvāja', 'il padre asceta'],
+      ['Arvāvasu', 'che chiede per tutti'],
+    ],
+    versioni: [
+      'Per convincere il figlio, Bharadvāja gli aveva raccontato di un ragazzo la cui vita era legata a quella delle montagne, e che perciò si credeva immortale. Un veggente offeso fece demolire le montagne dai bufali.',
+      'Girish Karnad ne ha tratto, negli anni Novanta, il dramma «Il fuoco e la pioggia». A Tolomeo, che gli domandava una via più breve, Euclide avrebbe risposto che per la geometria non esistono strade regie.',
+    ],
+    luoghi: [passo('Mahābhārata, III, 135–139', 'debroy')],
+  },
+
+  maitreyi: {
+    racconto: [
+      'Yājñavalkya aveva vinto tutte le dispute e portato a casa mille vacche con l’oro sulle corna. Aveva due mogli. Kātyāyanī conosceva ciò che una moglie conosce; Maitreyī amava parlare del brahman, e con lui ne parlava. Un giorno egli disse a tutte e due: me ne vado. Lascio questa vita per un’altra. Prima voglio sistemare le cose fra voi. Kātyāyanī comprese, e tacque.',
+      'Se questa terra intera fosse mia, domandò Maitreyī, con tutte le ricchezze, ne diventerei immortale? No. La tua vita sarebbe quella di chi ha molto. Per l’immortalità non vi è speranza nella ricchezza. E allora, disse Maitreyī, tienila, e dimmi quello che sai. Mi eri cara, rispose Yājñavalkya, e adesso lo sei di più. Vieni, siediti, ascolta bene.',
+      'Il marito non è caro perché si ami il marito: è caro per amore del Sé. Lo stesso accade con la moglie, con i figli, con il bestiame, con i mondi e con gli dèi. Quando si suona un tamburo nessuno può afferrare i suoni che ne escono; se però si afferra il tamburo, anche i suoni sono presi. Getta nell’acqua un pezzo di sale. Si scioglie, e raccoglierlo non sarebbe più possibile; eppure dovunque tu assaggi l’acqua è salata. Così è questo essere immenso, senza fine, tutto coscienza. Prende forma dagli elementi, e con gli elementi svanisce. Dopo la morte, non vi è coscienza.',
+      'Qui mi hai confusa, disse Maitreyī. Non dico nulla che confonda, rispose. Dove vi sono due, l’uno vede l’altro, lo ode, gli parla, lo pensa. Quando per qualcuno tutto è diventato il Sé, chi vedrebbe, e che cosa? Con che cosa si potrebbe conoscere colui per mezzo del quale si conosce ogni cosa? Ecco, Maitreyī, l’immortalità è tutta qui. Dette queste parole Yājñavalkya partì. Il testo passa subito a parlare d’altro, e di quello che le due donne fecero la mattina seguente non rimane traccia.',
+    ],
+    personaggi: [
+      ['Yājñavalkya', 'il maestro che parte'],
+      ['Maitreyī', 'la moglie che domanda'],
+      ['Kātyāyanī', 'la moglie che tace'],
+    ],
+    versioni: [
+      'La Bṛhadāraṇyakopaniṣad riporta il dialogo due volte, nel secondo e nel quarto libro, e soltanto alla fine del secondo racconto aggiunge che il maestro se ne andò. Fra le due redazioni cambiano poche parole, e il sale nell’acqua diviene, nella seconda, un blocco di sale senza interno né esterno.',
+      'Socrate, prima di bere, congeda la moglie e ragiona sull’anima con gli amici. Yājñavalkya fa il contrario: agli avversari ha già risposto tutto, e l’ultima cosa la dice in casa.',
+    ],
+    luoghi: [passo('Bṛhadāraṇyakopaniṣad, II, 4 e IV, 5; Ka, VIII', 'ka')],
+  },
 });

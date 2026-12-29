@@ -112,4 +112,61 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Mahābhārata, IX, 42', 'debroy'), passo('Ṛgveda, VIII, 14; X, 131', 'rigveda')],
   },
+
+  apala: {
+    racconto: [
+      'Scendeva al fiume a prendere l’acqua, come ogni mattina. Sul sentiero vide un fusto di soma, che qualcuno aveva perduto. Il soma si spreme con le pietre, in un recinto consacrato, sotto gli occhi di sedici sacerdoti. Apālā non aveva pietre, e a una ragazza non era permesso. Lo raccolse, lo portò verso casa e lungo la strada disse: ti spremo per Indra. Poi lo mise in bocca e masticò.',
+      'Indra udì il rumore delle pietre, che erano i suoi denti. Va di casa in casa, quel piccolo uomo valoroso, guardando se qualcuno gli offra da bere, e si fermò. Ella capì subito chi fosse, e finse di non averlo riconosciuto. Non dirò il tuo nome, sussurrò. Scorri piano, goccia, senza far rumore. Vorrà? Potrà? Ci renderà più fortunate, noi che agli uomini non piacciamo? Egli si chinò e bevve il soma dalla sua bocca.',
+      'Che cosa desideri? le domandò dopo. Apālā aveva preparato la risposta. Tre cose devono crescere: i capelli sulla testa di mio padre, il grano nel suo campo, che è sterile, e i peli qui, sotto il mio ventre. Il padre era calvo. Lei aveva la pelle ruvida come quella di una lucertola, e per questo il marito, o il fidanzato, l’aveva lasciata.',
+      'Indra la fece passare tre volte attraverso un foro: quello della ruota del suo carro, quello della ruota di un carretto, quello del giogo. A ogni passaggio una pelle rimaneva dall’altra parte. La prima divenne un porcospino, la seconda un varano, la terza un camaleonte. Alla fine Apālā aveva la pelle del colore del sole. Nel campo spuntò l’orzo, e il padre, dice chi racconta, dovette ricominciare a pettinarsi.',
+    ],
+    personaggi: [
+      ['Apālā', 'la ragazza che mastica il soma'],
+      ['Indra', 'il dio che beve dalla sua bocca'],
+    ],
+    versioni: [
+      'Il Ṛgveda conserva la voce della ragazza, i tre desideri e i tre fori. La malattia della pelle, lo sposo che la respinge e gli animali nati dalle spoglie si trovano nei Brāhmaṇa e nella Bṛhaddevatā.',
+      'S. W. Jamison e J. P. Brereton collegano l’inno ai riti di nozze, nei quali la sposa veniva fatta passare sotto il foro di un giogo. Il testo attribuito ad Apālā sarebbe allora la formula che accompagnava il gesto, e la storia la sua spiegazione.',
+    ],
+    luoghi: [passo('Ṛgveda, VIII, 91', 'rigveda')],
+  },
+
+  'nascita-indra': {
+    racconto: [
+      'Questa è la strada, gli disse sua madre, antica e conosciuta; per di qua sono venuti al mondo tutti gli dèi, e di qua verrai anche tu, ormai adulto. Non far morire chi ti porta. Di là non esco, rispose Indra. È un passaggio cattivo. Uscirò di traverso, dal fianco. Ho molte cose da fare che nessuno ha fatto: con uno combatterò, con un altro mi metterò d’accordo. Parlava da dentro. Era in quel ventre da mille mesi e da molti autunni.',
+      'Nacque dal fianco, come aveva detto, si alzò da solo, si avvolse in un mantello e riempì il cielo e la terra. La madre ne ebbe paura, o vergogna. Lo nascose. Poi se ne andò, e il figlio la guardava allontanarsi. Devo seguirla? si chiese, e la seguì. Giunse così nella casa di Tvaṣṭṛ, l’artefice degli dèi, che forse era suo padre, trovò il soma nelle coppe, e lo bevve tutto. È la prima cosa che si sappia di lui.',
+      'Le acque lo videro passare. Parlavano tutte insieme, come donne che testimoniano la verità. Che cosa dicono? domandò la madre. Vogliono prendere su di sé il disonore di mio figlio? Dicevano che lo avrebbero protetto. Un vitello che la madre non ha leccato va a cercarsi da solo il pascolo. Ma la madre ora lo seguiva da lontano, e gli gridò: gli dèi ti abbandonano. Indra era sul punto di incontrare Vṛtra, che teneva chiusi i fiumi. Viṣṇu, amico mio, disse, fa’ un passo più lungo.',
+      'Chi ha reso vedova tua madre? domanda alla fine la voce di chi canta. Quale dio ebbe pietà di te, quando afferrasti tuo padre per un piede e lo uccidesti? Indra risponde, ed è una delle confessioni più strane che un dio abbia fatto. Ero così povero che mi sono cotto le interiora di un cane. Fra gli dèi non ne trovai uno che mi confortasse. Vidi mia moglie umiliata. Poi il falco mi portò la bevanda dolce.',
+    ],
+    personaggi: [
+      ['Indra', 'il figlio che sceglie da dove uscire'],
+      ['Tvaṣṭṛ', 'l’artefice, dal quale beve il soma'],
+      ['Vṛtra', 'il serpente che tiene chiuse le acque'],
+    ],
+    versioni: [
+      'L’inno è un dialogo fra la madre, Indra, le acque e il cantore, e il testo non indica chi parli. La distribuzione delle battute seguita qui è quella di S. W. Jamison e J. P. Brereton; altri interpreti ne propongono di diverse.',
+      'Il fianco della madre si aprì anche per il Buddha, a Lumbinī. Il poeta Aśvaghoṣa, nel raccontare quella nascita, enumera i precedenti: Aurva dalla coscia, Pṛthu dalla mano, Māndhātṛ dal capo, Kakṣīvat dall’ascella.',
+    ],
+    luoghi: [passo('Ṛgveda, IV, 18', 'rigveda')],
+  },
+
+  'bali-stalla': {
+    racconto: [
+      'Dove si trova Bali? domandò Indra. Bali aveva regnato sui tre mondi, aveva fatto piovere a tempo debito, e il grano cresceva senza che lo seminassero. Non dovresti chiederlo, rispose Brahmā, ma a chi domanda non si può mentire. Cercalo in una casa vuota, fra i cammelli, le vacche, gli asini o i cavalli: sarà il migliore della specie. Se lo trovo, disse Indra, lo uccido? No, interrogalo.',
+      'Indra salì sul suo elefante, con i gioielli e il seguito, e lo trovò. Un asino in una stanza deserta mangiava la pula. Sei contento, gli chiese, del tuo nuovo corpo? Quando ti muovevi avevi intorno mille carri. Sessantamila gandharva danzavano davanti a te. Dov’è il tuo parasole d’oro? Dov’è la ghirlanda che ti diede Brahmā? Soffri, o non soffri? Lo domandò più volte.',
+      'Le mie cose sono in una grotta, rispose l’asino; quando verrà il momento le rivedrai. Non soffro. Il Tempo mi aveva portato in alto e il Tempo mi ha portato qui. Non sei stato tu, Indra, benché tu lo creda. Prima di te vi sono stati molte migliaia di Indra, tutti forti, tutti convinti che la fortuna fosse cosa loro. Adesso tocca a te, e tu vieni a vantarti davanti a un asino. Mentre parlava, dal suo corpo uscì una donna splendente. Chi è? domandò Indra. Non lo so, disse Bali. Domandalo a lei.',
+      'Era Śrī, la Fortuna. Mi conoscono con molti nomi, disse, e uno è Insopportabile. Ho abitato con lui, adesso vengo da te. Nessuno può reggermi tutta: dividimi. Indra ne posò un quarto sulla terra, un quarto nelle acque, un quarto nel fuoco, l’ultimo fra gli uomini giusti. L’asino guardava. Un giorno il sole si fermerà a mezzogiorno, disse, e allora combatteremo di nuovo. Brahmā mi ha ordinato di non ucciderti, rispose Indra, vattene in pace. Non si ferma mai, il sole. E ciascuno dei due prese la propria strada, uno a sud e l’altro verso il cielo.',
+    ],
+    personaggi: [
+      ['Bali', 'l’asura spodestato, in forma d’asino'],
+      ['Indra', 'il vincitore'],
+      ['Śrī', 'la Fortuna, che cambia dimora'],
+      ['Tempo', 'la causa che Bali riconosce'],
+    ],
+    versioni: [
+      'Il dialogo ritorna più volte nel libro XII, con Bali, con Namuci, con Prahlāda. Il poeta affida agli asura sconfitti i discorsi più alti sul distacco, e lascia al re degli dèi la parte del curioso.',
+      'Nei Purāṇa Bali perde il regno in un altro modo, donando a un nano tre passi di terra. In Kerala torna una volta l’anno a visitare i suoi sudditi, durante la festa di Onam, e lo si accoglie con tappeti di fiori.',
+    ],
+    luoghi: [passo('Mahābhārata, XII, 216–220', 'debroy')],
+  },
 });

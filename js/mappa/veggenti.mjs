@@ -90,6 +90,7 @@ export const MITI = traduci([
     titolo: 'Yavakrīta e lo studio senza maestro',
     testo:
       'Yavakrīta voleva conoscere i Veda senza impararli da nessuno, e si torturava perché Indra glieli concedesse. Un vecchio gettava manciate di sabbia nella Gaṅgā per costruire un ponte. Fatica inutile, osservò Yavakrīta. Come la tua, rispose il vecchio, che era Indra. L’altro ottenne ugualmente ciò che chiedeva, ne divenne superbo e insidiò la nuora di Raibhya. Costui trasse dal fuoco una donna e un demone; la donna gli tolse l’acqua, il demone lo uccise. Gli dèi infine lo resuscitarono, spiegandogli che la scienza dell’avversario era costata anni, e la sua nessuno.',
+    esteso: 'yavakri',
     sigle: 'M 3.135–139',
   },
   {
@@ -233,6 +234,7 @@ export const MITI = traduci([
     titolo: 'Uttaṅka, gli orecchini e i serpenti',
     testo:
       'Finiti gli studi, Uttaṅka chiese quale compenso dovesse, e la moglie del maestro volle, entro quattro giorni, gli orecchini di una regina. Il viaggio fu pieno di segni: un uomo gigantesco lo invitò a mangiare lo sterco del suo toro. La regina glieli diede. Per via un mendicante, che appariva e spariva, glieli rubò, si mutò in serpente e scese sottoterra. Era Takṣaka. Uttaṅka lo seguì, vide due donne tessere con fili bianchi e neri, sei ragazzi girare una ruota, e un cavallo dal quale uscì il fumo che stanò i serpenti. Tornò in tempo. Poi andò da un re a chiedere vendetta.',
+    esteso: 'uttanka',
     sigle: 'M 1.3, 14.55–57',
   },
   {
@@ -523,6 +525,7 @@ export const MITI = traduci([
     testo:
       'Yājñavalkya aveva due spose, e un giorno annunciò che le avrebbe lasciate per la foresta. Kātyāyanī gli toccò la mano. Maitreyī domandò se la terra intera, piena di ricchezze, l’avrebbe resa immortale. Vivresti come vivono i ricchi, le rispose. Che cosa me ne faccio, allora. Egli la fece sedere e le insegnò che il marito, i figli, i beni, gli dèi sono cari per amore del Sé, e che chi conosce non può a sua volta essere conosciuto. La Bṛhadāraṇyaka Upaniṣad riporta il discorso due volte, con lievi differenze, e tace il volto di chi ascoltava.',
     sigle: 'KA VIII',
+    esteso: 'maitreyi',
   },
   {
     titolo: 'Dīrghatamas e chi divide il cavallo',

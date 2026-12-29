@@ -86,12 +86,14 @@ export const MITI = traduci([
     testo:
       'Un mattino il Buddha si lamentò di un peso sul capo, come di una montagna. In quell’ora il re Virūḍhaka faceva calpestare i suoi parenti dagli elefanti. Gli Śākya lo avevano chiamato un giorno figlio di una schiava. Erano arcieri celebri, ma avevano ascoltato la dottrina, e tiravano in modo da non colpire. Ai pochi scampati il Buddha diede qualche capello e ritagli di unghie. Pochi giorni dopo l’esercito di Virūḍhaka si accampò nel letto asciutto dell’Aciravatī, e una piena lo portò via. Nessuno dei due massacri fu commentato.',
     sigle: 'KA XIV',
+    esteso: 'sakya',
   },
   {
     titolo: 'Āmrapālī e il Parco dei Manghi',
     testo:
       'Il parco nel quale i monaci si erano fermati, presso Vaiśālī, apparteneva a una cortigiana. Āmrapālī arrivò con cinquecento allieve vestite a festa, e milleduecentocinquanta monaci abbassarono gli occhi. Invitò il maestro a mangiare da lei, ed egli tacque, che era il suo modo di accettare. Sulla via del ritorno il suo carro incontrò quelli dei nobili Licchavi, che andavano a offrire il medesimo invito; non cedette il passo, e alcuni finirono nel fosso. Le proposero tesori in cambio dell’onore. Rifiutò. Poi donò il parco, il più bello fra quelli della città.',
     sigle: 'KA XIV',
+    esteso: 'amrapali',
   },
   {
     titolo: 'Ānanda, colui che ha molto udito',

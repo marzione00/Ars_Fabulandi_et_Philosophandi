@@ -35,12 +35,14 @@ export const MITI = traduci([
     titolo: 'Māndhātṛ nato dal fianco del padre',
     testo:
       'Il re Yuvanāśva non aveva figli e viveva nella foresta. Una notte ebbe sete, entrò in un eremo, chiamò, e nessuno gli rispose; bevve allora l’acqua di una brocca. Era consacrata, e destinata a far concepire la regina. Dopo cento anni il fianco sinistro gli si aprì e ne uscì un bambino splendente, senza che il padre morisse. Che cosa succhierà, domandarono gli dèi. Indra gli mise in bocca l’indice: succhierà me, disse, mām dhāsyati, e ne venne il nome. Il ragazzo crebbe in pochi giorni e conquistò la terra in uno solo.',
+    esteso: 'mandhatr',
     sigle: 'M 3.126',
   },
   {
     titolo: 'Somaka e il figlio Jantu',
     testo:
       'Il re Somaka aveva cento mogli e un solo figlio, Jantu. Una formica punse il bambino, e cento madri gridarono insieme. Un figlio solo, pensò il re, è un’angoscia, e chiese al sacerdote un rimedio per averne cento. Il rimedio era sacrificare Jantu, e farne aspirare il fumo alle regine. Glielo strapparono dalle braccia. Nacquero cento figli, e il primo fu di nuovo Jantu, con un segno d’oro sul fianco. Il sacerdote finì all’inferno. Il re, giunto nell’altro mondo, volle bruciare accanto a lui per lo stesso tempo, poiché la colpa era comune, e poi uscirono insieme.',
+    esteso: 'jantu',
     sigle: 'M 3.127–128',
   },
   {
@@ -92,6 +94,7 @@ export const MITI = traduci([
     titolo: 'Vena, Pṛthu e l’origine del re',
     testo:
       'All’inizio non vi erano re né castighi, e gli uomini si proteggevano a vicenda. Poi si stancarono, e la legge si perse. Venne Vena, che opprimeva tutti, e i veggenti lo uccisero con fili d’erba consacrati. Gli sfregarono la coscia, e ne uscì un nano scuro, Niṣāda, progenitore delle genti dei monti; gli sfregarono la mano destra, e ne uscì Pṛthu, armato e consacrato. Giurò di non governare mai a suo piacere. Spianò la terra, ne munse diciassette specie di grano. Rājan, re, spiega Bhīṣma, viene da rallegrare: fu chiamato così perché rese contento il popolo.',
+    esteso: 'prthu',
     sigle: 'M 12.59',
   },
   {
@@ -134,6 +137,7 @@ export const MITI = traduci([
     titolo: 'Jarāsandha nato in due metà',
     testo:
       'Il re Bṛhadratha aveva due mogli, gemelle, e nessun figlio. Un asceta gli diede un mango. Le regine lo divisero, e ciascuna partorì mezzo bambino, con un occhio, un braccio, mezza bocca. Atterrite, li fecero gettare a un crocicchio. Passò un’orchessa, Jarā, e per portarli via più comodamente accostò le due parti: si saldarono, e il bambino, duro come il diamante, gridò. Jarā lo restituì al re. Si chiamò Jarāsandha, unito da Jarā, e conquistò i re della terra. Sarebbe morto come era nato, diviso a metà.',
+    esteso: 'jarasandha',
     sigle: 'M 2.16–17',
   },
   {
@@ -194,6 +198,7 @@ export const MITI = traduci([
     titolo: 'Kṛṣṇa Dvaipāyana genera i due principi e Vidura',
     testo:
       'Il re era morto lasciando due vedove, e Satyavatī mandò a chiamare il figlio nato prima delle nozze. Vyāsa avvertì che sarebbe venuto così com’era, rosso di capelli, scarno, maleodorante. La prima vedova chiuse gli occhi, e il figlio, Dhṛtarāṣṭra, nacque cieco; la seconda impallidì, e Pāṇḍu nacque pallido. Alla terza notte la prima mandò al proprio posto una serva coperta di gioielli. La ragazza lo accolse volentieri, e ne ebbe Vidura, il più saggio, che non avrebbe potuto regnare. Una guerra intera è nata dal volto con il quale tre donne guardarono un asceta.',
+    esteso: 'satyavati',
     sigle: 'M 1.99–100; KA XIII',
   },
   {

@@ -6,6 +6,7 @@ export const MITI = traduci([
     titolo: 'La nascita prodigiosa di Indra',
     testo:
       'La madre lo aveva portato in grembo mille mesi e molti autunni. Lo pregò di nascere per la via antica, dalla quale erano venuti tutti gli dèi. Il figlio rispose che di là si usciva male, e che sarebbe nato di traverso, dal fianco; vi erano ancora molte cose da compiere, qualcuno da combattere e qualcuno da interrogare. Nacque già adulto. Riempì i due mondi e indossò da solo la propria veste. La madre lo nascose, come una colpa. Poi Indra afferrò il padre per un piede, e lo uccise: chi, domanda il poeta, ha reso vedova tua madre?',
+    esteso: 'nascita-indra',
     sigle: 'ṚV 4.18, 10.73',
   },
   {
@@ -89,6 +90,7 @@ export const MITI = traduci([
     titolo: 'Apālā e i tre fori del carro',
     testo:
       'Una fanciulla andava a prendere acqua e trovò il soma lungo la strada. Lo spremette con i denti, per Indra, che arrivò sentendo quel suono e bevve dalla sua bocca. Apālā chiese tre cose: che i capelli tornassero a crescere sulla testa di suo padre, che crescesse il grano nel suo campo, e che qualcosa crescesse anche sul proprio corpo di ragazza. Il dio la fece passare tre volte, attraverso il foro del carro, del cocchio e del giogo, e la pelle le divenne lucente come il sole. Secondo i commentatori, il marito l’aveva respinta per una malattia della pelle.',
+    esteso: 'apala',
     sigle: 'ṚV 8.91',
   },
   {
@@ -115,12 +117,14 @@ export const MITI = traduci([
     titolo: 'I cinque Indra',
     testo:
       'Un loto d’oro scendeva lungo la Gaṅgā. Indra risalì la corrente e trovò una donna che piangeva: ogni lacrima, cadendo, diveniva un fiore. Ella lo condusse sulla montagna, dove un giovane giocava a dadi e non si alzò. Indra gli ricordò di essere il signore del mondo. Il giovane, che era Śiva, terminò la partita, e gli mostrò una caverna dove giacevano altri quattro Indra, colpevoli della stessa superbia. Rinacquero tutti come Pāṇḍava, e la donna, che era Śrī, come la loro unica sposa. Vyāsa lo racconta al padre di Draupadī, che esita a darla a cinque fratelli.',
+    esteso: 'svayamvara',
     sigle: 'M 1.189',
   },
   {
     titolo: 'Bali nella stalla',
     testo:
       'Indra cercava Bali, il demone che aveva posseduto i tre mondi, e lo trovò in una casa abbandonata, nella forma di un asino che mangiava paglia. Gli chiese se soffrisse. Gli ricordò l’ombrello d’oro, le danzatrici, le vittorie. Bali rispose che quelle cose si trovavano in una caverna, e che le avrebbe riavute; quanto alla fortuna, passava di mano in mano, ed era appartenuta a molti Indra prima di quello. Il Tempo cuoce tutti. Mentre parlava, dal suo corpo uscì Śrī e andò dal vincitore, che ebbe cura di dividerla in quattro perché non fuggisse.',
+    esteso: 'bali-stalla',
     sigle: 'M 12.216–218, 12.220',
   },
   {
@@ -265,6 +269,7 @@ export const MITI = traduci([
     titolo: 'Indra fanciullo ruba il soma al padre',
     testo:
       'Il giorno in cui nacque, Indra ebbe sete. Nella casa del grande padre, Tvaṣṭṛ, la madre gli versò il soma, ed egli lo bevve prima ancora di conoscere il latte del seno. Un altro verso dice che lo rubò, dopo avere sopraffatto il padrone di casa, e che lo bevve dalle coppe. Gli inni non decidono se fosse un dono o un furto. Da quella prima sorsata dipendono tutte le imprese successive, e il conto da saldare con Tvaṣṭṛ.',
+    esteso: 'nascita-indra',
     sigle: 'ṚV 1.61, 3.48, 4.18',
   },
   {

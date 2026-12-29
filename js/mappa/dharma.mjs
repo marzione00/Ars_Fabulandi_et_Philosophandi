@@ -12,6 +12,7 @@ export const MITI = traduci([
     titolo: 'Sudarśana, Oghavatī e l’ospite',
     testo:
       'Sudarśana, figlio del Fuoco, aveva giurato di vincere la Morte rimanendo a casa, e ordinò alla moglie Oghavatī di non negare nulla a un ospite. La Morte li seguiva, in cerca di una falla. Venne un brahmano e chiese la donna. Ella esitò, poi acconsentì. Il marito, tornando, chiamò: dove sei? Rispose l’ospite, dalla stanza. La Morte alzò la mazza e aspettò che quell’uomo mentisse o si adirasse. Che ti sia gradito, disse Sudarśana, la mia vita, la mia casa e mia moglie sono per gli ospiti. L’ospite era Dharma. La Morte abbassò il braccio.',
+    esteso: 'sudarsana',
     sigle: 'M 13.2',
   },
   {
@@ -87,6 +88,7 @@ export const MITI = traduci([
     titolo: 'Un padre che studia e un figlio che ha fretta',
     testo:
       'Che cosa deve fare un uomo saggio, padre, se la vita corre via? Studiare i Veda, rispose il brahmano, poi avere figli, poi sacrificare, infine ritirarsi nella foresta. Il figlio, che si chiamava Medhāvin, l’Intelligente, osservò che il mondo è colpito e assediato, e che i dardi cadono. Da chi, chiese il padre spaventato. Dalla morte, dalla vecchiaia, dalle notti che passano. Fa’ oggi ciò che faresti domani; la morte non aspetta che tu abbia finito, e ti prende mentre raccogli fiori, come una lupa un agnello. Il dialogo si ritrova quasi identico nei testi dei buddhisti e dei jaina.',
+    esteso: 'figlio-fretta',
     sigle: 'M 12.169',
   },
   {

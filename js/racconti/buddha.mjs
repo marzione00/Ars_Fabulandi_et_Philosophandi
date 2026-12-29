@@ -61,4 +61,54 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Ānanda e il concilio di Rājagṛha', 'ka', 'cap. XIV')],
   },
+
+  amrapali: {
+    racconto: [
+      'Una notte con Āmrapālī valeva cinque vacche da latte. Era stata trovata, neonata, ai piedi di un mango, e i nobili di Vaiśālī, non riuscendo a decidere chi dovesse sposarla, avevano stabilito che fosse di tutti. Possedeva un parco di manghi fuori dalle mura. Una mattina le riferirono che vi si era seduto un maestro, vecchio, con milleduecentocinquanta monaci.',
+      'Sta per arrivare Āmrapālī, avvertì il Buddha. Tenete d’occhio il pensiero. Ella venne con i carri migliori e cinquecento ragazze in abito da festa. I monaci guardarono in terra, tutti insieme. Scese, si inchinò, sedette accanto al vecchio. Le domandò se il suo mestiere le piacesse. No, rispose. Parlarono ancora un poco. Alla fine ella raccolse il coraggio e lo invitò a mangiare da lei il giorno dopo, con tutta la comunità. Egli non disse nulla, e chi lo conosceva sapeva che era un sì.',
+      'Sulla strada del ritorno incontrò i Licchavi, i signori della città, divisi per colore: chi era in blu aveva tutto blu, chi in giallo tutto giallo. Andavano a portare lo stesso invito. Āmrapālī non si fece da parte. Le ruote urtarono le ruote, gli assi gli assi, e più di un nobile finì nel fosso. Che modi sono questi? Ho fretta, domani viene a pranzo da me il Buddha. Cedici il pranzo per centomila monete. Nemmeno per Vaiśālī con tutte le sue terre. I Licchavi schioccarono le dita: ci ha battuti la ragazza dei manghi.',
+      'Il Buddha confermò che l’invito era già preso. Il giorno dopo mangiò nella casa della cortigiana riso e dolci serviti dalle sue mani. Poi ella prese uno sgabello basso e disse: questo parco lo dono a te e ai tuoi. Fu l’ultimo giardino che egli accettò, e, dicono, quello che gli era più caro. Āmrapālī si fece monaca. Vecchia, compose alcuni versi, nei quali passa in rassegna il proprio corpo, dai capelli ai piedi: com’era, e com’è. E ripete ogni volta che il Veritiero non aveva mentito.',
+    ],
+    personaggi: [
+      ['Āmrapālī', 'la Guardiana dei Manghi'],
+      ['Buddha', 'negli ultimi mesi di vita'],
+      ['Licchavi', 'i nobili della città, elegantissimi'],
+    ],
+    versioni: [
+      'Nel canone in pāli la donna si chiama Ambapālī, e l’episodio si legge nel racconto degli ultimi mesi del Buddha, il Mahāparinibbānasutta. I versi della vecchiaia sono nelle Therīgāthā, le strofe delle monache anziane, forse la più antica raccolta di poesia femminile.',
+      'Anche nel Vangelo di Luca una donna che la città conosce entra dove si mangia, e il padrone di casa si domanda se il maestro sappia chi è. A Vaiśālī la padrona di casa è lei.',
+    ],
+    luoghi: [
+      passo('Ka, XIV', 'ka'),
+      ['Dīghanikāya, 16', 'https://www.accesstoinsight.org/tipitaka/dn/dn.16.1-6.vaji.html'],
+      ['Therīgāthā, 252–270', 'https://www.accesstoinsight.org/tipitaka/kn/thig/thig.13.01.than.html'],
+    ],
+  },
+
+  sakya: {
+    racconto: [
+      'Prasenajit, re dei Kosala, venerava il Buddha e volle entrare nella sua famiglia. Chiese una sposa agli Śākya, che erano suoi sudditi. Gli Śākya si riunirono. La nostra stirpe è più antica della sua, dissero, e tuttavia può distruggerci. Un nobile aveva avuto una figlia da una schiava. Era bella. La mandarono con le vesti di una principessa, e ne nacque un erede, Virūḍhaka.',
+      'A sedici anni il ragazzo volle conoscere i nonni. La madre cercò di dissuaderlo. A Kapilavastu lo accolsero con cortesia, e fecero sparire dalla città tutti i cugini più giovani, che avrebbero dovuto inchinarsi a lui. Ripartì. Un soldato era tornato indietro a prendere la lancia dimenticata, e trovò una serva che lavava con acqua e latte la panca sulla quale il principe si era seduto. Che fai? Qui, disse la donna, si è seduto il figlio di una schiava. Virūḍhaka lo seppe prima di sera. Lavino pure la panca con il latte, disse; quando sarò re la laverò io, con il sangue.',
+      'Quando fu re marciò su Kapilavastu. Lungo il confine trovò il Buddha, seduto sotto un albero che non faceva ombra, mentre poco lontano ve n’era uno frondoso. Perché non ti siedi là? L’ombra dei parenti, rispose, è fresca. Il re capì e tornò indietro. Accadde tre volte. La quarta volta il Buddha non andò. Quel mattino ebbe un forte dolore alla testa, come se vi avessero posato sopra una montagna, e lo disse ai monaci. Gli Śākya erano arcieri celebri, e avevano smesso di uccidere: tiravano negli spazi fra gli scudi, accanto agli orecchi, e i nemici, contandosi, non trovarono alcun morto.',
+      'Virūḍhaka risparmiò il nonno, e chi, stringendo un filo d’erba, seppe giocare sul nome della stirpe, che è anche quello di un albero: non è un tronco, è soltanto erba. Gli altri furono messi nelle fosse e calpestati dagli elefanti. Ai pochi sfuggiti il Buddha diede qualche capello e i ritagli delle unghie. Accanto a lui, di tutta la famiglia, rimaneva il cugino Ānanda. Il re si accampò la notte nel letto asciutto di un fiume, e venne la piena. Chi si era coricato sulla sabbia fu portato in mare, e il re fra i primi. Al maestro domandarono perché tutto questo fosse accaduto. Egli parlò di una vita lontana, di un fiume e di un veleno che gli Śākya, tutti d’accordo, vi avevano gettato.',
+    ],
+    personaggi: [
+      ['Virūḍhaka', 'il principe offeso'],
+      ['Śākya', 'la famiglia del Buddha'],
+      ['Buddha', 'che ferma l’esercito tre volte'],
+      ['Prasenajit', 'il re ingannato'],
+      ['Ānanda', 'l’ultimo parente'],
+    ],
+    versioni: [
+      'La sposa ingannevole, la panca e l’albero senza ombra provengono dal commento in pāli al Dhammapada, dove il principe si chiama Viḍūḍabha. Le fosse, gli elefanti, i capelli e le unghie appartengono ad altre redazioni, seguite da R. Calasso.',
+      'Kṛṣṇa e il Buddha, osserva R. Calasso, hanno entrambi alle spalle lo sterminio della propria gente. Il primo aveva combattuto, il secondo si era limitato a sedersi sotto un albero, e l’esito fu lo stesso.',
+    ],
+    luoghi: [
+      passo('Ka, XIV', 'ka'),
+      [
+        'Commento al Dhammapada, strofa 47',
+        'https://ancient-buddhist-texts.net/English-Texts/Great-Chronicles/38b.htm',
+      ],
+    ],
+  },
 });
