@@ -59,6 +59,7 @@ const NOMI = new Set([
   'raccolte',
   'edizione',
   'ciclo',
+  'tradizione',
   'vedi',
   'presenti',
   'cosa',

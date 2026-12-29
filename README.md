@@ -1,14 +1,19 @@
-# Vinyāsa Vidyā
+# Ars Fabulandi et Philosophandi
 
-[Edizione italiana](https://marzione00.github.io/Vinyasa_Vidya/) · [English edition](https://marzione00.github.io/Vinyasa_Vidya/en/) · [English README](README.en.md)
+[Edizione italiana](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/) · [English edition](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/en/) · [English README](README.en.md)
 
-Archivio bilingue dedicato alla storia, alla filologia, ai miti e alle filosofie dell’India e dello yoga. Il lessico raccoglie 222 voci. La cronologia confronta 213 nomi di āsana nelle fonti classificate. Centoventuno racconti, ordinati per cicli, seguono nomi e personaggi nelle fonti letterarie.
+Mitologia e filosofia comparate, in italiano e in inglese. I miti sono narrati di nuovo a partire dalle fonti, ciascuno con le sue versioni e con i passi dai quali proviene. Le filosofie che ne discussero sono esposte accanto ai racconti.
 
-La sezione di biomeccanica confronta 30 casi teorici con la letteratura scientifica. Conserva soltanto valori aggregati e discute separatamente stime, misure e limiti. L’archivio non fornisce istruzioni di pratica o valutazioni personali.
+| Tradizione                                                                           | Contenuto                                                                              |
+| ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------- |
+| [Confronti](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/#confronti)  | Nove saggi che accostano un passo sanscrito o pāli a un problema delle scienze moderne |
+| [India](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/#india)          | Centoventuno racconti in dodici cicli, filosofia, filologia, yoga                      |
+| [Grecia e Roma](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/#grecia) | Sette racconti, da Esiodo ai miti di Platone                                           |
+| Vicino Oriente antico, Cina, Giappone, Nord                                          | In preparazione                                                                        |
 
-## Dialoghi tra pensiero indiano e scienze moderne
+La sezione sullo yoga comprende un lessico di 222 voci, la cronologia di 213 nomi di āsana nelle fonti classificate e 30 casi di biomeccanica teorica, confrontati con la letteratura scientifica. Conserva soltanto valori aggregati e discute separatamente stime, misure e limiti. Il sito non fornisce istruzioni di pratica o valutazioni personali.
 
-[Nove saggi](https://marzione00.github.io/Vinyasa_Vidya/#dialoghi) confrontano fonti in sanscrito e pāli con studi moderni.
+L’aspetto è quello degli altri siti Ars dello stesso autore.
 
 ## Sviluppo
 
@@ -21,7 +26,7 @@ npm ci --ignore-scripts
 python -m pip install --require-hashes --only-binary :all: -r requirements-dev.txt
 python -m playwright install chromium firefox
 npm run tutto
-VINYASA_BROWSER=firefox npm run test:browser
+ARS_BROWSER=firefox npm run test:browser
 python3 tools/pubblica.py _sito
 ```
 

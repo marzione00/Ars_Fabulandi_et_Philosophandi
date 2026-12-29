@@ -115,7 +115,7 @@ function grafo() {
           y: yNome(i) + 3,
           'text-anchor': 'end',
           'font-size': 9,
-          'font-family': 'Vidya Sans',
+          'font-family': 'Ars Sans',
           fill: 'var(--bright)',
         },
         n,
@@ -125,7 +125,7 @@ function grafo() {
       punto(X2, yForma(i)),
       el(
         'text',
-        {x: X2 + 6, y: yForma(i) + 3, 'font-size': 9, 'font-family': 'Vidya Sans', fill: 'var(--bright)'},
+        {x: X2 + 6, y: yForma(i) + 3, 'font-size': 9, 'font-family': 'Ars Sans', fill: 'var(--bright)'},
         asana(k).n,
       ),
     ]),

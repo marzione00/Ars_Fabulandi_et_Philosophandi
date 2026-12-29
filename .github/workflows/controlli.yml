@@ -34,7 +34,7 @@ jobs:
       - run: npm run test:browser
       - run: npm run test:browser
         env:
-          VINYASA_BROWSER: firefox
+          ARS_BROWSER: firefox
 
   # GitHub Pages: only what has passed the checks, and only the files the site needs.
   pubblica:

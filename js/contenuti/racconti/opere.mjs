@@ -9,6 +9,10 @@ export const EDIZIONI = traduci({
   asceta: ['in W. Doniger, Śiva, l’asceta erotico, Adelphi, 1997'],
   ardore: ['in R. Calasso, L’ardore, Adelphi, 2010'],
   ka: ['in R. Calasso, Ka, Adelphi, 1996'],
+  perseus: [
+    'testo antico e traduzione inglese nella Perseus Digital Library',
+    'https://www.perseus.tufts.edu/hopper/collection?collection=Perseus:collection:Greco-Roman',
+  ],
   oceano: ['traduzione di C. H. Tawney, 1880–1884', 'https://www.gutenberg.org/ebooks/40588'],
 });
 

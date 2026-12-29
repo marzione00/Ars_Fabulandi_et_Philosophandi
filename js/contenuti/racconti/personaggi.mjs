@@ -80,4 +80,6 @@ export const PERSONAGGI = traduci({
   sandhya: {nome: 'Sandhyā', chi: 'Il Crepuscolo, figlia di Brahmā.'},
   arundhati: {nome: 'Arundhatī', chi: 'Sposa di Vasiṣṭha, la più fedele fra le mogli dei Sette Veggenti.'},
   morte: {nome: 'Morte', chi: 'La fanciulla che Brahmā incaricò di porre un termine alle vite.'},
+  zeus: {nome: 'Zeus', chi: 'Re degli dèi greci, figlio di Crono e di Rea. I Romani lo chiamano Giove.'},
+  prometeo: {nome: 'Prometeo', chi: 'Titano che rubò il fuoco per gli uomini, padre di Deucalione.'},
 });

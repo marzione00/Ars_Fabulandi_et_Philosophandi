@@ -3,6 +3,7 @@
 import {h} from '../interfaccia/dom.mjs';
 import {elencoFonti, voltaPagina} from '../interfaccia/parti.mjs';
 import {CICLI} from '../contenuti/racconti/cicli.mjs';
+import {TRADIZIONI} from '../contenuti/tradizioni.mjs';
 import {EDIZIONI} from '../contenuti/racconti/opere.mjs';
 import {PERSONAGGI} from '../contenuti/racconti/personaggi.mjs';
 import {RACCOLTE, RACCONTI, racconto} from '../contenuti/racconti/indice.mjs';
@@ -16,6 +17,8 @@ const TESTI = {
   siva: () => import('../racconti/siva.mjs'),
   skanda: () => import('../racconti/skanda.mjs'),
   dea: () => import('../racconti/dea.mjs'),
+  titani: () => import('../racconti/titani.mjs'),
+  platone: () => import('../racconti/platone.mjs'),
 };
 async function testoDi(r) {
   if (r.della) return r.della;
@@ -23,11 +26,12 @@ async function testoDi(r) {
   return (await TESTI[r.ciclo]()).RACCONTI[r.id];
 }
 
+const tradizioneDi = c => TRADIZIONI.find(t => t.id === c.tradizione);
 const link = r => `#mito-${r.id}`;
-const quanti = n => (n === 1 ? tr`1 racconto` : tr`${n} racconti`);
-const opereDi = r => r.raccolte.map(k => RACCOLTE[k]).join(' · ');
+export const quanti = n => (n === 1 ? tr`1 racconto` : tr`${n} racconti`);
+const opereDi = r => r.raccolte.map(k => RACCOLTE[k]).join(', ');
 const nomeDi = k => PERSONAGGI[k].nome;
-const elenco = racconti =>
+export const elenco = racconti =>
   h(
     'div',
     {class: 'dialogue-list'},
@@ -63,6 +67,11 @@ export function indiceRacconti(ciclo = '') {
     CICLI.map(c => [c.id, c.nome]),
     ciclo,
   );
+  const presenti = TRADIZIONI.filter(t => CICLI.some(c => c.tradizione === t.id));
+  const tradizioni = scelta(
+    tr`Tutte le tradizioni`,
+    presenti.map(t => [t.id, t.nome]),
+  );
   const opere = scelta(tr`Tutte le opere`, Object.entries(RACCOLTE));
   const personaggi = scelta(
     tr`Tutti i personaggi`,
@@ -72,10 +81,11 @@ export function indiceRacconti(ciclo = '') {
   );
   function aggiorna() {
     const cercate = parole(cerca.value);
-    const scelti = cercate.length > 0 || [cicli, opere, personaggi].some(s => s.value);
+    const scelti = cercate.length > 0 || [tradizioni, cicli, opere, personaggi].some(s => s.value);
     const trovati = RACCONTI.filter(
       r =>
         contiene(r, cercate) &&
+        (!tradizioni.value || CICLI.find(c => c.id === r.ciclo).tradizione === tradizioni.value) &&
         (!cicli.value || r.ciclo === cicli.value) &&
         (!opere.value || r.raccolte.includes(opere.value)) &&
         (!personaggi.value || r.presenti.includes(personaggi.value)),
@@ -89,7 +99,13 @@ export function indiceRacconti(ciclo = '') {
         h(
           'details',
           {open: scelti},
-          h('summary', {}, h('strong', {}, c.nome), h('span', {}, quanti(suoi.length)), h('small', {}, c.sommario)),
+          h(
+            'summary',
+            {},
+            h('strong', {}, c.nome),
+            h('span', {}, `${tradizioneDi(c).nome}, ${quanti(suoi.length)}`),
+            h('small', {}, c.sommario),
+          ),
           elenco(suoi),
         ),
       );
@@ -97,17 +113,17 @@ export function indiceRacconti(ciclo = '') {
   }
   aggiorna();
   return [
-    h('p', {class: 'k'}, tr`Mitologia`),
     h('h1', {}, tr`Racconti`),
     h(
       'p',
       {class: 'lead'},
-      tr`Il mito indiano è una rete. Ogni episodio ne presuppone un altro, e lo stesso personaggio vi ritorna con un volto diverso.`,
+      tr`Il mito è una rete. Ogni episodio ne presuppone un altro, lo stesso personaggio vi ritorna con un volto diverso, e i fili passano da un popolo all’altro.`,
     ),
     h(
       'div',
       {class: 'filters pairs', oninput: aggiorna},
       h('label', {}, tr`Cerca`, cerca),
+      h('label', {}, tr`Tradizione`, tradizioni),
       h('label', {}, tr`Ciclo`, cicli),
       h('label', {}, tr`Opera`, opere),
       h('label', {}, tr`Personaggio`, personaggi),
@@ -138,7 +154,13 @@ export async function paginaRacconto(r) {
   const fratelli = RACCONTI.filter(x => x.ciclo === r.ciclo);
   const i = fratelli.indexOf(r);
   return [
-    briciole(h('a', {href: `#miti-${ciclo.id}`}, ciclo.nome)),
+    h(
+      'p',
+      {class: 'k'},
+      h('a', {href: `#${ciclo.tradizione}`}, tradizioneDi(ciclo).nome),
+      ' / ',
+      h('a', {href: `#miti-${ciclo.id}`}, ciclo.nome),
+    ),
     h('h1', {}, r.titolo),
     h('p', {class: 'lead'}, r.sommario),
     ...narrazione(t),

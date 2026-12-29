@@ -14,8 +14,13 @@ import sys
 from pathlib import Path
 
 RADICE = Path(__file__).resolve().parent.parent
-SITO = 'https://marzione00.github.io/Vinyasa_Vidya/'
-ALTRE = {'en': {'deed': 'deed.en', 'torna': '<a id="lingua" href="../" lang="it" hreflang="it">Italiano</a>'}}
+SITO = 'https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/'
+ALTRE = {
+    'en': {
+        'deed': 'deed.en',
+        'torna': '<a id="lingua" class="tongue" href="../" lang="it" hreflang="it" title="Italiano">IT</a>',
+    }
+}
 IN_LINEA = r'</?(?:a|em|strong|span)\b[^>]*>'
 ATTRIBUTI = re.compile(r' (aria-label|placeholder|alt|title)="([^"]*)"')
 DESCRIZIONE = re.compile(r'(<meta name="description" content=")([^"]*)(")')

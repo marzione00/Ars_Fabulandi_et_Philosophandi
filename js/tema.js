@@ -4,8 +4,8 @@
   'use strict';
   const radice = document.documentElement;
   try {
-    if (localStorage.getItem('vinyasa-tema') === 'chiaro') radice.dataset.theme = 'chiaro';
-    const accettate = JSON.parse(localStorage.getItem('vinyasa-avvertenze'));
+    if (localStorage.getItem('ars-fabulandi-tema') === 'chiaro') radice.dataset.theme = 'chiaro';
+    const accettate = JSON.parse(localStorage.getItem('ars-fabulandi-avvertenze'));
     if (accettate?.versione === radice.dataset.versione) radice.dataset.avvertenze = 'accettate';
   } catch {
     /* storage not available, or damaged: the gate stays closed */

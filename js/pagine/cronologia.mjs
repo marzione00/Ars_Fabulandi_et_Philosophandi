@@ -19,7 +19,7 @@ export function barreCronologia() {
   const [X0, LARGO] = [92, 136];
   const max = Math.max(...v.map(e => e.asana.length));
   const scritta = (x, y, t, a) =>
-    el('text', {x, y, 'font-size': 8.6, 'font-family': 'Vidya Sans', fill: 'var(--soft)', ...a}, t);
+    el('text', {x, y, 'font-size': 8.6, 'font-family': 'Ars Sans', fill: 'var(--soft)', ...a}, t);
   const svg = el('svg', {
     viewBox: `0 0 260 ${v.length * RIGA + 4}`,
     role: 'img',

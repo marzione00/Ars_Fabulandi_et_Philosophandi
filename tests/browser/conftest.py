@@ -1,7 +1,7 @@
 """The site in a real browser: a local server for the whole run, a new visitor for every test.
 
 A test fails also when the page writes an error in the console or asks something of another site. Pictures are taken only if the variable
-VINYASA_FOTO names a folder.
+ARS_FOTO names a folder.
 """
 
 import functools
@@ -17,7 +17,7 @@ from playwright.sync_api import sync_playwright
 RADICE = Path(__file__).resolve().parents[2]
 VERSIONE = re.search(r'data-versione="([^"]+)"', (RADICE / 'index.html').read_text(encoding='utf8'))[1]
 # The visitors of the tests have accepted the disclaimer, except those of test_soglia.py.
-ACCETTATE = f'try {{ localStorage.setItem(\'vinyasa-avvertenze\', \'{{"versione":"{VERSIONE}"}}\') }} catch {{}}'
+ACCETTATE = f'try {{ localStorage.setItem(\'ars-fabulandi-avvertenze\', \'{{"versione":"{VERSIONE}"}}\') }} catch {{}}'
 
 
 class Servitore(http.server.SimpleHTTPRequestHandler):
@@ -38,8 +38,8 @@ def sito():
 @pytest.fixture(scope='session')
 def browser():
     with sync_playwright() as p:
-        b = getattr(p, os.environ.get('VINYASA_BROWSER', 'chromium')).launch(
-            executable_path=os.environ.get('VINYASA_BROWSER_PATH')
+        b = getattr(p, os.environ.get('ARS_BROWSER', 'chromium')).launch(
+            executable_path=os.environ.get('ARS_BROWSER_PATH')
         )
         yield b
         b.close()
@@ -72,7 +72,7 @@ class Visita:
         return self.p
 
     def foto(self, nome, **k):
-        cartella = os.environ.get('VINYASA_FOTO')
+        cartella = os.environ.get('ARS_FOTO')
         if cartella:
             Path(cartella).mkdir(parents=True, exist_ok=True)
             self.p.screenshot(path=f'{cartella}/{self.nome}_{nome}.png', **k)

@@ -44,7 +44,7 @@ def test_versione_avvertenze(nuova_visita, lang):
     v = nuova_visita(accettate=False, viewport={'width': 320, 'height': 810})
     p = v.p
     p.goto(v.sito + lang + '#avvertenze')
-    p.evaluate("""localStorage.setItem('vinyasa-avvertenze', JSON.stringify({versione: '2026-12-29-cultura'}))""")
+    p.evaluate("""localStorage.setItem('ars-fabulandi-avvertenze', JSON.stringify({versione: '2026-12-29-cultura'}))""")
     p.reload()
     expect(p.locator('#soglia')).to_be_visible()
     p.locator('#soglia summary').click()
@@ -64,7 +64,9 @@ def test_versione_avvertenze(nuova_visita, lang):
 def test_indirizzi_e_lingua(visita):
     p = visita.vai('compositore')
     assert p.url.endswith('#home')
-    p.locator('a[href="#repertorio"]').first.click()
+    p.locator('.choices a[href="#india"]').click()
+    expect(p.locator('#menu [aria-current]')).to_have_text('India')
+    p.locator('main a[href="#repertorio"]').click()
     p.get_by_role('searchbox').fill('garudasana')
     expect(p.locator('.gallery li')).to_have_count(1)
     p.locator('.gallery a').click()
@@ -103,6 +105,9 @@ def test_tutte_le_pagine(nuova_visita, lang, width):
     p.evaluate('document.fonts.ready')
     ids = [
         'home',
+        'confronti',
+        'india',
+        'grecia',
         'dialoghi',
         *[
             'dialogo-' + k
@@ -153,7 +158,8 @@ def test_forze_non_disponibili(visita):
     p.route('**/forze.json', lambda r: r.fulfill(status=200, body='{}', content_type='application/json'))
     visita.vai('asana-sirsasana')
     expect(p.locator('main')).to_contain_text('Dati numerici non disponibili')
-    p.locator('#menu a[href="#lezione-filosofia"]').click()
+    p.locator('#menu a[href="#india"]').click()
+    p.locator('main a[href="#lezione-filosofia"]').click()
     expect(p.locator('main')).to_contain_text('Patañjali')
 
 
@@ -184,7 +190,7 @@ def test_pubblicazione(tmp_path):
 
 
 def test_dialoghi(visita):
-    p = visita.vai('home')
+    p = visita.vai('india')
     p.locator('main a[href="#dialoghi"]').click()
     expect(p.locator('.dialogue-list a')).to_have_count(9)
     expect(p.locator('main a')).to_have_count(9)
@@ -202,7 +208,7 @@ def test_dialoghi(visita):
     expect(p.locator('.passage')).to_contain_text('Two heavy syllables')
     expect(p.locator('main > p')).to_contain_text(['The second count yields numbers now known as Fibonacci numbers.'])
     assert p.url.endswith('/en/#dialogo-metrica')
-    expect(p.locator('#menu [aria-current]')).to_have_text('Dialogues')
+    expect(p.locator('#menu [aria-current]')).to_have_text('Comparisons')
     p.locator('main a[href="#dialoghi"]').first.click()
     p.locator('a[href="#dialogo-condizioni"]').click()
     expect(p.locator('blockquote')).to_have_attribute('lang', 'pi-Latn')
@@ -215,12 +221,12 @@ def test_dialoghi(visita):
 
 def test_racconti(visita):
     p = visita.vai('home')
-    p.locator('.numbers a[href="#miti"]').click()
-    expect(p.locator('#menu [aria-current]')).to_have_text('Mitologia')
+    p.locator('#menu a[href="#miti"]').click()
+    expect(p.locator('#menu [aria-current]')).to_have_text('Racconti')
     cicli = p.locator('.cycles details')
     voci = p.locator('.cycles .dialogue-list a')
     tutti = voci.count()
-    assert cicli.count() >= 11 and tutti >= 121
+    assert cicli.count() >= 11 and tutti >= 128
     expect(p.locator('.cycles details[open]')).to_have_count(0)
     # The search reaches a character of few stories; the menus narrow the list and open the cycles.
     p.get_by_role('searchbox').fill('sandhya')
@@ -230,6 +236,9 @@ def test_racconti(visita):
     expect(voci).to_have_count(6)
     expect(p.locator('.cycles details:not([open])')).to_have_count(0)
     p.get_by_label('Personaggio').select_option('')
+    p.get_by_label('Tradizione').select_option('grecia')
+    expect(voci).to_have_count(7)
+    p.get_by_label('Tradizione').select_option('')
     p.get_by_label('Ciclo').select_option('siva')
     voci.filter(has_text='La morte di Satī').click()
     expect(p.locator('main h1')).to_have_text('La morte di Satī')
@@ -245,6 +254,22 @@ def test_racconti(visita):
     p.locator('#lingua').click()
     expect(p.locator('main')).to_contain_text('He held his own power within himself')
     assert p.url.endswith('/en/#mito-sthanu')
+
+
+def test_tradizioni(visita):
+    """Each tradition has its symbol. Those without texts are announced, in the menu too, and have no link."""
+    p = visita.vai('home')
+    righe = p.locator('.choices li')
+    expect(righe).to_have_count(7)
+    assert p.locator('.choices use').evaluate_all('u=>u.every(x=>x.getBBox().width>20)')
+    annunciate = p.locator('.choices li.soon')
+    expect(annunciate.locator('a')).to_have_count(0)
+    assert annunciate.count() == p.locator('#menu .soon').count()
+    p.locator('.choices a[href="#grecia"]').click()
+    expect(p.locator('main h1')).to_be_focused()
+    p.locator('main a[href="#mito-er"]').click()
+    expect(p.locator('main')).to_contain_text('Odisseo')
+    expect(p.locator('#menu [aria-current]')).to_have_text('Grecia e Roma')
 
 
 def test_racconto_non_raggiungibile(visita):

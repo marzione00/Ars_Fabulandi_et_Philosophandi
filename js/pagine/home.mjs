@@ -1,76 +1,34 @@
-import {h, el} from '../interfaccia/dom.mjs';
-import {LEZIONI} from '../contenuti/lezioni.mjs';
-import {REP} from '../nucleo/repertorio.mjs';
-import {RACCONTI} from '../contenuti/racconti/indice.mjs';
-import {RISCONTRI} from '../contenuti/forze.mjs';
-import {tr} from '../nucleo/lingua.mjs';
+import {h} from '../interfaccia/dom.mjs';
+import {lingua, tr} from '../nucleo/lingua.mjs';
+import {scelta} from './tradizioni.mjs';
 
-function rosone() {
-  const giro = (n, rx, ry, r) =>
-    Array.from({length: n}, (_, i) => el('ellipse', {cx: 0, cy: -r, rx, ry, transform: `rotate(${(360 * i) / n})`}));
-  return el(
-    'svg',
-    {
-      class: 'rosette',
-      viewBox: '-125 -125 250 250',
-      fill: 'none',
-      stroke: 'currentColor',
-      'stroke-width': 0.7,
-      'aria-hidden': 'true',
-    },
-    ...[22, 57, 88, 108, 112, 118].map(r => el('circle', {r})),
-    ...giro(24, 16, 43, 65),
-    ...giro(12, 14, 34, 32),
-    ...giro(8, 6, 11, 11),
-    el('circle', {r: 4, fill: 'var(--gold)'}),
+/** For those who come to the Italian page with a browser in another language, as in the other Ars sites. */
+const invito = () =>
+  lingua === 'it' &&
+  !navigator.languages?.some(x => x.toLowerCase().startsWith('it')) &&
+  h(
+    'p',
+    {class: 'again', lang: 'en'},
+    h('a', {class: 'button', href: 'en/', hreflang: 'en'}, tr`This site is also available in English`),
   );
-}
-export function home() {
-  const collegamento = (href, n, testo) => h('a', {href}, h('strong', {}, String(n)), testo);
-  return [
+
+export const home = () =>
+  [
     h(
       'div',
-      {class: 'intro'},
+      {class: 'opening'},
       h(
         'div',
         {},
-        h('p', {class: 'k'}, tr`Storia e filosofia dello yoga`),
-        h('h1', {}, 'Vinyāsa Vidyā'),
-        h(
-          'p',
-          {class: 'lead'},
-          tr`Che cosa lega il nome di un uccello alla nascita della poesia? Dalle parole sanscrite ai racconti dell’India, un archivio da esplorare attraverso i testi.`,
-        ),
+        h('h1', {}, 'Ars ', h('em', {}, tr`Fabulandi et Philosophandi`)),
+        h('p', {class: 'ask'}, h('i', {lang: 'la'}, tr`Utrum fabulam an rationem?`)),
       ),
-      rosone(),
-    ),
-    h(
-      'nav',
-      {class: 'numbers'},
-      collegamento('#repertorio', REP.length, tr`Voci del lessico`),
-      collegamento('#miti', RACCONTI.length, tr`Racconti`),
-      collegamento('#forze', Object.keys(RISCONTRI).length, tr`Modelli teorici`),
-    ),
-    h(
-      'a',
-      {class: 'feature-link', href: '#dialoghi'},
-      h('small', {}, tr`Nove saggi`),
-      h('strong', {}, tr`Dialoghi tra pensiero indiano e scienze moderne`, ' →'),
-      h('span', {}, tr`Dalla metrica di Piṅgala alle cosmologie cicliche. Testi originali e traduzioni.`),
-    ),
-    h('h2', {}, tr`Letture`),
-    h(
-      'div',
-      {class: 'readings'},
-      LEZIONI.map((l, i) =>
-        h(
-          'a',
-          {href: `#lezione-${l.id}`},
-          h('small', {}, `${String(i + 1).padStart(2, '0')}  /`),
-          h('strong', {}, l.titolo),
-          h('span', {}, l.sommario),
-        ),
+      h(
+        'p',
+        {class: 'lead'},
+        tr`Mitologia e filosofia comparate. A Protagora fu chiesto se la virtù si possa insegnare, ed egli domandò a sua volta se i presenti preferissero un mito o un ragionamento. Qui si trovano l’uno e l’altro: i racconti dell’India e della Grecia, narrati di nuovo a partire dalle fonti, ai quali si aggiungeranno quelli di altri popoli, e le filosofie che ne discussero.`,
       ),
     ),
-  ];
-}
+    invito(),
+    ...scelta(),
+  ].filter(Boolean);

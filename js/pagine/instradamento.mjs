@@ -10,7 +10,9 @@ import {schedaAsana} from './asana.mjs';
 import {CICLI} from '../contenuti/racconti/cicli.mjs';
 import {PERSONAGGI} from '../contenuti/racconti/personaggi.mjs';
 import {RACCONTI} from '../contenuti/racconti/indice.mjs';
+import {TRADIZIONI} from '../contenuti/tradizioni.mjs';
 import {indiceRacconti, paginaPersonaggio, paginaRacconto} from './racconti.mjs';
+import {paginaTradizione} from './tradizioni.mjs';
 
 const statica = id => () => Array.from(document.getElementById(id).children, x => x.cloneNode(true));
 /** @type {Map<string, () => Node[] | Promise<Node[]>>} */
@@ -24,11 +26,21 @@ const pagine = new Map([
   ['crediti', statica('crediti')],
   ['avvertenze', statica('avvertenze')],
 ]);
+for (const t of TRADIZIONI) if (t.aperta) pagine.set(t.id, () => paginaTradizione(t));
 for (const l of LEZIONI) pagine.set(`lezione-${l.id}`, () => saggio(l));
 for (const s of DIALOGHI) pagine.set(`dialogo-${s.id}`, () => dialogo(s));
 for (const c of CICLI) pagine.set(`miti-${c.id}`, () => indiceRacconti(c.id));
 for (const r of RACCONTI) pagine.set(`mito-${r.id}`, () => paginaRacconto(r));
 for (const k of Object.keys(PERSONAGGI)) pagine.set(`personaggio-${k}`, () => paginaPersonaggio(k));
+const cicloDi = id =>
+  CICLI.find(c => (id.startsWith('mito-') ? RACCONTI.find(r => r.id === id.slice(5))?.ciclo : id.slice(5)) === c.id);
+/** The entry of the menu to which a page belongs: a tradition, or the page itself. */
+export function sezioneDi(id) {
+  if (/^mit[io]-/.test(id)) return cicloDi(id)?.tradizione;
+  if (/^dialog(hi$|o-)/.test(id)) return 'confronti';
+  if (/^(lezione-|asana-|repertorio$|forze$)/.test(id)) return 'india';
+  return id.startsWith('personaggio-') ? 'miti' : id;
+}
 /** The function that builds a page: its elements, or a promise of them if its text has yet to be loaded. */
 export function destinazione(id) {
   if (pagine.has(id)) return pagine.get(id);

@@ -1,14 +1,19 @@
-# Vinyāsa Vidyā
+# Ars Fabulandi et Philosophandi
 
-[English edition](https://marzione00.github.io/Vinyasa_Vidya/en/) · [Italian edition](https://marzione00.github.io/Vinyasa_Vidya/) · [README italiano](README.md)
+[English edition](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/en/) · [Italian edition](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/) · [README italiano](README.md)
 
-A bilingual archive of Indian and yogic history, philology, mythology and philosophy. Its lexicon contains 222 entries. The chronology compares 213 āsana names across the classified sources. One hundred and twenty-one stories, arranged by cycles, follow names and characters through the literary sources.
+Comparative mythology and philosophy, in Italian and in English. The myths are told anew from the sources, each with its versions and with the passages it comes from. The philosophies that debated them are set out beside the tales.
 
-The biomechanics section compares 30 theoretical cases with published research. It retains only aggregate values and discusses estimates, measurements and limitations separately. The archive offers no practice instructions or individual assessments.
+| Tradition                                                                                 | Contents                                                                                |
+| ----------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| [Comparisons](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/en/#confronti)  | Nine essays that set a Sanskrit or Pāli passage beside a problem of the modern sciences |
+| [India](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/en/#india)            | One hundred and twenty-one tales in twelve cycles, philosophy, philology, yoga          |
+| [Greece and Rome](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/en/#grecia) | Seven tales, from Hesiod to the myths of Plato                                          |
+| Ancient Near East, China, Japan, the North                                                | In preparation                                                                          |
 
-## Dialogues between Indian thought and modern science
+The section on yoga includes a lexicon of 222 entries, the chronology of 213 āsana names in the classified sources and 30 cases of theoretical biomechanics, compared with published research. It retains only aggregate values and discusses estimates, measurements and limitations separately. The site offers no practice instructions or individual assessments.
 
-[Nine essays](https://marzione00.github.io/Vinyasa_Vidya/en/#dialoghi) compare Sanskrit and Pāli sources with modern scholarship.
+The look is that of the author’s other Ars sites.
 
 ## Development
 
@@ -21,7 +26,7 @@ npm ci --ignore-scripts
 python -m pip install --require-hashes --only-binary :all: -r requirements-dev.txt
 python -m playwright install chromium firefox
 npm run tutto
-VINYASA_BROWSER=firefox npm run test:browser
+ARS_BROWSER=firefox npm run test:browser
 python3 tools/pubblica.py _sito
 ```
 

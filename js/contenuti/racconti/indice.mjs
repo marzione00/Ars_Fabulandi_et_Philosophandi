@@ -13,7 +13,13 @@ import {traduci, tr} from '../../nucleo/lingua.mjs';
 import {CICLI} from './cicli.mjs';
 
 /** The works by which the tales are searched. */
-export const RACCOLTE = {...OPERE, kss: tr`Oceano dei fiumi dei racconti`, pop: tr`Leggende popolari`};
+export const RACCOLTE = {
+  ...OPERE,
+  kss: tr`Oceano dei fiumi dei racconti`,
+  pop: tr`Leggende popolari`,
+  greci: tr`Poeti e mitografi greci e latini`,
+  platone: tr`Dialoghi di Platone`,
+};
 
 const VOCI = traduci([
   {
@@ -1265,6 +1271,81 @@ const VOCI = traduci([
     sommario:
       'Minacciato dall’arco di Rāma, il dio del mare indica chi saprà costruire una via fino all’isola, e promette di sorreggerla.',
     vedi: ['hanuman', 'tittibha'],
+  },
+  {
+    id: 'caos',
+    ciclo: 'titani',
+    raccolte: ['greci'],
+    presenti: [],
+    altri: ['Caos', 'Gaia', 'Urano', 'Crono'],
+    titolo: 'La falce di Crono',
+    sommario:
+      'Il cielo impedisce alla terra di partorire; lei trae dalle proprie viscere un metallo grigio, e chiede aiuto ai figli.',
+    vedi: ['pietra'],
+  },
+  {
+    id: 'pietra',
+    ciclo: 'titani',
+    raccolte: ['greci'],
+    presenti: ['zeus'],
+    altri: ['Crono', 'Rea', 'Gaia', 'Metis'],
+    titolo: 'La pietra nelle fasce',
+    sommario:
+      'Un re inghiotte i figli appena nati, perché uno di loro lo detronizzerà; la sposa, alla sesta nascita, gli porge un involto.',
+    vedi: ['caos', 'deucalione', 'fuoco-affamato'],
+  },
+  {
+    id: 'deucalione',
+    ciclo: 'titani',
+    raccolte: ['greci'],
+    presenti: ['prometeo', 'zeus'],
+    altri: ['Deucalione', 'Pirra', 'Epimeteo', 'Temi'],
+    titolo: 'Le ossa della grande madre',
+    sommario:
+      'Un uomo e una donna rimangono soli sulla terra bagnata, e un oracolo ordina loro di gettarsi alle spalle le ossa della madre.',
+    vedi: ['diluvio'],
+  },
+  {
+    id: 'epimeteo',
+    ciclo: 'platone',
+    raccolte: ['platone'],
+    presenti: ['prometeo', 'zeus'],
+    altri: ['Epimeteo', 'Protagora', 'Ermes', 'Efesto', 'Atena'],
+    titolo: 'Epimeteo distribuisce le facoltà',
+    sommario: 'Agli animali toccano ali, zoccoli e pellicce; quando giunge il turno dell’uomo la provvista è finita.',
+    vedi: ['deucalione', 'androgini', 'theuth'],
+  },
+  {
+    id: 'androgini',
+    ciclo: 'platone',
+    raccolte: ['platone'],
+    presenti: ['zeus'],
+    altri: ['Aristofane', 'Apollo', 'Efesto', 'Diotima'],
+    titolo: 'Gli esseri tagliati in due',
+    sommario: 'Un tempo eravamo rotondi, con quattro mani e due volti, e tanto superbi da tentare la scalata al cielo.',
+    vedi: ['se-diviso', 'meta-femminile', 'er'],
+  },
+  {
+    id: 'theuth',
+    ciclo: 'platone',
+    raccolte: ['platone'],
+    presenti: [],
+    altri: ['Theuth', 'Thamus', 'Socrate', 'Fedro'],
+    titolo: 'Theuth porta le lettere al re',
+    sommario:
+      'Un dio presenta la propria invenzione migliore, la scrittura, e il re d’Egitto gli spiega quale danno arrecherà.',
+    vedi: ['parola', 'parola-trovata'],
+  },
+  {
+    id: 'er',
+    ciclo: 'platone',
+    raccolte: ['platone'],
+    presenti: [],
+    altri: ['Er', 'Lachesi', 'Orfeo', 'Aiace', 'Agamennone', 'Odisseo', 'Necessità'],
+    titolo: 'Er e i modelli delle vite',
+    sommario:
+      'Un soldato morto da dodici giorni si alza dalla pira e racconta come le anime scelgano la vita successiva.',
+    vedi: ['androgini', 'epimeteo', 'morte'],
   },
 ]);
 

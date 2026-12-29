@@ -2,8 +2,10 @@
 
 ## Perimetro
 
-Sono ammessi storia, filologia, mitologia, filosofia indiana e yogica e studi teorici di biomeccanica. Lo stesso criterio vale per entrambe le lingue, compresi dati, titoli, immagini, testi alternativi, metadati e materiali scaricabili.
+Il sito raccoglie miti e filosofie di più tradizioni e li pone a confronto. Lo yoga appartiene alla sezione indiana, con la sua storia, la filologia dei nomi e gli studi teorici di biomeccanica. Lo stesso criterio vale per entrambe le lingue, compresi dati, titoli, immagini, testi alternativi, metadati e materiali scaricabili.
 
+- Una tradizione entra nell’indice quando esiste il suo simbolo, e diviene un collegamento quando ha almeno un racconto o un saggio (`aperta` in `js/contenuti/tradizioni.mjs`). Fino ad allora è annunciata come «in preparazione», nel menu e nella pagina iniziale.
+- Una somiglianza fra tradizioni è esposta insieme alle differenze. Eredità comune, trasmissione e origine indipendente sono ipotesi distinte, e di ciascuna si indicano gli argomenti e i documenti.
 - Ogni voce contiene il nome, una glossa lessicale e gli eventuali riferimenti. Una traduzione del composto resta una spiegazione linguistica. Sono esclusi descrizioni esecutive, dimostrazioni, progressioni, livelli, indicazioni respiratorie, tempi, varianti operative, consigli sanitari e soglie di sicurezza.
 - Separare le datazioni dei testi da quelle dei nomi. Indicare quando la fonte cita solo un nome o una forma diversa. L’assenza di riferimenti nel corpus non prova l’assenza storica.
 - I racconti riportano i passi e le versioni consultate.
@@ -22,20 +24,48 @@ Per aggiungere un racconto:
 1. rileggere il passo nella fonte e annotarne luogo ed edizione. Le edizioni sono in `opere.mjs`;
 2. scrivere racconto, versioni, personaggi e luoghi nel file del ciclo. Il testo è una nuova narrazione, senza frasi riprese dalle traduzioni consultate;
 3. aggiungere la voce all’indice. Un personaggio entra in `personaggi.mjs` quando compare in almeno due racconti;
-4. se il ciclo è nuovo, dichiararlo in `cicli.mjs` e aggiungerne il file di testi a `js/pagine/racconti.mjs`;
+4. se il ciclo è nuovo, dichiararlo in `cicli.mjs` con la sua tradizione e aggiungerne il file di testi a `js/pagine/racconti.mjs`;
 5. eseguire `node tools/parole.mjs --scrivi`, tradurre, rileggere l’inglese come testo autonomo.
 
 ## Prosa
 
-Il modello è la maniera di Roberto Calasso nelle _Nozze di Cadmo e Armonia_, in _K._ e nell’_Ardore_. Se ne adotta l’andamento. Frasi, immagini e formule sue non vengono riprese.
+Ogni genere di testo ha un modello. Se ne adotta il procedimento. Frasi, immagini e formule non vengono riprese.
+
+### Miti e racconti: Roberto Calasso
+
+_Le nozze di Cadmo e Armonia_, _K._, _L’ardore_ e _Ka_, alternati per variare l’andamento.
 
 - Un testo comincia da una scena, da un oggetto o da un’affermazione.
-- Periodi brevi e periodi ampi si alternano. La mediana di riferimento è di 14 o 15 parole. Un periodo su otto ne conta al più sei, uno su dieci supera le trenta.
+- Periodi brevi e periodi ampi si alternano. La mediana è compresa fra 10 e 15 parole. Un periodo su cinque ne conta al più sei, uno su dodici supera le trenta.
 - Prevale la coordinazione, e il nesso nasce dalla vicinanza dei fatti. Un particolare concreto tratto dalla fonte vale più di un aggettivo.
 - Passato remoto e imperfetto per ciò che accade, presente per ciò che il racconto significa.
 - Le varianti hanno pari dignità, ciascuna attribuita alla propria opera.
 - Un’osservazione generale è breve e giunge dopo i fatti. Morali e riepiloghi finali sono esclusi.
-- Sono esclusi antitesi di maniera, trattini d’inciso, terne ornamentali, tono promozionale o colloquiale e calchi da un’altra lingua.
+
+### Descrizioni scientifiche: Douglas R. Hofstadter
+
+_Gödel, Escher, Bach_.
+
+- Si comincia da un caso che il lettore possa provare: un gioco, una domanda, un oggetto comune. La definizione giunge quando il caso l’ha resa necessaria, e distingue il senso tecnico da quello usuale.
+- Si procede una regola alla volta, ciascuna con il proprio esempio, compreso quello sbagliato.
+- Un’analogia dichiara le corrispondenze fra i due termini e il punto in cui cessa di valere.
+- Il passaggio da un livello di descrizione a un altro è segnalato: si dice se si ragiona dentro il sistema o sul sistema.
+- La mediana è di circa 20 parole. Un periodo su quattro ne supera trenta. Una domanda lasciata aperta riceve risposta più avanti, o si dice che non ne ha.
+
+### Spiegazioni filosofiche: Giuseppe Tucci
+
+_Storia della filosofia indiana_.
+
+- Si comincia dal problema al quale una dottrina risponde, e se ne indicano le premesse nelle dottrine precedenti.
+- Un termine tecnico compare la prima volta dopo la sua resa italiana, fra parentesi, nella lingua originale.
+- Le scuole parlano l’una contro l’altra: tesi, obiezione, risposta, ciascuna con il nome di chi la sostiene e il luogo del testo.
+- L’esempio classico della tradizione, la corda e il serpente, il vaso e l’argilla, è riferito e spiegato.
+- Si distingue ciò che un autore afferma da ciò che i commentatori ne hanno tratto, e dalle interpretazioni moderne.
+- Il periodo è ampio e subordinato. La mediana è di circa 30 parole, e la metà dei periodi la supera.
+
+### Per tutti i testi
+
+Sono esclusi antitesi di maniera, trattini d’inciso, terne ornamentali, tono promozionale o colloquiale e calchi da un’altra lingua.
 
 ## Dati e traduzioni
 
@@ -52,6 +82,12 @@ npm run tutto
 
 Dopo la raccolta delle stringhe, tradurre le nuove chiavi in `lingue/en/`. Il valore `true` indica una grafia invariata. Il generatore delle pagine usa `pagina.json`, `index.html` e `manifest.webmanifest`.
 
+## Aspetto
+
+L’aspetto è quello comune ai siti Ars e non viene modificato qui. I valori di `css/ars.css` e della prima parte di `css/tema.css` sono quelli di Ars Programmandi e di Ars Cyberspatii Custodiendi: fondo nero caldo, ambra, ciano per ciò che deve distinguersene, Chakra Petch per i titoli, IBM Plex per il testo e per le etichette, angoli vivi, menu a gruppi, sfondo esagonale. Un cambiamento nasce in quei siti e viene poi riportato qui.
+
+I simboli delle tradizioni sono piccole scene isometriche, scritte da `tools/simboli.py` in `immagini/simboli.svg`. Il segno del sito è un serpente che si morde la coda intorno a un uovo, entro l’esagono comune agli altri siti.
+
 ## Architettura e sicurezza
 
 `js/avvio.mjs` gestisce l’accesso e il recupero da errori. `js/vista.mjs` collega la navigazione alle pagine. Il nucleo gestisce i dati, i contenuti raccolgono le fonti e le pagine compongono nodi DOM. Il testo resta testo anche quando proviene dal campo di ricerca. Il browser carica le risorse del sito dalla stessa origine. Le fonti esterne si aprono solo su richiesta del lettore.
@@ -60,8 +96,6 @@ La pubblicazione genera una cartella dedicata con una sola versione di codice, r
 
 ## English editorial policy
 
-The archive covers history, philology, mythology, Indian and yogic philosophy, and theoretical biomechanics. Apply the same scope to source data, translations, images, metadata and exports. Keep glosses linguistic. Exclude instructions, demonstrations, routines, timings, personal advice and safety thresholds. Distinguish model estimates from measured results.
+The site brings together the myths and the philosophies of several traditions and compares them. Yoga belongs to the Indian section, with its history, the philology of its names and theoretical biomechanics. Apply the same scope to source data, translations, images, metadata and exports. Keep glosses linguistic. Exclude instructions, demonstrations, routines, timings, personal advice and safety thresholds. Distinguish model estimates from measured results.
 
-The nine essays present the original Sanskrit or Pāli passage, its translation, context, comparison and references.
-
-Stories are told anew from the passages cited: scenes before comments, short and long sentences in alternation, variants of equal standing, no closing moral.
+Stories are told anew from the passages cited: scenes before comments, short and long sentences in alternation, variants of equal standing, no closing moral. Scientific descriptions start from a case the reader can try, reach the definition through it, and say where an analogy ends. Philosophical expositions start from the problem, give the original term beside its translation, and let the schools answer one another. A resemblance between traditions is set out together with the differences.

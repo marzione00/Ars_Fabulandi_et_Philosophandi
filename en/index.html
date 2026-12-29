@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-versione="2026-12-29-avvertenze">
+<html lang="en" data-versione="2026-12-29-ars">
 <head>
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
@@ -8,11 +8,11 @@
 <meta name="author" content="Marzio De Corato">
 <meta name="theme-color" content="#0c0b09">
 <meta name="color-scheme" content="dark light">
-<meta name="description" content="Sanskrit sources, mythology and Indian philosophy. A bilingual archive of yoga terminology with studies in theoretical biomechanics.">
-<title>Vinyāsa Vidyā · History, myths and philosophy of yoga</title>
-<link rel="canonical" href="https://marzione00.github.io/Vinyasa_Vidya/en/">
-<link rel="alternate" hreflang="it" href="https://marzione00.github.io/Vinyasa_Vidya/">
-<link rel="alternate" hreflang="en" href="https://marzione00.github.io/Vinyasa_Vidya/en/">
+<meta name="description" content="Myths retold from the sources and philosophies compared, from India to Greece, the North and East Asia. Italian and English edition.">
+<title>Ars Fabulandi et Philosophandi · Comparative mythology and philosophy</title>
+<link rel="canonical" href="https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/en/">
+<link rel="alternate" hreflang="it" href="https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/">
+<link rel="alternate" hreflang="en" href="https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/en/">
 <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="../immagini/mark.svg" type="image/svg+xml">
@@ -21,18 +21,26 @@
 <link rel="stylesheet" href="../css/caratteri.css">
 <link rel="stylesheet" href="../css/tema.css">
 <link rel="stylesheet" href="../css/pagine.css">
+<link rel="stylesheet" href="../css/ars.css">
 <script type="module" src="../js/avvio.mjs"></script>
+<script defer src="../js/sfondo.js"></script>
 </head>
 <body>
 <a href="#pagina" id="salta">Skip to content</a>
-<header><div class="wrap top">
-<a class="brand" href="#home"><img src="../immagini/mark.svg" alt="" width="42" height="42"><span>Vinyāsa Vidyā</span></a>
-<div class="switches"><a id="lingua" href="../" lang="it" hreflang="it">Italiano</a><button type="button" id="theme" hidden>Light theme</button></div>
-</div></header>
+<header class="top">
+<a class="brand" href="#home"><img src="../immagini/mark.svg" alt="" width="32" height="32"><span>Ars <strong>Fabulandi et Philosophandi</strong></span></a>
+<nav id="menu" class="modules" aria-label="Sections" hidden>
+<div class="group" role="group" aria-label="Paths"><span aria-hidden="true">Paths</span><a href="#confronti">Comparisons</a><a href="#miti">Tales</a><a href="#fonti">Sources</a></div>
+<div class="group" role="group" aria-label="Asia"><span aria-hidden="true">Asia</span><a href="#india">India</a><span class="soon">Near East</span><span class="soon">China</span><span class="soon">Japan</span></div>
+<div class="group" role="group" aria-label="Europe"><span aria-hidden="true">Europe</span><a href="#grecia">Greece and Rome</a><span class="soon">The North</span></div>
+</nav>
+<a id="lingua" class="tongue" href="../" lang="it" hreflang="it" title="Italiano">IT</a>
+<button type="button" id="theme" class="quiet" hidden>Light theme</button>
+</header>
 <noscript><p>JavaScript is required to browse the archive.</p></noscript>
 <section id="guasto" role="alert" hidden><p>Unable to load the archive. Check your connection and try again.</p><button type="button" id="riprova">Reload</button></section>
 <section id="soglia" class="wrap">
-<p class="k">History and philosophy of yoga</p>
+<p class="k">Comparative mythology and philosophy</p>
 <h1 id="h-soglia">Before entering</h1>
 <p class="ask">Access to the site is subject to the reading and acceptance of the disclaimer, whose essential points are summarised here.</p>
 <ul>
@@ -50,27 +58,16 @@
 </form>
 </section>
 <div id="archivio" hidden>
-<nav id="menu" class="wrap" aria-label="Sections">
-<a href="#home">Contents</a>
-<a href="#lezione-storia">History</a>
-<a href="#lezione-nomi">Philology</a>
-<a href="#miti">Mythology</a>
-<a href="#lezione-filosofia">Philosophy</a>
-<a href="#dialoghi">Dialogues</a>
-<a href="#repertorio">Lexicon</a>
-<a href="#forze">Theoretical biomechanics</a>
-<a href="#fonti">Sources</a>
-</nav>
 <main id="pagina" class="wrap" tabindex="-1"></main>
-<footer><div class="wrap">
-<p>© 2026 Marzio De Corato</p>
-<nav aria-label="Information about the site"><a href="#avvertenze">Disclaimer</a><a href="#crediti">Licence and credits</a></nav>
+<footer class="signature"><div>
+<p><strong>Marzio De Corato</strong> · Licence <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en">CC BY-NC-SA 4.0</a></p>
+<nav aria-label="Information about the site"><a href="#crediti">Licence and credits</a><a href="#avvertenze">Disclaimer</a><a href="https://github.com/marzione00/Ars_Fabulandi_et_Philosophandi">Code of the site</a></nav>
 </div></footer>
 </div>
 <section id="avvertenze" hidden>
 <h1>Disclaimer and limitation of liability</h1>
 <p class="ask">Consulting and using the site presupposes the reading of this disclaimer, which applies to all pages of the site.</p>
-<h2>1. Nature of the contents</h2><p>Vinyāsa Vidyā (hereinafter the “Site”) is a cultural and educational work, made available free of charge. Its contents are provided solely for information and study and do not constitute, nor may they be construed as, yoga instruction, a training programme, a prescription of exercises, or medical, physiotherapeutic or other professional advice.</p>
+<h2>1. Nature of the contents</h2><p>Ars Fabulandi et Philosophandi (hereinafter the “Site”) is a cultural and educational work, made available free of charge. Its contents are provided solely for information and study and do not constitute, nor may they be construed as, yoga instruction, a training programme, a prescription of exercises, or medical, physiotherapeutic or other professional advice.</p>
 <h2>2. Capacity of the author</h2><p>The author, Marzio De Corato, is not a yoga master and, in publishing the Site, does not act in the capacity of teacher or instructor. The Site is not published in the exercise of a health or sports profession and does not establish with the user any relationship of instruction, care, consultancy or reliance.</p>
 <h2>3. Theoretical character of the calculations</h2><p>The values of force, moment and weight distribution are theoretical estimates, obtained by applying data drawn from the literature to a simplified, motionless model of average proportions. Such values do not describe the body of any particular person, do not take account of age, physical condition, illness, movement or fatigue, and may depart, even to a significant extent, from what happens in reality, as the comparisons given in the entries attest. They do not allow it to be established whether a posture is safe, suitable or free of risk.</p>
 <h2>4. Āsanas as a subject of study</h2><p>The Site records the names of āsanas and their occurrences in the sources without suggesting, recommending or prescribing their performance.</p>
@@ -85,11 +82,11 @@
 </section>
 <section id="crediti" hidden>
 <h1>Licence and credits</h1>
-<p>Vinyāsa Vidyā © 2026 Marzio De Corato</p>
+<p>Ars Fabulandi et Philosophandi © 2026 Marzio De Corato</p>
 <p><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en">Creative Commons BY-NC-SA 4.0</a></p>
-<p>The colour palette draws on Ars Programmandi by Marzio De Corato and SistemiLab by Marzio De Corato and Danilo Bruschi. The typefaces retain their respective licences.</p>
+<p>The hexagon, the amber and the dark ground are those of Ars Programmandi by Marzio De Corato and of SistemiLab by Marzio De Corato and Danilo Bruschi. The typefaces keep their own licences.</p>
 <p><a href="../NOTICE.md">Attributions and typefaces</a></p>
-<p><a href="https://github.com/marzione00/Vinyasa_Vidya">Source code</a></p>
+<p><a href="https://github.com/marzione00/Ars_Fabulandi_et_Philosophandi">Source code</a></p>
 </section>
 </body>
 </html>

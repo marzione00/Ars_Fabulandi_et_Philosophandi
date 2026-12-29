@@ -1,21 +1,22 @@
-"""Builds the fonts of the site: Latin and transliteration letters only.
+"""Builds the fonts of the site: Latin, transliteration and Greek letters only.
 Chakra Petch has every letter. IBM Plex lacks the letters with a dot below or above: they are
 composed here from its own glyphs. The result is renamed, as the Open Font License requires.
-Usage: python3 caratteri.py folder-with-merged-ttf caratteri"""
+Usage: python3 caratteri.py folder-with-ttf caratteri"""
 
 import sys
 import os
+from fontTools import subset
 from fontTools.ttLib import TTFont
 from fontTools.ttLib.tables._g_l_y_f import Glyph, GlyphComponent
 
 src, out = sys.argv[1:3]
 JOBS = [
-    ('chakra-petch-600', 'Vidya Title', 600),
-    ('chakra-petch-700', 'Vidya Title', 700),
-    ('ibm-plex-sans-400', 'Vidya Sans', 400),
-    ('ibm-plex-sans-600', 'Vidya Sans', 600),
-    ('ibm-plex-mono-400', 'Vidya Mono', 400),
-    ('ibm-plex-mono-500', 'Vidya Mono', 500),
+    ('chakra-petch-600', 'Ars Title', 600),
+    ('chakra-petch-700', 'Ars Title', 700),
+    ('ibm-plex-sans-400', 'Ars Sans', 400),
+    ('ibm-plex-sans-600', 'Ars Sans', 600),
+    ('ibm-plex-mono-400', 'Ars Mono', 400),
+    ('ibm-plex-mono-500', 'Ars Mono', 500),
 ]
 BELOW = {
     'ṛ': 'r',
@@ -35,8 +36,26 @@ BELOW = {
     'Ḥ': 'H',
 }
 ABOVE = {'ṅ': 'n', 'Ṅ': 'N'}
+KEEP = [
+    *range(0x20, 0x180),
+    *map(ord, 'ǎǐǒǔǖǘǚǜǫǪțș'),
+    *range(0x370, 0x3E2),
+    *range(0x1F00, 0x2000),
+    *map(ord, 'ṛṝṣṭḍṇṃḥḷṅṚṢṬḌṆṂḤṄ‐–—‘’“”„•…′″‹›−×÷≈≠≤≥→←↑↓√'),
+]
+
+
+def reduce(f):
+    o = subset.Options()
+    o.layout_features, o.name_IDs, o.hinting = ['kern', 'mark', 'ccmp'], ['*'], False
+    s = subset.Subsetter(o)
+    s.populate(unicodes=KEEP)
+    s.subset(f)
+    return f
+
+
 for name, family, weight in JOBS:
-    f = TTFont(f'{src}/{name}.ttf')
+    f = reduce(TTFont(f'{src}/{name}.ttf'))
     cm = f.getBestCmap()
     gl = f['glyf']
     hm = f['hmtx']
@@ -102,10 +121,8 @@ for name, family, weight in JOBS:
     for g in new.values():
         gl[g].recalcBounds(gl)
     slug = family.lower().replace(' ', '-') + f'-{weight}'
-    f.save(f'{out}/{slug}.ttf')
-    f = TTFont(f'{out}/{slug}.ttf')
     cm = f.getBestCmap()
     f.flavor = 'woff2'
     f.save(f'{out}/{slug}.woff2')
-    missing = [c for c in 'āīūṛṣṭḍṇṅñśṃḥĀĪŪṚṢṬḌṆÑŚṂḤ’·–×àèéìòù«»' if ord(c) not in cm]
+    missing = [c for c in 'āīūēōṛṣṭḍṇṅñśšṃḥĀĪŪṚṢṬḌṆÑŚṂḤþðæö’·–×àèéìòù«»' if ord(c) not in cm]
     print(slug, len(cm), os.path.getsize(f'{out}/{slug}.woff2'), 'missing', missing)

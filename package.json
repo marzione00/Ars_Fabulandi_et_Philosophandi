@@ -1,7 +1,7 @@
 {
-  "name": "vinyasa-vidya",
+  "name": "ars-fabulandi-et-philosophandi",
   "version": "1.0.0",
-  "description": "Archivio bilingue di filologia, storia, mitologia, filosofia indiana e biomeccanica teorica.",
+  "description": "Mitologia e filosofia comparate, in italiano e in inglese.",
   "private": true,
   "type": "module",
   "license": "CC-BY-NC-SA-4.0",

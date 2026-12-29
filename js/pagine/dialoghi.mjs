@@ -7,16 +7,13 @@ const titolo = tr`Dialoghi tra pensiero indiano e scienze moderne`;
 const indice = () => h('p', {class: 'k'}, h('a', {href: '#dialoghi'}, tr`Tutti i dialoghi`));
 const link = s => `#dialogo-${s.id}`;
 
-export function indiceDialoghi() {
-  return [
-    h('h1', {}, titolo),
-    h(
-      'div',
-      {class: 'dialogue-list'},
-      DIALOGHI.map(s => h('a', {href: link(s)}, h('small', {}, s.passo), h('strong', {}, s.titolo))),
-    ),
-  ];
-}
+export const elencoDialoghi = () =>
+  h(
+    'div',
+    {class: 'dialogue-list'},
+    DIALOGHI.map(s => h('a', {href: link(s)}, h('small', {}, s.passo), h('strong', {}, s.titolo))),
+  );
+export const indiceDialoghi = () => [h('h1', {}, titolo), elencoDialoghi()];
 function metrica() {
   const righe = [
     [1, 2, 1],
