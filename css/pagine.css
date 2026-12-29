@@ -272,8 +272,7 @@ th {
 .dialogue-list strong {
   font: 600 clamp(1.25rem, 3vw, 1.65rem)/1.28 var(--title);
 }
-.feature-link span,
-.dialogue-list span {
+.feature-link span {
   color: var(--ink);
 }
 .feature-link small,
@@ -291,8 +290,7 @@ th {
   gap: 0.8rem;
   margin-top: 1.3rem;
 }
-.passage,
-.boundary {
+.passage {
   margin: 2rem 0;
   background: var(--surface);
   padding: clamp(1rem, 4vw, 2rem);
@@ -303,18 +301,6 @@ th {
   color: var(--bright);
   font-size: clamp(1.3rem, 3vw, 1.7rem);
   line-height: 1.45;
-}
-.boundary {
-  background: var(--cyan-bg);
-  border-color: var(--cyan-line);
-}
-.boundary h2 {
-  color: var(--cyan);
-  margin-top: 0;
-  font-size: 1.5rem;
-}
-.boundary p {
-  margin-bottom: 0;
 }
 .related {
   margin-top: 1.8rem;

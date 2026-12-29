@@ -147,7 +147,7 @@ def test_dialoghi(visita):
     p.locator('a[href="#dialogo-metrica"]').click()
     expect(p.locator('main h1')).to_be_focused()
     expect(p.locator('blockquote')).to_have_attribute('lang', 'sa-Latn')
-    expect(p.locator('.boundary')).to_contain_text('Fibonacci')
+    expect(p.locator('main > p')).to_contain_text(['Il secondo conteggio produce numeri oggi detti di Fibonacci.'])
     rows = p.locator('.counts tbody tr').evaluate_all('rows=>rows.map(r=>Array.from(r.cells,c=>Number(c.textContent)))')
 
     def count(n):
@@ -156,6 +156,7 @@ def test_dialoghi(visita):
     assert rows == [[n, 2**n, count(n)] for n in range(1, 6)]
     p.locator('#lingua').click()
     expect(p.locator('.passage')).to_contain_text('Two heavy syllables')
+    expect(p.locator('main > p')).to_contain_text(['The second count yields numbers now known as Fibonacci numbers.'])
     assert p.url.endswith('/en/#dialogo-metrica')
     expect(p.locator('#menu [aria-current]')).to_have_text('Dialogues')
     p.locator('main a[href="#dialoghi"]').first.click()

@@ -10,10 +10,7 @@ const gruppi = {
   ],
   modello: [tr`Modello editoriale`, tr`Un grafo rende visibili le scelte di chi interpreta e classifica le fonti.`],
   analogia: [tr`Analogia concettuale`, tr`Due discipline pongono domande simili e le affrontano con metodi diversi.`],
-  metafora: [
-    tr`Metafora`,
-    tr`Un’immagine suggerisce una domanda scientifica. La risposta richiede prove indipendenti.`,
-  ],
+  metafora: [tr`Metafora`, tr`Un’immagine suggerisce una domanda scientifica.`],
 };
 const titolo = tr`Dialoghi tra pensiero indiano e scienze moderne`;
 const indice = () => h('p', {class: 'k'}, h('a', {href: '#dialoghi'}, tr`Tutti i dialoghi`));
@@ -23,11 +20,6 @@ export function indiceDialoghi() {
   return [
     h('p', {class: 'k'}, tr`Storia delle idee`),
     h('h1', {}, titolo),
-    h(
-      'p',
-      {class: 'lead'},
-      tr`Quando due tradizioni usano la stessa immagine, che cosa possiamo davvero concludere? Nove saggi partono dalle parole delle fonti e indicano dove si ferma il confronto.`,
-    ),
     h(
       'p',
       {class: 'note'},
@@ -40,7 +32,7 @@ export function indiceDialoghi() {
         'div',
         {class: 'dialogue-list'},
         DIALOGHI.filter(s => s.k === k).map(s =>
-          h('a', {href: link(s)}, h('small', {}, s.passo), h('strong', {}, s.titolo), h('span', {}, s.domanda)),
+          h('a', {href: link(s)}, h('small', {}, s.passo), h('strong', {}, s.titolo)),
         ),
       ),
     ]),
@@ -92,7 +84,6 @@ export function dialogo(s) {
     indice(),
     h('h1', {}, s.titolo),
     h('span', {class: 'kind'}, gruppi[s.k][0]),
-    h('p', {class: 'lead'}, s.domanda),
     h(
       'div',
       {class: 'passage'},
@@ -103,12 +94,10 @@ export function dialogo(s) {
     ),
     h('h2', {}, tr`Contesto del passo`),
     h('p', {}, s.contesto),
-    h('h2', {}, tr`La domanda scientifica`),
-    h('p', {}, s.scienza),
     h('h2', {}, tr`Il confronto`),
+    h('p', {}, s.scienza),
     h('p', {}, s.esempio),
     ...(s.id === 'metrica' ? [metrica()] : []),
-    h('div', {class: 'boundary'}, h('h2', {}, tr`Limiti del confronto`), h('p', {}, s.limite)),
     h('h2', {}, tr`Testi e riferimenti`),
     elencoFonti(s.fonti),
     ...(extra

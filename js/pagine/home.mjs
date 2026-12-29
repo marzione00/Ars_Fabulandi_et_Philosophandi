@@ -56,11 +56,7 @@ export function home() {
       {class: 'feature-link', href: '#dialoghi'},
       h('small', {}, tr`Nove saggi`),
       h('strong', {}, tr`Dialoghi tra pensiero indiano e scienze moderne`, ' →'),
-      h(
-        'span',
-        {},
-        tr`Dalla metrica di Piṅgala alle cosmologie cicliche. Testi originali, traduzioni e limiti delle analogie.`,
-      ),
+      h('span', {}, tr`Dalla metrica di Piṅgala alle cosmologie cicliche. Testi originali e traduzioni.`),
     ),
     h('h2', {}, tr`Letture`),
     h(

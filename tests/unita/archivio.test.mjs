@@ -101,7 +101,7 @@ test('retired links never become executable routes', () => {
     assert.equal(destinazione(id), null);
 });
 
-test('each comparison identifies its source, modern interpretation and boundary', () => {
+test('each comparison includes the passage, translation, context and example', () => {
   assert.equal(DIALOGHI.length, 9);
   assert.equal(new Set(DIALOGHI.map(x => x.id)).size, DIALOGHI.length);
   assert.deepEqual(new Set(DIALOGHI.map(x => x.k)), new Set(['storia', 'modello', 'analogia', 'metafora']));
@@ -110,7 +110,7 @@ test('each comparison identifies its source, modern interpretation and boundary'
     assert.ok(destinazione('dialogo-' + x.id));
     assert.equal(en[x.originale], true);
     assert.equal(en[x.passo], true);
-    for (const key of ['titolo', 'domanda', 'traduzione', 'contesto', 'scienza', 'esempio', 'limite']) {
+    for (const key of ['titolo', 'traduzione', 'contesto', 'scienza', 'esempio']) {
       assert.ok(x[key] && typeof en[x[key]] === 'string' && en[x[key]] !== x[key], x.id + '/' + key);
     }
     assert.ok(x.fonti.length >= 2);
