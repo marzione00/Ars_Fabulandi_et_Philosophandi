@@ -220,11 +220,11 @@ def test_racconti(visita):
     cicli = p.locator('.cycles details')
     voci = p.locator('.cycles .dialogue-list a')
     tutti = voci.count()
-    assert cicli.count() >= 11 and tutti >= 100
+    assert cicli.count() >= 11 and tutti >= 121
     expect(p.locator('.cycles details[open]')).to_have_count(0)
-    # The search reaches a character named in one story; the menus narrow the list and open the cycles.
+    # The search reaches a character of few stories; the menus narrow the list and open the cycles.
     p.get_by_role('searchbox').fill('sandhya')
-    expect(voci.locator('strong')).to_have_text(['Brahmā maledice Śiva e Kāma'])
+    expect(voci.locator('strong')).to_have_text(['Il Crepuscolo diviene Arundhatī', 'Brahmā maledice Śiva e Kāma'])
     p.get_by_role('searchbox').fill('')
     p.get_by_label('Personaggio').select_option('kama')
     expect(voci).to_have_count(6)
@@ -236,7 +236,7 @@ def test_racconti(visita):
     expect(p.locator('main h1')).to_be_focused()
     expect(p.locator('.turn a')).to_have_count(2)
     p.locator('.cast a', has_text='Durvāsas').click()
-    expect(p.locator('main .dialogue-list a')).to_have_count(2)
+    expect(p.locator('main .dialogue-list a')).to_have_count(3)
     # From the lexicon to the story and back, then in the other language.
     visita.vai('asana-garudasana')
     p.locator('main a[href="#mito-garuda"]').click()

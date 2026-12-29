@@ -70,4 +70,14 @@ export const PERSONAGGI = traduci({
     chi: 'La Dea guerriera, nata dall’ardore di tutti gli dèi; in altri racconti è una forma di Pārvatī.',
   },
   mahisa: {nome: 'Mahiṣa', chi: 'Asura dalla forma di bufalo, che scacciò gli dèi dal cielo.'},
+  prajapati: {
+    nome: 'Prajāpati',
+    chi: 'Il Progenitore dei Brāhmaṇa, che genera le creature e in esse si disperde; in seguito il suo posto spetta a Brahmā.',
+  },
+  aurora: {nome: 'Aurora', chi: 'Uṣas, che si mostra ogni mattina a oriente; sorella della Notte.'},
+  aditi: {nome: 'Aditi', chi: 'L’Illimitata, l’Innocenza, madre degli dèi.'},
+  brhaspati: {nome: 'Bṛhaspati', chi: 'Sacerdote degli dèi, signore delle formule.'},
+  sandhya: {nome: 'Sandhyā', chi: 'Il Crepuscolo, figlia di Brahmā.'},
+  arundhati: {nome: 'Arundhatī', chi: 'Sposa di Vasiṣṭha, la più fedele fra le mogli dei Sette Veggenti.'},
+  morte: {nome: 'Morte', chi: 'La fanciulla che Brahmā incaricò di porre un termine alle vite.'},
 });

@@ -5,7 +5,8 @@ export const CICLI = traduci([
   {
     id: 'origini',
     nome: 'Origini del mondo',
-    sommario: 'Le acque, il loto, il diluvio e il ritorno periodico della creazione.',
+    sommario:
+      'Il dio senza nome, il sacrificio dell’Uomo, i corpi di Brahmā, le acque, il diluvio e la fine delle età.',
   },
   {
     id: 'indra',
