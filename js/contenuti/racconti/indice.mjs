@@ -13,7 +13,7 @@ import {traduci, tr} from '../../nucleo/lingua.mjs';
 import {CICLI} from './cicli.mjs';
 
 /** The works by which the tales are searched. */
-export const RACCOLTE = {...OPERE, kss: tr`Oceano dei fiumi dei racconti`};
+export const RACCOLTE = {...OPERE, kss: tr`Oceano dei fiumi dei racconti`, pop: tr`Leggende popolari`};
 
 const VOCI = traduci([
   {
@@ -69,7 +69,40 @@ const VOCI = traduci([
     titolo: 'Rudra dall’arco e dai rimedi',
     sommario:
       'L’arciere vedico che scaglia la malattia è anche il migliore dei medici, e il poeta ne teme l’arco e ne cerca la mano.',
-    vedi: ['virabhadra', 'siva-acque'],
+    vedi: ['frammento-rudra', 'virabhadra', 'siva-acque'],
+  },
+  {
+    id: 'frammento-rudra',
+    ciclo: 'siva',
+    raccolte: ['ved', 'mbh'],
+    presenti: ['siva', 'krsna', 'daksa'],
+    altri: ['Rudra', 'Prajāpati', 'Bhaga', 'Pūṣan', 'Bṛhaspati', 'Savitṛ', 'Āditya'],
+    titolo: 'Il frammento che accecò Bhaga',
+    sommario:
+      'Una freccia ha ferito il Padre delle creature, e gli dèi cercano chi possa mangiare la carne che essa ha toccato.',
+    vedi: ['rudra-arco', 'rudra-residuo', 'virabhadra'],
+  },
+  {
+    id: 'rudra-residuo',
+    ciclo: 'siva',
+    raccolte: ['ved'],
+    presenti: ['siva', 'visnu', 'ananta'],
+    altri: ['Rudra', 'Vāstavya', 'Sviṣṭakṛt', 'Vāstoṣpati', 'Śeṣa'],
+    titolo: 'Rudra lasciato sulla terra',
+    sommario:
+      'Gli dèi salgono al cielo e dimenticano di proposito uno di loro; egli li raggiunge, e ottiene ciò che avanza.',
+    vedi: ['frammento-rudra', 'virabhadra', 'ananta'],
+  },
+  {
+    id: 'rudrakoti',
+    ciclo: 'siva',
+    raccolte: ['mbh'],
+    presenti: ['siva', 'narada'],
+    altri: ['Rudra', 'Tilottamā'],
+    titolo: 'Rudra in dieci milioni di forme',
+    sommario:
+      'Una folla di veggenti contende per vedere il dio prima degli altri, e il dio trova il modo di dare ragione a tutti.',
+    vedi: ['tilottama', 'mankanaka'],
   },
   {
     id: 'siva-acque',
@@ -102,7 +135,7 @@ const VOCI = traduci([
     titolo: 'Il liṅga di fuoco',
     sommario:
       'Brahmā e Viṣṇu incontrano una colonna di fiamma, ne cercano le estremità e scoprono che è priva di termine.',
-    vedi: ['bhairava', 'brahma-loto', 'siva-acque'],
+    vedi: ['bhairava', 'brahma-loto', 'siva-acque', 'bhrgu-porta'],
   },
   {
     id: 'tilottama',
@@ -113,7 +146,7 @@ const VOCI = traduci([
     titolo: 'Tilottamā e i quattro volti di Śiva',
     sommario:
       'Una donna fatta con le particelle più belle del mondo gira intorno agli dèi, e al dio spunta un volto per ogni suo passo.',
-    vedi: ['legge-eremiti', 'bhairava'],
+    vedi: ['legge-eremiti', 'bhairava', 'rudrakoti'],
   },
   {
     id: 'tre-citta',
@@ -161,7 +194,7 @@ const VOCI = traduci([
     raccolte: ['mbh', 'pur'],
     presenti: ['siva', 'daksa', 'parvati', 'sati'],
     sommario: 'Dalla collera del dio escluso nasce un guerriero cinto di fiamme, che distrugge il sacrificio di Dakṣa.',
-    vedi: ['morte-sati', 'gola-rudra', 'rudra-arco'],
+    vedi: ['morte-sati', 'gola-rudra', 'frammento-rudra'],
   },
   {
     id: 'gola-rudra',
@@ -182,7 +215,17 @@ const VOCI = traduci([
     titolo: 'Il corpo di Satī smembrato',
     sommario:
       'Śiva erra per il mondo con la sposa sulla spalla, e dove cadono le membra di lei sorgono i luoghi sacri della Dea.',
-    vedi: ['morte-sati', 'nozze-parvati'],
+    vedi: ['morte-sati', 'yamuna-nera', 'nozze-parvati'],
+  },
+  {
+    id: 'yamuna-nera',
+    ciclo: 'siva',
+    raccolte: ['pur', 'mbh'],
+    presenti: ['siva', 'kama', 'sati', 'ganga', 'brahma'],
+    altri: ['Yamunā', 'Kālindī', 'Sarasvatī'],
+    titolo: 'Śiva e le acque nere della Yamunā',
+    sommario: 'Il dio cerca nei fiumi la pace che il Desiderio gli toglie, e un fiume ne conserva il colore.',
+    vedi: ['corpo-sati', 'foresta-pini', 'maledizione-kama', 'gange-chioma'],
   },
   {
     id: 'foresta-pini',
@@ -193,7 +236,18 @@ const VOCI = traduci([
     titolo: 'Śiva nella Foresta dei Pini',
     sommario:
       'Un mendicante nudo turba gli eremiti e le loro mogli; maledetto, lascia cadere il liṅga, e il mondo si oscura.',
-    vedi: ['danza-siva', 'linga-fuoco', 'morte-sati'],
+    vedi: ['arundhati', 'danza-siva', 'linga-fuoco', 'morte-sati'],
+  },
+  {
+    id: 'arundhati',
+    ciclo: 'siva',
+    raccolte: ['pur', 'mbh'],
+    presenti: ['siva', 'vasistha', 'parvati', 'indra'],
+    altri: ['Arundhatī', 'Sette Veggenti', 'Śrucāvatī'],
+    titolo: 'Śiva mette alla prova Arundhatī',
+    sommario:
+      'Di tutte le donne della foresta una sola cura il mendicante; più tardi ella cuoce una manciata di frutti per dodici anni.',
+    vedi: ['foresta-pini', 'vasistha'],
   },
   {
     id: 'danza-siva',
@@ -213,7 +267,7 @@ const VOCI = traduci([
     titolo: 'Maṅkaṇaka danza davanti a Śiva',
     sommario:
       'Un asceta vede scorrere linfa dalla propria ferita e danza finché tutto danza con lui; Śiva gli mostra che cosa scorre nella sua.',
-    vedi: ['danza-siva', 'rudra-arco'],
+    vedi: ['danza-siva', 'bhrngin'],
   },
   {
     id: 'kama-incenerito',
@@ -235,18 +289,28 @@ const VOCI = traduci([
     titolo: 'La cavalla di fuoco sul fondo del mare',
     sommario:
       'La fiamma che ha arso Kāma minaccia i mondi; Brahmā la racchiude in una cavalla e l’affida all’Oceano, che la nutre di acque.',
-    vedi: ['kama-incenerito', 'tartaruga'],
+    vedi: ['kama-incenerito', 'veleno-fiumi', 'tartaruga'],
   },
   {
     id: 'nozze-parvati',
     ciclo: 'siva',
     raccolte: ['pur', 'kss'],
-    presenti: ['parvati', 'siva', 'sati', 'narada'],
-    altri: ['Himālaya', 'Menā', 'Sette Veggenti'],
+    presenti: ['parvati', 'siva', 'sati', 'himalaya', 'mena', 'narada'],
+    altri: ['Sette Veggenti'],
     titolo: 'L’ascesi di Pārvatī e le nozze',
     sommario:
       'La figlia della montagna conquista l’asceta percorrendo la sua stessa via, e la madre di lei sviene alla vista dello sposo.',
-    vedi: ['morte-sati', 'kama-in-vita', 'parvati-oro'],
+    vedi: ['morte-sati', 'kama-in-vita', 'casa-madre', 'parvati-oro'],
+  },
+  {
+    id: 'casa-madre',
+    ciclo: 'siva',
+    raccolte: ['pur', 'mbh'],
+    presenti: ['parvati', 'siva', 'sati', 'mena'],
+    altri: [],
+    titolo: 'Pārvatī lascia la casa della madre',
+    sommario: 'Una sposa chiede un tetto a un dio che non ne ha mai avuto uno, e riceve un monte, una città, una nube.',
+    vedi: ['nozze-parvati', 'legge-eremiti', 'annapurna'],
   },
   {
     id: 'kama-in-vita',
@@ -263,18 +327,18 @@ const VOCI = traduci([
     id: 'occhi-uma',
     ciclo: 'siva',
     raccolte: ['mbh', 'pur'],
-    presenti: ['parvati', 'siva', 'andhaka'],
-    altri: ['Umā', 'Himālaya'],
+    presenti: ['parvati', 'siva', 'himalaya', 'andhaka'],
+    altri: ['Umā'],
     titolo: 'Umā copre gli occhi di Śiva',
     sommario: 'Per gioco la dea posa le mani sugli occhi dello sposo, e nel buio che ne segue se ne apre un terzo.',
-    vedi: ['andhaka', 'legge-eremiti', 'kama-incenerito'],
+    vedi: ['andhaka', 'legge-eremiti', 'dadi', 'kama-incenerito'],
   },
   {
     id: 'legge-eremiti',
     ciclo: 'siva',
     raccolte: ['mbh'],
-    presenti: ['parvati', 'siva', 'brahma'],
-    altri: ['Umā', 'Vālakhilya', 'Gaṅgā', 'Sarasvatī'],
+    presenti: ['parvati', 'siva', 'brahma', 'ganga'],
+    altri: ['Umā', 'Vālakhilya', 'Sarasvatī'],
     titolo: 'Umā interroga Śiva sulla legge',
     sommario:
       'La dea domanda, il dio espone i doveri degli uomini e degli eremiti; poi è lui a domandare, e lei consulta i fiumi.',
@@ -289,7 +353,95 @@ const VOCI = traduci([
     titolo: 'Pārvatī d’oro e il demone Āḍi',
     sommario:
       'Offesa da uno scherzo, la dea parte per mutare il colore della pelle, e un demone ne assume le sembianze accanto allo sposo.',
-    vedi: ['nozze-parvati', 'andhaka', 'skanda'],
+    vedi: ['nozze-parvati', 'vetala-bhairava', 'andhaka', 'skanda'],
+  },
+  {
+    id: 'dadi',
+    ciclo: 'siva',
+    raccolte: ['pur', 'pop'],
+    presenti: ['siva', 'parvati', 'andhaka', 'daksa', 'kama'],
+    altri: ['Kāmākṣī'],
+    titolo: 'La partita a dadi di Śiva e Pārvatī',
+    sommario:
+      'Śiva perde la luna, gli orecchini e il perizoma; quando vince ride, e la dea gli elenca tutto ciò che in lui è irregolare.',
+    vedi: ['fanciulla-monti', 'kama-incenerito', 'tre-citta'],
+  },
+  {
+    id: 'fanciulla-monti',
+    ciclo: 'siva',
+    raccolte: ['pur'],
+    presenti: ['siva', 'parvati', 'himalaya', 'narada'],
+    altri: ['Sāvitrī'],
+    titolo: 'La fanciulla dei monti',
+    sommario:
+      'Dopo una lite ai dadi Śiva incontra nella foresta una sconosciuta e la chiede in sposa a chi gli ha già dato la figlia.',
+    vedi: ['dadi', 'nozze-parvati', 'vetala-bhairava'],
+  },
+  {
+    id: 'annapurna',
+    ciclo: 'siva',
+    raccolte: ['pop', 'pur'],
+    presenti: ['siva', 'parvati', 'narada'],
+    altri: ['Annapūrṇā', 'Kālī', 'Bhṛṅgin'],
+    titolo: 'Śiva mendicante e Annapūrṇā',
+    sommario:
+      'Il mendicante torna con la ciotola vuota, la sposa che voleva lasciarlo la riempie, e un abbraccio li unisce per sempre.',
+    vedi: ['bhrngin', 'casa-madre'],
+  },
+  {
+    id: 'gange-chioma',
+    ciclo: 'siva',
+    raccolte: ['mbh', 'pur'],
+    presenti: ['ganga', 'siva', 'parvati', 'sati'],
+    altri: ['Bhagīratha', 'Sagara', 'Kapila', 'Skanda', 'Gaṇeśa', 'Gautama'],
+    titolo: 'La Gaṅgā nella chioma di Śiva',
+    sommario:
+      'Un fiume cade dal cielo per lavare sessantamila ceneri, e il dio che ne ferma l’urto ne trattiene una parte fra i capelli.',
+    vedi: ['yamuna-nera', 'veleno-fiumi', 'annapurna'],
+  },
+  {
+    id: 'bhrngin',
+    ciclo: 'siva',
+    raccolte: ['pop', 'kss'],
+    presenti: ['siva', 'parvati', 'andhaka'],
+    altri: ['Bhṛṅgin', 'Bhṛgu', 'Maṅkaṇaka'],
+    titolo: 'Bhṛṅgin e la terza gamba',
+    sommario:
+      'Un devoto venera il dio e trascura la dea, che lo riduce a uno scheletro; e lo scheletro si mette a danzare.',
+    vedi: ['mankanaka', 'andhaka', 'annapurna', 'bhrgu-porta'],
+  },
+  {
+    id: 'ila',
+    ciclo: 'siva',
+    raccolte: ['ram', 'pur', 'mbh'],
+    presenti: ['siva', 'parvati', 'nandin'],
+    altri: ['Ila', 'kiṃpuruṣa', 'Purūravas'],
+    titolo: 'Ila, un mese uomo e un mese donna',
+    sommario:
+      'Un re entra a caccia nella foresta dove ogni essere diviene femmina, e la dea gli rende la metà di ciò che ha perduto.',
+    vedi: ['foresta-pini', 'bhrgu-porta'],
+  },
+  {
+    id: 'vetala-bhairava',
+    ciclo: 'siva',
+    raccolte: ['pur'],
+    presenti: ['siva', 'parvati', 'narada'],
+    altri: ['Candraśekhara', 'Tārāvatī', 'Kapota', 'Citrāṅgadā', 'Sāvitrī', 'Sarasvatī', 'Āḍi', 'Vetāla', 'Bhairava'],
+    titolo: 'Vetāla e Bhairava, figli di Śiva',
+    sommario:
+      'Un re nato da tre madri e la sua regina ignorano di essere Śiva e Pārvatī, finché il dio sale a visitare la dea nella donna.',
+    vedi: ['parvati-oro', 'fanciulla-monti', 'bhairava'],
+  },
+  {
+    id: 'veleno-fiumi',
+    ciclo: 'siva',
+    raccolte: ['pur', 'ved'],
+    presenti: ['siva', 'parvati', 'ganga'],
+    altri: ['Devī', 'Śiprā', 'Mahākāla'],
+    titolo: 'Il veleno portato di fiume in fiume',
+    sommario:
+      'Il dio ha salvato il mondo bevendo il veleno e cerca chi voglia portarlo altrove; accetta un fiume minore.',
+    vedi: ['tartaruga', 'cavalla-fuoco', 'gange-chioma', 'kirtimukha'],
   },
   {
     id: 'andhaka',
@@ -300,7 +452,7 @@ const VOCI = traduci([
     titolo: 'Andhaka, il figlio cieco',
     sommario:
       'Nato quando gli occhi del dio erano chiusi, un asura desidera la propria madre e comincia a vedere sulla punta del tridente.',
-    vedi: ['occhi-uma', 'usanas', 'foresta-pini'],
+    vedi: ['occhi-uma', 'usanas', 'bhrngin', 'foresta-pini'],
   },
   {
     id: 'usanas',
@@ -320,7 +472,18 @@ const VOCI = traduci([
     altri: ['Vṛndā', 'Bṛhaspati', 'Jayā'],
     titolo: 'Jalandhara e la sposa fedele',
     sommario: 'Un asura nato dall’ira di Śiva è invincibile finché la sposa gli è fedele, e due inganni si rispondono.',
-    vedi: ['tre-citta', 'mohini', 'ponte'],
+    vedi: ['kirtimukha', 'tre-citta', 'mohini', 'ponte'],
+  },
+  {
+    id: 'kirtimukha',
+    ciclo: 'siva',
+    raccolte: ['pur'],
+    presenti: ['siva', 'jalandhara', 'nandin'],
+    altri: ['Kīrtimukha', 'Rāhu'],
+    titolo: 'Kīrtimukha, il volto che divorò il proprio corpo',
+    sommario:
+      'Un essere nato affamato dalla collera del dio perde la preda e riceve un ordine, che esegue alla lettera.',
+    vedi: ['jalandhara', 'tartaruga', 'veleno-fiumi'],
   },
   {
     id: 'mohini',
@@ -352,7 +515,50 @@ const VOCI = traduci([
     titolo: 'Śiva castiga il cinghiale',
     sommario:
       'Salvata la terra, Viṣṇu non sa lasciare il corpo di cinghiale, e per amore della sposa e dei figli rovina il mondo.',
-    vedi: ['tartaruga', 'ananta', 'diluvio'],
+    vedi: ['uomo-leone', 'tartaruga', 'ananta', 'diluvio'],
+  },
+  {
+    id: 'uomo-leone',
+    ciclo: 'siva',
+    raccolte: ['pur', 'mbh'],
+    presenti: ['visnu', 'siva'],
+    altri: ['Hiraṇyakaśipu', 'Uomo-leone', 'śarabha', 'Aṣṭāvakra'],
+    titolo: 'Śiva spegne l’Uomo-leone',
+    sommario:
+      'Ucciso il demone, la forma che lo ha ucciso continua a infuriare; per fermarla occorre un animale più forte del leone.',
+    vedi: ['cinghiale', 'kirtimukha', 'astavakra'],
+  },
+  {
+    id: 'bhrgu-porta',
+    ciclo: 'siva',
+    raccolte: ['pur'],
+    presenti: ['siva', 'parvati', 'nandin', 'brahma', 'visnu'],
+    altri: ['Bhṛgu', 'Manu', 'Lakṣmī', 'Dubois'],
+    titolo: 'Bhṛgu alla porta di Śiva',
+    sommario:
+      'Un veggente cerca il dio che i brahmani devono venerare: uno lo fa attendere, uno tace, uno si lascia calpestare.',
+    vedi: ['linga-fuoco', 'foresta-pini', 'bhrngin'],
+  },
+  {
+    id: 'gauri-devota',
+    ciclo: 'siva',
+    raccolte: ['pop'],
+    presenti: ['parvati', 'siva', 'visnu', 'mena'],
+    altri: ['Gaurī'],
+    titolo: 'Gaurī e il vecchio devoto',
+    sommario:
+      'Una sposa maltrattata nutre un vecchio, che diviene giovane e poi neonato, e la riporta a essere ciò che era.',
+    vedi: ['nozze-parvati', 'devoti-prova'],
+  },
+  {
+    id: 'devoti-prova',
+    ciclo: 'siva',
+    raccolte: ['pur', 'pop'],
+    presenti: ['siva', 'parvati'],
+    altri: ['Āhuka', 'Nala', 'Damayantī', 'Bhadrāyu'],
+    titolo: 'Il cacciatore e il re messi alla prova',
+    sommario: 'A un povero il dio chiede un letto, a un re chiede la regina; entrambi danno più di quanto avevano.',
+    vedi: ['gauri-devota', 'arundhati'],
   },
   {
     id: 'upamanyu',

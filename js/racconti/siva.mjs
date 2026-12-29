@@ -697,4 +697,428 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Mahābhārata, XIII, 127–134', 'debroy', 'vol. 10')],
   },
+
+  'frammento-rudra': {
+    racconto: [
+      'La collera degli dèi si era quietata, e Prajāpati aveva una freccia nel corpo. L’avevano voluta loro. Il Padre si era unito alla figlia, che era il Cielo o forse l’Aurora, ed essi avevano chiesto a Rudra di colpirlo; ora dovevano curarlo, perché Prajāpati è il sacrificio, e del sacrificio gli dèi vivono. Tolsero la punta. Attorno alla punta era rimasto un brandello di carne.',
+      'Nulla di ciò che è sacrificato può andare perduto. Quel brandello sarebbe stato un’offerta, la più piccola e la prima, e toccava a Bhaga, il cui posto è a sud, riceverla dagli dèi. Gli bastò guardarla, e gli occhi gli si bruciarono. Pūṣan, che venne dopo, la mise in bocca e perse i denti: per questo il riso della sua focaccia viene macinato, come per un vecchio. Avevano ordinato la ferita, e ciò che la ferita aveva toccato era più forte di loro.',
+      'Bṛhaspati, il sacerdote, la ricevette per ultimo. Prima di toccarla corse da Savitṛ, dal quale ogni movimento riceve l’impulso, e lo pregò di darlo anche a quella carne. Savitṛ lo diede. Il frammento si placò, e il sacerdote poté mangiarlo senza danno. Nel rito si taglia ancora, prima di ogni altra, una porzione minuscola: è ciò che nel sacrificio è ferito, ed è la parte di Rudra.',
+      'Restava il seme, caduto a terra nel momento in cui il Padre si era staccato dalla figlia. Gli dèi lo agitarono e lo scaldarono finché quella pozza fu un lago ardente, e dal lago uscirono gli Āditya, i maggiori fra loro. I giudici nascevano così dalla colpa che avevano punito.',
+    ],
+    personaggi: [
+      ['Prajāpati', 'il Padre delle creature, che è il sacrificio'],
+      ['Rudra', 'l’arciere, signore di ciò che è ferito'],
+      ['Bhaga', 'dio della buona sorte, accecato'],
+      ['Pūṣan', 'dio delle vie, che perde i denti'],
+      ['Bṛhaspati', 'sacerdote degli dèi'],
+      ['Savitṛ', 'il dio che dà l’impulso'],
+    ],
+    versioni: [
+      'Nel Mahābhārata è Kṛṣṇa a raccontare. Gli dèi divisero fra loro un sacrificio e non serbarono nulla per Rudra, che si costruì un arco lungo cinque cubiti e trafisse al cuore il sacrificio stesso. Quello fuggì nel cielo in forma di cervo. Con la punta dell’arco il dio cavò gli occhi a Bhaga, strappò le braccia a Savitṛ e i denti a Pūṣan; poi la corda si spezzò, gli dèi si inchinarono, e ognuno riebbe ciò che aveva perduto. La collera fu deposta in un lago, dove è un fuoco che senza posa consuma l’acqua.',
+      'Quando Śiva distrugge il sacrificio di Dakṣa, a Bhaga e a Pūṣan accade di nuovo la stessa cosa.',
+    ],
+    luoghi: [
+      passo('Śatapathabrāhmaṇa, I, 7, 4', 'ardore', 'cap. IV'),
+      passo('Aitareyabrāhmaṇa, III, 34', 'hindu', 'n. 3'),
+      passo('Mahābhārata, X, 18', 'debroy', 'vol. 8'),
+    ],
+  },
+
+  'rudra-residuo': {
+    racconto: [
+      'Gli dèi avevano trovato nel sacrificio la via per il cielo, e partirono. Presero con sé la linfa del rito, come le api fanno con un fiore, e confusero ogni traccia con il palo al quale si legano le vittime, perché nessuno dopo di loro ritrovasse il passaggio. Sul luogo del sacrificio lasciarono qualcuno: era il dio che governa gli armenti, e lo Śatapathabrāhmaṇa, che racconta l’episodio, tarda a pronunciarne il nome.',
+      'Egli si vide solo, comprese di essere stato escluso e salì dietro a loro da settentrione, con l’arma alzata, quando lassù il rito era quasi alla fine. Gli dèi lo pregarono di non scagliarla; egli chiese che gli fosse riservata un’offerta, e poiché la promessa fu fatta si ritrasse. Nessuno fu ferito.',
+      'Le offerte, però, erano finite: ogni porzione aveva avuto il suo destinatario, ogni porzione era già nel fuoco. Gli dèi dissero al sacerdote di aspergere daccapo i piatti, nello stesso ordine, di riempirli contando una parte in più, e di tagliare quella parte per lui. Era un avanzo, e da quel giorno l’avanzo ebbe un dio. Lo invocano come Sviṣṭakṛt, colui che rende ben compiuto il sacrificio, perché senza l’ultima porzione anche il rito più esatto sarebbe esposto alla sua arma.',
+      'Un altro dei suoi nomi è Vāstavya. Vāstu è il luogo, e vāstu è ciò che rimane quando tutto è stato offerto; e il luogo che gli dèi si erano lasciati alle spalle era la terra intera. Il nome vero è Rudra. Chi è costretto a dirlo tocca subito dopo l’acqua.',
+    ],
+    personaggi: [
+      ['Rudra', 'detto Vāstavya, signore del luogo e del residuo'],
+      ['Vāstoṣpati', 'nel Ṛgveda, signore della dimora'],
+      ['Śeṣa', 'il serpente Residuo, detto anche Ananta'],
+    ],
+    versioni: [
+      'Un inno del decimo libro del Ṛgveda conosce già un signore della dimora. Mentre il seme del Padre cade sulla terra gli dèi plasmano Vāstoṣpati, custode dei riti, e un commentatore spiega che il Padre e il custode sono lo stesso Rudra, il quale creò il secondo con una parte di sé.',
+      'R. Calasso accosta al dio del residuo il serpente Śeṣa, il cui nome ha quel significato. Alla fine delle età l’incendio del mondo lascia sulle acque un poco di cenere; la cenere prende la forma di un serpente, e su quel serpente dorme Viṣṇu.',
+    ],
+    luoghi: [
+      passo('Śatapathabrāhmaṇa, I, 6, 2 e I, 7, 3', 'ardore', 'cap. XIII'),
+      passo('Ṛgveda, X, 61', 'asceta', 'cap. IV'),
+    ],
+  },
+
+  rudrakoti: {
+    racconto: [
+      'Dieci milioni di veggenti si erano raccolti in un solo luogo per vedere Rudra. Avevano dominato i sensi e rinunciato a ogni cosa, e una cosa ciascuno la voleva ancora: essere il primo. Il primo a vederlo sarò io, diceva uno; l’ho già visto io, ribatteva un altro. Erano uomini che potevano maledire, e l’ira saliva.',
+      'Il dio ricorse allo yoga. Dove era uno furono dieci milioni, e davanti a ogni veggente vi fu un Rudra intero, volto verso di lui, sicché ciascuno fissò il proprio e pensò che nessuno lo avesse preceduto. Aveva ragione. Nella folla immensa ognuno era solo con il dio, e il primo posto era stato occupato dieci milioni di volte.',
+      'Rudra fu contento della loro devozione, e anche della loro energia, che era terribile. Da oggi, disse, il vostro dharma crescerà. Quel luogo si chiama Rudrakoṭi. In sanscrito koṭi vale dieci milioni, e il nome conserva insieme il numero dei veggenti e quello del dio.',
+    ],
+    personaggi: [
+      ['Rudra', 'il dio che si moltiplica'],
+      ['Nārada', 'veggente che descrive ai Pāṇḍava i luoghi santi'],
+      ['Tilottamā', 'donna divina, per la quale il dio ebbe quattro volti'],
+    ],
+    versioni: [
+      'Il racconto occupa poche righe del terzo libro del Mahābhārata, in un elenco di luoghi santi che Nārada espone ai Pāṇḍava durante l’esilio. Chi si bagna a Rudrakoṭi ottiene il frutto di un sacrificio del cavallo.',
+      'Nel primo libro il dio si moltiplica in misura minore. Quando Tilottamā gli gira intorno per rendergli omaggio, gli bastano quattro volti, uno per ogni direzione dalla quale vuole guardarla.',
+    ],
+    luoghi: [passo('Mahābhārata, III, 80', 'debroy', 'vol. 3'), passo('Mahābhārata, I, 203', 'debroy', 'vol. 2')],
+  },
+
+  'yamuna-nera': {
+    racconto: [
+      'Dopo la morte di Satī Śiva andava per il mondo gettandosi addosso acqua. Kāma lo aveva colpito quando nulla lo difendeva più, e l’acqua gli si asciugava sulla pelle senza calmarlo. Un giorno vide la Yamunā, larga, fresca, e vi si tuffò.',
+      'Il fiume annerì. Vi erano entrati due fuochi, quello del dio e quello che lo bruciava, e le acque presero il colore del kajal, il nerofumo con il quale le donne si scuriscono gli occhi. La Yamunā, che è chiamata anche Kālindī, da allora è scura, e a Prayāga, dove incontra la Gaṅgā, la si riconosce dal colore. Śiva risalì sulla riva: aveva cambiato un fiume, e in lui il fuoco era quello di prima.',
+      'Accadde ancora, molto più tardi. Kāma era stato incenerito e la dea lo aveva reso alla vita, e tornò a tendere l’arco contro il suo uccisore. Il dio possedeva tutto ciò che può dare refrigerio: portava sul capo la falce della luna, il soma che ne gocciola, la Gaṅgā. Si distese in un’acqua piena di ghiaccio, e nulla di tutto questo lo raffreddò.',
+    ],
+    personaggi: [
+      ['Śiva', 'il dio che arde'],
+      ['Kāma', 'il Desiderio'],
+      ['Yamunā', 'fiume detto anche Kālindī'],
+      ['Gaṅgā', 'fiume che scorre sul capo del dio'],
+    ],
+    versioni: [
+      'Il Mahābhārata prescrive al giovane votato alla castità, se il desiderio lo coglie, di entrare nell’acqua e di rimanervi tre giorni. La regola valeva per gli uomini.',
+      'Anche la colpa di avere decapitato Brahmā Śiva tenta di lavarla nei fiumi. La Yamunā e la Kālindī si prosciugano al suo contatto, e quando si immerge nella Sarasvatī la terra trema.',
+    ],
+    luoghi: [
+      passo('Vāmanapurāṇa, VI, 30–31; Skandapurāṇa, VI, 258', 'asceta', 'cap. VIII'),
+      passo('Brahmāṇḍapurāṇa, IV, 30, 65–89', 'asceta', 'cap. VIII'),
+      passo('Mahābhārata, XII, 207', 'debroy', 'vol. 9'),
+    ],
+  },
+
+  arundhati: {
+    racconto: [
+      'Quando il mendicante nudo attraversò la Foresta dei Pini le mogli dei saggi lo seguirono, e una sola rimase in casa. Più tardi, percosso dai mariti, egli bussò a quella porta. Mostrò ad Arundhatī, la sposa di Vasiṣṭha, le piaghe, il sangue, il corpo che aveva già turbato tutte le altre. Ella lo lavò come avrebbe lavato un bambino, e lo chiamò figlio.',
+      'L’ospite le augurò un matrimonio felice e uno sposo che non invecchiasse, e ripartì. I saggi lo maledissero, il suo liṅga cadde e sparì nella terra, il mondo fu al buio. Fu Arundhatī a ricordare: colpito da centinaia di armi, quell’asceta non si era adirato. Era Śiva, disse a Vasiṣṭha, e la donna dei monti che lo accompagnava era Pārvatī; e andarono insieme a curarne le ferite. Mariti e mogli lo avevano o battuto o desiderato, e nessuno aveva pensato a medicarlo.',
+      'Una seconda prova durò dodici anni. I Sette Veggenti erano andati sull’Himālaya a raccogliere frutti e radici, la pioggia mancò, e Arundhatī era sola quando un brahmano le chiese l’elemosina. Le rimaneva una manciata di giuggiole. Cuocile, disse il brahmano. Ella le pose sul fuoco e, mentre cuocevano, ascoltò racconti antichi e divini, sicché dodici anni trascorsero senza che toccasse cibo, e le parvero un giorno.',
+      'Quando i veggenti tornarono, il brahmano era Śiva. Voi avete acquistato meriti sulle montagne, disse loro, e altrettanti ne ha acquistati lei cuocendo giuggiole. Arundhatī chiese una sola cosa, che divenisse santo quel luogo, il cui nome è Badarapācana, La cottura delle giuggiole.',
+    ],
+    personaggi: [
+      ['Arundhatī', 'sposa di Vasiṣṭha'],
+      ['Śiva', 'il mendicante, poi il brahmano'],
+      ['Vasiṣṭha', 'uno dei Sette Veggenti'],
+      ['Śrucāvatī', 'fanciulla che vuole sposare Indra'],
+    ],
+    versioni: [
+      'Nel Mahābhārata è Indra a raccontare la storia delle giuggiole, dopo averla fatta ripetere. In aspetto di Vasiṣṭha aveva chiesto la stessa cosa a Śrucāvatī, una fanciulla che voleva lui per sposo. La legna finì prima della cottura, ed ella mise nel fuoco i propri piedi, con il volto sereno. Ebbe Indra.',
+    ],
+    luoghi: [
+      passo('Śivapurāṇa, Dharmasaṃhitā, 10', 'asceta', 'cap. III'),
+      passo('Mahābhārata, IX, 47', 'debroy', 'vol. 7'),
+    ],
+  },
+
+  'casa-madre': {
+    racconto: [
+      'Menā prese da parte la figlia. Tanta ascesi, le disse, per uno sposo senza famiglia, senza virtù, neppure giovane, che gioca dal mattino alla sera; e adesso vivete qui, della ricchezza di tuo padre. Altrove una donna riceve gli ornamenti dal marito e va ad abitare con lui. Pārvatī ascoltò in silenzio, irata. Poi andò da Śiva, e per amore gli parlò con asprezza: voleva un luogo che non fosse quello.',
+      'Il dio rise. Tua madre ha detto la verità, rispose; dormo nei campi di cremazione, nelle caverne, nei boschi, e vi cammino nudo con le mie schiere: quale parte ti offende? Poiché ella insisteva, la portò sul monte Meru. In un altro Purāṇa la portò a Benares, e là Pārvatī smise di pensare ai genitori. In un terzo cercò la città più bella del mondo, trovò ancora Benares, e lei ne fu scontenta. Va’ pure, le disse Śiva ridendo; io da qui non mi muoverò.',
+      'La stessa richiesta gli era venuta un tempo da Satī. Vivevano sul Mandara, si avvicinava la stagione calda, e lei gli chiese un riparo dal vento torrido. Non ho mai avuto una casa, disse Śiva, e passarono l’estate all’ombra degli alberi. Poi il cielo si coprì di nuvole viola, i pavoni gridarono, e Satī chiese un tetto. Possiedo una pelle di tigre e qualche serpente, disse il dio. Ella ebbe paura, ira, vergogna, e domandò se avrebbe dunque trascorso le piogge ai piedi di un albero.',
+      'Śiva la fece salire su una nube, molto in alto, dove la pioggia non può cadere perché è ancora sotto. Vi rimasero finché la stagione finì, poi tornarono sul Mandara. Fu quella la casa che le diede.',
+    ],
+    personaggi: [
+      ['Pārvatī', 'la sposa, che vive ancora con i genitori'],
+      ['Menā', 'sua madre'],
+      ['Śiva', 'lo sposo senza casa'],
+      ['Satī', 'la prima sposa, che gli chiese un riparo'],
+    ],
+    versioni: [
+      'Nel Mahābhārata la domanda sui campi di cremazione riceve una risposta che la dea accoglie: Śiva ha percorso di notte tutta la terra in cerca di un luogo puro, e nessuno gli è parso più puro di quello.',
+      'La città alla quale lo sposo non vuole rinunciare è quella degli asceti che lo venerano, ed è questo, secondo W. Doniger, che Pārvatī non approva in Benares.',
+    ],
+    luoghi: [
+      passo('Brahmapurāṇa, 38, 23–40; Skandapurāṇa, II, 2, 12, 22–43', 'asceta', 'cap. VII'),
+      passo('Vāyupurāṇa, II, 30, 29–58', 'asceta', 'cap. VII'),
+      passo('Vāmanapurāṇa, I, 11–30; Śivapurāṇa, II, 2, 22', 'asceta', 'cap. VII'),
+      passo('Mahābhārata, XIII, 128', 'debroy', 'vol. 10'),
+    ],
+  },
+
+  dadi: {
+    racconto: [
+      'Śiva aveva puntato la falce di luna e gli orecchini, Pārvatī le perle e gli ornamenti d’oro. Vinse lei, e quando chiese la posta egli si dichiarò invincibile: giocassero ancora, giocassero quanto le piaceva, e avrebbe riavuto ogni cosa. Pārvatī rise di quell’invincibile che aveva appena perso. Un servitore del dio si offese al posto del padrone e la rimproverò. Era una donna, le disse, e ignorava chi fosse il suo sposo, che aveva incenerito il corpo di Kāma e le foreste dell’Himālaya.',
+      'Un’altra volta Śiva perse anche il perizoma. Aprì allora il terzo occhio su di lei, e gli esseri del suo seguito tremarono. La dea sorrideva. Io non sono la Morte, disse, e non sono Kāma, né il sacrificio di Dakṣa, né le tre città, né Andhaka: a che ti serve quell’occhio? Aveva recitato l’elenco delle sue vittorie. Śiva si alzò e se ne andò, nudo, a cercare una foresta dove non vi fosse nessuno.',
+      'Capitava che vincesse lui, e in quel caso rideva. Hai usato dadi truccati, gli disse un giorno Pārvatī; e poiché egli domandava, sempre ridendo, che cosa vi fosse di irregolare nei suoi dadi, rispose che in lui era irregolare tutto: i nomi, Ugra lo Spaventoso, Vāmadeva il Sinistro, e le forme, la cenere, gli occhi, che erano tre. Tre occhi li avrai anche tu, replicò il dio, e avrai la pelle scura. Pārvatī tacque e si prosternò. Egli le indicò come liberarsi, e al termine di quella pratica fu Kāmākṣī, nel cui sguardo è Kāma.',
+    ],
+    personaggi: [
+      ['Śiva', 'il giocatore che si dichiara invincibile'],
+      ['Pārvatī', 'sua sposa, detta poi Kāmākṣī'],
+    ],
+    versioni: [
+      'In una leggenda popolare Śiva, vinto, si nasconde per la vergogna in un bosco di ketakī. Pārvatī lo raggiunge nell’aspetto di una fanciulla bellissima, ed egli continua le proprie preghiere, finché lo turba un profumo: lei porta su di sé quei fiori. Il dio maledice i fiori.',
+    ],
+    luoghi: [
+      passo('Skandapurāṇa, I, 1, 34', 'asceta', 'cap. VII'),
+      passo('Kāñcīmāhātmya, 23–24', 'asceta', 'cap. VII'),
+      passo('Il bosco di ketakī, leggenda popolare', 'asceta', 'cap. VII'),
+    ],
+  },
+
+  'fanciulla-monti': {
+    racconto: [
+      'Dopo una partita perduta ai dadi Śiva se n’era andato, solo e nudo, nella foresta. A Pārvatī, che lo rimpiangeva, un’amica ricordò in che ordine erano accadute le cose: lo aveva conquistato con anni di ascesi, lo aveva perduto barando al gioco, e doveva chiedergli perdono. La dea pensò a un altro modo.',
+      'Il dio emerse dalla meditazione, vide una fanciulla dei monti, bellissima, tese la mano, e non vi era più nessuno. Vagò, confuso, finché la incontrò di nuovo e volle sapere chi fosse. Cercava marito, rispose lei: uno che sapesse ogni cosa, che fosse libero, che nessuna passione toccasse. Lo hai trovato, disse Śiva. Ella sorrise, perché l’uomo che cercava era molto diverso da chi aveva abbandonato in una foresta la donna che per averlo aveva digiunato. Egli negò. La fanciulla passò allora alle lodi, e lo chiamò signore degli yogin, distruttore del Desiderio, troppo grande perché lei potesse aspirare a tanto; e il distruttore del Desiderio le afferrò il braccio e la pregò di sposarlo. Chiedimi a mio padre, disse lei liberandosi.',
+      'Il padre era l’Himālaya. Per la seconda volta Śiva gli chiese la figlia, e il monte, che gliel’aveva già data, domandò che cosa fosse quel delirio, indegno del signore dell’universo. Sopraggiunse Nārada, il quale rideva, e osservò che accanto alle donne gli uomini divengono ridicoli. Il dio guardò meglio la fanciulla, e rise anche lui.',
+      'Poi partì per un’ascesi più tremenda della precedente. Pārvatī, che era di nuovo nel proprio aspetto, si prosternò, e tornarono a casa insieme.',
+    ],
+    personaggi: [
+      ['Pārvatī', 'la fanciulla dei monti'],
+      ['Śiva', 'lo sposo che non la riconosce'],
+      ['Himālaya', 'padre della dea'],
+      ['Nārada', 'veggente che ride'],
+    ],
+    versioni: [
+      'L’inganno si ripete al contrario nel Kālikāpurāṇa. È Pārvatī a essere lontana, Śiva la cerca e prende per lei Sāvitrī, che non si è travestita; la donna lo rimanda dalla moglie e lo maledice.',
+    ],
+    luoghi: [passo('Skandapurāṇa, I, 1, 35, 1–60', 'asceta', 'cap. VI')],
+  },
+
+  annapurna: {
+    racconto: [
+      'Śiva viveva di elemosine, e di elemosine vivevano la moglie e i figli. Una mattina aveva fumato troppo e non riuscì ad alzarsi per il suo giro, e in casa mancava il cibo. Capitò Nārada, che non capita mai per caso, e si rivolse alla nobile signora con molto rincrescimento: suo marito era per natura un distruttore, e di una famiglia non si sarebbe mai preso cura.',
+      'Pārvatī vi rifletté a lungo, poi radunò i bambini per andarsene. Fu ancora Nārada a consigliarle di mendicare qualcosa prima del viaggio, ed ella passò di porta in porta, e a lei diedero. Era appena tornata con il cibo quando rientrò Śiva, che infine era uscito, con la ciotola vuota.',
+      'La dea gli mise davanti ciò che aveva raccolto, e il mendicante mangiò. Ne fu così felice che l’abbracciò con tutta la sua forza, e la forza era quella di chi dissolve i mondi: i due corpi non si separarono più. Pārvatī che nutre lo sposo si chiama Annapūrṇā, Colma di cibo. Intorno a quella ciotola la famiglia era sul punto di dividersi in due, e invece due erano divenuti uno.',
+    ],
+    personaggi: [
+      ['Śiva', 'il mendicante'],
+      ['Pārvatī', 'sua sposa, detta Annapūrṇā'],
+      ['Nārada', 'veggente che consiglia due volte'],
+    ],
+    versioni: [
+      'Uno di questi litigi ha lasciato una pietra. Śiva aveva chiamato la sposa Kālī, la Nera, e l’alterco scosse il mondo e atterrì gli dèi; dal suolo quel fragore riemerse pietrificato, ed era un liṅga. Gli dèi lo chiamarono Signore delle Liti. Chi lo venera non avrà discordie in casa.',
+      'Nella tradizione di Bhṛṅgin l’unione dei due corpi ha un’origine meno lieta: Pārvatī la ottiene con l’ascesi, per impedire a un devoto di onorare lo sposo senza di lei.',
+    ],
+    luoghi: [
+      passo('Leggenda popolare, in Beswick, 1959, e Thomas, 1958', 'asceta', 'cap. VII'),
+      passo('Skandapurāṇa, V, 2, 18, 31–34', 'asceta', 'cap. VII'),
+    ],
+  },
+
+  'gange-chioma': {
+    racconto: [
+      'Sessantamila figli di re erano cenere sotto la terra. Cercavano il cavallo che il padre, Sagara, aveva destinato al sacrificio, lo avevano trovato accanto a Kapila, e il veggente, offeso, li aveva bruciati con lo sguardo. Sarebbero saliti al cielo quando un’acqua celeste li avesse toccati. Quattro generazioni più tardi Bhagīratha affidò il regno ai ministri e per mille anni divini praticò l’ascesi sull’Himālaya, finché la Gaṅgā gli apparve. Accettava di scendere; ma quando fosse caduta, disse, la terra si sarebbe spezzata. Uno solo, nei tre mondi, poteva riceverla.',
+      'Śiva salì sulla montagna con le sue schiere armate e disse al re di chiamarla. Il fiume si staccò dal cielo con i pesci, i coccodrilli, i vortici, e gli dèi accorsero a guardare. Sulla fronte del dio quella massa d’acqua fu un filo di perle. Subito dopo tornò a essere se stessa: si aprì in tre correnti, qui si torceva, là inciampava, altrove correva come una donna ebbra, vestita di spuma. Toccata la terra, domandò la strada. Bhagīratha le camminò davanti fino alle ceneri dei suoi e poi fino all’oceano, che si riempì. Da allora il re la considerò una figlia.',
+      'Non tutta la Gaṅgā aveva lasciato quella testa. Nel Brahmapurāṇa Śiva cerca di accendere il desiderio della sposa, e Pārvatī continua a fissargli i capelli, dove un’altra è nascosta fra le trecce. Vostro padre è l’amante della Gaṅgā, disse la dea a Skanda e a Gaṇeśa, e non la lascerà mai. Gaṇeśa evitò di affrontarlo. Fece in modo, con un’astuzia, che il padre concedesse una grazia al veggente Gautama, e Gautama chiese il fiume.',
+    ],
+    personaggi: [
+      ['Gaṅgā', 'fiume del cielo'],
+      ['Bhagīratha', 're, discendente di Sagara'],
+      ['Kapila', 'veggente che bruciò i figli di Sagara'],
+      ['Pārvatī', 'sposa gelosa del fiume'],
+      ['Gaṇeśa', 'il figlio che ricorre all’astuzia'],
+      ['Gautama', 'veggente che chiede il fiume'],
+    ],
+    versioni: [
+      'In Bengala la prima moglie è l’altra. Secondo il Bṛhaddharmapurāṇa Satī rinacque in due sorelle, Gaṅgā e Pārvatī; Śiva sposò la prima e la accolse sul capo, e quando gli dèi gli proposero la seconda rispose che aveva già riavuto la sua Satī.',
+      'Una leggenda di Kāñcī rovescia la gelosia in una prova. Pārvatī venerava un liṅga di sabbia, e Śiva sciolse dalla chioma la Gaṅgā perché lo travolgesse; la dea strinse il liṅga al petto e maledisse il fiume, le cui acque si prosciugarono e tornarono pure soltanto dopo una lunga penitenza.',
+    ],
+    luoghi: [
+      passo('Mahābhārata, III, 105–108', 'debroy', 'vol. 3'),
+      passo('Brahmapurāṇa, 74, 8–22; 75, 31–50', 'asceta', 'cap. VII'),
+      passo('Bṛhaddharmapurāṇa, II, 41–53; Kāñcīmāhātmya, 25', 'asceta', 'cap. VII'),
+    ],
+  },
+
+  bhrngin: {
+    racconto: [
+      'Gli dèi e i veggenti salirono al Kailāsa per rendere omaggio a Śiva e a Pārvatī, che sedevano vicini, e come vuole il rito girarono intorno a loro. Bhṛṅgin aveva fatto voto di venerare il dio soltanto. Strinse il proprio giro, passò fra l’uno e l’altra, e lasciò fuori la dea.',
+      'Pārvatī lo maledisse, e la carne e il sangue lo abbandonarono. Era uno scheletro, che non riusciva a reggersi, finché Śiva gli diede una terza gamba e su quelle tre gambe egli si mise a danzare. La dea vide in quella danza la fine della propria maledizione; praticò l’ascesi, e chiese allo sposo di essere unita al suo corpo. Così avvenne: vi fu una sola figura, da un lato uomo, dall’altro donna, e nessuno avrebbe più potuto onorarne una metà sola.',
+      'Bhṛṅgin si fece coleottero. Cercò sulla pelle del dio la linea lungo la quale i due corpi combaciavano, la forò, scavò dentro di essa la propria via e ricominciò a girare intorno alla metà che era Śiva. Pārvatī seguì con gli occhi quel punto nero che entrava e usciva, ammirò una fedeltà così ostinata, e gli concesse il proprio favore.',
+    ],
+    personaggi: [
+      ['Bhṛṅgin', 'devoto del solo Śiva'],
+      ['Pārvatī', 'la dea esclusa dal giro'],
+      ['Śiva', 'il dio che si unisce al corpo della sposa'],
+    ],
+    versioni: [
+      'Nell’Oceano dei fiumi dei racconti i Bhṛṅgin sono molti. Śiva annuncia alla sposa di avere ucciso Andhaka, il figlio cieco nato da lei, e aggiunge che la pelle e le ossa rimaste di lui vivranno nella loro casa come uno di quei servitori.',
+      'W. Doniger sospetta che dietro il nome di Bhṛṅgin si nasconda quello di Bhṛgu, il veggente che in altri racconti sorprende Śiva e Pārvatī uniti, e osserva che la sua danza rovescia quella di Maṅkaṇaka.',
+    ],
+    luoghi: [
+      passo('Leggenda riferita da T. A. Gopinatha Rao, 1916', 'asceta', 'cap. IX'),
+      passo('Kathāsaritsāgara, XVII, 114', 'oceano'),
+    ],
+  },
+
+  ila: {
+    racconto: [
+      'Nella foresta dove Śiva e Pārvatī si amavano ogni cosa era femmina. Per piacere alla sposa il dio stesso aveva preso l’aspetto di una donna, e con lui erano mutati gli animali e gli alberi. Il re Ila, che inseguiva la selvaggina, oltrepassò un confine che nessuno gli aveva indicato. Il suo stallone era una giumenta. Poi il re guardò il proprio corpo.',
+      'Corse a supplicare Śiva, e il dio rise: gli avrebbe concesso qualunque grazia, tranne quella di tornare uomo. Ila si rivolse alla dea. Pārvatī accordò la metà. Per un mese sarebbe stato un uomo, per il mese seguente una donna, e in ciascuno dei due stati avrebbe dimenticato l’altro. Quell’oblio era la parte più clemente del dono.',
+      'Vi furono così due esistenze che si davano il cambio in un solo corpo e non si erano mai incontrate. Quando Ila offrì a Śiva il sacrificio del cavallo, il dio fu soddisfatto e gli restituì la virilità. Era stato un cavallo a portarlo oltre il confine, e un cavallo lo riportava indietro.',
+    ],
+    personaggi: [
+      ['Ila', 're divenuto donna'],
+      ['Pārvatī', 'la dea che concede la metà della grazia'],
+      ['Śiva', 'il dio che ride'],
+      ['Purūravas', 're della stirpe lunare'],
+    ],
+    versioni: [
+      'Altri Purāṇa narrano l’origine del divieto. Alcuni veggenti erano entrati nella foresta mentre Śiva e Pārvatī si abbracciavano; la dea si sciolse dallo sposo e si coprì, essi tornarono sui propri passi, e il dio, per consolarla, decise che ogni maschio entrato in quel luogo sarebbe divenuto una donna. In un testo è lei a volere una foresta propria, chiusa a tutti fuorché a Śiva, ai figli e a Nandin.',
+      'Altrove Ila è dimezzato nello spazio e diviene un kiṃpuruṣa, creatura quasi sempre mezzo uomo e mezzo cavallo, il cui nome è una domanda: «che uomo?».',
+      'Il primo libro del Mahābhārata dice che Purūravas, antenato dei Pāṇḍava, ebbe Ilā per madre e anche per padre.',
+    ],
+    luoghi: [
+      passo('Rāmāyaṇa, VII, 87 e 90', 'asceta', 'cap. IX'),
+      passo('Bhāgavatapurāṇa, IX, 1, 25–36; Brahmapurāṇa, 108, 26–30', 'asceta', 'cap. IX'),
+      passo('Mahābhārata, I, 70', 'debroy', 'vol. 1'),
+    ],
+  },
+
+  'vetala-bhairava': {
+    racconto: [
+      'Pārvatī era lontana, occupata nella sua ascesi, e Śiva, che la cercava, credette di vederla. Era Sāvitrī. La donna lo schernì: avrebbe dovuto chiedere perdono alla moglie, invece di importunare quella di un altro, e poiché si comportava come un mortale avrebbe amato una mortale. Intanto un re riceveva dal dio un frutto diviso in tre, uno spicchio per ciascuna delle sue spose. Ogni regina partorì un terzo di bambino. I tre terzi si unirono, e quel figlio di tre madri fu Candraśekhara, Colui che ha la luna per diadema. Regnò, e sposò Tārāvatī. Nessuno dei due sapeva che in lei era discesa Pārvatī.',
+      'L’asceta Kapota vide Tārāvatī bagnarsi nel fiume e le chiese di salvarlo dal desiderio, promettendole due figli e minacciando di maledirla. La regina gli mandò la sorella Citrāṅgadā, coperta dei propri gioielli, e a Kapota i gioielli bastarono. Scoprì lo scambio più tardi, quando la rivide al fiume. Allora la maledizione venne: poiché si credeva troppo virtuosa, Śiva si sarebbe avvicinato a lei in un aspetto ripugnante, con un cranio in mano, e ne sarebbero nati due figli dal muso di scimmia. Tārāvatī giurò che neppure in sogno sarebbe appartenuta ad altri che allo sposo.',
+      'Il re le costruì una terrazza sul tetto del palazzo, dove egli solo poteva salire. Lassù, trascorso un anno, Tārāvatī rendeva culto a Śiva e pensava al re, e pensando ora all’uno ora all’altro smise di distinguerli. In quel momento il dio arrivò. Disse a Pārvatī di entrare nel corpo della regina, che era il suo, poi si avvicinò, coperto di ossa come un Kāpālika, e fu accolto con gioia. I gemelli nacquero subito. Quando la dea ebbe lasciato quel corpo, Tārāvatī vide due musi di scimmia e uno straniero maleodorante, e pensò di avere tradito. Il tuo voto è intatto, le disse Śiva: sono lui e sono l’altro. Svanì, e la regina riprese a piangere.',
+      'Venne Nārada. Fece sedere Tārāvatī sulle ginocchia del re e ordinò a entrambi di chiudere gli occhi. Li riaprirono, e lui era sul toro, avvolto in una pelle di tigre, lei era la dea, e sapevano ogni cosa. Chiudeteli ancora, disse il veggente; fino alla morte vi serve la conoscenza degli uomini. Così fecero, e si ritrovarono due mortali. I gemelli, ai quali il padre preferiva altri tre figli, scelsero l’ascesi. Śiva andò a cercarli e diede loro da bere l’immortalità: sono Vetāla e Bhairava, i capi delle sue schiere.',
+    ],
+    personaggi: [
+      ['Candraśekhara', 're nato da tre madri, incarnazione di Śiva'],
+      ['Tārāvatī', 'sua sposa, incarnazione di Pārvatī'],
+      ['Kapota', 'asceta che maledice la regina'],
+      ['Citrāṅgadā', 'sorella di Tārāvatī'],
+      ['Nārada', 'veggente che apre e chiude gli occhi agli sposi'],
+      ['Vetāla e Bhairava', 'i gemelli, capi delle schiere di Śiva'],
+    ],
+    versioni: [
+      'Prima dell’arrivo di Nārada il re aveva ragionato da solo. Śiva ama soltanto Pārvatī, e dunque sulla terrazza doveva essere salito un demone travestito da lui. Fu la dea Sarasvatī a smentire quella logica impeccabile.',
+      'In un’altra assenza di Pārvatī il demone Āḍi prende davvero l’aspetto della dea per sorprendere Śiva, e il dio lo riconosce. Davanti a Sāvitrī, che non portava alcuna maschera, si era ingannato.',
+    ],
+    luoghi: [passo('Kālikāpurāṇa, 49–53', 'asceta', 'cap. VI')],
+  },
+
+  'veleno-fiumi': {
+    racconto: [
+      'Gli dèi avevano agitato l’oceano per trarne l’immortalità, e per avidità avevano agitato troppo a lungo. Venne a galla un veleno in fiamme. Corsero da Śiva: avevano cercato di non morire, gli dissero, e la morte era salita dalle acque. Il dio divenne un pavone, e chiuse il veleno nella propria gola.',
+      'Devī lo vide, ne ebbe orrore e scomparve. Era stata salvata insieme al resto del mondo. Rimasto solo, Śiva chiese alla Gaṅgā di portare quella cosa fino all’oceano, e la Gaṅgā si rifiutò, perché sarebbe arsa. Interrogò allora gli altri fiumi, uno dopo l’altro. Accettò la Śiprā, un fiume minore dell’India centrale.',
+      'La Śiprā trasportò il veleno nella foresta di Mahākāla, il Grande Nero, e lo depose sul liṅga del Signore di Kāma. Alcuni asceti vennero, alzarono gli occhi su quella pietra e morirono. Śiva li richiamò in vita; poi volle che lo stesso liṅga donasse la salute a chi lo venerava. Di gola in fiume, di fiume in pietra, il veleno aveva trovato il luogo dove è un rimedio.',
+    ],
+    personaggi: [
+      ['Śiva', 'il dio che trattiene il veleno nella gola'],
+      ['Devī', 'la dea, sua sposa'],
+      ['Gaṅgā', 'fiume che rifiuta'],
+      ['Śiprā', 'fiume che accetta'],
+    ],
+    versioni: [
+      'Dall’oceano agitato, poco prima del veleno, esce anche la cavalla di fuoco, e pure quella è riportata alle acque da un fiume, il solo che accetti un incarico simile.',
+      'Un inno del Ṛgveda conosce già la coppa. L’asceta dai lunghi capelli, vestito di vento, vi beve il veleno insieme a Rudra.',
+    ],
+    luoghi: [passo('Skandapurāṇa, V, 2, 14, 2–30', 'asceta', 'cap. VIII'), passo('Ṛgveda, X, 136', 'rigveda')],
+  },
+
+  kirtimukha: {
+    racconto: [
+      'Jalandhara, figlio dell’oceano e signore dei tre mondi, possedeva l’elefante di Indra, l’ombrello dorato di Varuṇa, il carro di Brahmā con i suoi cigni. Gli mancava la più bella delle donne, che aveva sposato un asceta coperto di cenere e viveva con lui fra gli spettri, e mandò Rāhu a chiederla. Sulla soglia Nandin lasciò passare il messaggero, e Rāhu, abbagliato, si inchinò; la superbia gli era venuta meno. Ripeté tuttavia ciò che gli era stato affidato: le cose eccellenti spettano ai re, e un mendicante ceda la sposa.',
+      'Śiva tacque. Fra le sue sopracciglia scoppiò un tuono, e ne uscì un essere altissimo, magro, dalla pelle ruvida, con il volto di un leone, la lingua inquieta, le chiome ritte e il fuoco negli occhi. Si gettò su Rāhu per mangiarlo. Rāhu corse fuori, fu raggiunto, gridò di essere un brahmano e di rifugiarsi presso il padrone del suo persecutore. A chi cerca rifugio si deve protezione, disse Śiva, e la preda fu lasciata andare.',
+      'L’essere tornò davanti al dio a lamentarsi. La collera che lo aveva generato era già passata, e a lui rimaneva la fame. Gli avevano tolto il cibo dalla bocca: di che cosa si sarebbe nutrito? Delle tue mani e dei tuoi piedi, rispose Śiva. Quello obbedì. Mangiò le mani e i piedi, poi le braccia, le gambe, il tronco, e si fermò quando rimase soltanto la testa.',
+      'Il dio sorrise, lieto di un’obbedienza così letterale. Chiamò quella testa Kīrtimukha, Volto della Gloria, le affidò la propria porta, e stabilì che fosse onorata prima di lui: chi l’avesse trascurata avrebbe pregato invano. Scolpita nella pietra, la si vede accanto all’ingresso dei suoi templi.',
+    ],
+    personaggi: [
+      ['Kīrtimukha', 'Volto della Gloria, custode della porta'],
+      ['Rāhu', 'messaggero di Jalandhara, causa delle eclissi'],
+      ['Jalandhara', 're degli asura'],
+      ['Śiva', 'il dio dalla cui fronte nasce'],
+    ],
+    versioni: [
+      'Anche Rāhu è una testa. Quando gli dèi trassero dall’oceano la bevanda che rende immortali, ne rubò un sorso, e lo decapitarono prima che il liquido gli scendesse oltre la gola. Il corpo morì; la testa vive, e di tanto in tanto torna a divorare la luna e il sole, provocando le eclissi.',
+    ],
+    luoghi: [
+      passo('Śivapurāṇa, II, 5, 19', 'asceta', 'cap. VIII'),
+      [
+        'Śivapurāṇa, II, 5, 19, traduzione di J. L. Shastri',
+        'https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226160.html',
+      ],
+    ],
+  },
+
+  'uomo-leone': {
+    racconto: [
+      'Per uccidere il demone Hiraṇyakaśipu Viṣṇu era divenuto un essere mai visto, metà uomo e metà leone. Il demone morì in un momento. L’Uomo-leone rimase, e la strage per la quale era stato creato gli era parsa breve: infuriava contro ogni cosa, e dal suo corpo uscivano fiamme che avevano già invaso il mondo.',
+      'Gli dèi sapevano a chi rivolgersi. Quando agitammo l’oceano, dissero a Śiva, bevesti il veleno che ci avrebbe ridotti in cenere. Adesso ci brucia colui che era venuto a salvarci, e tu solo puoi spegnerlo. Śiva prese la forma dello śarabha, l’animale a otto zampe che nei versi antichi uccide i leoni.',
+      'Lo śarabha uccise l’Uomo-leone. Cadde un corpo, e con il corpo cadde il furore; Viṣṇu, illuminato, seppe di nuovo chi era. Aveva salvato gli dèi dal demone, e aveva avuto bisogno che qualcuno lo salvasse da ciò che era divenuto per farlo.',
+    ],
+    personaggi: [
+      ['Viṣṇu', 'nella forma dell’Uomo-leone'],
+      ['Hiraṇyakaśipu', 're dei demoni'],
+      ['Śiva', 'nella forma dello śarabha'],
+      ['Aṣṭāvakra', 'veggente che nomina lo śarabha in una gara'],
+    ],
+    versioni: [
+      'Uno śarabha può divenire a sua volta di troppo. Nel Kālikāpurāṇa, dopo che ha ucciso il cinghiale nel quale Viṣṇu era rimasto prigioniero, gli dèi hanno paura anche di lui e pregano Śiva di lasciare quell’aspetto. Il dio smembra il proprio corpo di animale. Dal tronco si alza un Kāpālika, un asceta che porta il cranio.',
+      'Che lo śarabha uccida il leone lo dice Aṣṭāvakra nel Mahābhārata, durante la gara di sapienza in cui ogni numero deve ricevere il suo elenco. Arrivato all’otto, il veggente bambino nomina subito quelle zampe.',
+    ],
+    luoghi: [
+      passo('Śivapurāṇa, III, 10, 34–37; Liṅgapurāṇa, I, 95–96', 'asceta', 'cap. VIII'),
+      passo('Kālikāpurāṇa, 36, 1–11', 'asceta', 'cap. VIII'),
+      passo('Mahābhārata, III, 134', 'debroy', 'vol. 3'),
+    ],
+  },
+
+  'bhrgu-porta': {
+    racconto: [
+      'Durante un lungo sacrificio sul monte Mandara i veggenti si chiesero quale fra gli dèi dovessero venerare i brahmani. Alcuni dicevano Rudra, altri Brahmā, altri il sole, altri Viṣṇu. Manu suggerì una misura: il dio nel quale la bontà fosse pura, senza passione e senza tenebra. Mandarono Bhṛgu a verificare.',
+      'Bhṛgu arrivò sul Kailāsa per la via del vento. Alla porta era Nandin, con il tridente: il suo signore era con la dea, e chi teneva alla vita tornasse indietro. Il veggente aspettò molti giorni, poi parlò ad alta voce davanti a quella porta. Un dio ebbro di una donna, incapace di riconoscere un brahmano, avrebbe avuto la forma di ciò che lo occupava, il liṅga nella yoni; gli sarebbero stati offerti gli avanzi, e avrebbe avuto per devoti eretici coperti di ossa e di cenere.',
+      'Śiva uscì per ucciderlo. Pārvatī, che conosceva le convenienze, gli si prosternò davanti a mani giunte, ed egli si fermò, con il terzo occhio che ardeva come milioni di soli. Bhṛgu gli fece notare che quell’occhio guardava in basso, verso i suoi piedi, e se ne andò ridendo. Brahmā, al quale si presentò subito dopo, non si alzò dal loto e non gli rivolse parola. Nessuno ti venererà, gli disse il veggente, e così è stato.',
+      'Viṣṇu dormiva sul serpente, i piedi fra le mani di Lakṣmī. Bhṛgu gli calò il tallone sul petto. Il dio si svegliò, prese quel piede fra le mani, lo accarezzò, e si disse fortunato: la polvere di un brahmano lo aveva toccato. Il veggente pianse di gioia. La bontà senza mescolanza era quella di colui che si era lasciato calpestare.',
+    ],
+    personaggi: [
+      ['Bhṛgu', 'veggente che giudica gli dèi'],
+      ['Nandin', 'custode della porta'],
+      ['Śiva', 'colui che lo fa attendere'],
+      ['Brahmā', 'colui che tace'],
+      ['Viṣṇu', 'colui che gli accarezza il piede'],
+      ['Lakṣmī', 'sposa di Viṣṇu'],
+    ],
+    versioni: [
+      'Il racconto è nel Padmapurāṇa, testo devoto a Viṣṇu, e per i devoti di Śiva l’oltraggio è un onore. In una versione trascritta nel Seicento il veggente, dopo avere maledetto il dio, stabilisce che sarà benedetto chi ne venera il liṅga unito alla yoni.',
+      'L’abate Dubois raccolse in India meridionale una variante nella quale gli dèi trovano Śiva ubriaco, e alcuni ridono, altri lo coprono di ingiurie. Quando le guardie gli riferiscono l’accaduto il dio e la dea muoiono di vergogna, abbracciati, e chiedono che proprio quella figura sia venerata.',
+    ],
+    luoghi: [
+      passo('Padmapurāṇa, VI, 282', 'hindu', 'n. 40'),
+      passo('J.-A. Dubois, sul liṅga e la yoni', 'asceta', 'cap. IX'),
+    ],
+  },
+
+  'gauri-devota': {
+    racconto: [
+      'Gaurī, figlia di un brahmano, venerava Śiva, e i genitori la diedero a un devoto di Viṣṇu. Nella nuova casa i segni che portava sul corpo bastarono a farla odiare, e un giorno in cui tutta la famiglia partì per un matrimonio nessuno le disse di venire.',
+      'Bussò un vecchio, coperto di cenere, il collo carico di rosari. Gaurī gli diede da mangiare. Finito il pasto l’ospite era un giovane, e bellissimo: i rosari erano divenuti collane, la cenere pasta di sandalo. In quel momento si udì la voce dei suoceri che tornavano. Una sposa lasciata sola, uno sconosciuto ornato come per una festa: nessuna spiegazione sarebbe servita. Quando la porta si aprì, accanto a Gaurī vi era un neonato.',
+      'Aveva un segno di cenere sulla fronte, e la suocera vide quello. La cacciò di casa, gridandole di andare dal suo dio che danza fra i roghi vestito di ossa. Gaurī uscì con il bambino in braccio, pensando a Śiva, e le sue braccia furono vuote. Dal cielo scendeva qualcuno sul dorso di un toro. Ella alzò il volto, e il volto era quello di Pārvatī.',
+    ],
+    personaggi: [
+      ['Gaurī', 'la giovane sposa'],
+      ['Śiva', 'il vecchio, il giovane, il neonato'],
+      ['Menā', 'madre di Pārvatī'],
+    ],
+    versioni: [
+      'Sull’Himālaya Śiva si era già trasformato per una suocera. Menā rifiutava un genero nudo e coperto di cenere, e giurava che avrebbe ceduto la figlia soltanto a uno sposo di bell’aspetto: egli le comparve allora sulla soglia splendido e carico di ornamenti, con tutti gli dèi al seguito.',
+    ],
+    luoghi: [passo('Leggenda tamil, in R. Dessigane e altri, 1960, e W. Taylor, 1835', 'asceta', 'cap. VII')],
+  },
+
+  'devoti-prova': {
+    racconto: [
+      'Sul monte Arbuda viveva con la moglie il cacciatore Āhuka, e la loro casa era troppo piccola per tre. Āhuka lo disse con rammarico all’asceta che gli chiedeva un letto per quella notte. La donna gli ricordò la legge, che vieta di mandare via un ospite, e si offrì di dormire fuori. Questo gli parve indecoroso, come gli pareva empio scacciare l’asceta, e uscì lui, con le armi. Al mattino le belve lo avevano divorato.',
+      'La donna consolò l’ospite, che era sconvolto, e fece preparare il rogo per seguire il marito. Allora Śiva si mostrò. Sarebbero rinati, promise, lui come Nala, re dei Niṣadha, e lei come Damayantī; quanto all’asceta, sarebbe stato un cigno e li avrebbe condotti l’uno all’altra. Per avere ceduto il proprio posto in una casa troppo piccola Āhuka avrebbe avuto un regno.',
+      'Il re Bhadrāyu era nel folto di un’altra foresta con la regina quando udì gridare. Un brahmano e sua moglie fuggivano davanti a una tigre. Il re scagliò le sue frecce, che non la fermarono, e la donna fu presa. A che valgono le tue armi, gli disse il brahmano, se non proteggono chi invoca aiuto? Il re offrì il regno, offrì il proprio corpo, e l’altro volle la regina. Fra due colpe, cedere la propria sposa e non avere difeso quella altrui, Bhadrāyu giudicò più grave la seconda. La consegnò versando l’acqua, come si fa per un dono, e accese un fuoco per sé.',
+      'Il fuoco non ebbe nessuno. Il brahmano era Śiva, la donna rapita Pārvatī, e la tigre, che nessuna freccia aveva ferito, era un’illusione.',
+    ],
+    personaggi: [
+      ['Āhuka', 'cacciatore devoto di Śiva'],
+      ['Nala e Damayantī', 'sovrani nei quali Āhuka e la moglie rinascono'],
+      ['Bhadrāyu', 're devoto di Śiva'],
+      ['Śiva', 'l’asceta, poi il brahmano'],
+      ['Pārvatī', 'la moglie del brahmano'],
+    ],
+    versioni: [
+      'Nell’India del Sud la richiesta non è seguita da alcun rogo. Un brahmano che donava ogni cosa agli yogin riceve la visita di un devoto dall’aria dissoluta, che gli chiede la moglie. Gliela consegna, tiene a distanza i parenti indignati, accompagna i due fino alla foresta, e là vede lo yogin salire sul dorso di un toro.',
+    ],
+    luoghi: [
+      passo('Śivapurāṇa, III, 27–28', 'asceta', 'cap. VI'),
+      [
+        'Śivapurāṇa, III, 28, traduzione di J. L. Shastri',
+        'https://www.wisdomlib.org/hinduism/book/shiva-purana-english/d/doc226424.html',
+      ],
+      passo('Leggenda dell’India del Sud, in Ayyar, 1936', 'asceta', 'cap. VI'),
+    ],
+  },
 });

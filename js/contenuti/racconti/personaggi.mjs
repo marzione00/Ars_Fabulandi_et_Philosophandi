@@ -54,4 +54,7 @@ export const PERSONAGGI = traduci({
     chi: 'Figlio di Droṇa, il maestro d’armi, che compie la strage notturna del Mahābhārata.',
   },
   vyasa: {nome: 'Vyāsa', chi: 'Veggente, autore e personaggio del Mahābhārata.'},
+  ganga: {nome: 'Gaṅgā', chi: 'Fiume del cielo e della terra, che scorre fra i capelli di Śiva.'},
+  himalaya: {nome: 'Himālaya', chi: 'Re dei monti, padre di Pārvatī.'},
+  mena: {nome: 'Menā', chi: 'Sposa dell’Himālaya e madre di Pārvatī, che avrebbe voluto un altro genero.'},
 });

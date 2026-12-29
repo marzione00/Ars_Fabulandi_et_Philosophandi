@@ -2,7 +2,7 @@
 
 [English edition](https://marzione00.github.io/Vinyasa_Vidya/en/) · [Italian edition](https://marzione00.github.io/Vinyasa_Vidya/) · [README italiano](README.md)
 
-A bilingual archive of Indian and yogic history, philology, mythology and philosophy. Its lexicon contains 222 entries. The chronology compares 213 āsana names across the classified sources. Sixty-one stories, arranged by cycles, follow names and characters through the literary sources.
+A bilingual archive of Indian and yogic history, philology, mythology and philosophy. Its lexicon contains 222 entries. The chronology compares 213 āsana names across the classified sources. Eighty stories, arranged by cycles, follow names and characters through the literary sources.
 
 The biomechanics section compares 30 theoretical cases with published research. It retains only aggregate values and discusses estimates, measurements and limitations separately. The archive offers no practice instructions or individual assessments.
 
