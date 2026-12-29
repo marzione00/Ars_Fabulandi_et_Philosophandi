@@ -2,7 +2,8 @@ import {$} from './interfaccia/dom.mjs';
 import {caricaRepertorio} from './nucleo/repertorio.mjs';
 import {avviaTema} from './interfaccia/tema.mjs';
 import {caricaForze} from './pagine/forze.mjs';
-import {destinazione, sezioneDi} from './pagine/instradamento.mjs';
+import {avvertenzeAccettate, soglia} from './interfaccia/soglia.mjs';
+import {destinazione, riguardaYoga, sezioneDi} from './pagine/instradamento.mjs';
 
 export async function avvia(guasto) {
   const lingua = /** @type {HTMLAnchorElement} */ ($('lingua'));
@@ -18,7 +19,8 @@ export async function avvia(guasto) {
         id = 'home';
         history.replaceState(null, '', '#home');
       }
-      let contenuto = destinazione(id)();
+      const chiusa = riguardaYoga(id) && !avvertenzeAccettate();
+      let contenuto = chiusa ? soglia(mostra) : destinazione(id)();
       if (contenuto instanceof Promise) {
         contenuto = await contenuto;
         if (questa !== richiesta) return; // another page has been asked for meanwhile

@@ -66,9 +66,7 @@
 * {
   box-sizing: border-box;
 }
-[hidden],
-:root[data-avvertenze] #soglia,
-:root:not([data-avvertenze]) #salta {
+[hidden] {
   display: none !important;
 }
 body {
@@ -235,6 +233,9 @@ nav {
   margin: clamp(1.5rem, 5vw, 4rem) auto;
   width: min(91%, 820px);
   border-top: 3px solid var(--gold);
+}
+#soglia {
+  width: min(100%, 820px);
 }
 #modulo-soglia {
   border-top: 1px solid var(--line);

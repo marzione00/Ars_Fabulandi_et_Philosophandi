@@ -45,6 +45,8 @@ export function sezioneDi(id) {
   if (/^(mappa|lezione-|asana-|repertorio$|forze$)/.test(id)) return 'india';
   return id.startsWith('personaggio-') ? 'miti' : id;
 }
+/** The pages about yoga and the āsanas, which open after the disclaimer (js/interfaccia/soglia.mjs). */
+export const riguardaYoga = id => /^(repertorio$|forze$|asana-|dialogo-nomi$|lezione-(?!mitologia$))/.test(id);
 /** The function that builds a page: its elements, or a promise of them if its text has yet to be loaded. */
 export function destinazione(id) {
   if (pagine.has(id)) return pagine.get(id);

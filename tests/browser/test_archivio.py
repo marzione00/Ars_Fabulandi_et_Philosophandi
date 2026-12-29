@@ -11,16 +11,22 @@ ROOT = Path(__file__).resolve().parents[2]
 
 @pytest.mark.parametrize('lang', ['', 'en/'])
 def test_soglia(nuova_visita, lang):
+    """The pages about yoga open after the declaration, which lasts for the visit even if the browser cannot keep it."""
     v = nuova_visita(accettate=False)
     p = v.p
     p.add_init_script("Object.defineProperty(window,'localStorage',{get(){throw Error('disabled')}})")
     p.goto(v.sito + lang + '#sequenza=legacy')
+    expect(p.locator('.choices a[href="#india"]')).to_be_visible()
+    assert p.url.endswith('#home')
+    p.locator('.choices a[href="#india"]').click()
+    p.locator('main a[href="#repertorio"]').click()
+    expect(p.locator('#soglia h1')).to_be_focused()
+    expect(p.locator('#menu [aria-current]')).to_have_text('India')
+    expect(p.get_by_role('searchbox')).to_have_count(0)
     p.locator('#soglia summary').click()
     expect(p.locator('#testo-avvertenze h2')).to_have_count(10)
     expect(p.locator('#testo-avvertenze p').first).to_be_visible()
     p.locator('#soglia summary').click()
-    assert p.url.endswith('#home')
-    assert not p.evaluate("performance.getEntriesByType('resource').some(r=>r.name.includes('/dati/'))")
     submit = p.locator('#modulo-soglia button')
     expect(submit).to_be_disabled()
     declarations = p.get_by_role('checkbox')
@@ -34,17 +40,39 @@ def test_soglia(nuova_visita, lang):
     declarations.first.check()
     submit.click()
     expect(p.locator('main h1')).to_be_focused()
-    expect(p.locator('#soglia')).to_be_hidden()
+    expect(p.get_by_role('searchbox')).to_be_visible()
+    expect(p.locator('#soglia')).to_have_count(0)
+    p.locator('.gallery a').first.click()
+    expect(p.locator('#soglia')).to_have_count(0)
+    assert p.url.split('#')[1].startswith('asana-')
     p.locator('#theme').click()
     expect(p.locator('html')).to_have_attribute('data-theme', 'chiaro')
+
+
+def test_pagine_libere(nuova_visita):
+    """Myths, tales and philosophy ask for nothing; yoga does, at any address, and lets the reader go back."""
+    v = nuova_visita(accettate=False)
+    libere = 'home india grecia confronti dialoghi miti mappa mappa-siva mito-kicaka lezione-mitologia fonti avvertenze'
+    for id in libere.split():
+        p = v.vai(id)
+        p.wait_for_selector(f"body[data-pronto='{id}']")
+        expect(p.locator('#soglia')).to_have_count(0)
+    chiuse = 'repertorio forze asana-garudasana lezione-storia lezione-filosofia lezione-nomi lezione-cronologia'
+    for id in (chiuse + ' lezione-nomi-antichi dialogo-nomi').split():
+        p = v.vai(id)
+        p.wait_for_selector(f"body[data-pronto='{id}']")
+        expect(p.locator('main > *')).to_have_count(1)
+        expect(p.locator('#soglia')).to_be_visible()
+    p.locator('#modulo-soglia a[href="#home"]').click()
+    expect(p.locator('.choices')).to_have_count(3)
 
 
 @pytest.mark.parametrize('lang', ['', 'en/'])
 def test_versione_avvertenze(nuova_visita, lang):
     v = nuova_visita(accettate=False, viewport={'width': 320, 'height': 810})
     p = v.p
-    p.goto(v.sito + lang + '#avvertenze')
-    p.evaluate("""localStorage.setItem('ars-fabulandi-avvertenze', JSON.stringify({versione: '2026-12-29-cultura'}))""")
+    p.goto(v.sito + lang + '#forze')
+    p.evaluate("""localStorage.setItem('ars-fabulandi-avvertenze', JSON.stringify({versione: '2026-12-29-ars'}))""")
     p.reload()
     expect(p.locator('#soglia')).to_be_visible()
     p.locator('#soglia summary').click()
@@ -54,11 +82,13 @@ def test_versione_avvertenze(nuova_visita, lang):
     for box in p.get_by_role('checkbox').all():
         box.check()
     p.locator('#modulo-soglia button').click()
-    expect(p.locator('main h1')).to_be_visible()
-    assert p.locator('main').inner_text().strip().endswith(testo)
+    expect(p.locator('#soglia')).to_have_count(0)
     p.reload()
-    expect(p.locator('main h2')).to_have_count(10)
-    expect(p.locator('#soglia')).to_be_hidden()
+    expect(p.locator('main h1')).to_be_visible()
+    expect(p.locator('#soglia')).to_have_count(0)
+    p.goto(v.sito + lang + '#avvertenze')
+    p.wait_for_selector("body[data-pronto='avvertenze']")
+    assert p.locator('main').inner_text().strip().endswith(testo)
 
 
 def test_indirizzi_e_lingua(visita):

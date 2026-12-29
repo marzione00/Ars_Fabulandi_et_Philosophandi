@@ -16,7 +16,7 @@ from playwright.sync_api import sync_playwright
 
 RADICE = Path(__file__).resolve().parents[2]
 VERSIONE = re.search(r'data-versione="([^"]+)"', (RADICE / 'index.html').read_text(encoding='utf8'))[1]
-# The visitors of the tests have accepted the disclaimer, except those of test_soglia.py.
+# The visitors of the tests have accepted the disclaimer of the pages about yoga, except those who ask for accettate=False.
 ACCETTATE = f'try {{ localStorage.setItem(\'ars-fabulandi-avvertenze\', \'{{"versione":"{VERSIONE}"}}\') }} catch {{}}'
 
 

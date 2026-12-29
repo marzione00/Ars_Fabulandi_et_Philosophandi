@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="it" data-versione="2026-12-29-ars">
+<html lang="it" data-versione="2026-12-29-yoga">
 <head>
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
@@ -39,10 +39,11 @@
 </header>
 <noscript><p>La consultazione dell’archivio richiede JavaScript.</p></noscript>
 <section id="guasto" role="alert" hidden><p>Impossibile caricare l’archivio. Verifica la connessione e riprova.</p><button type="button" id="riprova">Ricarica</button></section>
-<section id="soglia" class="wrap">
-<p class="k">Mitologia e filosofia comparate</p>
-<h1 id="h-soglia">Prima di entrare</h1>
-<p class="ask">L’accesso al sito è subordinato alla lettura e all’accettazione delle avvertenze, delle quali si riassumono i punti essenziali.</p>
+<template id="soglia-yoga">
+<section id="soglia">
+<p class="k"><a href="#india">India</a> / <span>Lo yoga</span></p>
+<h1>Prima di proseguire</h1>
+<p class="ask">Le pagine dedicate allo yoga si aprono dopo la lettura e l’accettazione delle avvertenze, delle quali si riassumono i punti essenziali. Il resto del sito si legge liberamente.</p>
 <ul>
   <li><strong>L’autore non è un maestro di yoga.</strong> Il sito è un’opera divulgativa e gratuita, redatta al di fuori di ogni attività di insegnamento, sanitaria o sportiva, e non instaura con l’utente alcun rapporto di istruzione, consulenza o affidamento.</li>
   <li><strong>I calcoli sono teorici.</strong> Forze e momenti descrivono un corpo medio e immobile, possono discostarsi dalla realtà e non consentono di stabilire se una posizione sia sicura.</li>
@@ -53,10 +54,11 @@
 <form id="modulo-soglia">
   <label><input type="checkbox" required> <span>Dichiaro di avere letto e compreso le avvertenze, e di essere consapevole che l’autore non è un maestro di yoga e che i calcoli sono privi di valore medico e prescrittivo.</span></label>
   <label><input type="checkbox" required> <span>Dichiaro di conoscere i rischi della pratica e di assumerli, e approvo specificamente le clausole 5 (Salute e pratica), 6 (Assunzione del rischio) e 7 (Limitazione di responsabilità).</span></label>
-  <p class="note">Premendo il pulsante dichiaro inoltre di essere maggiorenne, oppure di consultare il sito sotto la sorveglianza di chi esercita la responsabilità genitoriale. La dichiarazione è conservata soltanto in questo browser. Chi non intende renderla è pregato di chiudere la pagina.</p>
+  <p class="note">Premendo il pulsante dichiaro inoltre di essere maggiorenne, oppure di consultare il sito sotto la sorveglianza di chi esercita la responsabilità genitoriale. La dichiarazione è conservata soltanto in questo browser. Chi non intende renderla può tornare all’<a href="#home">indice</a>, poiché le altre pagine del sito non la richiedono.</p>
   <button class="primary" type="submit" disabled>Ho compreso e accetto</button>
 </form>
 </section>
+</template>
 <div id="archivio" hidden>
 <main id="pagina" class="wrap" tabindex="-1"></main>
 <footer class="signature"><div>
@@ -75,7 +77,7 @@
 <h2>6. Assunzione del rischio</h2><p>Chi pratica lo yoga lo fa per propria libera scelta e a proprio rischio, dopo avere valutato autonomamente la propria idoneità, l’ambiente e le attrezzature.</p>
 <h2>7. Limitazione di responsabilità</h2><p>Nei limiti massimi consentiti dalla legge applicabile, l’autore non assume alcuna responsabilità per infortuni, lesioni, danni alla salute, danni a persone o cose, diretti o indiretti, né per qualsiasi altra conseguenza derivante dall’uso, dall’uso improprio o dall’impossibilità di usare il Sito e i suoi contenuti. Resta ferma la responsabilità che per legge non può essere esclusa o limitata, in particolare per dolo o colpa grave ai sensi dell’articolo 1229 del codice civile, e restano impregiudicati i diritti inderogabili riconosciuti ai consumatori.</p>
 <h2>8. Assenza di garanzie e fonti di terzi</h2><p>Il Sito è fornito nello stato in cui si trova, senza garanzia espressa o implicita di esattezza, completezza, aggiornamento, continuità o idoneità a uno scopo particolare. Le opere citate e i siti collegati appartengono ai rispettivi titolari. Il collegamento non implica approvazione, e l’autore non risponde dei loro contenuti.</p>
-<h2>9. Dichiarazione di accesso</h2><p>L’accesso alle pagine del Sito è subordinato alla dichiarazione, resa mediante la selezione delle apposite caselle e la pressione del relativo pulsante, di avere letto e compreso le presenti avvertenze e di accettarle. La dichiarazione attesta la conoscenza della natura dei contenuti, della qualità dell’autore e dei rischi della pratica. È resa senza corrispettivo e non fa sorgere alcuna obbligazione a carico dell’autore. La versione accettata e la data sono conservate soltanto nel browser dell’utente, e la dichiarazione è richiesta nuovamente quando le avvertenze sono modificate.</p>
+<h2>9. Dichiarazione di accesso</h2><p>L’accesso alle pagine del Sito dedicate allo yoga e agli āsana è subordinato alla dichiarazione, resa mediante la selezione delle apposite caselle e la pressione del relativo pulsante, di avere letto e compreso le presenti avvertenze e di accettarle. La dichiarazione attesta la conoscenza della natura dei contenuti, della qualità dell’autore e dei rischi della pratica. È resa senza corrispettivo e non fa sorgere alcuna obbligazione a carico dell’autore. La versione accettata e la data sono conservate soltanto nel browser dell’utente, e la dichiarazione è richiesta nuovamente quando le avvertenze sono modificate.</p>
 <h2>10. Disposizioni finali</h2><p>L’autore può modificare i contenuti e le presenti avvertenze in qualsiasi momento, con effetto dalla pubblicazione. L’eventuale invalidità di una clausola lascia impregiudicata la validità delle altre. Le avvertenze sono regolate dalla legge italiana, salve le norme inderogabili di maggiore tutela. In caso di divergenza fra le versioni linguistiche prevale quella italiana.</p>
 <p class="note">Versione del 29 dicembre 2026.</p>
 <p class="note">Il sito conserva nel browser il tema, la data e la versione delle avvertenze accettate. Non richiede un account e non usa strumenti di analisi del traffico. L’hosting è fornito da GitHub Pages.</p>

@@ -6,3 +6,10 @@ export function ricorda(chiave, valore) {
     /* Session only. */
   }
 }
+export function ricordato(chiave) {
+  try {
+    return JSON.parse(localStorage.getItem(`${CHIAVE}-${chiave}`));
+  } catch {
+    return null; // storage not available, or damaged
+  }
+}

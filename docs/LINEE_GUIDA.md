@@ -99,7 +99,7 @@ I simboli delle tradizioni sono piccole scene isometriche, scritte da `tools/sim
 
 ## Architettura e sicurezza
 
-`js/avvio.mjs` gestisce l’accesso e il recupero da errori. `js/vista.mjs` collega la navigazione alle pagine. Il nucleo gestisce i dati, i contenuti raccolgono le fonti e le pagine compongono nodi DOM. Il testo resta testo anche quando proviene dal campo di ricerca. Il browser carica le risorse del sito dalla stessa origine. Le fonti esterne si aprono solo su richiesta del lettore.
+`js/avvio.mjs` gestisce l’avvio e il recupero da errori. Le pagine sullo yoga e sugli āsana, riconosciute da `riguardaYoga` in `js/pagine/instradamento.mjs`, si aprono dopo l’accettazione delle avvertenze (`js/interfaccia/soglia.mjs`); tutte le altre sono libere. `js/vista.mjs` collega la navigazione alle pagine. Il nucleo gestisce i dati, i contenuti raccolgono le fonti e le pagine compongono nodi DOM. Il testo resta testo anche quando proviene dal campo di ricerca. Il browser carica le risorse del sito dalla stessa origine. Le fonti esterne si aprono solo su richiesta del lettore.
 
 La pubblicazione genera una cartella dedicata con una sola versione di codice, risorse e dizionari. I controlli sul pacchetto verificano anche la sostituzione di una pubblicazione esistente.
 
