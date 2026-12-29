@@ -115,4 +115,63 @@ export const RACCONTI = traduci({
       passo('Mahābhārata, VIII, 66–67: la ruota', 'debroy'),
     ],
   },
+
+  ekalavya: {
+    racconto: [
+      'Droṇa insegnava l’arco ai principi. Ekalavya era figlio di un capo dei niṣāda, gente dei boschi, e quando venne a chiedere di essere ammesso il maestro lo guardò, guardò gli altri allievi, e disse di no. Il ragazzo gli toccò i piedi con la fronte. Tornò nella foresta, plasmò con l’argilla un Droṇa seduto, gli rese omaggio come a un padre, e cominciò a tirare davanti a lui.',
+      'I principi uscirono un giorno a caccia, e il loro cane si allontanò. Trovò un uomo scuro, sporco di fango, vestito di una pelle, e abbaiò. Tornò indietro con la bocca aperta e muta: vi erano entrate sette frecce, una accanto all’altra, senza ferirlo, nel tempo di un solo latrato. I principi osservarono il lavoro, e provarono vergogna. Cercarono l’arciere, e lo trovarono che tirava, tirava, senza guardarli. Chi sei? Il figlio di Hiraṇyadhanus. Il mio maestro è Droṇa.',
+      'Arjuna non dormì. Mi avevate promesso, disse al maestro quando furono soli, che nessuno dei vostri allievi sarebbe stato mio pari. Droṇa rifletté un istante, lo prese con sé e andò nella foresta. Ekalavya gli corse incontro, si gettò a terra, poi rimase in piedi con le mani giunte. Se sei mio allievo, disse Droṇa, mi devi un compenso. Il ragazzo fu felice. Che cosa posso darvi? Non esiste niente che io neghi al maestro.',
+      'Il pollice della mano destra. Ekalavya, con lo stesso viso contento, lo tagliò e glielo porse. Riprese poi ad allenarsi con le altre dita, e si accorse che non era più così veloce. Ad Arjuna passò la febbre. La parola del maestro era salva. Della statua non si sa altro; doveva trovarsi lì accanto, seduta, con le mani intere.',
+    ],
+    personaggi: [
+      ['Ekalavya', 'l’allievo respinto'],
+      ['Droṇa', 'il maestro d’armi, e la sua statua'],
+      ['Arjuna', 'l’allievo prediletto'],
+    ],
+    versioni: [
+      'Il poema non commenta, salvo l’aggettivo terribile riferito alle parole di Droṇa. Più avanti, durante la guerra, Kṛṣṇa confiderà ad Arjuna di avere poi ucciso quel ragazzo, perché con il pollice nessuno avrebbe potuto vincerlo.',
+      'Nell’India contemporanea Ekalavya è divenuto il patrono di quanti furono esclusi dalle scuole per la nascita. Presso alcuni popoli delle foreste si dice che gli arcieri tendano ancora la corda con due dita, senza il pollice.',
+    ],
+    luoghi: [passo('Mahābhārata, I, 123', 'debroy')],
+  },
+
+  lago: {
+    racconto: [
+      'Un cervo era fuggito portando fra le corna i legni con cui un brahmano accendeva il fuoco. I cinque Pāṇḍava, al dodicesimo anno di esilio, lo inseguirono fino a sera, e lo perdettero. Sedettero sotto un albero, sfiniti dalla sete. Da un ramo Nakula vide degli uccelli acquatici. Va’ a prendere dell’acqua, gli disse Yudhiṣṭhira. Era un lago limpido, con molte gru. Quando si chinò udì una voce: il lago è mio, prima rispondi alle mie domande. Nakula bevve, e cadde.',
+      'Sahadeva andò a cercare il gemello, lo vide a terra, pianse, udì la voce e bevve. Arjuna rispose con le frecce, che riempirono il cielo senza trovare nessuno. Bhīma pensò che prima avrebbe bevuto, e poi avrebbe combattuto. Alla fine si alzò Yudhiṣṭhira. Trovò i quattro fratelli stesi sulla riva, senza ferite, con il viso sereno. Entrò nell’acqua. Sono una gru, disse la voce, e se non rispondi sarai il quinto. Non è opera di una gru, osservò il re. Allora si mostrò uno yakṣa alto come una palma, con gli occhi storti.',
+      'Chi fa sorgere il sole? Il brahman. Che cosa è più pesante della terra? La madre. E più alto del cielo? Il padre. Più rapido del vento? La mente. Più numeroso degli uomini? I pensieri che li affliggono. Chi dorme senza chiudere gli occhi? Il pesce. Che cosa nasce e non si muove? L’uovo. Chi non ha cuore? La pietra. Che cosa cresce correndo? Il fiume. Chi viaggia solo? Il sole. Chi rinasce? La luna. Chi è l’amico di chi muore? Ciò che ha donato. A che cosa si può rinunciare senza dolore? All’ira. Continuarono a lungo, e il re aveva la gola asciutta.',
+      'Hai risposto bene, disse lo yakṣa. Uno dei tuoi fratelli vivrà: scegli. Nakula, disse Yudhiṣṭhira. Come, Nakula? Ti occorrono Bhīma, la cui forza eguaglia quella di diecimila elefanti, e Arjuna, senza il quale perderai la guerra; costui è soltanto un fratellastro. Mio padre ebbe due mogli, rispose il re. Io sono vivo, e sono figlio dell’una. È giusto che viva un figlio dell’altra. Lo yakṣa tacque un poco. Allora vivano tutti. Si alzarono, senza più fame né sete, e domandarono che cosa fosse accaduto. Lo yakṣa era Dharma, suo padre, e anche il cervo.',
+    ],
+    personaggi: [
+      ['Yudhiṣṭhira', 'il maggiore, figlio di Dharma'],
+      ['Nakula', 'il primo a bere, figlio dell’altra madre'],
+      ['Dharma', 'lo yakṣa, la gru e il cervo'],
+    ],
+    versioni: [
+      'La domanda più citata oggi, quale sia la cosa più sorprendente del mondo, manca nell’edizione critica. La risposta della redazione diffusa è che ogni giorno gli esseri muoiono, e quelli che rimangono si credono eterni.',
+      'Gli enigmi scambiati fra i sacerdoti durante il sacrificio del cavallo hanno la stessa forma, e alcune risposte in comune: chi viaggia solo, chi rinasce. Edipo salvò una città risolvendone uno. Qui conta più di tutti l’ultimo, che non è un enigma.',
+    ],
+    luoghi: [passo('Mahābhārata, III, 295–298', 'debroy')],
+  },
+
+  'fine-yadava': {
+    racconto: [
+      'Dopo la guerra Gāndhārī, madre di cento morti, si era rivolta a Kṛṣṇa. Potevi impedirlo, gli disse, e hai guardato; fra trentasei anni anche i tuoi si uccideranno fra loro, e tu morirai solo in un bosco. Kṛṣṇa aveva sorriso un poco. Lo sapevo già, rispose. Trascorsero trentasei anni.',
+      'A Dvārakā, la città sul mare, tre veggenti in visita incontrarono un gruppo di ragazzi eleganti. Avevano vestito Sāmba, un figlio di Kṛṣṇa, da donna, con un ventre finto. È la moglie di uno di noi, dissero: che cosa partorirà? Una mazza di ferro, risposero i veggenti, che distruggerà la vostra stirpe. Il giorno seguente Sāmba la partorì. Il re la fece ridurre in polvere, la polvere fu gettata in mare, e si vietò il vino. Lungo la spiaggia, tempo dopo, cresceva un’erba alta e rigida.',
+      'Di notte una donna nera dai denti bianchi correva ridendo per le case. Il disco di Kṛṣṇa risalì in cielo da solo, i cavalli trascinarono via il carro sulle onde. Andiamo in pellegrinaggio, dissero, e partirono per la riva di Prabhāsa con le mogli, i cuochi, e il vino. Bevvero. Due vecchi soldati si rinfacciarono la guerra: tu hai ucciso chi dormiva; tu hai tagliato la testa a uno che pregava. Una spada uscì dal fodero, volarono i vasi. Quando Kṛṣṇa vide cadere un figlio, si chinò e strappò un ciuffo di quell’erba. In mano gli divenne ferro. Gli altri fecero lo stesso, e ogni filo era una mazza. Nessuno pensò a fuggire. Padri e figli si colpivano, cadevano come insetti nella lampada, ed egli rimase in piedi in mezzo a loro fino alla fine.',
+      'Cercò il fratello, Balarāma. Lo trovò sotto un albero, solo, e dalla bocca gli usciva un serpente bianco con mille teste, che si avviò verso il mare, dove altri serpenti lo aspettavano. Allora Kṛṣṇa camminò nel bosco, si distese a terra, raccolse i sensi. Un cacciatore vide fra le foglie qualcosa che somigliava a un cervo, e tirò. La freccia entrò nella pianta del piede. Si chiamava Jarā, Vecchiaia. Kṛṣṇa lo consolò. Quando Arjuna arrivò per condurre via le donne, l’oceano entrò nella città, una strada dopo l’altra.',
+    ],
+    personaggi: [
+      ['Kṛṣṇa', 'che conosce la fine'],
+      ['Gāndhārī', 'la regina che maledice'],
+      ['Sāmba', 'il ragazzo che partorisce la mazza'],
+      ['Balarāma', 'il fratello, nel quale abita il serpente Ananta'],
+      ['Jarā', 'il cacciatore'],
+    ],
+    versioni: [
+      'Nel Viṣṇupurāṇa un frammento della mazza, che non si era lasciato polverizzare, viene inghiottito da un pesce, e finisce sulla punta della freccia di Jarā. Con quella morte, secondo il computo tradizionale, comincia l’età di Kali.',
+      'Achille muore per una freccia nel tallone, e Baldr per un ramo che nessuno aveva ritenuto degno di un giuramento. L’erba di Prabhāsa somiglia al vischio: una cosa trascurabile, che cresce, e nella quale la fine si è conservata.',
+    ],
+    luoghi: [passo('Mahābhārata, XVI, 2–8', 'debroy'), passo('Mahābhārata, XI, 25: la maledizione', 'debroy')],
+  },
 });

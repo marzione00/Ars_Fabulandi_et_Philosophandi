@@ -29,6 +29,7 @@ export const MITI = traduci([
       'Upakośā, sola, chiude in un baule quattro corteggiatori spalmati di nerofumo e li fa testimoniare davanti al re. Intanto Indradatta entra nel cadavere di Nanda e vi rimane imprigionato.',
     sigle: 'OS 4',
     libro: 'I',
+    esteso: 'upakosa',
   },
   {
     titolo: 'Śivavarman',
@@ -79,6 +80,7 @@ export const MITI = traduci([
       'Mṛgāvatī, incinta, si bagna in una vasca rossa come sangue, e un uccello la rapisce credendola carne. Partorisce Udayana nell’eremo di Jamadagni; un bracciale donato per liberare un serpente la riconduce allo sposo.',
     sigle: 'OS 9',
     libro: 'II',
+    esteso: 'vasavadatta',
   },
   {
     titolo: 'Śrīdatta e Mṛgāṅkavatī',
@@ -135,6 +137,7 @@ export const MITI = traduci([
       'Ruru cede metà della propria vita alla sposa morsa da una serpe e stermina i serpenti, finché un innocuo serpente d’acqua gli rivela di essere un veggente maledetto.',
     sigle: 'OS 14',
     libro: 'II',
+    esteso: 'ruru',
   },
   {
     titolo: 'Il medico accorto',

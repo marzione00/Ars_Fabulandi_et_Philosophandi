@@ -48,6 +48,7 @@ export const MITI = traduci([
     titolo: 'La nube Kuṇḍadhāra',
     testo:
       'Un brahmano povero voleva denaro per sacrificare, e gli dèi non lo ascoltavano. Vide accanto a loro una nube di aspetto benevolo, Kuṇḍadhāra, che nessuno aveva mai venerato, e pensò che un dio trascurato sarebbe stato più pronto. La nube infatti si prosternò per lui davanti agli dèi, e chiese che quell’uomo amasse la virtù. Il brahmano ne fu deluso: volevo l’oro. Con il tempo l’ascesi gli diede il potere di concedere regni. Kuṇḍadhāra gli mostrò allora mille re all’inferno. Questo, disse, ti avrei procurato, se ti avessi dato ciò che chiedevi.',
+    esteso: 'nube',
     sigle: 'M 12.263',
   },
   {
@@ -60,6 +61,7 @@ export const MITI = traduci([
     titolo: 'Il giocatore',
     testo:
       'Mi rendono ebbro, dice, le noci che ballano sulla tavola, nate sull’albero alto, nel vento. Mia moglie non mi ha mai rimproverato, era gentile con me e con gli amici: l’ho respinta per un dado di troppo. Ora la suocera mi odia, e i miei dicono: non lo conosciamo, portatelo via legato. Decido di non giocare più; poi i dadi bruni parlano, e corro all’appuntamento come un’amante. Rotolano in basso, e colpiscono in alto; senza mani vincono chi ha le mani; freddi, bruciano il cuore. Ara il tuo campo, gli dice infine Savitṛ. È uno dei pochi inni senza un dio al quale offrire.',
+    esteso: 'giocatore',
     sigle: 'ṚV 10.34',
   },
   {

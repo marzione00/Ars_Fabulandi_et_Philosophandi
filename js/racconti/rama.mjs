@@ -65,4 +65,44 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Oceano dei fiumi dei racconti, 75–99', 'oceano')],
   },
+
+  upakosa: {
+    racconto: [
+      'Vararuci era partito per l’Himālaya, a chiedere a Śiva una grammatica. Aveva lasciato il denaro della casa al mercante Hiraṇyagupta. Upakośā ogni mattina si bagnava nel Gange, digiunava, dimagriva, e la magrezza le donava. La notarono il cappellano del re, il capo della giustizia e il ministro del principe. Un giorno, al ritorno dal fiume, il ministro le sbarrò la strada. Volentieri, gli disse Upakośā, ma ci vedrebbero. Vieni a casa mia la notte della festa di primavera, alla prima veglia.',
+      'Fece qualche passo e incontrò il cappellano. Alla seconda veglia, gli promise. Poco oltre, il giudice. Alla terza. A casa mandò a chiedere un po’ di denaro al mercante, che venne di persona, e in disparte le spiegò a quale condizione glielo avrebbe reso. Upakośā considerò che non aveva testimoni. Alla quarta, disse. Poi diede ordine alle ancelle di mescolare in un tino olio, nerofumo e muschio, di preparare quattro stracci, e di portare il baule grande, quello con la serratura esterna.',
+      'Il ministro arrivò vestito a festa. Prima il bagno, gli dissero, e nella stanza buia lo spogliarono, gli diedero uno straccio e lo massaggiarono con l’unguento profumato, a lungo, in ogni piega. Bussò il cappellano. Presto, è un amico di mio marito, nasconditi qui. Il baule si chiuse. Fu unto il cappellano, e bussò il giudice; fu unto il giudice, e bussò il mercante. Si toccavano, là dentro, e nessuno osava domandare. Upakośā ricevette il mercante con la lampada accesa. Mi renderai il denaro di mio marito? Ho detto di sì, rispose, vedendo la stanza vuota. Avete udito, dèi, disse Upakośā rivolta al baule. Spense la lampada; unsero anche lui, e all’alba lo spinsero in strada, nero e seminudo, con i cani dietro.',
+      'Quel mattino si presentò al re Nanda. Il mercante negò. Ho dei testimoni, disse Upakośā: gli dèi della casa, che mio marito ha rinchiuso in un baule. Molti uomini lo portarono in sala. Parlate, dèi, altrimenti vi brucio. È vero, dissero tre voci dal legno, ha confessato davanti a noi. Il re volle vedere quegli dèi. Ne uscirono tre masse di oscurità, che la corte riconobbe con fatica, ridendo. Nanda chiamò Upakośā sorella, e i tre lasciarono il paese. Quando Vararuci tornò con la grammatica, la città ne parlava ancora.',
+    ],
+    personaggi: [
+      ['Upakośā', 'la moglie del grammatico'],
+      ['Vararuci', 'il marito, che cerca una grammatica'],
+      ['Hiraṇyagupta', 'il mercante'],
+      ['Nanda', 'il re'],
+    ],
+    versioni: [
+      'Vararuci è il servitore di Śiva che aveva origliato la Grande Narrazione, nato fra gli uomini. Nella stessa cornice Somadeva colloca Pāṇini, allievo tardo di mente, al quale Śiva regalò la grammatica che si studia ancora.',
+      'La novella è fra le più fortunate del mondo. C. H. Tawney ne raccolse in nota i paralleli. In un fabliau francese il prete, il prevosto e il guardaboschi finiscono insieme in un tino pieno di piume.',
+    ],
+    luoghi: [passo('Oceano dei fiumi dei racconti, 4', 'oceano')],
+  },
+
+  vasavadatta: {
+    racconto: [
+      'Udayana, re dei Vatsa, ammaliava gli elefanti con il liuto. Un re vicino, che lo voleva per genero e non osava dirlo, gli tese un tranello: fece costruire un elefante di legno, lo riempì di soldati, e lo lasciò nella foresta. Udayana si avvicinò suonando. L’animale muoveva le orecchie, come per il piacere. Fu preso, e in prigione gli diedero un’allieva, Vāsavadattā, figlia del suo nemico, perché le insegnasse la musica. Fuggirono insieme su un’elefantessa.',
+      'Da allora il re viveva per lei, beveva, cacciava, e i confini si restringevano. Yaugandharāyaṇa, il primo ministro, pensò che occorreva un’alleanza, e che la principessa di Magadha, Padmāvatī, l’avrebbe portata in dote. Ma nessuno concede la figlia a un uomo innamorato della moglie. Parlò alla regina. Vāsavadattā comprese, e accettò di morire. Mentre il re era a caccia incendiarono il padiglione, e i ministri gridarono che era bruciata. Ella camminava già verso Magadha, vestita da povera.',
+      'Il ministro, travestito da brahmano, la affidò a Padmāvatī come una figlia abbandonata dal marito. Le due donne si piacquero subito. Sulle pareti della stanza era dipinta la storia di Sītā, e Vāsavadattā la guardava la sera. Sapeva intrecciare ghirlande che non appassiscono, e disegnare sulla fronte un segno che non si cancella: gliel’aveva insegnato il re. Udayana, intanto, prima aveva voluto uccidersi; poi, osservando che i ministri non piangevano abbastanza, si era messo a sperare. Accettò le nozze. Vāsavadattā preparò la ghirlanda della sposa.',
+      'Egli riconobbe i fiori. Chi li ha intrecciati? domandò alla nuova moglie. Una donna che un brahmano mi ha affidato in deposito, rispose Padmāvatī. Il re corse nella casa dove si trovava, la vide, e cadde a terra; cadde anche lei, e il pianto fu tale che il ministro dovette asciugarsi il viso. Un sospetto poteva rimanere. Mi getterò nel fuoco per provare la sua innocenza, disse Padmāvatī, e lo disse anche Vāsavadattā. Yaugandharāyaṇa si sciacquò la bocca, si volse a oriente e chiese agli dèi di parlare in vece sua. Una voce dal cielo lodò il ministro. Il re ebbe due mogli, che si amavano, e più tardi la terra.',
+    ],
+    personaggi: [
+      ['Vāsavadattā', 'la regina che finge di essere morta'],
+      ['Udayana', 're dei Vatsa e suonatore di liuto'],
+      ['Yaugandharāyaṇa', 'il ministro che architetta l’incendio'],
+      ['Padmāvatī', 'la seconda sposa'],
+    ],
+    versioni: [
+      'La Vāsavadattā veduta in sogno, dramma attribuito a Bhāsa e ritrovato in Kerala all’inizio del Novecento, inventa una scena più bella: la regina entra per sbaglio nella stanza dove il re dorme, egli la chiama nel sonno, ed ella risponde.',
+      'I buddhisti ricordavano Udayana come un re che fece scolpire in legno di sandalo la prima immagine del Buddha. L’elefante pieno di soldati ha un parente famoso sotto le mura di Troia; quale dei due sia più antico non si può dire.',
+    ],
+    luoghi: [passo('Oceano dei fiumi dei racconti, 11–16', 'oceano')],
+  },
 });

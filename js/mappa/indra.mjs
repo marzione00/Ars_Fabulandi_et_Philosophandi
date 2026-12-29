@@ -38,18 +38,21 @@ export const MITI = traduci([
     titolo: 'Indra apre la grotta di Vala',
     testo:
       'Le vacche rosse dell’aurora erano chiuse in una caverna. Chi le custodiva si chiamava Vala, e il nome vuol dire anche la grotta. Per aprirla non bastava la forza: vi andarono gli Aṅgiras, cantori, con Bṛhaspati, il signore della formula, e la roccia si spaccò al loro canto. Ne uscirono insieme le vacche e la luce. Il poeta vedico, quando all’alba accende il fuoco e recita, aspetta che accada la stessa cosa, e chiede le vacche come compenso.',
+    esteso: 'sarama',
     sigle: 'ṚV 2.12, 2.24, 3.31, 10.67–68; KA X',
   },
   {
     titolo: 'Saramā, la cagna degli dèi, e i Paṇi',
     testo:
       'Le vacche erano sparite al di là della Rasā, il fiume che circonda il mondo. Indra mandò Saramā a cercarle. Ella attraversò la corrente e trovò i Paṇi, avari guardiani di un tesoro chiuso nella roccia. Che cosa vuoi, le chiesero; resta con noi, ti faremo sorella e avrai la tua parte. Saramā rispose di non conoscere fratellanze con loro, e che i cantori sarebbero venuti. Così nell’inno. Un’altra versione aggiunge che bevve il latte offerto dai Paṇi, e che a Indra negò di avere visto le vacche; un calcio glielo fece vomitare.',
+    esteso: 'sarama',
     sigle: 'ṚV 10.108; HM 22, 23; KA X',
   },
   {
     titolo: 'La testa di Namuci',
     testo:
       'Indra e l’asura Namuci avevano stretto un patto: non si sarebbero uccisi di giorno né di notte, con l’asciutto né con il bagnato. Indra attese il crepuscolo e un giorno di nebbia, e gli staccò la testa con la schiuma del mare. La testa rotolò dietro di lui gridando: assassino di un amico. Il dio chiese a Brahmā come farla tacere, e gli fu indicata l’Aruṇā, un ramo della Sarasvatī, dove si bagnò. Vi si immerse anche la testa. Il patto era stato rispettato parola per parola, e la colpa rimaneva intera.',
+    esteso: 'namuci',
     sigle: 'M 9.42; ṚV 8.14, 10.131; OS 46',
   },
   {

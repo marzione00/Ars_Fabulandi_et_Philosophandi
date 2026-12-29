@@ -37,6 +37,7 @@ export const MITI = traduci([
     titolo: 'Rāma Jāmadagnya e lo sterminio dei guerrieri',
     testo:
       'I figli di Kārtavīrya avevano ucciso l’asceta Jamadagni mentre, solo e disarmato, chiamava il figlio. Rāma tornò con la legna sulle spalle, e lo trovò. Giurò di sterminare i guerrieri, e lo fece ventuno volte, perché ogni volta le madri ne nascondevano qualcuno. Con il sangue riempì cinque laghi e vi offrì l’acqua agli antenati. La sua è una discesa di Viṣṇu difficile da lodare: il dio nasce brahmano, con una scure, e mette fine alla violenza dei re per mezzo di una violenza più grande. Vive ancora sul monte Mahendra.',
+    esteso: 'parasurama',
     sigle: 'M 3.115–117, 12.49',
   },
   {esteso: 'kasyapa', sigle: 'M 3.117, 12.49'},
@@ -63,12 +64,14 @@ export const MITI = traduci([
     titolo: 'Kṛṣṇa e l’orchessa Pūtanā',
     testo:
       'Pūtanā uccideva i neonati di notte, dando loro il seno. Entrò nel villaggio in figura di donna bellissima, prese in braccio il figlio di Yaśodā e gli porse il capezzolo cosparso di veleno. Il bambino lo strinse con le due mani e bevve, con il latte, anche la vita. Ella gridò di lasciarla, e riprese morendo le proprie misure, abbattendo alberi per miglia. I pastori la bruciarono. Il fumo odorava di aloe, dice il Bhāgavata, poiché aveva allattato il dio, sebbene per ucciderlo; e chi lo nutre, in qualunque modo, è sua madre.',
+    esteso: 'bocca-krsna',
     sigle: 'HM 58',
   },
   {
     titolo: 'Yaśodā guarda nella bocca di Kṛṣṇa',
     testo:
       'I compagni di gioco accusarono Kṛṣṇa di avere mangiato la terra. La madre lo prese per mano e lo sgridò. Non è vero, disse il bambino; se credi a loro, guarda tu. Aprì la bocca. Yaśodā vi vide il cielo, le direzioni, i monti, gli oceani, il vento e le stelle, la mente e i sensi, e infine il proprio villaggio, e sé stessa. Si domandò se sognasse. Pensò che quello fosse il dio. Allora egli stese di nuovo su di lei la sua illusione, ed ella lo prese in grembo, senza più ricordare, e lo amò come prima.',
+    esteso: 'bocca-krsna',
     sigle: 'HM 59; KA XII',
   },
   {
@@ -87,6 +90,7 @@ export const MITI = traduci([
     titolo: 'Kṛṣṇa e il serpente Kāliya',
     testo:
       'L’acqua di quell’ansa bolliva di veleno, e gli uccelli vi cadevano in volo. Kṛṣṇa salì su un albero e si tuffò. Kāliya lo strinse nelle spire sotto gli occhi dei pastori; il ragazzo rimase fermo per un poco, come un ragazzo qualunque, poi crebbe, si liberò e balzò sulle cento teste. Vi danzò. Appena una si alzava, il suo piede la schiacciava. Le mogli del serpente uscirono dall’acqua con i figli e chiesero grazia, facendogli notare che anche il veleno era opera sua. Kāliya fu mandato nell’oceano, con l’orma del dio sulla testa come salvacondotto.',
+    esteso: 'kaliya',
     sigle: 'HM 60',
   },
   {

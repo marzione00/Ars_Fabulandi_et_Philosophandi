@@ -70,4 +70,41 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Mahābhārata, III, 277–283', 'debroy'), passo('Mahābhārata, I, 8–9: Ruru', 'debroy')],
   },
+
+  'yama-yami': {
+    racconto: [
+      'Erano nati insieme, e i loro nomi significano gemello e gemella. Si trovavano su un’isola, al di là di un mare, o così sembra: l’inno non descrive il luogo. Yamī parlò per prima, e parlò come si parla in un tribunale. Un padre ha diritto a un nipote. Gli dèi vogliono che l’unico mortale abbia una discendenza. Nel grembo giacevamo già l’uno accanto all’altra, il dio che dà forma alle creature ci fece sposi allora, e nessuno infrange i suoi decreti.',
+      'Ciò che non abbiamo mai fatto lo faremo adesso? rispose Yama. Diremmo la verità ad alta voce e il falso sottovoce. Le spie degli dèi girano sulla terra, e non chiudono le palpebre. Yamī lasciò cadere gli argomenti. Mi è venuto desiderio di te, disse. Vorrei stendermi con te nello stesso letto, come una moglie. Rotoleremmo insieme, come un carro sulle sue due ruote.',
+      'Verranno altre generazioni, disse il fratello, nelle quali i consanguinei faranno ciò che non si addice a consanguinei. Cerca un altro. Offri a un altro il braccio come cuscino. Quale altro? Che cos’è un fratello, se lascia senza protezione? Che cos’è una sorella, se la rovina arriva ugualmente? Egli ripeté che non poteva. Allora Yamī perdette la pazienza, e gli diede un nome che i commentatori non hanno mai saputo tradurre con sicurezza. Un’altra ti stringerà, disse, come la cinghia stringe un cavallo, come il rampicante l’albero. Anche te, rispose Yama, un altro. L’inno finisce qui.',
+      'Yama fu il primo a morire, e trovò la strada per tutti. Yamī piangeva. Gli dèi vennero a consolarla, e le domandavano quando fosse accaduto. Oggi, rispondeva sempre: è morto oggi. Era vero, perché la notte non c’era, e quel giorno non finiva. Così non dimenticherà mai, dissero gli dèi, e crearono la notte. Venne un domani. Poi un altro. Dal suo pianto, si racconta, nacque la Yamunā, che ha le acque scure.',
+    ],
+    personaggi: [
+      ['Yama', 'il primo mortale, poi re dei morti'],
+      ['Yamī', 'la gemella'],
+    ],
+    versioni: [
+      'L’inno non dice da chi discendano allora gli uomini. S. W. Jamison e J. P. Brereton, sulla base di un altro passo, ritengono che Yama abbia finito per cedere. In Iran, dove Yima ha una gemella, i testi medievali parlano apertamente di nozze.',
+      'La creazione della notte è narrata nella Maitrāyaṇīsaṃhitā. Ogni autunno, il secondo giorno dopo la luna nuova di Kārttika, le sorelle indiane segnano la fronte dei fratelli perché vivano a lungo; si dice che Yama, quel giorno, andasse a pranzo da Yamunā.',
+    ],
+    luoghi: [passo('Ṛgveda, X, 10', 'rigveda'), passo('Yama e Yamī', 'hindu', 'n. 18')],
+  },
+
+  ruru: {
+    racconto: [
+      'La ninfa Menakā partoriva sulle rive dei fiumi e se ne andava. Una volta era stata Śakuntalā; un’altra fu Pramadvarā, che un eremita trovò e allevò. Il suo nome significa la migliore delle donne. Ruru, giovane di stirpe sacerdotale, la vide nel recinto dell’eremo e mandò gli amici a parlarne a suo padre. I vecchi si accordarono, e scelsero il giorno sotto una buona costellazione.',
+      'Mancavano poche notti. Pramadvarā giocava con le amiche e correndo mise il piede su un serpente addormentato. Cadde. Il veleno le aveva cambiato appena il colore, e sembrava più bella, come chi dorme. Gli asceti accorsero da tutta la foresta, sedettero in cerchio e piansero. Ruru non riuscì a rimanere con loro. Si inoltrò fra gli alberi e parlò a nessuno. Se ho donato, disse, se ho osservato i voti dal giorno in cui sono nato, che si alzi.',
+      'Gli rispose un messaggero degli dèi. Le parole del dolore non servono, disse: chi ha finito la vita non ne riceve altra. Esiste però un modo, che gli dèi hanno stabilito da tempo. Dalle metà della tua. Ruru non chiese quanta gliene rimanesse. La do, rispose. Il messaggero si recò da Yama, re dei morti, che acconsentì. Pramadvarā si alzò come da un sonno. Nel libro del destino la lunga vita di Ruru venne accorciata, e i due si sposarono nel giorno fissato.',
+      'Da allora Ruru girava con un bastone, e uccideva ogni serpente che vedeva. Un giorno alzò il colpo su un vecchio serpente d’acqua, di quelli che non mordono. Che cosa ti ho fatto? domandò l’animale. Abbiamo in comune con gli altri il nome e la pena, e niente del resto. Era un veggente, punito perché da ragazzo aveva spaventato per scherzo un amico con un serpente di paglia. Riprese il suo corpo, e raccomandò a Ruru la mitezza. Gli disse poi che un re aveva voluto bruciare tutti i serpenti, e che un brahmano li aveva salvati; e scomparve prima di raccontarglielo.',
+    ],
+    personaggi: [
+      ['Ruru', 'che cede metà dei suoi anni'],
+      ['Pramadvarā', 'la sposa, figlia di una ninfa'],
+      ['Menakā', 'la ninfa che abbandona le figlie'],
+    ],
+    versioni: [
+      'È la storia di Sāvitrī con le parti scambiate, e quella di Orfeo con un esito diverso: anche Euridice fu morsa da un serpente nei giorni delle nozze. In India il canto e il coraggio non c’entrano. La vita è una quantità, e si può dividere.',
+      'Nel Mahābhārata Ruru domanda poi al padre la storia del re e dei serpenti. La sua piccola vendetta fa da porta alla grande, quella di Janamejaya. Somadeva fa raccontare l’episodio a un buffone, che la regina ha messo in catene per una colpa del re: è in collera con le vipere, le dice, e se la prende con le bisce.',
+    ],
+    luoghi: [passo('Mahābhārata, I, 8–12', 'debroy'), passo('Oceano dei fiumi dei racconti, 14', 'oceano')],
+  },
 });

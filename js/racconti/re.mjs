@@ -106,4 +106,23 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Mahābhārata, III, 130–131', 'debroy'), passo('Oceano dei fiumi dei racconti, 7', 'oceano')],
   },
+
+  rane: {
+    racconto: [
+      'Il re Parikṣit di Ayodhyā si era perduto inseguendo un cervo. Trovò uno stagno in mezzo agli alberi, vi si bagnò con il cavallo, gli gettò dei gambi di loto da mangiare e si distese sulla riva. Udì cantare. Una ragazza raccoglieva fiori, e non vi era intorno traccia di uomini. Di chi sei? Di nessuno, rispose. Vorrei che fossi mia. Accetto, disse, a un patto: non dovrai mai mostrarmi dell’acqua.',
+      'La portò in città su una lettiga e si chiuse in casa con lei. Per molti giorni nessuno lo vide. Il ministro interrogò le ancelle. Una cosa strana la notiamo, dissero: qui l’acqua non deve entrare. Allora il ministro fece piantare un giardino magnifico, con fiori, frutti, ombra, e senza un ruscello, e lo offrì al re. Vi passeggiavano da soli. Un pomeriggio, accaldati, si ripararono sotto un pergolato di rampicanti bianchi, e dietro le foglie videro una vasca di acqua limpidissima. Il re aveva dimenticato ogni cosa. Scendi, le disse.',
+      'Ella scese, si immerse, e non riapparve. Fece svuotare la vasca. Sul fondo, davanti a un buco, sedeva una rana. L’hanno divorata le rane, concluse il re, e ordinò di ucciderle tutte: chiunque voglia parlarmi porti in dono una rana morta. Il massacro si estese al regno. Si presentò un asceta, che gli recitò due strofe sulla clemenza. Non posso, disse il re, hanno mangiato la donna che amavo. L’asceta sospirò. Sono Āyu, il re delle rane, e colei era mia figlia. Si chiama Suśobhanā. Ha un cattivo carattere, e prima di te ne ha ingannati altri.',
+      'Ridammela, disse Parikṣit. Il padre gliela consegnò, e a lei rivolse una sola raccomandazione, di obbedire, e una sola maledizione, che i suoi figli avrebbero odiato i sacerdoti. Il re pianse di gioia e si inchinò davanti alla rana. Vissero insieme molti anni, e nessuno riferisce se in quella casa si potesse bere.',
+    ],
+    personaggi: [
+      ['Parikṣit', 're di Ayodhyā, omonimo di quello ucciso dal serpente'],
+      ['Suśobhanā', 'la figlia del re delle rane'],
+      ['Āyu', 'il re delle rane'],
+    ],
+    versioni: [
+      'La sposa acquatica con un divieto è una figura diffusa ovunque. In Europa Melusina chiede di non essere guardata il sabato, e la principessa ranocchia delle fiabe russe perde la pelle. Di solito, violato il patto, la donna non torna.',
+      'La maledizione si compì. Il primo dei figli, Śala, prese in prestito da un veggente, Vāmadeva, due cavalli meravigliosi e rifiutò di restituirli, finché dei demoni non lo fecero a pezzi.',
+    ],
+    luoghi: [passo('Mahābhārata, III, 190', 'debroy')],
+  },
 });

@@ -81,4 +81,41 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Mahābhārata, I, 101', 'debroy'), passo('Mahābhārata, XV, 33: la morte di Vidura', 'debroy')],
   },
+
+  jajali: {
+    racconto: [
+      'Jājali rimaneva in piedi come un palo. D’inverno nell’acqua, d’estate fra i fuochi, nella stagione delle piogge sotto la pioggia. I capelli gli si erano annodati in un groviglio pieno di polvere, e due passeri, vedendo dell’erba secca su qualcosa che non si muoveva, vi costruirono il nido. Egli se ne accorse e non scosse il capo.',
+      'Venne l’autunno, e i passeri deposero le uova. Jājali sentiva il calore attraverso i capelli, e respirava piano. Si schiusero. I piccoli misero le piume. Uscivano la mattina e tornavano la sera; poi mancarono cinque giorni, poi un mese. Quando fu certo che non sarebbero più tornati, Jājali fece un passo, andò al fiume, si lavò. Sorse il sole. Ho raggiunto il dharma, disse ad alta voce, battendosi le ascelle con le mani come fanno i lottatori.',
+      'A Vārāṇasī, rispose una voce, vi è un uomo di nome Tulādhāra, e neanche lui oserebbe dire ciò che hai detto. Jājali, geloso, si mise in cammino. Trovò un bottegaio in mezzo ai sacchi, che pesava radici, profumi, lacca. Tulādhāra si alzò contento. So che ti sono nati degli uccelli in testa, gli disse, e so che cosa hai gridato. Come lo sai? domandò l’asceta. Tu vendi droghe.',
+      'Il nome Tulādhāra significa colui che regge la bilancia. La mia è uguale per tutti, spiegò: questo è il mio voto. Compro da altri, rivendo senza inganno, non lodo e non biasimo. Guardo la gente come si guarda il cielo, dove passano molte forme. Una zolla, un sasso e l’oro per me pesano lo stesso. Chi non fa paura ad alcuno non ha paura. Continuò a parlare, e intanto serviva i clienti. Gli uccelli volavano in quel momento sopra la bottega. Chiamali, disse, sei loro padre. Jājali li chiamò, e i passeri scesero, e gli diedero ragione al droghiere.',
+    ],
+    personaggi: [
+      ['Jājali', 'l’asceta immobile'],
+      ['Tulādhāra', 'il bottegaio con la bilancia'],
+    ],
+    versioni: [
+      'Il dialogo che segue, nel libro XII, è uno dei passi più severi del poema contro il sacrificio di animali e contro l’aratro, che ferisce la terra e le creature che vi abitano. Lo pronuncia un mercante, davanti a un brahmano.',
+      'Nella leggenda buddhista un asceta delle vite anteriori, Śaṅkhācārya, si accorge di avere delle uova fra i capelli e rientra in meditazione finché i piccoli non volano via. La storia si ferma lì, e la lode è senza riserve.',
+    ],
+    luoghi: [passo('Mahābhārata, XII, 253–256', 'debroy')],
+  },
+
+  cirakarin: {
+    racconto: [
+      'Si svegliava tardi, perché dormiva a lungo. Mangiava a lungo. Prima di rispondere a una domanda guardava chi l’aveva posta, e a volte chi l’aveva posta se n’era andato. Lo chiamavano Cirakārin, colui che ci mette molto. Pigro, dicevano, e tardo di mente. Era figlio di Gautama, un asceta che decideva in fretta.',
+      'Indra era entrato nella casa di Gautama con l’aspetto di un ospite, e aveva ingannato sua moglie. Il padre lasciò da parte gli altri figli e chiamò lui. Uccidi tua madre, gli ordinò; poi partì per la foresta. Va bene, disse Cirakārin dopo qualche tempo, quando il padre era già lontano. Sedette con la spada sulle ginocchia.',
+      'Pensò al padre. Il padre è il cielo, è la legge; il fiore si stacca dal gambo, il frutto dal ramo, e il padre dal figlio mai. Disobbedirgli è una colpa. Poi pensò alla madre. Un uomo di cent’anni, quando va da lei, ne ha due. Finché vive si ha un riparo; quando muore si diventa vecchi in quel giorno, e il mondo è vuoto. Chi ha ucciso una donna, e per di più sua madre, come potrebbe essere contento? Considerò poi se lei fosse colpevole. Aveva visto entrare il marito. Se una colpa vi era, era di chi doveva proteggerla. Si era fatta sera, e ricominciò dal principio.',
+      'Lontano, anche Gautama pensava, e si era messo a correre. L’ho ricevuto io, quell’ospite, gli ho dato io l’acqua per i piedi. Ho mandato a morire una donna senza colpa. Cirakārin, figlio mio, tu che ci metti molto, mettici molto anche oggi. Se sei stato lento, il tuo nome sarà vero. Lo trovò seduto dove lo aveva lasciato. Il ragazzo posò la spada e chinò il capo. La madre era in piedi sulla porta, illesa. Gautama lo tenne stretto a lungo, e a lungo gli annusò i capelli. Per l’amicizia, disse poi, per la collera, per il castigo, è lodevole chi impiega tempo.',
+    ],
+    personaggi: [
+      ['Cirakārin', 'il ragazzo che ci mette molto'],
+      ['Gautama', 'il padre che si pente'],
+      ['Indra', 'l’ospite'],
+    ],
+    versioni: [
+      'Nel poema la madre rimane senza nome. Il marito, l’ospite e la maledizione mancata sono tuttavia quelli di Ahalyā. Qui Gautama ragiona, e la storia più celebre, quella della donna divenuta invisibile o di pietra, non ha luogo.',
+      'Bhīṣma la narra a Yudhiṣṭhira, che gli ha chiesto se sia meglio decidere presto o tardi. Il re aveva appena finito una guerra cominciata con una partita a dadi accettata senza pensarci.',
+    ],
+    luoghi: [passo('Mahābhārata, XII, 258', 'debroy')],
+  },
 });

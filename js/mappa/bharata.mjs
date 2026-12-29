@@ -45,6 +45,7 @@ export const MITI = traduci([
     titolo: 'Ekalavya e il pollice',
     testo:
       'Ekalavya, figlio di un capo della foresta, chiese a Droṇa di insegnargli l’arco, e fu respinto per la nascita. Si fece un Droṇa d’argilla e si esercitò davanti a lui. Un giorno il cane dei principi gli abbaiò contro: gli chiuse la bocca con sette frecce senza ferirlo. Chi è il tuo maestro, domandarono. Droṇa, rispose. Arjuna ricordò al maestro la promessa che nessuno lo avrebbe superato. Droṇa andò allora da quell’allievo e chiese il compenso: il pollice destro. Ekalavya lo tagliò, lieto, e glielo porse. Arjuna si sentì sollevato.',
+    esteso: 'ekalavya',
     sigle: 'M 1.123',
   },
   {
@@ -124,6 +125,7 @@ export const MITI = traduci([
     titolo: 'Le domande dello yakṣa',
     testo:
       'I fratelli erano andati uno dopo l’altro a cercare acqua, e nessuno era tornato. Yudhiṣṭhira li trovò morti intorno a uno stagno. Una voce lo avvertì: rispondi prima di bere, essi non hanno voluto. Che cosa è più veloce del vento? La mente. Che cosa è più numeroso dell’erba? I pensieri. Chi è l’amico di chi muore? Il dono. Qual è la cosa più stupefacente? Ogni giorno qualcuno muore, e chi rimane crede di essere immortale. Lo yakṣa gli concesse un solo fratello, ed egli scelse Nakula, perché anche la seconda madre avesse un figlio. Li riebbe tutti: era suo padre, Dharma.',
+    esteso: 'lago',
     sigle: 'M 3.295–299',
   },
   {
@@ -168,18 +170,21 @@ export const MITI = traduci([
     titolo: 'Il pestello e la fine dei Yādava',
     testo:
       'Alcuni giovani Yādava travestirono Sāmba da donna incinta e chiesero a tre veggenti che cosa avrebbe partorito. Un pestello di ferro, risposero, che vi ucciderà tutti. Il giorno dopo Sāmba lo partorì. Lo ridussero in polvere e lo gettarono in mare. Passati trentasei anni dalla guerra comparvero i presagi: il Tempo, calvo e nero, si affacciava alle case. Andarono in pellegrinaggio al mare e si ubriacarono. Da un insulto nacque una rissa; strappavano le canne della riva, e ogni canna era un pestello. Kṛṣṇa ne raccolse una manciata, e finì gli ultimi.',
+    esteso: 'fine-yadava',
     sigle: 'M 16.2–5',
   },
   {
     titolo: 'La morte di Kṛṣṇa',
     testo:
       'Kṛṣṇa vide il fratello seduto sotto un albero; dalla bocca gli usciva un serpente bianco dalle mille teste, che andò verso il mare, dove altri serpenti lo aspettavano per salutarlo. Rimase solo. Ricordò la maledizione di Gāndhārī e quella di Durvāsas, raccolse i sensi e si distese a terra. Un cacciatore di nome Jarā, Vecchiaia, lo scambiò per un cervo e gli ferì il piede. Quando si avvicinò a prendere la preda vide un uomo con quattro braccia e una veste gialla. Kṛṣṇa lo consolò. Poi salì, e il cielo si riempì della sua luce.',
+    esteso: 'fine-yadava',
     sigle: 'M 16.5; KA XIII',
   },
   {
     titolo: 'L’oceano sommerge Dvārakā',
     testo:
       'Arjuna andò a Dvārakā a prendere le donne e i bambini rimasti. Quando l’ultima persona fu uscita, il mare entrò nelle strade, coprì i giardini, le case, e tornò calmo; la gente camminava più in fretta e diceva: destino. Per via li assalirono dei ladri armati di bastoni. Arjuna faticò a tendere l’arco, le armi celesti non gli venivano in mente, le frecce finirono. Molte donne furono portate via, alcune seguirono i predoni di loro volontà. Andò a raccontarlo a Vyāsa. Le armi, gli disse il vecchio, hanno compiuto il loro ufficio e sono tornate da dove venivano.',
+    esteso: 'fine-yadava',
     sigle: 'M 16.8',
   },
   {
@@ -479,6 +484,7 @@ export const MITI = traduci([
     titolo: 'Gāndhārī maledice Kṛṣṇa',
     testo:
       'Gāndhārī, che non si era mai tolta la benda, ebbe da Vyāsa la vista del campo. Vide le nuore cercare i mariti, ricomporre teste e corpi che non combaciavano, i corvi, il figlio Vikarṇa ancora bello, Duryodhana. Descrisse a Kṛṣṇa ogni cosa, per nome. Tu potevi impedirlo, disse infine, e non hai voluto. Fra trentasei anni la tua stirpe si ucciderà da sola, tu morirai in un bosco, senza nessuno, e le vostre donne piangeranno come queste. Kṛṣṇa sorrise appena. Lo sapevo già, rispose; hai deciso ciò che era deciso.',
+    esteso: 'fine-yadava',
     sigle: 'M 11.16–25',
   },
   {

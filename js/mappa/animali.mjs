@@ -84,6 +84,7 @@ export const MITI = traduci([
     titolo: 'Il colombo e l’uccellatore',
     testo:
       'Una notte di tempesta un uccellatore, con una femmina di piccione nella gabbia, si rifugiò sotto un albero. Sui rami il maschio piangeva la compagna; ella, dalla gabbia, gli ricordò che quell’uomo era un ospite, e aveva freddo e fame. Il piccione accese un fuoco con le foglie. Non avendo nulla da offrirgli, vi girò intorno tre volte e vi entrò. L’uomo lasciò la rete, la gabbia, il mestiere, e partì per il grande viaggio. La compagna, liberata, volò nel fuoco anch’essa. In cielo ritrovò il marito, su un carro, con un braccialetto.',
+    esteso: 'colombo',
     sigle: 'M 12.141–145',
   },
   {
@@ -144,6 +145,7 @@ export const MITI = traduci([
     titolo: 'La mangusta dalla metà d’oro',
     testo:
       'Il sacrificio di Yudhiṣṭhira era finito, con montagne d’oro e di cibo, quando una mangusta dagli occhi azzurri e con metà del corpo d’oro uscì da una tana e disse che non valeva una manciata di farina. Raccontò di una famiglia che spigolava. Dopo giorni di digiuno avevano poca farina d’orzo, divisa in quattro; venne un ospite, e il padre, la madre, il figlio, la nuora gli diedero la propria. Andarono tutti in cielo. La mangusta si rotolò nella polvere di quella farina, e metà di lei divenne d’oro. Da allora visita i grandi sacrifici, sperando per l’altra metà.',
+    esteso: 'mangusta',
     sigle: 'M 14.92–93',
   },
   {

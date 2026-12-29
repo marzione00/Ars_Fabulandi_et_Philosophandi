@@ -62,4 +62,44 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Mahābhārata, III, 98–103', 'debroy')],
   },
+
+  'falco-soma': {
+    racconto: [
+      'Due inni che si seguono raccontano lo stesso furto, uno per bocca di Indra e l’altro per bocca del rubato. Ero ancora nel grembo, dice Soma, e già conoscevo le nascite di tutti gli dèi. Cento fortezze di metallo mi custodivano. Poi il falco! Uscii volando. Tiene a precisare che l’uccello non lo portò via contro la sua volontà. Nessuno potrebbe rubare la bevanda che dà la forza, se essa non volesse essere bevuta.',
+      'Senza soma Indra non aveva mai ucciso nessuno, e il sacrificio era un gesto vuoto. Bisognava andarlo a prendere nel terzo cielo. Chi poteva salire tanto? Le parole, pensarono, che salgono sempre. A quel tempo i metri dei Veda avevano quattro sillabe ciascuno, ed erano uccelli. Partì la Jagatī, si stancò a metà strada, perse tre sillabe e ricadde. Partì la Triṣṭubh, e ne perse una. Partì la Gāyatrī, la più piccola, in forma di falco.',
+      'Spaventò i guardiani gridando, afferrò la pianta con le zampe e scese diritta, rapida come il pensiero. L’arciere Kṛśānu, che non dormiva, lasciò andare la corda. Fu un tiro quasi perfetto: la freccia staccò una penna, o forse un’unghia, e la penna rimase a girare per molto tempo fra cielo e terra. Nell’inno tutto si arresta lì. Si vede l’arciere con il braccio ancora piegato, l’uccello che trema, e in mezzo quella piuma.',
+      'Dove cadde nacque un albero, il palāśa, che in primavera fa fiori rossi. Il falco consegnò il soma a Manu, il primo uomo che abbia sacrificato, e Manu lo offrì a Indra in una coppa coperta di latte. La Gāyatrī aveva raccolto lungo la discesa le sillabe perdute dalle sorelle. Da allora ne ha otto, e per questo la strofa più breve dei Veda è quella che si recita per prima ogni mattina.',
+    ],
+    personaggi: [
+      ['Soma', 'la bevanda, la pianta e il dio'],
+      ['Gāyatrī', 'il metro in forma di falco'],
+      ['Kṛśānu', 'l’arciere che custodisce il cielo'],
+      ['Manu', 'il primo a sacrificare'],
+    ],
+    versioni: [
+      'La gara dei metri è narrata nei Brāhmaṇa. L’Aitareya vi trova la ragione delle otto sillabe della Gāyatrī, delle undici della Triṣṭubh, delle dodici della Jagatī, e dunque dell’architettura di tutti gli inni.',
+      'Nel Mahābhārata il ladro è Garuḍa, e riscatta con la bevanda la madre schiava. Nel Nord un’aquila porta via da una montagna l’idromele dei poeti: è Odino, e anche allora qualche goccia cade durante il volo.',
+    ],
+    luoghi: [passo('Ṛgveda, IV, 26–27', 'rigveda')],
+  },
+
+  aurva: {
+    racconto: [
+      'Il giovane Parāśara chiamava padre il nonno, Vasiṣṭha. Un giorno la madre gli disse piangendo che suo padre era un altro, e che un demone lo aveva divorato nella foresta. Il ragazzo decise di distruggere tutti i mondi. Vasiṣṭha non lo rimproverò. Gli raccontò di qualcuno che aveva preso la stessa decisione prima di lui.',
+      'Vi erano dei principi caduti in miseria, e dei sacerdoti, i Bhṛgu, che i loro nonni avevano arricchito. Ai principi che chiedevano aiuto alcuni diedero qualcosa, altri sotterrarono il denaro. Un guerriero, scavando in una casa, lo trovò. Allora li uccisero, e poi uccisero i figli, e aprirono il ventre delle donne incinte perché non ne nascessero altri. Una fuggì sulle montagne con il bambino nascosto in una coscia. Ve lo tenne cento anni. Quando la raggiunsero, la coscia si aprì, e la luce che ne uscì, forte come quella di mezzogiorno, tolse loro la vista. Vagarono fra le rocce a tentoni, e dovettero chiedere perdono a un neonato. Si chiamava Aurva, figlio della coscia.',
+      'Restituì loro gli occhi. Era con il mondo che non aveva finito. Quando gridavano, disse, li ho uditi, dal luogo dove mi trovavo; e nessuno venne, né re né dèi, che pure potevano. Chi ha il potere di impedire un delitto e non lo impedisce ne è complice. Cominciò un’ascesi così ardente che i tre mondi si scaldarono. Gli antenati scesero a pregarlo. Figlio, noi non eravamo deboli. Eravamo vecchi, e la morte non ci voleva; avevamo sepolto noi quel tesoro, per provocarli.',
+      'Aurva rifletté. Ho giurato, rispose, e la mia ira è vera: se la trattengo brucerà me. Mettila nell’acqua, suggerirono gli antenati, poiché i mondi sono fatti di acqua. Egli la depose nell’oceano. Là essa prese la forma di una testa di cavallo, che beve il mare e soffia fiamme, e il mare non si asciuga e la fiamma non si spegne. Parāśara ascoltò fino in fondo e rinunciò ai mondi. Gli rimase la collera contro i demoni, e per quella celebrò un sacrificio.',
+    ],
+    personaggi: [
+      ['Aurva', 'il figlio della coscia'],
+      ['Bhṛgu', 'la stirpe sterminata'],
+      ['Vasiṣṭha', 'il nonno che racconta'],
+      ['Parāśara', 'il ragazzo che ascolta, futuro padre di Vyāsa'],
+    ],
+    versioni: [
+      'Il fuoco sottomarino ha molte genealogie. Altrove è il desiderio che Śiva ha acceso e incenerito, consegnato all’oceano nel ventre di una giumenta; oppure un figlio che appena nato chiede da mangiare, e al quale Brahmā assegna il mare. Alla fine dell’età uscirà e brucerà ogni cosa.',
+      'Il nome proviene forse da ūru, coscia, secondo l’etimologia del poema, forse da Urva, un antenato. Anche Dioniso compì nella coscia di Zeus i mesi che gli mancavano.',
+    ],
+    luoghi: [passo('Mahābhārata, I, 169–171', 'debroy'), passo('Il fuoco di Aurva', 'hindu', 'n. 42')],
+  },
 });

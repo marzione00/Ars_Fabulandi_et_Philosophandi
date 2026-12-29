@@ -67,4 +67,42 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Oceano dei fiumi dei racconti, 22 e 90', 'oceano')],
   },
+
+  colombo: {
+    racconto: [
+      'Aveva la pelle nera e gli occhi rossi, e perfino i parenti lo evitavano. Viveva vendendo uccelli. Una sera, nella foresta, il vento abbatté gli alberi e la pioggia cancellò i sentieri. Raccolse da terra una colomba intirizzita e la mise nella gabbia, per abitudine. Poi, tremando, si sdraiò con la testa su una pietra ai piedi di un grande albero, e disse a quell’albero: mi affido a chi abita qui.',
+      'Vi abitava un colombo. Era notte, e la sua compagna non era tornata. Se manca lei la casa è vuota, diceva fra i rami; una casa senza la sposa è una foresta. La colomba, dalla gabbia, udì quelle lodi e ne fu felice. Poi gli parlò. Quest’uomo dorme alla nostra porta. Ha freddo e ha fame, ed è venuto a chiederci riparo. Non odiarlo per causa mia. Accoglilo.',
+      'Siete in casa vostra, disse il colombo scendendo. Che cosa posso offrirvi? L’uomo, senza stupirsi, rispose che aveva freddo. L’uccello raccolse foglie secche, volò a una carbonaia, tornò con una brace nel becco, e gli accese il fuoco. L’uomo si scaldò. Adesso ho fame, aggiunse. Il colombo rimase un momento pensieroso. Noi non abbiamo provviste, disse, viviamo di quello che si trova ogni giorno. Poi si rallegrò. Fece tre giri intorno alle fiamme, come se le salutasse, e vi entrò.',
+      'L’uccellatore guardò quel pasto. Che cosa ho fatto, disse. Gettò il bastone, la rete, aprì la gabbia, e si allontanò nella foresta deciso a non mangiare più. La colomba uscì. Un padre dà con misura, disse, e con misura un figlio; uno sposo dà senza misura. E seguì il compagno nel fuoco. L’uomo li vide salire in cielo su un carro, ornati, vicini. Qualche tempo dopo la foresta s’incendiò, ed egli, che avrebbe potuto fuggire, camminò verso le fiamme.',
+    ],
+    personaggi: [
+      ['colombo', 'il padrone di casa'],
+      ['colomba', 'la compagna, in gabbia'],
+      ['uccellatore', 'l’ospite'],
+    ],
+    versioni: [
+      'Bhīṣma lo racconta per spiegare fin dove giunga il dovere verso chi chiede asilo. Il Pañcatantra lo riprende nel libro dei corvi e dei gufi, dove un consigliere se ne serve per ottenere che si accolga una spia.',
+      'La lepre che si getta nel fuoco per nutrire un mendicante, e che Indra disegnò sulla luna, appartiene alle vite anteriori del Buddha. La colomba che entra nel rogo dello sposo fu invocata per secoli a sostegno di un uso crudele, la satī, alla quale molti testi del diritto non accennano.',
+    ],
+    luoghi: [passo('Mahābhārata, XII, 141–145', 'debroy')],
+  },
+
+  mangusta: {
+    racconto: [
+      'Yudhiṣṭhira aveva vinto la guerra e perduto tutti, e celebrò il sacrificio del cavallo per lavare la terra dal sangue. Diede ai sacerdoti montagne d’oro. I ciechi, i poveri, gli stranieri mangiarono per mesi, e fiumi di burro scorrevano fra colline di riso. Quando si sparsero gli elogi e dal cielo piovvero dei fiori, si udì una voce simile al tuono. Veniva da una mangusta. Metà del corpo era d’oro. Questo sacrificio, disse, non eguaglia una misura di farina d’orzo.',
+      'I brahmani, offesi, chiesero spiegazioni. La mangusta cominciò. Nel Kurukṣetra viveva un uomo che si nutriva come i piccioni, raccogliendo i chicchi rimasti nei campi mietuti. Aveva la moglie, un figlio, una nuora, e mangiavano un giorno sì e molti no. Venne la carestia. Una sera riuscirono a mettere insieme un poco d’orzo, ne fecero farina e la divisero in quattro. Si erano appena seduti quando entrò un ospite.',
+      'Ne furono contenti. Il vecchio gli diede la propria parte. L’ospite la mangiò, e si guardava ancora intorno. Dagli la mia, disse la moglie, che era pelle e ossa e tremava. Il marito protestò: anche gli insetti nutrono le loro compagne. Ella insistette, ed egli porse la farina. Dagli la mia, disse il figlio; e il padre: la fame dei giovani è più forte. Anche quella fu mangiata. Restava la nuora. Come potrei, disse il vecchio, tu che sei consumata dal vento e dal digiuno. Tu sei il maestro del mio maestro, rispose la ragazza, prendila. L’ospite finì l’ultimo boccone e sorrise. Era Dharma. Salirono in cielo tutti e quattro.',
+      'Allora uscii dalla tana, continuò la mangusta. Sul pavimento rimaneva un velo di farina bagnata, con qualche fiore caduto. Mi ci rotolai, e questo fianco divenne d’oro. Da quel giorno vado di sacrificio in sacrificio, e mi rotolo dove si è donato, per completare l’altra metà. Quando ho saputo di questo ho avuto grandi speranze. Guardate. Si voltò per mostrare il pelo, che era bruno, e rientrò sotto terra.',
+    ],
+    personaggi: [
+      ['mangusta', 'che giudica i sacrifici'],
+      ['Yudhiṣṭhira', 'il re che ha donato tutto'],
+      ['Dharma', 'l’ospite'],
+    ],
+    versioni: [
+      'Che un poema di centomila strofe, dopo quattordici libri di guerra e di riti, affidi il giudizio a un animale da cortile sembrò eccessivo già ai suoi ascoltatori. Il re Janamejaya chiede chi fosse, e gli viene risposto che era l’Ira, costretta a quella forma finché non avesse biasimato il Dharma in persona.',
+      'La stessa bilancia si trova nel Vangelo di Marco, dove due monetine di una vedova pesano più delle offerte dei ricchi.',
+    ],
+    luoghi: [passo('Mahābhārata, XIV, 92–96', 'debroy')],
+  },
 });

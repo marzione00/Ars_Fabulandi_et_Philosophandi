@@ -25,6 +25,7 @@ export const MITI = traduci([
     titolo: 'Yama e Yamī',
     testo:
       'I primi due esseri umani erano gemelli. Yamī chiede al fratello di unirsi a lei: già nel grembo il creatore ci ha fatti marito e moglie, dice, e dove è scritto che finisca qui la discendenza? Yama risponde che le spie degli dèi camminano sulla terra e non chiudono mai gli occhi. Verranno età, ammette, nelle quali i parenti faranno ciò che ai parenti non conviene. Ora cerchi un altro, e lo abbracci come il rampicante abbraccia l’albero. L’inno finisce sul rifiuto. Il genere umano, che esiste, resta senza spiegazione.',
+    esteso: 'yama-yami',
     sigle: 'ṚV 10.10; HM 18',
   },
   {
@@ -50,6 +51,7 @@ export const MITI = traduci([
     titolo: 'Ruru cede metà della vita',
     testo:
       'Alla vigilia delle nozze Pramadvarā posò il piede su un serpente. Era ancora più bella, da morta, e i vecchi piangevano. Ruru fuggì nel bosco a gridare. Un messaggero degli dèi gli disse che le parole non bastano a chi ha finito la vita; un rimedio esiste, cederle metà della propria. Ruru la cedette, e la ragazza si alzò come da un sonno. In seguito egli uccideva ogni serpente che incontrava, finché un rettile innocuo gli domandò che male gli avesse fatto. Era un veggente trasformato, e gli insegnò a non colpire.',
+    esteso: 'ruru',
     sigle: 'M 1.8–12; OS 14',
   },
   {

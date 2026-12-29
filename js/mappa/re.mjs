@@ -66,6 +66,7 @@ export const MITI = traduci([
     titolo: 'La figlia del re delle rane',
     testo:
       'Il re Parikṣit trovò nel bosco una ragazza che cantava, ed ella accettò di seguirlo, purché non le mostrasse mai l’acqua. Vissero chiusi in un palazzo. Un giorno un ministro fece trovare agli sposi uno stagno nascosto fra le piante, il re la invitò a entrarvi, e non la vide più riemergere. Prosciugato lo stagno trovarono una rana. Il re ordinò di uccidere tutte le rane del regno. Venne allora il loro sovrano, in veste di asceta: era mia figlia, disse, e ha ingannato altri prima di te. Gliela diede ugualmente, e la maledisse ad avere figli irrispettosi.',
+    esteso: 'rane',
     sigle: 'M 3.190',
   },
   {

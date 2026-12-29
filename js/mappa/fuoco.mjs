@@ -37,6 +37,7 @@ export const MITI = traduci([
     titolo: 'Il falco ruba il soma',
     testo:
       'Il soma era chiuso in cento fortezze di metallo. Un falco lo portò a Manu, dal cielo più alto, e mentre volava via Kṛśānu, l’arciere che faceva la guardia, scoccò. Una penna cadde. Nell’inno l’uccello parla in prima persona, e dice che già nel grembo conosceva tutte le nascite degli dèi. Più tardi il volo sarà attribuito alla Gāyatrī, il metro più breve, che perse nel tragitto un piede, e poi a Garuḍa. La bevanda dell’immortalità, in ogni versione, è una cosa rubata.',
+    esteso: 'falco-soma',
     sigle: 'ṚV 4.26–27, 9.48, 10.144; KA XI',
   },
   {esteso: 'tartaruga', sigle: 'M 1.15–17; HM 72; KA X'},
@@ -44,6 +45,7 @@ export const MITI = traduci([
     titolo: 'Aurva e il fuoco sotto il mare',
     testo:
       'Alcuni guerrieri avevano sterminato i Bhṛgu, cercandone i tesori fin nel ventre delle madri. Una di loro nascose il figlio nella coscia, e quando il bambino nacque, la luce che emanava accecò i persecutori. Si chiamò Aurva. Voleva distruggere il mondo intero, poiché il mondo aveva guardato senza intervenire. Gli antenati lo supplicarono di fermarsi. Se trattengo questa collera, rispose, sarò io a bruciarne. Lo persuasero a gettarla nell’oceano, dove essa divora le acque nella forma di una testa di cavalla. Vi rimane fino alla fine dei tempi.',
+    esteso: 'aurva',
     sigle: 'M 1.169–171; HM 42; Ś VIII',
   },
   {

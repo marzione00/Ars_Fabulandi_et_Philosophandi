@@ -133,12 +133,14 @@ export const MITI = traduci([
     titolo: 'Jājali, gli uccelli fra i capelli e Tulādhāra',
     testo:
       'Jājali era rimasto in piedi tanto a lungo che due passeri gli fecero il nido fra i capelli. Non si mosse finché le uova non si schiusero, i piccoli volarono, e tardarono un mese a tornare. Allora gridò di avere raggiunto la virtù. Una voce lo corresse: non eguagli Tulādhāra, un mercante di Benares. Jājali lo trovò al banco, con la bilancia in mano. Il mercante sapeva già degli uccelli. La mia bilancia, disse, è uguale per tutti; non odio e non desidero, e nessuno ha paura di me. I passeri vennero a confermarlo.',
+    esteso: 'jajali',
     sigle: 'M 12.253–256',
   },
   {
     titolo: 'Cirakārin, il figlio lento',
     testo:
       'Cirakārin pensava a lungo prima di ogni cosa, e lo credevano stupido. Un giorno il padre, Gautama, gli ordinò di uccidere la madre, che si era unita a Indra, e se ne andò nel bosco. Il figlio si mise a riflettere. Il padre è il dio più alto; la madre è la terra dalla quale si viene, e chi la perde è solo anche a cent’anni. La colpa era del dio, che aveva preso un altro aspetto. Rifletteva ancora, con la spada in mano, quando Gautama tornò di corsa, pentito, e vide la moglie viva. Lo abbracciò, lodando la lentezza.',
+    esteso: 'cirakarin',
     sigle: 'M 12.258',
   },
   {
@@ -477,6 +479,7 @@ export const MITI = traduci([
     titolo: 'Reṇukā, la madre decapitata',
     testo:
       'Reṇukā andò al fiume e vide un re che giocava nell’acqua con le mogli. Lo guardò, e lo desiderò. Tornò a casa bagnata e tremante, e il marito comprese. Jamadagni ordinò ai figli di ucciderla. Quattro tacquero, e perdettero il senno; il quinto, Rāma, le tagliò la testa. Chiedi ciò che vuoi, gli disse il padre soddisfatto. Rāma chiese che la madre tornasse in vita e non ricordasse, che i fratelli guarissero, di essere invincibile. Nell’India del Sud la testa di Reṇukā finì sul corpo di una donna intoccabile, e da allora la si venera intera.',
+    esteso: 'parasurama',
     sigle: 'M 3.116; Ś II',
   },
   {
