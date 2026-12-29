@@ -8,7 +8,7 @@ La sezione di biomeccanica confronta 30 casi teorici con la letteratura scientif
 
 ## Dialoghi tra pensiero indiano e scienze moderne
 
-[Nove saggi](https://marzione00.github.io/Vinyasa_Vidya/#dialoghi) confrontano fonti in sanscrito e pāli con studi moderni. [Sei note critiche](https://marzione00.github.io/Vinyasa_Vidya/#dialoghi-limiti) esaminano i rischi di confondere i significati storici con grandezze fisiche o strutture anatomiche. La [revisione editoriale](docs/DIALOGHI.md) documenta anche le scelte sui 37 esperimenti dell’edizione precedente.
+[Nove saggi](https://marzione00.github.io/Vinyasa_Vidya/#dialoghi) confrontano fonti in sanscrito e pāli con studi moderni. La [revisione editoriale](docs/DIALOGHI.md) documenta anche le scelte sui 37 esperimenti dell’edizione precedente.
 
 ## Sviluppo
 

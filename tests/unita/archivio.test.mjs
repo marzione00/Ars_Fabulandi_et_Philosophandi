@@ -1,4 +1,4 @@
-import {DIALOGHI, NOTE_CRITICHE} from '../../js/contenuti/dialoghi.mjs';
+import {DIALOGHI} from '../../js/contenuti/dialoghi.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync, readdirSync} from 'node:fs';
@@ -28,7 +28,7 @@ test('only the cultural fields survive serialisation', () => {
 });
 test('bilingual corpus excludes procedural material and tutorial links', () => {
   const testi = ['sito', 'pagina', 'repertorio'].map(k => leggi('lingue/en/' + k + '.json'));
-  const corpus = JSON.stringify([testi, schede, repertorio, LEZIONI, MITI, RISCONTRI, DIALOGHI, NOTE_CRITICHE]);
+  const corpus = JSON.stringify([testi, schede, repertorio, LEZIONI, MITI, RISCONTRI, DIALOGHI]);
   assert.doesNotMatch(
     corpus,
     /\b(?:inspirare|espirare|inspirando|espirando|inspira|espira|inhale|exhale|inhaling|exhaling|ripetizioni|repetitions|allineamento|alignment|preparatory poses|counterposes|sequenze guidate|guided sequences|come si configura|how to perform|come eseguire la posizione|mantieni|trattieni)\b|\/how-to\/|\d+ (?:respiri|breaths)/iu,
@@ -41,7 +41,7 @@ test('bilingual corpus excludes procedural material and tutorial links', () => {
     'nomi-antichi',
     'storia',
   ]);
-  for (const {fonti} of [...LEZIONI, ...MITI, ...DIALOGHI, ...NOTE_CRITICHE])
+  for (const {fonti} of [...LEZIONI, ...MITI, ...DIALOGHI])
     for (const [t, u] of fonti) {
       assert.ok(t);
       if (u !== null) assert.equal(new URL(u).protocol, 'https:');
@@ -103,9 +103,7 @@ test('retired links never become executable routes', () => {
 
 test('each comparison identifies its source, modern interpretation and boundary', () => {
   assert.equal(DIALOGHI.length, 9);
-  assert.equal(NOTE_CRITICHE.length, 6);
-  const all = [...DIALOGHI, ...NOTE_CRITICHE];
-  assert.equal(new Set(all.map(x => x.id)).size, all.length);
+  assert.equal(new Set(DIALOGHI.map(x => x.id)).size, DIALOGHI.length);
   assert.deepEqual(new Set(DIALOGHI.map(x => x.k)), new Set(['storia', 'modello', 'analogia', 'metafora']));
   const en = leggi('lingue/en/sito.json');
   for (const x of DIALOGHI) {
@@ -117,17 +115,11 @@ test('each comparison identifies its source, modern interpretation and boundary'
     }
     assert.ok(x.fonti.length >= 2);
     assert.ok(DIALOGHI.every(s => s.id === x.id || s.originale !== x.originale));
-  }
-  for (const n of NOTE_CRITICHE) {
-    assert.ok(n.testo && typeof en[n.testo] === 'string' && en[n.testo] !== n.testo);
-    assert.ok(n.fonti.length >= 2);
-  }
-  for (const item of all) {
-    const u = item.fonti.map(([, url]) => new URL(url));
+    const u = x.fonti.map(([, url]) => new URL(url));
     assert.equal(new Set(u.map(url => url.href)).size, u.length);
     assert.ok(u.every(url => url.protocol === 'https:'));
   }
-  assert.ok(destinazione('dialoghi') && destinazione('dialoghi-limiti'));
+  assert.ok(destinazione('dialoghi'));
   assert.equal(destinazione('dialogo-__proto__'), null);
 });
 test('historical name comparisons agree with the lexicon', () => {

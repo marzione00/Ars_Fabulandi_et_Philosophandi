@@ -316,17 +316,6 @@ th {
 .boundary p {
   margin-bottom: 0;
 }
-.critical {
-  padding: 1.6rem 0;
-  border-top: 1px solid var(--line);
-}
-.critical h2 {
-  margin-top: 0;
-}
-.critical-link {
-  display: inline-block;
-  margin-top: 1rem;
-}
 .related {
   margin-top: 1.8rem;
 }

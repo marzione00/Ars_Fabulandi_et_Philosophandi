@@ -1,5 +1,5 @@
 import {DIALOGHI} from '../contenuti/dialoghi.mjs';
-import {dialogo, indiceDialoghi, limiti} from './dialoghi.mjs';
+import {dialogo, indiceDialoghi} from './dialoghi.mjs';
 import {LEZIONI} from '../contenuti/lezioni.mjs';
 import {esiste} from '../nucleo/repertorio.mjs';
 import {home} from './home.mjs';
@@ -12,7 +12,6 @@ const statica = id => () => Array.from(document.getElementById(id).children, x =
 const pagine = new Map([
   ['home', home],
   ['dialoghi', indiceDialoghi],
-  ['dialoghi-limiti', limiti],
   ['repertorio', lessico],
   ['forze', indiceForze],
   ['fonti', bibliografia],

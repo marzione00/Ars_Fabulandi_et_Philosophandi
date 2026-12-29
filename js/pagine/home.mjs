@@ -54,7 +54,7 @@ export function home() {
     h(
       'a',
       {class: 'feature-link', href: '#dialoghi'},
-      h('small', {}, tr`Nove saggi e sei note critiche`),
+      h('small', {}, tr`Nove saggi`),
       h('strong', {}, tr`Dialoghi tra pensiero indiano e scienze moderne`, ' →'),
       h(
         'span',

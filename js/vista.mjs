@@ -21,11 +21,7 @@ export async function avvia(guasto) {
       titolo.tabIndex = -1;
       document.title = id === 'home' ? nome : `${titolo.textContent} · Vinyāsa Vidyā`;
       lingua.href = `${altra}#${id}`;
-      const attivo = id.startsWith('asana-')
-        ? 'repertorio'
-        : id.startsWith('dialogo-') || id === 'dialoghi-limiti'
-          ? 'dialoghi'
-          : id;
+      const attivo = id.startsWith('asana-') ? 'repertorio' : id.startsWith('dialogo-') ? 'dialoghi' : id;
       for (const link of document.querySelectorAll('#menu a')) {
         if (link.getAttribute('href') === `#${attivo}`) link.setAttribute('aria-current', 'page');
         else link.removeAttribute('aria-current');

@@ -8,7 +8,7 @@ The biomechanics section compares 30 theoretical cases with published research. 
 
 ## Dialogues between Indian thought and modern science
 
-[Nine essays](https://marzione00.github.io/Vinyasa_Vidya/en/#dialoghi) compare Sanskrit and Pāli sources with modern scholarship. [Six critical notes](https://marzione00.github.io/Vinyasa_Vidya/en/#dialoghi-limiti) examine the risks of conflating historical meanings with physical quantities or anatomical structures. The [editorial review](docs/DIALOGHI.md) also documents decisions on all 37 experiments from the previous edition.
+[Nine essays](https://marzione00.github.io/Vinyasa_Vidya/en/#dialoghi) compare Sanskrit and Pāli sources with modern scholarship. The [editorial review](docs/DIALOGHI.md) also documents decisions on all 37 experiments from the previous edition.
 
 ## Development
 

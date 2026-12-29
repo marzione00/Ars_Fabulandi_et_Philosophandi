@@ -1,6 +1,6 @@
 import {h} from '../interfaccia/dom.mjs';
 import {elencoFonti, voltaPagina} from '../interfaccia/parti.mjs';
-import {DIALOGHI, NOTE_CRITICHE} from '../contenuti/dialoghi.mjs';
+import {DIALOGHI} from '../contenuti/dialoghi.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
 const gruppi = {
@@ -16,7 +16,6 @@ const gruppi = {
   ],
 };
 const titolo = tr`Dialoghi tra pensiero indiano e scienze moderne`;
-const critiche = tr`Sei equivalenze da evitare`;
 const indice = () => h('p', {class: 'k'}, h('a', {href: '#dialoghi'}, tr`Tutti i dialoghi`));
 const link = s => `#dialogo-${s.id}`;
 
@@ -34,7 +33,6 @@ export function indiceDialoghi() {
       {class: 'note'},
       tr`I passi sono traslitterati, con separazione delle parole e punteggiatura uniformate. Le brevi traduzioni sono redazionali. Le formule e gli esempi moderni sono distinti dai testi citati.`,
     ),
-    h('a', {class: 'critical-link', href: '#dialoghi-limiti'}, critiche, ' →'),
     ...Object.entries(gruppi).flatMap(([k, [nome, intro]]) => [
       h('h2', {}, nome),
       h('p', {}, intro),
@@ -113,27 +111,9 @@ export function dialogo(s) {
     h('div', {class: 'boundary'}, h('h2', {}, tr`Limiti del confronto`), h('p', {}, s.limite)),
     h('h2', {}, tr`Testi e riferimenti`),
     elencoFonti(s.fonti),
-    h(
-      'nav',
-      {class: 'related', 'aria-label': tr`Letture collegate`},
-      extra && h('a', {href: extra[0]}, extra[1]),
-      h('a', {href: '#dialoghi-limiti'}, critiche),
-    ),
+    ...(extra
+      ? [h('nav', {class: 'related', 'aria-label': tr`Letture collegate`}, h('a', {href: extra[0]}, extra[1]))]
+      : []),
     voltaPagina(tr`Altri dialoghi`, vicino(DIALOGHI[i - 1]), vicino(DIALOGHI[i + 1])),
-  ];
-}
-export function limiti() {
-  return [
-    indice(),
-    h('h1', {}, critiche),
-    h(
-      'p',
-      {class: 'lead'},
-      tr`Una somiglianza fra parole può nascondere una differenza fra ciò che descrivono. Sei casi in cui è utile chiedersi che cosa si potrebbe misurare e che cosa sostiene davvero la fonte.`,
-    ),
-    ...NOTE_CRITICHE.map(n =>
-      h('section', {class: 'critical'}, h('h2', {}, n.titolo), h('p', {}, n.testo), elencoFonti(n.fonti)),
-    ),
-    indice(),
   ];
 }

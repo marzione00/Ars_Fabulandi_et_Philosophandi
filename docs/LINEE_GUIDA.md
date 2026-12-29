@@ -13,7 +13,7 @@ Sono ammessi storia, filologia, mitologia, filosofia indiana e yogica e studi te
 
 I dialoghi fanno parte della storia delle idee. Ogni saggio in `js/contenuti/dialoghi.mjs` presenta un passo identificabile in lingua originale, una breve traduzione redazionale, il suo contesto, la domanda scientifica, un esempio, i limiti e le fonti. La prima fonte è quella a cui rimanda la citazione. Il testo in pāli conserva la sua lingua. La classificazione editoriale distingue storia degli studi, modello, analogia e metafora.
 
-Una somiglianza fra due formulazioni non prova che una abbia influenzato l’altra. Specificare il percorso documentato prima di parlare di trasmissione. Le note critiche esaminano separatamente gli accostamenti che potrebbero essere letti come equivalenze. Il [registro della revisione](DIALOGHI.md) riguarda anche i contenuti ritirati.
+Una somiglianza fra due formulazioni non prova che una abbia influenzato l’altra. Specificare il percorso documentato prima di parlare di trasmissione. Il [registro della revisione](DIALOGHI.md) riguarda anche i contenuti ritirati.
 
 ## Dati e traduzioni
 

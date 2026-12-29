@@ -70,7 +70,6 @@ def test_tutte_le_pagine(nuova_visita, lang, width):
     ids = [
         'home',
         'dialoghi',
-        'dialoghi-limiti',
         *[
             'dialogo-' + k
             for k in ('panini', 'metrica', 'nomi', 'guna', 'memoria', 'maya', 'condizioni', 'yuga', 'siva')
@@ -144,6 +143,7 @@ def test_dialoghi(visita):
     p = visita.vai('home')
     p.locator('main a[href="#dialoghi"]').click()
     expect(p.locator('.dialogue-list a')).to_have_count(9)
+    expect(p.locator('main a')).to_have_count(9)
     p.locator('a[href="#dialogo-metrica"]').click()
     expect(p.locator('main h1')).to_be_focused()
     expect(p.locator('blockquote')).to_have_attribute('lang', 'sa-Latn')
@@ -162,9 +162,7 @@ def test_dialoghi(visita):
     p.locator('a[href="#dialogo-condizioni"]').click()
     expect(p.locator('blockquote')).to_have_attribute('lang', 'pi-Latn')
     expect(p.locator('main')).to_contain_text('Pāli source')
-    p.locator('main a[href="#dialoghi-limiti"]').click()
-    expect(p.locator('section.critical')).to_have_count(6)
-    expect(p.locator('main')).to_contain_text('Non-duality and entanglement')
+    expect(p.locator('main nav.related')).to_have_count(0)
     p.locator('#lingua').click()
-    expect(p.locator('main h1')).to_have_text('Sei equivalenze da evitare')
-    expect(p.locator('main')).to_contain_text('terza legge di Newton')
+    expect(p.locator('main h1')).to_have_text('Origine dipendente e grafi causali')
+    expect(p.locator('main')).to_contain_text('Fonte in pāli')
