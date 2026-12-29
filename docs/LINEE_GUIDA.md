@@ -27,6 +27,15 @@ Per aggiungere un racconto:
 4. se il ciclo è nuovo, dichiararlo in `cicli.mjs` con la sua tradizione e aggiungerne il file di testi a `js/pagine/racconti.mjs`;
 5. eseguire `node tools/parole.mjs --scrivi`, tradurre, rileggere l’inglese come testo autonomo.
 
+### La mappa dei miti
+
+La pagina `#mappa` raccoglie tutti i miti trovati nelle opere consultate, anche quelli privi di un racconto esteso. I capitoli sono in `js/contenuti/mappa.mjs`, le voci in `js/mappa/<capitolo>.mjs`, le traduzioni in `lingue/en/mappa/<capitolo>.json`.
+
+- Una voce ha titolo, testo e luoghi. Il testo narra l’episodio per intero in 60–110 parole e ne indica il senso. Nell’Oceano dei fiumi dei racconti bastano due o tre periodi.
+- I luoghi usano le sigle di `OPERE_MAPPA`, con libro e capitolo: `M 3.186–188; ṚV 10.129`.
+- Quando un mito riceve un racconto esteso, la sua voce ne riporta l’identificatore nel campo `esteso`. Titolo e testo propri si conservano solo se aggiungono qualcosa.
+- Il numero delle voci di ciascun capitolo è dichiarato in `CAPITOLI`, e una prova lo confronta con i file.
+
 ## Prosa
 
 Ogni genere di testo ha un modello. Se ne adotta il procedimento. Frasi, immagini e formule non vengono riprese.

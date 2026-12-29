@@ -54,6 +54,8 @@ const NOMI = new Set([
   'figure',
   'studi',
   'sigle',
+  'libro',
+  'esteso',
   'cronologia',
   'opera',
   'raccolte',

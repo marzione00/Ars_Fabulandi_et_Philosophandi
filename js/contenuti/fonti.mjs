@@ -137,6 +137,13 @@ export const FONTI = traduci([
         'Lettura dei Veda e dei Brāhmaṇa. Vi sono narrati i miti del Progenitore e del sacrificio.',
         null,
       ],
+      ['R. Calasso, Ka', '1996', 'La mitologia indiana narrata per intero, da Garuḍa al Buddha.', null],
+      [
+        'G. Flood (a cura di), The Blackwell Companion to Hinduism',
+        '2003',
+        'Studi sulle tradizioni, sui testi e sui culti regionali, dai quali provengono i miti di Matsyendra e dei teyyam.',
+        null,
+      ],
     ],
   },
   {

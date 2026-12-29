@@ -7,6 +7,7 @@ import {LEZIONI} from '../contenuti/lezioni.mjs';
 import {REP} from '../nucleo/repertorio.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 import {elenco, quanti} from './racconti.mjs';
+import {CAPITOLI} from '../contenuti/mappa.mjs';
 import {elencoDialoghi} from './dialoghi.mjs';
 
 const cicliDi = t => CICLI.filter(c => c.tradizione === t);
@@ -63,6 +64,14 @@ const lezione = id => {
 const sezioni = {
   confronti: () => [elencoDialoghi()],
   india: () => [
+    h('h2', {}, tr`Mappa dei miti`),
+    schede([
+      [
+        '#mappa',
+        tr`Tutti i miti e le storie`,
+        tr`${CAPITOLI.reduce((n, c) => n + c.numero, 0)} voci spiegate una per una, con i luoghi nel Mahābhārata, nel Ṛgveda, nell’Oceano dei fiumi dei racconti e negli studi.`,
+      ],
+    ]),
     h('h2', {}, tr`Racconti`),
     schede(
       cicliDi('india').map(c => [

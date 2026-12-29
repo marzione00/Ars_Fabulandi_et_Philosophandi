@@ -125,12 +125,14 @@ def test_tutte_le_pagine(nuova_visita, lang, width):
         'crediti',
         'avvertenze',
         'miti',
+        'mappa',
     ]
     sorgente = {
         k: (ROOT / f'js/contenuti/racconti/{k}.mjs').read_text(encoding='utf8')
         for k in ('indice', 'cicli', 'personaggi')
     }
     ids += ['mito-' + k for k in re.findall(r"^    id: '([^']+)'", sorgente['indice'], re.M)]
+    ids += ['mappa-' + f.stem for f in (ROOT / 'js/mappa').glob('*.mjs')]
     ids += ['miti-' + k for k in re.findall(r"^    id: '([^']+)'", sorgente['cicli'], re.M)]
     ids += ['personaggio-' + k for k in re.findall(r'^  (\w+): \{', sorgente['personaggi'], re.M)]
     assert len(ids) > 90
@@ -270,6 +272,27 @@ def test_tradizioni(visita):
     p.locator('main a[href="#mito-er"]').click()
     expect(p.locator('main')).to_contain_text('Odisseo')
     expect(p.locator('#menu [aria-current]')).to_have_text('Grecia e Roma')
+
+
+def test_mappa(visita):
+    """The map opens on its chapters, searches through all of them and leads to the tales told at length."""
+    p = visita.vai('india')
+    p.locator('main a[href="#mappa"]').click()
+    expect(p.locator('#menu [aria-current]')).to_have_text('India')
+    expect(p.locator('main .readings a')).to_have_count(15)
+    p.locator('main input[type=search]').fill('agastya vatapi')
+    trovata = p.locator('main details', has_text='Ilvala').first
+    expect(trovata).to_have_attribute('open', '')
+    expect(trovata.locator('.sources')).to_contain_text('Mahābhārata 3.')
+    p.locator('main input[type=search]').fill('')
+    expect(p.locator('main .readings a')).to_have_count(15)
+    p.locator('main select').select_option('C')
+    expect(p.locator('main [role=status]')).to_contain_text('Voci trovate')
+    p.locator('main h2 a').first.click()
+    p.get_by_role('button', name='Aprire tutte le voci').click()
+    expect(p.locator('main details:not([open])')).to_have_count(0)
+    p.locator('main details a[href^="#mito-"]').first.click()
+    expect(p.locator('main h2', has_text='Passi e fonti')).to_be_visible()
 
 
 def test_racconto_non_raggiungibile(visita):

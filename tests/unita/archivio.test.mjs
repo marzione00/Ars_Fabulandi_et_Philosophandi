@@ -12,20 +12,24 @@ import {destinazione} from '../../js/pagine/instradamento.mjs';
 import {RACCOLTE, RACCONTI, racconto} from '../../js/contenuti/racconti/indice.mjs';
 import {CICLI} from '../../js/contenuti/racconti/cicli.mjs';
 import {EDIZIONI} from '../../js/contenuti/racconti/opere.mjs';
+import {CAPITOLI, LIBRI, OPERE_MAPPA, opereDi} from '../../js/contenuti/mappa.mjs';
 import {PERSONAGGI} from '../../js/contenuti/racconti/personaggi.mjs';
 const file = f => new URL('../../' + f, import.meta.url);
 const leggi = f => JSON.parse(readFileSync(file(f), 'utf8'));
 const repertorio = leggi('dati/repertorio.json');
 const schede = leggi('dati/schede.json');
-/** The texts of the stories written for their cycles, cycle by cycle. */
-const TESTI = Object.fromEntries(
-  await Promise.all(
-    readdirSync(file('js/racconti/')).map(async f => [
-      f.slice(0, -4),
-      (await import(`../../js/racconti/${f}`)).RACCONTI,
-    ]),
-  ),
-);
+const moduli = async (cartella, nome) =>
+  Object.fromEntries(
+    await Promise.all(
+      readdirSync(file(`js/${cartella}/`)).map(async f => [
+        f.slice(0, -4),
+        (await import(`../../js/${cartella}/${f}`))[nome],
+      ]),
+    ),
+  );
+/** The texts of the stories written for their cycles, cycle by cycle, and the entries of the map by chapter. */
+const TESTI = await moduli('racconti', 'RACCONTI');
+const MAPPA = await moduli('mappa', 'MITI');
 installa(structuredClone({repertorio, schede}));
 
 test('only the cultural fields survive serialisation', () => {
@@ -40,9 +44,26 @@ test('only the cultural fields survive serialisation', () => {
   assert.ok(trova(asana('garudasana'), ['aquila']));
 });
 test('bilingual corpus excludes procedural material and tutorial links', () => {
-  const dizionari = ['sito', 'pagina', 'repertorio', ...Object.keys(TESTI).map(k => 'racconti/' + k)];
+  const dizionari = [
+    'sito',
+    'pagina',
+    'repertorio',
+    ...Object.keys(TESTI).map(k => 'racconti/' + k),
+    ...Object.keys(MAPPA).map(k => 'mappa/' + k),
+  ];
   const testi = dizionari.map(k => leggi('lingue/en/' + k + '.json'));
-  const corpus = JSON.stringify([testi, schede, repertorio, LEZIONI, MITI, RACCONTI, TESTI, RISCONTRI, DIALOGHI]);
+  const corpus = JSON.stringify([
+    testi,
+    schede,
+    repertorio,
+    LEZIONI,
+    MITI,
+    RACCONTI,
+    TESTI,
+    MAPPA,
+    RISCONTRI,
+    DIALOGHI,
+  ]);
   assert.doesNotMatch(
     corpus,
     /\b(?:inspirare|espirare|inspirando|espirando|inspira|espira|inhale|exhale|inhaling|exhaling|ripetizioni|repetitions|allineamento|alignment|preparatory poses|counterposes|sequenze guidate|guided sequences|come si configura|how to perform|come eseguire la posizione|mantieni|trattieni)\b|\/how-to\/|\d+ (?:respiri|breaths)/iu,
@@ -178,4 +199,29 @@ test('every story is complete, and its links stay within the archive', () => {
     }
   }
   for (const id of ['mito-__proto__', 'miti-x', 'personaggio-constructor']) assert.equal(destinazione(id), null);
+});
+test('the map holds every Indian story, each explained and placed', () => {
+  assert.deepEqual(CAPITOLI.map(c => c.id).sort(), Object.keys(MAPPA).sort());
+  const titoli = new Set();
+  for (const c of CAPITOLI) {
+    assert.equal(MAPPA[c.id].length, c.numero, c.id);
+    assert.ok(c.nome && c.sommario && destinazione('mappa-' + c.id), c.id);
+    for (const v of MAPPA[c.id]) {
+      assert.ok(v.titolo ? v.testo.endsWith('.') || /[?»]$/.test(v.testo) : v.esteso, JSON.stringify(v));
+      if (v.esteso) assert.ok(racconto(v.esteso), v.esteso);
+      assert.ok(v.sigle || v.esteso, v.titolo);
+      assert.ok(
+        opereDi(v).every(k => Object.hasOwn(OPERE_MAPPA, k)),
+        v.sigle,
+      );
+      if (c.id === 'oceano') assert.ok(Object.hasOwn(LIBRI, v.libro), v.titolo);
+      const nome = `${c.id}: ${v.titolo ?? v.esteso}`;
+      assert.ok(!titoli.has(nome), nome);
+      titoli.add(nome);
+    }
+  }
+  // The long tales of India are all in it.
+  const estesi = new Set(Object.values(MAPPA).flatMap(v => v.flatMap(x => x.esteso ?? [])));
+  const indiani = new Set(CICLI.filter(c => c.tradizione === 'india').map(c => c.id));
+  for (const r of RACCONTI) if (indiani.has(r.ciclo)) assert.ok(estesi.has(r.id), r.id);
 });
