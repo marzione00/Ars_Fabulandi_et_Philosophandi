@@ -19,6 +19,9 @@ VERSIONE = re.search(r'data-versione="([^"]+)"', (RADICE / 'index.html').read_te
 # The visitors of the tests have accepted the disclaimer of the pages about yoga, except those who ask for accettate=False.
 ACCETTATE = f'try {{ localStorage.setItem(\'ars-fabulandi-avvertenze\', \'{{"versione":"{VERSIONE}"}}\') }} catch {{}}'
 
+# Firefox writes an error for a font still on its way when the page is left: NS_BINDING_ABORTED. No other failure has this number.
+INTERROTTA = 'status=2152398850'
+
 
 class Servitore(http.server.SimpleHTTPRequestHandler):
     extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map, '.mjs': 'text/javascript'}
@@ -55,7 +58,9 @@ class Visita:
         self.errori = []
         self.solo_interne = True
         self.p.on('pageerror', lambda e: self.errori.append(str(e)))
-        self.p.on('console', lambda m: self.errori.append(m.text) if m.type == 'error' else None)
+        self.p.on(
+            'console', lambda m: self.errori.append(m.text) if m.type == 'error' and INTERROTTA not in m.text else None
+        )
         self.p.on('request', self.controlla)
 
     def controlla(self, richiesta):
