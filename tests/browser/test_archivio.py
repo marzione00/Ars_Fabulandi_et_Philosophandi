@@ -71,7 +71,9 @@ def test_pagine_libere(nuova_visita):
 def test_versione_avvertenze(nuova_visita, lang):
     v = nuova_visita(accettate=False, viewport={'width': 320, 'height': 810})
     p = v.p
+    caricata = 'async () => { await document.fonts.ready; return document.body.dataset.pronto === "forze" }'
     p.goto(v.sito + lang + '#forze')
+    p.wait_for_function(caricata)  # a font still on its way when the page is reloaded is an error in Firefox
     p.evaluate("""localStorage.setItem('ars-fabulandi-avvertenze', JSON.stringify({versione: '2026-12-29-ars'}))""")
     p.reload()
     expect(p.locator('#soglia')).to_be_visible()
@@ -83,6 +85,7 @@ def test_versione_avvertenze(nuova_visita, lang):
         box.check()
     p.locator('#modulo-soglia button').click()
     expect(p.locator('#soglia')).to_have_count(0)
+    p.wait_for_function(caricata)
     p.reload()
     expect(p.locator('main h1')).to_be_visible()
     expect(p.locator('#soglia')).to_have_count(0)
