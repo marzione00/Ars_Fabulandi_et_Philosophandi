@@ -28,7 +28,7 @@ export const LEZIONI = traduci([
     testo: [
       'Āsana deriva dalla radice sanscrita ās, «sedere». La parola può designare un sedile, il fatto di sedere o una postura. La distinzione fra questi sensi è importante per leggere fonti di età e generi diversi.',
       'Negli Yogasūtra il termine compare nell’elenco degli otto aṅga in II.29 e torna in II.46. Il commento a quest’ultimo passo introduce una serie di nomi. Un’edizione che stampi insieme aforisma e commento può rendere poco visibile la differenza tra i due livelli del testo.',
-      'Anche il lessico del respiro ha una storia. Prāṇāyāma figura nello stesso elenco di Patañjali. Nella letteratura dello haṭhayoga, bandha («legame») e mudrā («sigillo») diventano termini di classificazione. Dṛṣṭi può significare «vista», «sguardo» o «punto di vista». Una traduzione tecnica uniforme cancellerebbe queste differenze.',
+      'Anche il lessico del respiro ha una storia. Prāṇāyāma figura nello stesso elenco di Patañjali. Nella letteratura dello haṭhayoga, bandha («legame») e mudrā («sigillo») diventano termini di classificazione. Dṛṣṭi può significare «vista», «sguardo» o «punto di vista».',
       {titolo: 'Un manoscritto e una corte'},
       'La Haṭhābhyāsapaddhati, probabilmente del XVIII secolo, distribuisce le sue voci in sei gruppi ordinati. Lo studio di Birch e Singleton documenta così un’organizzazione in sequenze già in epoca premoderna. Lo Śrītattvanidhi, compilato nell’Ottocento alla corte di Mysore, riprende materiale di questa tradizione.',
       'Nel Novecento i libri di T. Krishnamacharya del 1934 e 1941 e Light on Yoga di B. K. S. Iyengar del 1966 fissano per iscritto numerose denominazioni. Una prima attestazione nel corpus indica una data entro la quale il nome circolava. La data di coniazione può essere molto anteriore.',
@@ -44,14 +44,14 @@ export const LEZIONI = traduci([
     testo: [
       'La stessa parola occupa luoghi diversi in due testi sanscriti. Gli Yogasūtra si aprono con una definizione. Nella Bhagavadgītā la domanda sullo yoga nasce nel mezzo di un dialogo fra un guerriero e il suo auriga. Cambiano l’interlocutore, la forma letteraria e il problema da risolvere.',
       {titolo: 'Patañjali e il soggetto della conoscenza'},
-      'Yogaś citta-vṛtti-nirodhaḥ (I.2). Una possibile traduzione è «Lo yoga è la cessazione delle attività mentali». Citta designa qui la mente, vṛtti una sua modalità di attività e nirodha il suo arresto. «Contenimento» è un’altra resa di nirodha. La scelta del traduttore incide sul senso dell’intera frase.',
+      'Yogaś citta-vṛtti-nirodhaḥ (I.2). Una possibile traduzione è «Lo yoga è la cessazione delle attività mentali». Citta designa qui la mente, vṛtti una sua modalità di attività e nirodha il suo arresto. «Contenimento» è un’altra resa di nirodha.',
       'Nei due aforismi successivi compare il «veggente», draṣṭṛ. Chi conosce un pensiero e il pensiero conosciuto appartengono allo stesso ordine di realtà? Nel lessico condiviso con il Sāṃkhya, la mente appartiene alla natura (prakṛti), mentre la coscienza (puruṣa) è distinta dalla natura. Anche il ricordo, elencato fra le vṛtti in I.6, è dunque un oggetto per la coscienza.',
-      'La conclusione del quarto libro (IV.34) riprende la distinzione iniziale attraverso la parola kaivalya, «isolamento». In questo contesto la parola esprime l’indipendenza della coscienza. Una traduzione che evochi la solitudine sociale sposterebbe la questione su un altro piano.',
+      'La conclusione del quarto libro (IV.34) riprende la distinzione iniziale attraverso la parola kaivalya, «isolamento». In questo contesto la parola esprime l’indipendenza della coscienza.',
       {titolo: 'Arjuna e i frutti dell’azione'},
       'All’inizio della Bhagavadgītā Arjuna riconosce maestri e parenti nelle file avversarie. L’obbligo del guerriero sembra incompatibile con i legami che danno senso alla sua vita. La risposta di Kṛṣṇa prende forma nel confronto fra dharma, il dovere che deriva dalla sua condizione, e le conseguenze della battaglia.',
       'Il verso II.47 distingue l’azione dal suo frutto, phala. La sua ultima parte introduce un terzo termine, l’inazione. La rinuncia alla pretesa sul risultato può così convivere con l’agire. Il rapporto fra azione (karman), conoscenza (jñāna) e devozione (bhakti) attraversa il dialogo e ha ricevuto interpretazioni diverse dai commentatori.',
       {titolo: 'Due vocabolari della liberazione'},
-      'Mokṣa, «liberazione», è una parola comune a molte filosofie indiane. Nei due passi letti qui le domande sono diverse. Da che cosa dipende l’errore che confonde la coscienza con la mente? Che cosa lega chi agisce alle conseguenze dei suoi atti? È questa differenza a rendere significativo il confronto.',
+      'Mokṣa, «liberazione», è una parola comune a molte filosofie indiane. Nei due passi letti qui le domande sono diverse. Da che cosa dipende l’errore che confonde la coscienza con la mente? Che cosa lega chi agisce alle conseguenze dei suoi atti?',
     ],
     fonti: [
       ['Internet Encyclopedia of Philosophy · Yoga Sūtras of Patañjali', 'https://iep.utm.edu/yoga/'],
@@ -163,7 +163,7 @@ export const LEZIONI = traduci([
     sommario: 'Sinonimi, omonimi e problemi di identificazione nelle fonti.',
     testo: [
       {titolo: 'Nomi diversi per lo stesso referente'},
-      'Ogni voce mette accanto una denominazione antica e una moderna. «Forma affine» segnala una corrispondenza parziale proposta dai curatori. La brevità dei testi lascia a volte spazio a più di una lettura.',
+      'Ogni voce mette accanto una denominazione antica e una moderna. «Forma affine» segnala una corrispondenza parziale. La brevità dei testi lascia a volte spazio a più di una lettura.',
       {nomi: 'sinonimi'},
       {titolo: 'Lo stesso nome, un altro referente'},
       'L’omonimia può trarre in inganno chi cerca di datare una voce. La forma antica è identificata qui mediante il nome moderno più vicino. La freccia indica un confronto fra usi lessicali e non implica una discendenza storica.',
@@ -181,7 +181,7 @@ export const LEZIONI = traduci([
     titolo: 'Miti e racconti',
     sommario: 'Dai Veda alle favole, le vite letterarie dei nomi sanscriti.',
     testo: [
-      'Alcuni nomi rimandano a divinità, maestri e personaggi dell’epica. Altri evocano animali, astri o oggetti. In questi ultimi casi il racconto aiuta a capire il valore letterario della parola. La scelta del racconto è editoriale e non dimostra l’origine del nome.',
+      'Alcuni nomi rimandano a divinità, maestri e personaggi dell’epica. Altri evocano animali, astri o oggetti. In questi ultimi casi il racconto aiuta a capire il valore letterario della parola.',
       {titolo: 'Una genealogia comune'},
       'Molti personaggi appartengono a una medesima trama. Marīci, nato dalla mente di Brahmā, è padre di Kaśyapa, dal quale discendono Garuḍa, i serpenti e, in forma di nano, lo stesso Viṣṇu dei tre passi; Vasiṣṭha è l’avversario di Viśvāmitra, che è a sua volta maestro di Gālava, soccorso da Garuḍa; Ananta, il serpente che sorregge la terra, assiste alla danza di Śiva e rinasce, secondo la leggenda, come Patañjali, al quale sono attribuiti gli Yogasūtra. Dakṣa, il cui sacrificio è distrutto da Vīrabhadra, è anche il suocero che condanna la luna a calare, mentre la maledizione di Durvāsas è, nel Viṣṇupurāṇa, la causa del rimescolamento dell’oceano, al quale la tartaruga presta il dorso. La lettura dei racconti nel loro insieme rende così visibili legami che l’elenco dei nomi nasconde.',
       {titolo: 'I testi e i loro limiti'},

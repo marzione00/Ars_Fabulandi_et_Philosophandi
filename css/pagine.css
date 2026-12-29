@@ -317,12 +317,3 @@ th {
 .counts th {
   text-align: center;
 }
-
-.kind {
-  display: inline-block;
-  background: var(--cyan-bg);
-  border: 1px solid var(--cyan-line);
-  color: var(--cyan);
-  font-size: 0.94rem;
-  padding: 0.2rem 0.65rem;
-}

@@ -253,7 +253,10 @@ footer {
   padding-top: 1.4rem;
 }
 #modulo-soglia label {
-  display: block;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: baseline;
+  margin-bottom: 1rem;
 }
 @media (max-width: 540px) {
   .top {

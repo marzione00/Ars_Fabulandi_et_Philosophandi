@@ -6,12 +6,12 @@ Sono ammessi storia, filologia, mitologia, filosofia indiana e yogica e studi te
 
 - Ogni voce contiene il nome, una glossa lessicale e gli eventuali riferimenti. Una traduzione del composto resta una spiegazione linguistica. Sono esclusi descrizioni esecutive, dimostrazioni, progressioni, livelli, indicazioni respiratorie, tempi, varianti operative, consigli sanitari e soglie di sicurezza.
 - Separare le datazioni dei testi da quelle dei nomi. Indicare quando la fonte cita solo un nome o una forma diversa. L’assenza di riferimenti nel corpus non prova l’assenza storica.
-- Nei racconti distinguere il passo, la versione consultata e l’interpretazione editoriale. Una corrispondenza iconografica può essere ipotetica.
+- I racconti riportano i passi e le versioni consultate.
 - Per la biomeccanica distinguere popolazione, protocollo, grandezza, unità e statistica. I dati aggregati sono risultati teorici archiviati. Non pubblicare coordinate corporee, schemi da imitare o simulazioni personalizzate.
 
 ## Dialoghi tra pensiero indiano e scienze moderne
 
-I dialoghi fanno parte della storia delle idee. Ogni saggio in `js/contenuti/dialoghi.mjs` presenta un passo identificabile in lingua originale, una breve traduzione redazionale, il suo contesto, il confronto, un esempio e le fonti. La prima fonte è quella a cui rimanda la citazione. Il testo in pāli conserva la sua lingua. La classificazione editoriale distingue storia degli studi, modello, analogia e metafora.
+I nove saggi in `js/contenuti/dialoghi.mjs` presentano il passo originale in sanscrito o pāli, la traduzione, il contesto, il confronto e le fonti.
 
 ## Dati e traduzioni
 
@@ -26,16 +26,16 @@ python3 tools/pagine.py
 npm run tutto
 ```
 
-Dopo la raccolta delle stringhe, tradurre le nuove chiavi in `lingue/en/`. Il valore `true` indica una grafia invariata. Il generatore delle pagine usa `pagina.json`, `index.html` e `manifest.webmanifest`. Dopo ogni modifica rivedere entrambe le lingue. I controlli lessicali automatici integrano la revisione umana.
+Dopo la raccolta delle stringhe, tradurre le nuove chiavi in `lingue/en/`. Il valore `true` indica una grafia invariata. Il generatore delle pagine usa `pagina.json`, `index.html` e `manifest.webmanifest`.
 
 ## Architettura e sicurezza
 
 `js/avvio.mjs` gestisce l’accesso e il recupero da errori. `js/vista.mjs` collega la navigazione alle pagine. Il nucleo gestisce i dati, i contenuti raccolgono le fonti e le pagine compongono nodi DOM. Il testo resta testo anche quando proviene dal campo di ricerca. Il browser carica le risorse del sito dalla stessa origine. Le fonti esterne si aprono solo su richiesta del lettore.
 
-La pubblicazione genera una cartella dedicata con una sola versione di codice, risorse e dizionari. Non copiare file da revisioni precedenti. I controlli sul pacchetto verificano anche la sostituzione di una pubblicazione esistente.
+La pubblicazione genera una cartella dedicata con una sola versione di codice, risorse e dizionari. I controlli sul pacchetto verificano anche la sostituzione di una pubblicazione esistente.
 
 ## English editorial policy
 
-The archive covers history, philology, mythology, Indian and yogic philosophy, and theoretical biomechanics. Apply the same scope to source data, translations, images, metadata and exports. Keep glosses linguistic. Exclude instructions, demonstrations, routines, timings, personal advice and safety thresholds. Distinguish textual evidence from editorial associations, and model estimates from measured results. Review both languages after regenerating the files. Automated checks supplement editorial review.
+The archive covers history, philology, mythology, Indian and yogic philosophy, and theoretical biomechanics. Apply the same scope to source data, translations, images, metadata and exports. Keep glosses linguistic. Exclude instructions, demonstrations, routines, timings, personal advice and safety thresholds. Distinguish model estimates from measured results.
 
-Each dialogue starts from a passage in its original language and identifies the work and location, editorial translation, context, comparison, example and references.
+The nine essays present the original Sanskrit or Pāli passage, its translation, context, comparison and references.

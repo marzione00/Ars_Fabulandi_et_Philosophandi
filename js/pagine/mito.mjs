@@ -60,11 +60,6 @@ function racconto(m) {
     h('h3', {}, tr`Storia del nome`),
     h('p', {class: 'tale'}, m.nome),
     h('h3', {}, tr`Testi e riferimenti`),
-    h(
-      'p',
-      {class: 'note'},
-      tr`Le traduzioni e le edizioni documentano i testi. Le sintesi enciclopediche orientano la lettura. Un rinvio moderno attesta l’uso di un nome, senza provare un legame con il mito.`,
-    ),
     elencoFonti(m.fonti),
   ];
 }

@@ -230,7 +230,7 @@ export const EPICA = [
       ['Surasā', 'madre dei serpenti'],
       ['Siṃhikā', 'demone che afferra le ombre'],
     ],
-    nome: 'Nel quinto libro del Rāmāyaṇa il viaggio di Hanumān unisce le due rive dell’oceano. Il salto è il motivo letterario più spesso associato al suo nome. L’attestazione moderna di Hanumānāsana appartiene a un altro genere di testi.',
+    nome: 'Nel quinto libro del Rāmāyaṇa il viaggio di Hanumān unisce le due rive dell’oceano. L’attestazione moderna di Hanumānāsana appartiene a un altro genere di testi.',
     fonti: [
       [
         'Rāmāyaṇa, V, canto 1, traduzione di R. T. H. Griffith, 1870–1874',

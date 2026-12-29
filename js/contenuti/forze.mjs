@@ -128,8 +128,7 @@ export const RISCONTRI = traduci({
   },
   vasisthasana: {
     giunti: ['Polso', 'Spalla'],
-    confronto:
-      'I valori medi di Wilcox provengono da prove distinte. Trattarli come estremi di un unico intervallo di confidenza cancellerebbe la differenza fra le condizioni sperimentali.',
+    confronto: 'I valori medi di Wilcox provengono da prove distinte.',
     studi: ['wilcox'],
   },
   tittibhasana: {
@@ -188,8 +187,7 @@ export const RISCONTRI = traduci({
   },
   phalakasana: {
     giunti: ['Polso', 'Gomito', 'Spalla'],
-    confronto:
-      'La quota maggiore del modello è circa 68%. Suprak e Mier riportano dati con protocolli distinti. Riunirli in un solo intervallo darebbe una falsa impressione di precisione.',
+    confronto: 'La quota maggiore del modello è circa 68%. Suprak e Mier riportano dati con protocolli distinti.',
     studi: ['suprak', 'mier', 'wilcox'],
   },
   'chaturanga-dandasana': {

@@ -14,17 +14,50 @@ def test_soglia(nuova_visita, lang):
     p = v.p
     p.add_init_script("Object.defineProperty(window,'localStorage',{get(){throw Error('disabled')}})")
     p.goto(v.sito + lang + '#sequenza=legacy')
+    p.locator('#soglia summary').click()
+    expect(p.locator('#testo-avvertenze h2')).to_have_count(10)
     expect(p.locator('#testo-avvertenze p').first).to_be_visible()
+    p.locator('#soglia summary').click()
     assert p.url.endswith('#home')
     assert not p.evaluate("performance.getEntriesByType('resource').some(r=>r.name.includes('/dati/'))")
     submit = p.locator('#modulo-soglia button')
     expect(submit).to_be_disabled()
-    p.get_by_role('checkbox').check()
+    declarations = p.get_by_role('checkbox')
+    expect(declarations).to_have_count(2)
+    declarations.first.check()
+    expect(submit).to_be_disabled()
+    declarations.last.check()
+    expect(submit).to_be_enabled()
+    declarations.first.uncheck()
+    expect(submit).to_be_disabled()
+    declarations.first.check()
     submit.click()
     expect(p.locator('main h1')).to_be_focused()
     expect(p.locator('#soglia')).to_be_hidden()
     p.locator('#theme').click()
     expect(p.locator('html')).to_have_attribute('data-theme', 'chiaro')
+
+
+@pytest.mark.parametrize('lang', ['', 'en/'])
+def test_versione_avvertenze(nuova_visita, lang):
+    v = nuova_visita(accettate=False, viewport={'width': 320, 'height': 810})
+    p = v.p
+    p.goto(v.sito + lang + '#avvertenze')
+    p.evaluate("""localStorage.setItem('vinyasa-avvertenze', JSON.stringify({versione: '2026-12-29-cultura'}))""")
+    p.reload()
+    expect(p.locator('#soglia')).to_be_visible()
+    p.locator('#soglia summary').click()
+    expect(p.locator('#testo-avvertenze h2')).to_have_count(10)
+    assert p.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    testo = p.locator('#testo-avvertenze').inner_text().strip()
+    for box in p.get_by_role('checkbox').all():
+        box.check()
+    p.locator('#modulo-soglia button').click()
+    expect(p.locator('main h1')).to_be_visible()
+    assert p.locator('main').inner_text().strip().endswith(testo)
+    p.reload()
+    expect(p.locator('main h2')).to_have_count(10)
+    expect(p.locator('#soglia')).to_be_hidden()
 
 
 def test_indirizzi_e_lingua(visita):

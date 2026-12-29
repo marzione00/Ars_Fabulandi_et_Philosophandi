@@ -3,39 +3,18 @@ import {elencoFonti, voltaPagina} from '../interfaccia/parti.mjs';
 import {DIALOGHI} from '../contenuti/dialoghi.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
-const gruppi = {
-  storia: [
-    tr`Storia degli studi`,
-    tr`Documenti antichi e ricerche moderne permettono di ricostruire la storia di un problema.`,
-  ],
-  modello: [tr`Modello editoriale`, tr`Un grafo rende visibili le scelte di chi interpreta e classifica le fonti.`],
-  analogia: [tr`Analogia concettuale`, tr`Due discipline pongono domande simili e le affrontano con metodi diversi.`],
-  metafora: [tr`Metafora`, tr`Un’immagine suggerisce una domanda scientifica.`],
-};
 const titolo = tr`Dialoghi tra pensiero indiano e scienze moderne`;
 const indice = () => h('p', {class: 'k'}, h('a', {href: '#dialoghi'}, tr`Tutti i dialoghi`));
 const link = s => `#dialogo-${s.id}`;
 
 export function indiceDialoghi() {
   return [
-    h('p', {class: 'k'}, tr`Storia delle idee`),
     h('h1', {}, titolo),
     h(
-      'p',
-      {class: 'note'},
-      tr`I passi sono traslitterati, con separazione delle parole e punteggiatura uniformate. Le brevi traduzioni sono redazionali. Le formule e gli esempi moderni sono distinti dai testi citati.`,
+      'div',
+      {class: 'dialogue-list'},
+      DIALOGHI.map(s => h('a', {href: link(s)}, h('small', {}, s.passo), h('strong', {}, s.titolo))),
     ),
-    ...Object.entries(gruppi).flatMap(([k, [nome, intro]]) => [
-      h('h2', {}, nome),
-      h('p', {}, intro),
-      h(
-        'div',
-        {class: 'dialogue-list'},
-        DIALOGHI.filter(s => s.k === k).map(s =>
-          h('a', {href: link(s)}, h('small', {}, s.passo), h('strong', {}, s.titolo)),
-        ),
-      ),
-    ]),
   ];
 }
 function metrica() {
@@ -83,7 +62,6 @@ export function dialogo(s) {
   return [
     indice(),
     h('h1', {}, s.titolo),
-    h('span', {class: 'kind'}, gruppi[s.k][0]),
     h(
       'div',
       {class: 'passage'},
@@ -96,7 +74,7 @@ export function dialogo(s) {
     h('p', {}, s.contesto),
     h('h2', {}, tr`Il confronto`),
     h('p', {}, s.scienza),
-    h('p', {}, s.esempio),
+    ...(s.esempio ? [h('p', {}, s.esempio)] : []),
     ...(s.id === 'metrica' ? [metrica()] : []),
     h('h2', {}, tr`Testi e riferimenti`),
     elencoFonti(s.fonti),

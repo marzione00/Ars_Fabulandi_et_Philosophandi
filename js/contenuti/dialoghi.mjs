@@ -1,9 +1,7 @@
-// k selects the editorial category. Only id, k and URLs are language independent.
 import {traduci} from '../nucleo/lingua.mjs';
 export const DIALOGHI = traduci([
   {
     id: 'panini',
-    k: 'storia',
     passo: 'Pāṇini · Aṣṭādhyāyī 1.1.1',
     originale: 'vṛddhir ād-aic',
     titolo: 'La grammatica di Pāṇini e le regole formali',
@@ -28,7 +26,6 @@ export const DIALOGHI = traduci([
   },
   {
     id: 'metrica',
-    k: 'storia',
     passo: 'Piṅgala · Chandaḥsūtra 8.20–21',
     originale: 'dvikau glau / miśrau ca',
     titolo: 'Piṅgala, Hemacandra e i numeri della poesia',
@@ -56,14 +53,13 @@ export const DIALOGHI = traduci([
   },
   {
     id: 'nomi',
-    k: 'modello',
     passo: 'Pātañjalayogaśāstra · Bhāṣya ad II.46',
     originale: 'tadyathā padmāsanaṃ bhadrāsanaṃ svastikaṃ daṇḍāsanaṃ …',
     titolo: 'Un nome, più referenti. Il grafo degli āsana',
     traduzione: 'Per esempio, Padmāsana, Bhadrāsana, Svastika, Daṇḍāsana…',
     contesto: 'Queste parole aprono un elenco nel commento a II.46.',
     scienza:
-      'Il grafo bipartito del nostro archivio ha due insiemi di vertici. Da una parte ci sono le denominazioni, dall’altra le voci moderne usate come termini di confronto. Ogni linea collega un nome a un referente secondo una determinata lettura. Una parola può avere più collegamenti e più parole possono convergere sulla medesima voce.',
+      'Il grafo bipartito dell’archivio ha due insiemi di vertici. Da una parte ci sono le denominazioni, dall’altra le voci moderne usate come termini di confronto. Ogni linea collega un nome a un referente secondo una determinata lettura. Una parola può avere più collegamenti e più parole possono convergere sulla medesima voce.',
     esempio:
       'Nel repertorio una lettura dello Yogaśāstra di Hemacandra (4.127) associa il nome Vajrāsana alla voce moderna Baddha Padmāsana. La Haṭhapradīpikā (1.37) offre un collegamento con Siddhāsana. A questi due rapporti storici il grafico aggiunge l’uso odierno dello stesso nome. Il numero di collegamenti misura quante associazioni sono state registrate in questa raccolta.',
     fonti: [
@@ -84,7 +80,6 @@ export const DIALOGHI = traduci([
   },
   {
     id: 'guna',
-    k: 'analogia',
     passo: 'Īśvarakṛṣṇa · Sāṃkhyakārikā 13',
     originale: 'pradīpavac cārthato vṛttiḥ',
     titolo: 'I tre guṇa e il cambiamento di un sistema',
@@ -106,7 +101,6 @@ export const DIALOGHI = traduci([
   },
   {
     id: 'memoria',
-    k: 'analogia',
     passo: 'Patañjali · Yogasūtra I.11',
     originale: 'anubhūtaviṣayāsaṃpramoṣaḥ smṛtiḥ',
     titolo: 'Citta, vṛtti e la memoria di una parola',
@@ -115,8 +109,6 @@ export const DIALOGHI = traduci([
       'Nei sūtra I.5–6 smṛti è una delle cinque modalità di attività della mente, citta. L’elenco comprende anche l’errore, viparyaya. Il composto di I.11 mette in rapporto la memoria con qualcosa di già esperito. La traduzione «non perdere» mantiene la costruzione negativa del termine asaṃpramoṣa.',
     scienza:
       'Nelle ricerche sul falso riconoscimento gli sperimentatori presentano elenchi di parole associate a un tema, omettendo una parola centrale. In una seconda fase registrano quante persone dichiarano di aver incontrato anche la parola assente. Il confronto con l’elenco originale rende verificabile la risposta.',
-    esempio:
-      'Un elenco immaginario comprende «cuscino», «notte» e «sogno». La parola «sonno» riassume bene il tema, ma non figura nell’elenco. Un partecipante che la riconoscesse come già letta conserverebbe un legame con il senso del materiale e commetterebbe insieme un errore sul singolo elemento.',
     fonti: [
       [
         'Patañjali · Yogasūtra I.5–6, I.8, I.11 · GRETIL',
@@ -131,7 +123,6 @@ export const DIALOGHI = traduci([
   },
   {
     id: 'maya',
-    k: 'analogia',
     passo: 'Gauḍapāda · Māṇḍūkyakārikā II.17',
     originale: 'aniścitā yathā rajjur andhakāre vikalpitā',
     titolo: 'Māyā, la corda e il serpente',
@@ -156,7 +147,6 @@ export const DIALOGHI = traduci([
   },
   {
     id: 'condizioni',
-    k: 'modello',
     passo: 'Saṃyutta Nikāya 12.20 · Paccayasutta',
     originale: 'jātipaccayā, bhikkhave, jarāmaraṇaṃ',
     titolo: 'Origine dipendente e grafi causali',
@@ -173,7 +163,6 @@ export const DIALOGHI = traduci([
   },
   {
     id: 'yuga',
-    k: 'metafora',
     passo: 'Bhagavadgītā VIII.17',
     originale: 'sahasrayugaparyantam ahar yad brahmaṇo viduḥ',
     titolo: 'Il giorno di Brahmā e le cosmologie cicliche',
@@ -193,7 +182,6 @@ export const DIALOGHI = traduci([
   },
   {
     id: 'siva',
-    k: 'metafora',
     passo: 'Kūrmapurāṇa II.5.11',
     originale: 'nṛtyantaṃ dadṛśur devaṃ viśvakarmāṇam īśvaram',
     titolo: 'La danza di Śiva e la simmetria di un cerchio',
@@ -201,9 +189,7 @@ export const DIALOGHI = traduci([
     contesto:
       'Nel Kūrmapurāṇa la danza è una visione concessa ai veggenti. Un’altra testimonianza, in un linguaggio diverso, è il bronzo tamil di epoca Cōḻa conservato al Metropolitan Museum of Art. Nella lettura del museo il tamburo evoca il suono della creazione, il fuoco la distruzione. L’opera riunisce questi due momenti in una sola immagine.',
     scienza:
-      'In geometria una trasformazione è una simmetria di una figura se la lascia nel complesso invariata. Un cerchio ideale rimane lo stesso dopo ogni rotazione intorno al suo centro. La proprietà cambia se al cerchio si aggiungono segni distinguibili.',
-    esempio:
-      'Il cerchio è un’astrazione ricavata dall’aureola. Immaginiamo una cornice circolare con dodici segni identici ed equidistanti. Una rotazione di 30° manda ogni segno sul successivo. Se uno solo dei dodici ha un colore diverso, la stessa rotazione non conserva più il disegno. Il numero dodici appartiene a questo esempio geometrico.',
+      'In geometria una trasformazione è una simmetria di una figura se la lascia nel complesso invariata. Un cerchio ideale rimane lo stesso dopo ogni rotazione intorno al suo centro.',
     fonti: [
       ['Kūrmapurāṇa II.5.1–12 · GRETIL', 'https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/3_purana/kurmp2_u.htm'],
       [
