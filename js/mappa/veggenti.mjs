@@ -12,7 +12,7 @@ export const MITI = traduci([
     titolo: 'La nascita di Vasiṣṭha e di Agastya',
     testo:
       'Mitra e Varuṇa videro l’apsaras Urvaśī durante un sacrificio, e il seme sfuggì a entrambi. Cadde in un vaso. Dal vaso si levò Agastya, e dopo di lui nacque Vasiṣṭha: una goccia, dice l’inno, che tutti gli dèi raccolsero in un loto, nato dalla mente di Urvaśī. Più volte quei versi ripetono «tu eri un lampo», e i traduttori confessano di non saperne ricomporre la vicenda. Vasiṣṭha è dunque figlio di due padri e di un desiderio, e la sua stirpe, vestita di bianco, porta i capelli annodati a destra.',
-    sigle: 'ṚV 7.33',
+    sigle: 'ṚV 7.33; KA VIII',
   },
   {esteso: 'vasistha'},
   {
@@ -118,7 +118,7 @@ export const MITI = traduci([
     titolo: 'I Vālakhilya e il secondo Indra',
     testo:
       'I Vālakhilya sono veggenti grandi come un pollice. Portavano tutti insieme un fuscello al sacrificio di Kaśyapa quando caddero nell’acqua che riempiva l’orma di una vacca. Indra, che passava con una montagna di legna, rise e li scavalcò. Offesi, cominciarono un rito per creare un altro Indra. Kaśyapa propose un accordo: il nuovo Indra sarebbe stato signore degli uccelli. Nacque Garuḍa, che un giorno trovò quei minuscoli asceti appesi a un ramo, con la testa in giù, e volò a lungo tenendo il ramo nel becco, perché nessuno si facesse male.',
-    sigle: 'M 1.26–27',
+    sigle: 'M 1.26–27; KA I',
   },
   {
     titolo: 'Māṇḍavya sul palo',
@@ -418,7 +418,7 @@ export const MITI = traduci([
     titolo: 'Yājñavalkya e le mille vacche',
     testo:
       'Il re Janaka aveva riunito i brahmani più dotti e fatto legare alle corna di mille vacche dieci monete d’oro ciascuna: le porti a casa il più sapiente di voi. Nessuno si mosse. Yājñavalkya disse al suo scolaro di condurle via. Gli altri, offesi, lo interrogarono uno dopo l’altro, sulla morte, sui respiri, sul filo che lega i mondi. Gārgī lo interrogò due volte. Interrogato sulla persona di cui parlano le Upaniṣad, Śākalya non seppe rispondere e la testa gli esplose; i ladri portarono via le sue ossa scambiandole per un tesoro.',
-    sigle: 'A II',
+    sigle: 'A II; KA VIII',
   },
   {
     titolo: 'Yājñavalkya, Janaka e la persona nell’occhio',
@@ -503,5 +503,29 @@ export const MITI = traduci([
     testo:
       'Quando le malattie cominciarono a tormentare gli esseri, i veggenti si riunirono sull’Himālaya e mandarono Bharadvāja da Indra. Il dio possedeva la scienza della vita: Brahmā l’aveva insegnata a Prajāpati, questi agli Aśvin, e gli Aśvin a lui. Bharadvāja la riportò sulla terra, Ātreya la diede a sei discepoli, e ciascuno scrisse un trattato. Quello di Agniveśa fu il migliore. Così Caraka spiega l’origine del proprio libro. Un’altra scuola, quella dei chirurghi, conosce un’altra discesa, attraverso Dhanvantari, re di Benares, che era un dio.',
     sigle: 'C 19',
+  },
+  {
+    titolo: 'Nārada verme e donna',
+    testo:
+      'Kṛṣṇa, annoiato, si faceva raccontare da Nārada le sue vite passate. In una era stato un verme, e si era affrettato ad attraversare la strada prima che arrivasse il carro di un re: anche un verme tiene al proprio corpo. In altre due era stato donna. Aveva partorito molti figli, li aveva perduti tutti, e un giorno, affamato, per arrivare a un mango era salito sui corpi dei figli. Il veggente che ha visto ogni mondo ricorda soprattutto questo gesto. Delle donne, gli diceva il dio per punzecchiarlo, non hai capito niente lo stesso.',
+    sigle: 'KA XII',
+  },
+  {
+    titolo: 'Yājñavalkya si congeda da Maitreyī',
+    testo:
+      'Yājñavalkya aveva due spose, e un giorno annunciò che le avrebbe lasciate per la foresta. Kātyāyanī gli toccò la mano. Maitreyī domandò se la terra intera, piena di ricchezze, l’avrebbe resa immortale. Vivresti come vivono i ricchi, le rispose. Che cosa me ne faccio, allora. Egli la fece sedere e le insegnò che il marito, i figli, i beni, gli dèi sono cari per amore del Sé, e che chi conosce non può a sua volta essere conosciuto. La Bṛhadāraṇyaka Upaniṣad riporta il discorso due volte, con lievi differenze, e tace il volto di chi ascoltava.',
+    sigle: 'KA VIII',
+  },
+  {
+    titolo: 'Dīrghatamas e chi divide il cavallo',
+    testo:
+      'Al giovane che doveva fare a pezzi il cavallo del sacrificio veniva poi tagliata la testa; andava all’opera ornato e in lacrime. Il veggente Dīrghatamas udì il pianto e gli insegnò una formula. Segna con il coltello le linee, senza affondarlo, e chiedi: chi ti taglia, chi ti divide? Qualcuno, vedendo un ragazzo che parla da solo, vorrà mostrarti come si fa, e prenderà la lama. Prenderà così anche la colpa. La formula si trova ancora negli inni. Conoscere consiste, in quel racconto, nel domandare chi sia l’autore di un atto.',
+    sigle: 'KA VII',
+  },
+  {
+    titolo: 'Viśvāmitra e Indra seduto accanto a lui',
+    testo:
+      'Nel giorno più corto dell’anno Viśvāmitra recitava le mille strofe del grande canto, e si accorse che Indra gli sedeva accanto. Continuò, guardandolo con la coda dell’occhio. Poi il dio lo condusse in cielo e gli concesse una grazia. Vorrei conoscerti, disse il veggente. Io sono il soffio, rispose Indra; tu sei soffio, e tutti gli esseri, e il sole che arde. Tornato fra i compagni, Viśvāmitra spiegò finalmente la ragione del rito che stavano compiendo da sempre. Prima vengono i gesti, e il loro significato più tardi, in visione.',
+    sigle: 'KA VIII',
   },
 ]);

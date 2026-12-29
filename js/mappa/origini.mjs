@@ -3,17 +3,17 @@ import {traduci} from '../nucleo/lingua.mjs';
 
 export const MITI = traduci([
   {esteso: 'principio', sigle: 'ṚV 10.129'},
-  {esteso: 'germe-oro', sigle: 'ṚV 10.121'},
+  {esteso: 'germe-oro', sigle: 'ṚV 10.121; KA II'},
   {esteso: 'purusa', sigle: 'ṚV 10.90; HM 2'},
   {esteso: 'visvakarman', sigle: 'ṚV 10.81–82'},
   {esteso: 'aditi', sigle: 'ṚV 10.72'},
-  {esteso: 'prajapati-figlia', sigle: 'ṚV 1.71, 10.61; HM 1, 3, 4, 34; Ś IV; A IV, XX'},
-  {esteso: 'fuoco-affamato', sigle: 'HM 5; A IV'},
+  {esteso: 'prajapati-figlia', sigle: 'ṚV 1.71, 10.61; HM 1, 3, 4, 34; Ś IV; A IV, XX; KA III'},
+  {esteso: 'fuoco-affamato', sigle: 'HM 5; A IV; KA II'},
   {esteso: 'se-diviso', sigle: 'HM 6'},
-  {esteso: 'corpi-brahma', sigle: 'HM 9'},
-  {esteso: 'donne-ingannevoli', sigle: 'HM 7'},
-  {esteso: 'morte', sigle: 'M 12.248–250; HM 8'},
-  {esteso: 'figli-daksa', sigle: 'HM 10, 11; Ś II'},
+  {esteso: 'corpi-brahma', sigle: 'HM 9; KA IV'},
+  {esteso: 'donne-ingannevoli', sigle: 'HM 7; KA II'},
+  {esteso: 'morte', sigle: 'M 12.248–250; HM 8; KA IV'},
+  {esteso: 'figli-daksa', sigle: 'HM 10, 11; Ś II; KA IV'},
   {esteso: 'anasuya', sigle: 'HM 12; Ś VII'},
   {
     titolo: 'Mārkaṇḍeya e il fanciullo cosmico',
@@ -22,7 +22,7 @@ export const MITI = traduci([
     sigle: 'M 3.186–187',
   },
   {esteso: 'madhu-kaitabha', sigle: 'M 3.194, 12.335'},
-  {esteso: 'brahma-loto', sigle: 'M 12.335'},
+  {esteso: 'brahma-loto', sigle: 'M 12.335; KA XV'},
   {esteso: 'terra-cinghiale', sigle: 'M 12.202; HM 52–54; ṚV 8.77'},
   {esteso: 'diluvio', sigle: 'M 3.185; HM 50, 51'},
   {esteso: 'kalkin', sigle: 'M 3.186–189; HM 63'},
@@ -79,7 +79,7 @@ export const MITI = traduci([
     testo:
       'Indra, dopo avere ucciso Vṛtra, chiese al Padre di cedergli la sua grandezza. «E io chi sarò?» domandò Prajāpati. «Ciò che hai appena detto», rispose il figlio. Chi, in sanscrito Ka, divenne così il nome del dio delle creature, e il ritornello di un inno che si domandava a quale dio offrire l’oblazione si mutò in una dedica. I ritualisti vi si affezionarono. Offrirono a Ka, e una domanda rimasta senza risposta ebbe, da allora, la sua parte di burro fuso.',
     esteso: 'germe-oro',
-    sigle: 'ṚV 10.121; A IV',
+    sigle: 'ṚV 10.121; A IV; KA II',
   },
   {
     titolo: 'I Sette Veggenti compongono il corpo del Progenitore',
@@ -97,7 +97,7 @@ export const MITI = traduci([
     titolo: 'L’occhio di Prajāpati diviene cavallo',
     testo:
       'L’occhio di Prajāpati si gonfiò, si staccò e cadde a terra. Poiché si era gonfiato, aśvayat, fu il cavallo, aśva. Gli dèi lo rimisero al suo posto con il sacrificio del cavallo, e da allora chi lo compie rende intero Prajāpati e diviene intero egli stesso. Due inni di Dīrghatamas avevano accompagnato un cavallo verso la morte chiamandolo Sole, e promettendogli che non sarebbe morto, che andava agli dèi per strade facili. La spiegazione dei ritualisti aggiunge che esso, andandovi, tornava a vedere.',
-    sigle: 'A IV; ṚV 1.162–163',
+    sigle: 'A IV; ṚV 1.162–163; KA VII',
   },
   {
     titolo: 'La Morte crea il mondo per fame',
@@ -148,8 +148,8 @@ export const MITI = traduci([
     sigle: 'A IV',
   },
   {esteso: 'parola-trovata', sigle: 'ṚV 10.71'},
-  {esteso: 'due-uccelli', sigle: 'ṚV 1.164'},
-  {esteso: 'figli-brahma', sigle: 'Ś II, III; HM 10'},
-  {esteso: 'meta-femminile', sigle: 'Ś II'},
+  {esteso: 'due-uccelli', sigle: 'ṚV 1.164; KA IX'},
+  {esteso: 'figli-brahma', sigle: 'Ś II, III; HM 10; KA IV'},
+  {esteso: 'meta-femminile', sigle: 'Ś II; KA IV'},
   {esteso: 'sandhya', sigle: 'Ś II'},
 ]);

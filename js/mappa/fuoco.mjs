@@ -6,7 +6,7 @@ export const MITI = traduci([
     titolo: 'Agni si nasconde nelle acque',
     testo:
       'Agni aveva tre fratelli maggiori, consumati uno dopo l’altro dal compito di portare agli dèi le offerte. Quando venne il suo turno ebbe paura, ed entrò nelle acque. Un pesce lo tradì, e il dio lo maledisse: gli uomini lo uccideranno quando ne avranno voglia. Gli dèi lo ritrovarono e trattarono. Agni chiese una vita lunga, e che quanto cade fuori dal recinto durante l’oblazione tocchi ai fratelli morti. Nel Ṛgveda si odono ancora le voci: il dio che esce dall’acqua, avvolto in una membrana spessa come un neonato, e Varuṇa che lo ha riconosciuto dal chiarore.',
-    sigle: 'ṚV 10.51–53; HM 29–31; OS 20',
+    sigle: 'ṚV 10.51–53; HM 29–31; OS 20; KA X',
   },
   {
     titolo: 'Agni e la maledizione delle rane',
@@ -18,7 +18,7 @@ export const MITI = traduci([
     titolo: 'Agni abbandona l’Asura',
     testo:
       'Agni parla e dice addio. Lascia il padre Asura, che non ha parte nel sacrificio, e sceglie Indra; con lui se ne vanno Soma e Varuṇa, poiché la signoria è passata ad altri. L’inno coglie l’istante in cui un ordine del mondo finisce. Chi parte non accusa colui che abbandona: si allontana di nascosto, scrive il poeta, da chi era benevolo, e va da estraneo verso una parentela straniera. Il vecchio dio rimane senza fuoco, e intorno è buio.',
-    sigle: 'ṚV 10.124',
+    sigle: 'ṚV 10.124; KA X',
   },
   {
     titolo: 'Pulomā, Cyavana e la maledizione di Agni',
@@ -36,9 +36,9 @@ export const MITI = traduci([
     titolo: 'Il falco ruba il soma',
     testo:
       'Il soma era chiuso in cento fortezze di metallo. Un falco lo portò a Manu, dal cielo più alto, e mentre volava via Kṛśānu, l’arciere che faceva la guardia, scoccò. Una penna cadde. Nell’inno l’uccello parla in prima persona, e dice che già nel grembo conosceva tutte le nascite degli dèi. Più tardi il volo sarà attribuito alla Gāyatrī, il metro più breve, che perse nel tragitto un piede, e poi a Garuḍa. La bevanda dell’immortalità, in ogni versione, è una cosa rubata.',
-    sigle: 'ṚV 4.26–27, 9.48, 10.144',
+    sigle: 'ṚV 4.26–27, 9.48, 10.144; KA XI',
   },
-  {esteso: 'tartaruga', sigle: 'M 1.15–17; HM 72'},
+  {esteso: 'tartaruga', sigle: 'M 1.15–17; HM 72; KA X'},
   {
     titolo: 'Aurva e il fuoco sotto il mare',
     testo:
@@ -49,7 +49,7 @@ export const MITI = traduci([
     titolo: 'L’incendio della foresta Khāṇḍava',
     testo:
       'Un brahmano color dell’oro si presentò a Kṛṣṇa e ad Arjuna, che oziavano sulla riva della Yamunā, e chiese da mangiare. Era Agni, malato per il troppo burro ingerito in un sacrificio di dodici anni; soltanto la foresta Khāṇḍava, con tutti i suoi animali, poteva guarirlo, e Indra la proteggeva con la pioggia. I due cugini ebbero in cambio un arco, un carro e un disco. Coprirono il cielo di frecce, fermarono l’acqua, e respinsero nel fuoco chi tentava di uscirne. Si salvarono in sei. Agni bruciò per giorni, e guarì.',
-    sigle: 'M 1.214–219',
+    sigle: 'M 1.214–219; KA XIII',
   },
   {
     titolo: 'Agastya e il monte Vindhya',
@@ -85,7 +85,7 @@ export const MITI = traduci([
     titolo: 'La Sarasvatī trasporta Vasiṣṭha',
     testo:
       'Viśvāmitra ordinò alla Sarasvatī di portargli Vasiṣṭha, il suo rivale, perché potesse ucciderlo. Il fiume tremava. Vasiṣṭha la compatì, e le consigliò di obbedire per non essere maledetta. Ella staccò un pezzo della riva e lo trasportò con sé, il veggente assorto; ma quando vide Viśvāmitra cercare un’arma lo riportò svelta dall’altra parte. Così aveva obbedito a entrambi. L’ingannato la condannò a scorrere sangue per un anno, tra la gioia dei rākṣasa, finché gli asceti la purificarono.',
-    sigle: 'M 9.41',
+    sigle: 'M 9.41; KA VIII',
   },
   {
     titolo: 'Agni nascosto nell’albero śamī',
@@ -139,12 +139,24 @@ export const MITI = traduci([
     titolo: 'I gandharva cedono il soma per la Parola',
     testo:
       'La Gāyatrī volò in cielo a prendere il soma, e un gandharva, Viśvāvasu, glielo rubò lungo la via. Gli dèi si consultarono: ai gandharva piacciono le donne. Mandarono loro la Parola, che ritornò con il soma, e i gandharva dietro. Soma a voi, dissero, e lei a noi. Fu lasciata scegliere. I gandharva le recitarono i Veda, per mostrare quanto sapessero; gli dèi inventarono il liuto e si sedettero a suonare. La Parola andò da chi suonava. Il testo la giudica severamente, e le donne con lei.',
-    sigle: 'A XXI',
+    sigle: 'A XXI; KA X',
   },
   {
     titolo: 'Agni desidera Sudarśanā, figlia di re e di fiume',
     testo:
       'Il re Duryodhana ebbe dalla Narmadā, il fiume, una figlia tanto bella che il fuoco si innamorò di lei. Agni la chiese in moglie travestito da brahmano povero. Il re rifiutò di darla a uno senza mezzi, e il fuoco del suo sacrificio si spense. I sacerdoti, digiunando, vennero a sapere di chi si trattava. Sudarśanā andò allora al dio; il re chiese che Agni rimanesse per sempre accanto alla sua città, e il fuoco vi abita. Ne nacque Sudarśana, il capofamiglia che avrebbe vinto la Morte senza lasciare la propria casa.',
     sigle: 'Ś III',
+  },
+  {
+    titolo: 'Gli Aṅgiras e la tartaruga dell’altare',
+    testo:
+      'Saliti in cielo con il sacrificio, gli dèi vollero che nessuno li seguisse. Ne succhiarono l’essenza, poi con il palo spianarono il terreno e confusero ogni traccia; per questo il palo, yūpa, avrebbe tale nome, da un verbo che significa cancellare. Gli Aṅgiras giunsero sul posto e cercarono un indizio. Fra le erbe avanzava una tartaruga. Le ordinarono di fermarsi in nome di molti dèi, inutilmente; al nome di Agni si arrestò. Era il dolce sacrificale, che aveva preso quella forma. Lo cossero, e trovarono la strada. Una tartaruga è murata ancora nell’altare del fuoco.',
+    sigle: 'KA VIII',
+  },
+  {
+    titolo: 'Risalire la Sarasvatī fino alla sorgente',
+    testo:
+      'Dove il fiume Sarasvatī si perde nella sabbia un gruppo di sacerdoti partiva verso oriente, contro corrente, perché il cielo è contro corrente. Il capo scagliava lontano un cuneo di carro, gridando; dove cadeva accendevano il fuoco, e il giorno dopo da capo, per quarantaquattro giorni. La meta era un albero, oltre il quale la Parola finisce e comincia il mondo della luce. Alcune cacciatrici ne uccisero una volta il capo, Sthūra, e un compagno lo vide salire lungo la linea dei fuochi. Chi giungeva doveva ridiscendere e bagnarsi, per non impazzire.',
+    sigle: 'KA X',
   },
 ]);

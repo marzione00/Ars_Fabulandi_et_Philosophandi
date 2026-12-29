@@ -12,14 +12,14 @@ export const MITI = traduci([
     titolo: 'Indra uccide Vṛtra e libera le acque',
     testo:
       'Vṛtra, il primogenito dei serpenti, giaceva sulla montagna e teneva chiuse le acque. Indra bevve il soma da tre coppe, prese la folgore che Tvaṣṭṛ gli aveva foggiato e colpì. Il serpente, senza piedi e senza mani, combatteva ancora; poi rimase sparso in molti luoghi, e le acque gli corsero sopra come vacche che muggono verso il vitello. È l’impresa che gli inni ripetono più spesso, e da essa dipende che scorrano i fiumi e sorga il sole. Un verso soltanto chiede a Indra chi abbia visto dietro di sé, quando la paura lo prese e fuggì oltre novantanove fiumi.',
-    sigle: 'M 5.9–10; ṚV 1.32; HM 24, 25',
+    sigle: 'M 5.9–10; ṚV 1.32; HM 24, 25; KA X',
   },
   {esteso: 'folgore', sigle: 'M 3.98–99, 9.50; ṚV 1.84; HM 13, 14'},
   {
     titolo: 'Viśvarūpa dalle tre teste',
     testo:
       'Il figlio di Tvaṣṭṛ aveva tre teste: con una beveva il soma, con una il vino, con la terza mangiava. Era sacerdote degli dèi, e di nascosto prometteva una parte agli asura, parenti di sua madre. Indra ne ebbe timore e lo decapitò. Dalle tre teste volarono via tre uccelli, il francolino, il passero, la pernice. Il morto era un brahmano, e l’uccisore ne portò la colpa. Tvaṣṭṛ, privato del figlio, versò nel fuoco il resto del soma e gridò un nome: ne nacque Vṛtra. Ogni vittoria di Indra genera il nemico successivo.',
-    sigle: 'M 5.9; ṚV 10.8; HM 20, 21',
+    sigle: 'M 5.9; ṚV 10.8; HM 20, 21; KA X',
   },
   {
     titolo: 'Lo Sbadiglio libera Indra dalle fauci di Vṛtra',
@@ -37,13 +37,13 @@ export const MITI = traduci([
     titolo: 'Indra apre la grotta di Vala',
     testo:
       'Le vacche rosse dell’aurora erano chiuse in una caverna. Chi le custodiva si chiamava Vala, e il nome vuol dire anche la grotta. Per aprirla non bastava la forza: vi andarono gli Aṅgiras, cantori, con Bṛhaspati, il signore della formula, e la roccia si spaccò al loro canto. Ne uscirono insieme le vacche e la luce. Il poeta vedico, quando all’alba accende il fuoco e recita, aspetta che accada la stessa cosa, e chiede le vacche come compenso.',
-    sigle: 'ṚV 2.12, 2.24, 3.31, 10.67–68',
+    sigle: 'ṚV 2.12, 2.24, 3.31, 10.67–68; KA X',
   },
   {
     titolo: 'Saramā, la cagna degli dèi, e i Paṇi',
     testo:
       'Le vacche erano sparite al di là della Rasā, il fiume che circonda il mondo. Indra mandò Saramā a cercarle. Ella attraversò la corrente e trovò i Paṇi, avari guardiani di un tesoro chiuso nella roccia. Che cosa vuoi, le chiesero; resta con noi, ti faremo sorella e avrai la tua parte. Saramā rispose di non conoscere fratellanze con loro, e che i cantori sarebbero venuti. Così nell’inno. Un’altra versione aggiunge che bevve il latte offerto dai Paṇi, e che a Indra negò di avere visto le vacche; un calcio glielo fece vomitare.',
-    sigle: 'ṚV 10.108; HM 22, 23',
+    sigle: 'ṚV 10.108; HM 22, 23; KA X',
   },
   {
     titolo: 'La testa di Namuci',
@@ -91,7 +91,7 @@ export const MITI = traduci([
     titolo: 'Ahalyā, Gautama e Indra',
     testo:
       'Ahalyā era la più bella delle donne e la sposa di un asceta. Indra attese che Gautama uscisse, ne prese l’aspetto e si unì a lei. Il marito, tornato, maledisse entrambi. Il corpo del dio si coprì di mille segni del sesso femminile, che più tardi divennero occhi, e da allora Indra è il dio dai mille occhi; altri dicono che perse i testicoli ed ebbe quelli di un ariete. Ahalyā divenne invisibile, o pietra, fino al giorno in cui la sfiorò il piede di Rāma. Nell’Oceano dei racconti Indra fugge in forma di gatto, e lei risponde al marito con un gioco di parole.',
-    sigle: 'HM 28; OS 17',
+    sigle: 'HM 28; OS 17; KA VIII',
   },
   {
     titolo: 'Nahuṣa re degli dèi e la sua caduta',
@@ -133,7 +133,7 @@ export const MITI = traduci([
     titolo: 'Il demone Mada, l’ebbrezza',
     testo:
       'Il vecchio Cyavana aveva promesso agli Aśvin una coppa di soma, e Indra la negava loro, poiché guarivano i mortali e vivevano in mezzo a essi. Il dio alzò la folgore. Cyavana gli paralizzò il braccio e trasse dal fuoco un mostro, Mada, l’Ebbrezza, con una mascella sulla terra e l’altra nel cielo, che avanzava leccandosi le labbra. Indra cedette. Rimaneva da sistemare il mostro, e il veggente lo divise in quattro: nel bere, nelle donne, nei dadi, nella caccia, dove si può ancora incontrare.',
-    sigle: 'M 3.124–125',
+    sigle: 'M 3.124–125; KA IX',
   },
   {
     titolo: 'Dèi e demoni: l’inizio della contesa',
@@ -241,7 +241,7 @@ export const MITI = traduci([
     titolo: 'La testa di Makha',
     testo:
       'Makha è uno sconosciuto che gli inni nominano due volte. Una volta gli dèi, o i Bhṛgu, lo cacciano come si caccia un cane avido; l’altra Indra strappa la testa alla sua pelle e la porta nella casa di chi offre il soma. I ritualisti, che non sopportavano le teste senza spiegazione, dissero che Makha era il Sacrificio in persona, e che la sua testa è il vaso d’argilla nel quale si riscalda il latte durante il rito del pravargya. Quando il vaso è rovente, dicono, la testa è tornata al suo posto.',
-    sigle: 'ṚV 9.101, 10.171',
+    sigle: 'ṚV 9.101, 10.171; KA IX',
   },
   {
     titolo: 'Indra e Varuṇa si contendono la sovranità',
@@ -308,5 +308,17 @@ export const MITI = traduci([
     testo:
       'Alcuni testi antichi alludono a un Indra che visse fra gli asura in forma di donna: divenne la moglie di Vṛṣaṇaśva, si legge nei Brāhmaṇa, e di una donna danava si innamorò a tal punto da farsi donna fra le donne e uomo fra gli uomini. Nei Purāṇa la vergogna ha lasciato un fiume. Per una maledizione di Pārvatī il dio dovette portare un nome femminile e mutarsi in acqua; Śiva intercedette, e dal corpo di Indra uscì la corrente che si chiama Indrāṇī.',
     sigle: 'Ś III',
+  },
+  {
+    titolo: 'Gli dèi e lo yakṣa che nessuno riconosce',
+    testo:
+      'Gli dèi avevano vinto, e se ne attribuivano il merito. Apparve uno yakṣa. Agni gli andò incontro e si vantò di poter bruciare ogni cosa; quello gli pose davanti un filo d’erba, e il filo non arse. Vento non riuscì a smuoverlo. Quando toccò a Indra lo sconosciuto svanì, e al suo posto vi era una donna, Umā, figlia dell’Himālaya. Era il brahman, gli disse, ed era sua la vittoria della quale vi gloriate. La Kena Upaniṣad trae di qui la precedenza di Indra sugli altri dèi: fu il primo a sapere di non avere riconosciuto.',
+    sigle: 'KA VIII',
+  },
+  {
+    titolo: 'Vṛtra diviso fra la luna e il ventre',
+    testo:
+      'Gli dèi vivevano rinchiusi nel padre, colmi e inerti, finché Indra li chiamò dall’esterno a uno a uno: Agni per primo, Varuṇa che strisciava, Soma per ultimo. Rimase l’involucro, Vṛtra, che Indra colpì. Tu sei ora ciò che io ero, gli disse il morente, e chiese di essere tagliato in due. La parte impregnata di soma salì e fu la luna. L’altra entrò nelle creature e fu il ventre. Per questo la fame ritorna, e la luna si gonfia e si consuma: il nemico degli dèi continua a chiedere cibo dall’interno di ciascuno.',
+    sigle: 'KA X',
   },
 ]);

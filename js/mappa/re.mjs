@@ -6,7 +6,7 @@ export const MITI = traduci([
     titolo: 'Purūravas e Urvaśī',
     testo:
       'Un re aveva sposato un’apsaras, e la perdette: i gandharva fecero balenare la luce mentre egli era nudo, e l’accordo voleva che ella non lo vedesse così. L’inno comincia quando la ritrova. «Fermati, donna crudele, parliamo.» «Sono passata come la prima delle aurore, difficile da prendere come il vento.» Egli minaccia di darsi ai lupi. Non morire, gli dice Urvaśī, non precipitare; con le donne non vi è amicizia, il loro cuore è di iena. I Brāhmaṇa le attribuirono un pentimento, un rito e un lieto fine. Nel Ṛgveda ella promette soltanto che il figlio, un giorno, lo cercherà.',
-    sigle: 'ṚV 10.95; OS 17',
+    sigle: 'ṚV 10.95; OS 17; KA XI',
   },
   {
     titolo: 'Śakuntalā e Duḥṣanta',
@@ -187,7 +187,7 @@ export const MITI = traduci([
     titolo: 'Kṛṣṇa Dvaipāyana genera i due principi e Vidura',
     testo:
       'Il re era morto lasciando due vedove, e Satyavatī mandò a chiamare il figlio nato prima delle nozze. Vyāsa avvertì che sarebbe venuto così com’era, rosso di capelli, scarno, maleodorante. La prima vedova chiuse gli occhi, e il figlio, Dhṛtarāṣṭra, nacque cieco; la seconda impallidì, e Pāṇḍu nacque pallido. Alla terza notte la prima mandò al proprio posto una serva coperta di gioielli. La ragazza lo accolse volentieri, e ne ebbe Vidura, il più saggio, che non avrebbe potuto regnare. Una guerra intera è nata dal volto con il quale tre donne guardarono un asceta.',
-    sigle: 'M 1.99–100',
+    sigle: 'M 1.99–100; KA XIII',
   },
   {
     titolo: 'Gaya e le montagne di cibo',

@@ -18,19 +18,19 @@ export const MITI = traduci([
     titolo: 'Satyavatī, Parāśara e la nascita di Vyāsa',
     testo:
       'Un seme regale, caduto nella Yamunā, era stato inghiottito da un’apsaras mutata in pesce. I pescatori vi trovarono dentro due gemelli, e il re si prese il maschio. La femmina, che sapeva di pesce, crebbe manovrando un traghetto. Un giorno trasportò il veggente Parāśara. Ella gli fece notare che dalle due rive si vedeva tutto, ed egli creò la nebbia. Le lasciò la verginità, e un profumo che si avvertiva a miglia di distanza. Il figlio nacque quello stesso giorno su un’isola, e si allontanò subito nella foresta. Era Vyāsa, che avrebbe raccontato questa storia.',
-    sigle: 'M 1.57',
+    sigle: 'M 1.57; KA XIII',
   },
   {
     titolo: 'Pāṇḍu e il cervo',
     testo:
       'Cacciando, il re Pāṇḍu colpì con cinque frecce due cervi che si accoppiavano. Il maschio parlò con voce umana: era un asceta, che si univa alla moglie in quella forma per pudore. Uccidere un cervo è lecito a un re, disse, ma dovevi aspettare. Lo maledisse a morire nel momento in cui avesse abbracciato una donna. Pāṇḍu lasciò il regno e visse nella foresta con le due spose, casto. Un giorno di primavera guardò Mādrī, che portava una veste leggera. Ella cercò di respingerlo. Morì fra le sue braccia, e lei salì sul rogo con lui.',
-    sigle: 'M 1.109',
+    sigle: 'M 1.109; KA XIII',
   },
   {
     titolo: 'Il mantra di Kuntī',
     testo:
       'Da ragazza Kuntī aveva servito Durvāsas, e ne ebbe una formula capace di chiamare qualunque dio. La provò per curiosità. Il Sole venne, e ne nacque Karṇa, con una corazza d’oro sulla pelle; ella lo affidò al fiume in un cesto. Molti anni dopo, poiché il marito non poteva avvicinarla, la formula tornò utile. Chiamò Dharma, ed ebbe Yudhiṣṭhira; il Vento, ed ebbe Bhīma; Indra, ed ebbe Arjuna. Alla seconda sposa la prestò una volta sola, e quella chiamò i gemelli Aśvin, avendone due. Kuntī tacque del primo figlio. Lo avrebbe detto troppo tardi.',
-    sigle: 'M 1.113–115; OS 16',
+    sigle: 'M 1.113–115; OS 16; KA XIII',
   },
   {
     titolo: 'Le nascite di Kṛpa e di Droṇa',
@@ -78,7 +78,7 @@ export const MITI = traduci([
     titolo: 'Śiśupāla e le cento offese',
     testo:
       'Śiśupāla nacque con tre occhi e quattro braccia, e ragliò. Una voce avvertì che avrebbe perduto il superfluo in grembo a chi lo avrebbe ucciso. Lo posarono sulle ginocchia di molti re. Quando toccò a Kṛṣṇa, suo cugino, le braccia caddero e il terzo occhio sparì. La madre gli chiese di perdonarlo, e Kṛṣṇa promise di sopportare cento offese. Alla consacrazione di Yudhiṣṭhira Śiśupāla si alzò a insultarlo, a lungo, davanti a tutti. Le contai, disse Kṛṣṇa, sono finite. Il disco gli staccò la testa, e una luce uscì dal corpo ed entrò in lui.',
-    sigle: 'M 2.40–42',
+    sigle: 'M 2.40–42; KA XIII',
   },
   {
     titolo: 'Bhīma e Kirmīra',
@@ -132,7 +132,7 @@ export const MITI = traduci([
     titolo: 'Ambā e Śikhaṇḍin',
     testo:
       'Bhīṣma rapì tre principesse per il fratello, e una, Ambā, gli disse di avere già scelto un altro. La lasciò andare. L’altro non la volle più, poiché era stata presa; Bhīṣma non poteva sposarla, per il voto. Ambā cercò chi lo uccidesse. Rāma con la scure combatté per lei ventitré giorni senza vincere. Allora praticò l’ascesi in piedi, ottenne da Śiva di ucciderlo lei in un’altra vita, e si gettò nel fuoco. Rinacque figlia di Drupada, allevata come un maschio, e un demone le prestò il proprio sesso. Bhīṣma avrebbe abbassato l’arco davanti a chi era stato donna.',
-    sigle: 'M 5.170–193',
+    sigle: 'M 5.170–193; KA XIII',
   },
   {
     titolo: 'Le maledizioni di Karṇa',
@@ -168,7 +168,7 @@ export const MITI = traduci([
     titolo: 'La morte di Kṛṣṇa',
     testo:
       'Kṛṣṇa vide il fratello seduto sotto un albero; dalla bocca gli usciva un serpente bianco dalle mille teste, che andò verso il mare, dove altri serpenti lo aspettavano per salutarlo. Rimase solo. Ricordò la maledizione di Gāndhārī e quella di Durvāsas, raccolse i sensi e si distese a terra. Un cacciatore di nome Jarā, Vecchiaia, lo scambiò per un cervo e gli ferì il piede. Quando si avvicinò a prendere la preda vide un uomo con quattro braccia e una veste gialla. Kṛṣṇa lo consolò. Poi salì, e il cielo si riempì della sua luce.',
-    sigle: 'M 16.5',
+    sigle: 'M 16.5; KA XIII',
   },
   {
     titolo: 'L’oceano sommerge Dvārakā',
@@ -180,7 +180,7 @@ export const MITI = traduci([
     titolo: 'L’ultimo viaggio e il cane',
     testo:
       'I cinque fratelli e Draupadī lasciarono il regno e camminarono verso nord, vestiti di corteccia, seguiti da un cane. Cadde Draupadī, poi Sahadeva, Nakula, Arjuna, Bhīma, e a ogni caduta Yudhiṣṭhira ne diceva la colpa senza voltarsi. Indra venne a prenderlo con il carro. Il cane verrà con me, disse il re. Non vi è posto in cielo per i cani, rispose il dio. Yudhiṣṭhira rifiutò di salire: abbandonare chi ti è devoto è come uccidere un brahmano. Il cane riprese allora il proprio aspetto, ed era Dharma. Per la seconda volta il padre lo aveva messo alla prova.',
-    sigle: 'M 17.1–3',
+    sigle: 'M 17.1–3; KA XIII',
   },
   {
     titolo: 'Yudhiṣṭhira visita l’inferno',
@@ -228,19 +228,19 @@ export const MITI = traduci([
     titolo: 'La casa di lacca',
     testo:
       'Duryodhana fece costruire per i cugini un palazzo a Vāraṇāvata, bello e pieno di lacca, burro, canapa e canne. Vidura, congedandosi, disse a Yudhiṣṭhira in una lingua che altri non intendevano che esistono armi di altro metallo, e che il fuoco non raggiunge chi vive in una tana. Un minatore scavò una galleria. Vissero là un anno, dormendo con le armi. Una notte una donna del popolo, con i suoi cinque figli, si addormentò ubriaca nella casa. Bhīma appiccò il fuoco e i sei uscirono sottoterra. La città pianse su sei corpi carbonizzati, e i conti tornavano.',
-    sigle: 'M 1.132–137',
+    sigle: 'M 1.132–137; KA XIII',
   },
   {
     titolo: 'Lo svayaṃvara di Draupadī',
     testo:
       'Drupada voleva Arjuna per genero, e fece fabbricare un arco che soltanto lui potesse tendere, con un bersaglio sospeso e un congegno attraverso il quale colpirlo. I re ci provarono, e l’arco li gettava a terra. Dalla fila dei brahmani si alzò uno sconosciuto; i suoi compagni temevano di fare tutti brutta figura. Girò intorno all’arma, si inchinò, tirò cinque frecce. Draupadī gli pose al collo la ghirlanda bianca. I guerrieri, offesi, assalirono il padre della sposa, e Bhīma strappò un albero. Kṛṣṇa, fra il pubblico, disse piano al fratello chi fossero quei brahmani.',
-    sigle: 'M 1.176–181',
+    sigle: 'M 1.176–181; KA XIII',
   },
   {
     titolo: 'Una sposa per cinque fratelli',
     testo:
       'Guarda che elemosina abbiamo avuto, dissero i figli entrando. Kuntī, che era di spalle, rispose come sempre: dividetela fra voi. Poi si voltò e vide Draupadī. La parola di una madre non può essere falsa. I cinque guardarono la ragazza, ciascuno guardò gli altri, e Yudhiṣṭhira decise che sarebbe stata la sposa di tutti, per evitare che i fratelli si dividessero. Il padre inorridì. Vyāsa lo prese in disparte e gli raccontò altre due ragioni, un dono chiesto cinque volte a Śiva e cinque Indra in una caverna. Il poema ne offre dunque tre, e una sarebbe bastata.',
-    sigle: 'M 1.182–191',
+    sigle: 'M 1.182–191; KA XIII',
   },
   {
     titolo: 'Arjuna e Citrāṅgadā',
@@ -252,7 +252,7 @@ export const MITI = traduci([
     titolo: 'Il ratto di Subhadrā',
     testo:
       'A una festa sul monte Raivataka Arjuna vide Subhadrā, e Kṛṣṇa si accorse di come la guardava. È mia sorella, gli disse; allo svayaṃvara non si sa mai che cosa scelga una donna, ma rapire è lecito a un guerriero. Arjuna la prese sul carro. Gli Yādava, a metà del bere, chiamarono alle armi. Balarāma chiese il parere del fratello, che taceva, e Kṛṣṇa spiegò che un genero simile non si trovava altrove. A casa Arjuna la presentò a Draupadī vestita da pastorella. Il primo nodo, gli aveva detto questa, si allenta quando se ne stringe un altro.',
-    sigle: 'M 1.211–213',
+    sigle: 'M 1.211–213; KA XIII',
   },
   {
     titolo: 'Bhīma spezza Jarāsandha',
@@ -294,7 +294,7 @@ export const MITI = traduci([
     titolo: 'Arjuna sul trono di Indra',
     testo:
       'Mātali venne a prendere Arjuna con un carro tirato da diecimila cavalli. Egli salutò la montagna che lo aveva ospitato, e salì. Vide allora che ciò che da terra sembrano stelle sono uomini, re morti in battaglia e asceti, che brillano di luce propria. In cielo Indra lo abbracciò, gli annusò il capo e lo fece sedere accanto a sé sul proprio trono, sicché parevano il sole e la luna nella stessa notte. Vi rimase cinque anni. Imparò le armi, e per consiglio del padre anche il canto e la danza, da un gandharva. Quest’ultima scienza gli sarebbe servita prima dell’altra.',
-    sigle: 'M 3.43–46',
+    sigle: 'M 3.43–46; KA XIII',
   },
   {
     titolo: 'Duryodhana prigioniero dei gandharva',
@@ -336,7 +336,7 @@ export const MITI = traduci([
     titolo: 'Arjuna, maestro di danza e auriga',
     testo:
       'Mentre l’esercito era altrove, i Kaurava rubarono il bestiame di Virāṭa. Il giovane Uttara si vantò che, se avesse avuto un auriga, li avrebbe affrontati da solo, e gli diedero il maestro di danza, che indossò la corazza alla rovescia per far ridere le ragazze. Visto l’esercito, il principe saltò dal carro e fuggì. Il maestro lo rincorse, con la treccia e la gonna rossa al vento, e i nemici risero, poi smisero: in quella corsa qualcuno riconobbe Arjuna. Scambiarono i posti. Vinse da solo, con un suono di conchiglia li addormentò, e Uttara raccolse le vesti dei generali per le bambole.',
-    sigle: 'M 4.33–62',
+    sigle: 'M 4.33–62; KA XIII',
   },
   {
     titolo: 'Kṛṣṇa si desta fra i due cugini',
@@ -372,7 +372,7 @@ export const MITI = traduci([
     titolo: 'Il letto di frecce',
     testo:
       'Per nove giorni Bhīṣma aveva distrutto gli eserciti dei nipoti, e la notte questi andarono a domandargli come abbatterlo. Mettete davanti a me Śikhaṇḍin, rispose, contro chi è stato donna non tiro. Il decimo giorno Arjuna scoccò da dietro quello scudo. Queste non sono di Śikhaṇḍin, diceva il vecchio contando le frecce. Cadde dal carro e non toccò terra: lo reggevano le punte. Chiese un cuscino, e Arjuna gli piantò tre frecce sotto il capo; chiese da bere, e una freccia aprì il suolo. Aspettò così che il sole volgesse a nord. Durò cinquantotto notti.',
-    sigle: 'M 6.114–117',
+    sigle: 'M 6.114–117; KA XIII',
   },
   {
     titolo: 'Abhimanyu entra nella ruota',
@@ -498,7 +498,7 @@ export const MITI = traduci([
     titolo: 'Il cavallo vaga per la terra',
     testo:
       'Per lavarsi della strage Yudhiṣṭhira celebrò il sacrificio del cavallo. L’animale fu lasciato libero per un anno, e Arjuna lo seguiva ovunque volesse andare, con l’ordine di non uccidere i re che avrebbero cercato di fermarlo. Erano i figli dei caduti. Combatté in tutto il paese contro ragazzi che non aveva mai visto e che lo odiavano. Nel Sindhu gli venne incontro Duḥśalā, sua cugina, con un neonato in braccio: il figlio di lei era morto udendo il nome di Arjuna. Il cavallo tornò, fu sacrificato, e Yudhiṣṭhira ne respirò il fumo, che toglie ogni colpa.',
-    sigle: 'M 14.71–91',
+    sigle: 'M 14.71–91; KA VII',
   },
   {
     titolo: 'Vidura trapassa nel corpo di Yudhiṣṭhira',
@@ -510,7 +510,7 @@ export const MITI = traduci([
     titolo: 'I vecchi sovrani e l’incendio della foresta',
     testo:
       'Dhṛtarāṣṭra, Gāndhārī e Kuntī vagavano sulla riva della Gaṅgā, vecchi e digiuni, quando la foresta prese fuoco. Il re, troppo debole per fuggire, disse a Saṃjaya di salvarsi. Questi obiettò che morire in un fuoco non consacrato è di cattivo augurio. Noi abbiamo lasciato la casa da noi stessi, rispose il vecchio, nessuna morte ci farà male. Sedettero con il viso a oriente. Yudhiṣṭhira lo seppe due anni dopo e pianse soprattutto la madre. Nārada scoprì poi che l’incendio era nato dai loro stessi fuochi sacri, che i sacerdoti avevano abbandonato nel bosco.',
-    sigle: 'M 15.44–47',
+    sigle: 'M 15.44–47; KA XIII',
   },
   {
     titolo: 'Gli eroi tornano nelle loro nature divine',

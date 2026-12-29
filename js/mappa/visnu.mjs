@@ -68,7 +68,7 @@ export const MITI = traduci([
     titolo: 'Yaśodā guarda nella bocca di Kṛṣṇa',
     testo:
       'I compagni di gioco accusarono Kṛṣṇa di avere mangiato la terra. La madre lo prese per mano e lo sgridò. Non è vero, disse il bambino; se credi a loro, guarda tu. Aprì la bocca. Yaśodā vi vide il cielo, le direzioni, i monti, gli oceani, il vento e le stelle, la mente e i sensi, e infine il proprio villaggio, e sé stessa. Si domandò se sognasse. Pensò che quello fosse il dio. Allora egli stese di nuovo su di lei la sua illusione, ed ella lo prese in grembo, senza più ricordare, e lo amò come prima.',
-    sigle: 'HM 59',
+    sigle: 'HM 59; KA XII',
   },
   {
     titolo: 'La dea Sonno nasce al posto di Kṛṣṇa',
@@ -92,7 +92,49 @@ export const MITI = traduci([
     titolo: 'Kṛṣṇa e le vesti delle pastore',
     testo:
       'Per un mese le ragazze del villaggio avevano pregato la Dea di avere Kṛṣṇa come sposo. Una mattina si bagnavano nude nel fiume, ed egli prese le vesti dalla riva, salì su un albero e disse che gliele avrebbe rese se fossero venute a prenderle, una alla volta o insieme. L’acqua era fredda. Uscirono coprendosi con le mani; e lui le fece giungere sopra la testa, in segno di omaggio, poiché bagnandosi nude avevano mancato di riguardo al dio delle acque. I commentatori vi leggono l’anima che si presenta senza schermi. Le ragazze, dice il testo, non se la presero.',
-    sigle: 'HM 61',
+    sigle: 'HM 61; KA XII',
+  },
+  {
+    titolo: 'Il ladro di burro',
+    testo:
+      'In ogni casa di Gokula la crema spariva, e tutti sapevano chi la prendesse. Yaśodā appese i vasi alle travi; Kṛṣṇa si arrampicava sulle travi. Colto con le braccia nel burro fino al gomito, diceva che stava allontanando le formiche. Fra i suoi mille nomi Rādhā ne accettava uno soltanto, ladro di burro, poiché gli altri potevano convenire anche ad altri dèi. Le donne si lamentavano dalla madre e la sera lasciavano la porta socchiusa. Chi viene derubato, in questa storia, ha già acconsentito.',
+    sigle: 'KA XII',
+  },
+  {
+    titolo: 'Kṛṣṇa legato al mortaio',
+    testo:
+      'Stanca dei reclami, Yaśodā prese una corda e legò il figlio al mortaio. Le vicine vennero a vedere il castigo, e nessuna riusciva a tenere il viso severo quanto l’occasione richiedeva. Il bambino piangeva, con le lacrime sul petto accanto ai gioielli. Era la prima volta che lo vedevano fermo. Guardavano lui, e invidiavano la mano che aveva stretto il nodo. Un dio che ha racchiuso i mondi nella bocca si lascia trattenere da un pezzo di corda, purché sia una madre a tenerlo. I devoti hanno fatto di quel cordone uno dei suoi nomi, Dāmodara.',
+    sigle: 'KA XII',
+  },
+  {
+    titolo: 'La danza nella notte d’autunno',
+    testo:
+      'Alla prima luna piena d’autunno un flauto suonò nella foresta. Le pastore lasciarono il latte nel secchio, il fuoco acceso, il marito nel letto, e ciascuna credette di essere la sola a correre. Kṛṣṇa le esortò a tornare a casa, e nessuna gli ubbidì. Tutte volevano danzargli accanto, e il cerchio non si formava. Allora egli si moltiplicò: fra ogni donna e la successiva vi fu un Kṛṣṇa, che le teneva entrambe per mano, e ognuna lo ebbe per sé. Al centro, dove avrebbe dovuto trovarsi, le danzatrici vedevano il vuoto.',
+    sigle: 'KA XII',
+  },
+  {
+    titolo: 'Rādhā abbandonata nella radura',
+    testo:
+      'Nel mezzo della danza Kṛṣṇa era scomparso. Alcune pastore ne recitavano le imprese, una faceva l’orchessa e un’altra il bambino che la prosciuga; altre, chine, cercavano le orme. Ne trovarono due serie, e le seconde erano leggere. Le seguirono con ira. In una radura Rādhā, la preferita, era raccolta su sé stessa, le braccia intorno alle ginocchia, il volto bagnato: anche lei era stata lasciata, un momento prima. L’ira finì. Per i teologi del Bengala la separazione è il sapore più intenso dell’amore, e chi è scelta ne riceve la parte maggiore.',
+    sigle: 'KA XII',
+  },
+  {
+    titolo: 'Gli amanti disciolti in una sorgente',
+    testo:
+      'Una notte di Kārttika gli dèi sedettero in cerchio a guardare Kṛṣṇa e Rādhā danzare. Śiva cantava, cosa rara. Il canto e la danza crebbero insieme, finché gli spettatori perdettero i sensi. Quando riaprirono gli occhi non vi era più nessuno: dal luogo dove i due si erano stretti sgorgava un filo d’acqua, che scendeva senza rumore a unirsi alla Gaṅgā. Altre storie fanno nascere il fiume dal piede di Viṣṇu o dalla chioma di Śiva. Qui esso è ciò che rimane di due corpi ai quali la danza ha tolto il contorno.',
+    sigle: 'KA XII',
+  },
+  {
+    titolo: 'Se l’amore di Rādhā fosse legittimo',
+    testo:
+      'Rādhā era sposata a un altro. Nel 1717, alla corte del governatore del Bengala, i dotti disputarono sei mesi se il suo amore con Kṛṣṇa fosse coniugale o adultero, poiché ciò che accade nel bosco di Vṛndāvana riproduce ciò che accade in cielo. Vinsero i sostenitori dell’adulterio, e gli sconfitti firmarono. Gli argomenti erano tre. L’amore illecito conosce la separazione; esclude il possesso; espone chi ama al pericolo più grave, senza prometterle nulla. Una donna che abbandona tutto e non ne attende un frutto era sembrata, a quei teologi, la definizione del devoto.',
+    sigle: 'KA XII',
+  },
+  {
+    titolo: 'La polvere dei piedi',
+    testo:
+      'Divenuto re a Dvārakā, con otto regine, Kṛṣṇa si ammalò. I medici riferirono che lo avrebbe guarito soltanto la polvere dei piedi di certe donne. Nārada la chiese alle regine: i loro piedi, risposero, erano profumati, e una simile offerta le avrebbe dannate. Le dame della città rifiutarono dopo di loro. Il veggente andò allora fra le pastore di un tempo. Non gli fecero domande; stesero un panno e vi scossero dentro la terra, raschiandola con le unghie. Se è una colpa, dissero, la sconteremo. Nārada tornò con il fagotto sulla spalla, e per una volta non aveva nulla da raccontare.',
+    sigle: 'KA XII',
   },
   {
     titolo: 'La visione della forma universale',
@@ -122,7 +164,7 @@ export const MITI = traduci([
     titolo: 'Nara e Nārāyaṇa dinanzi a Brahmā',
     testo:
       'Nell’assemblea di Brahmā, mentre tutti rendevano omaggio, due asceti passarono senza salutare, e parve che portassero via con sé la luce e l’attenzione degli altri. Chi sono, chiese Bṛhaspati, che non ti venerano? Brahmā rispose che erano Nara e Nārāyaṇa, un solo essere in due corpi, e che andavano di mondo in mondo ovunque servisse una guerra. Bhīṣma lo racconta alla corte dei Kaurava alla vigilia del conflitto: quei due, dice, sono ora Arjuna e Kṛṣṇa, e siedono sullo stesso carro.',
-    sigle: 'M 5.48',
+    sigle: 'M 5.48; KA XIII',
   },
   {
     titolo: 'Le imprese di Kṛṣṇa fanciullo narrate da Dhṛtarāṣṭra',
@@ -158,7 +200,7 @@ export const MITI = traduci([
     titolo: 'Durvāsas e il riso ardente',
     testo:
       'Nessuno voleva ospitare Durvāsas, alto, rossiccio, vestito di stracci, che per un nulla malediceva. Kṛṣṇa lo accolse. L’asceta mangiava per mille o digiunava, rideva, piangeva, una volta bruciò il letto e uscì. Infine chiese riso al latte bollente, ne lasciò un poco e ordinò all’ospite di spalmarsene. Poi ne cosparse Rukmiṇī, la aggiogò al carro e la spinse per la strada con il pungolo. Nessuno dei due si adirò. Durvāsas promise loro ogni cosa, e notò che Kṛṣṇa aveva dimenticato le piante dei piedi: di lì, un giorno, sarebbe venuta la morte.',
-    sigle: 'M 13.144',
+    sigle: 'M 13.144; KA XIII',
   },
   {
     titolo: 'Śrī dichiara le proprie dimore',

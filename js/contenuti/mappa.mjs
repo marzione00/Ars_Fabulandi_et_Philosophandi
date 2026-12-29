@@ -13,6 +13,7 @@ export const OPERE_MAPPA = traduci({
   HM: 'Hindu Myths',
   Ś: 'Śiva, l’asceta erotico',
   A: 'L’ardore',
+  KA: 'Ka',
   OS: 'Oceano dei fiumi dei racconti',
   C: 'Blackwell Companion to Hinduism',
 });
@@ -52,6 +53,12 @@ const PROPRI = traduci([
       'Le parabole con le quali il Mahābhārata spiega la regalità, il castigo, il dono, la morte e la liberazione.',
   },
   {
+    id: 'buddha',
+    nome: 'Il Buddha e Ānanda',
+    sommario:
+      'La vita del principe degli Śākya, dal sogno dell’elefante bianco al concilio che interrogò il suo servitore.',
+  },
+  {
     id: 'oceano',
     nome: 'Oceano dei fiumi dei racconti',
     sommario: 'Le trecentocinquantadue storie dell’opera di Somadeva, libro per libro.',
@@ -60,18 +67,19 @@ const PROPRI = traduci([
 /** The chapters in the order of reading, with the number of their entries. */
 export const CAPITOLI = Object.entries({
   origini: 44,
-  indra: 52,
-  fuoco: 25,
+  indra: 54,
+  fuoco: 27,
   astri: 29,
   siva: 53,
   skanda: 11,
-  visnu: 32,
+  visnu: 39,
   dea: 10,
-  veggenti: 91,
+  veggenti: 95,
   re: 38,
-  animali: 38,
+  animali: 39,
   bharata: 86,
   dharma: 65,
+  buddha: 24,
   rama: 12,
   oceano: 352,
 }).map(([id, numero]) => ({...[...CICLI, ...PROPRI].find(c => c.id === id), id, numero}));

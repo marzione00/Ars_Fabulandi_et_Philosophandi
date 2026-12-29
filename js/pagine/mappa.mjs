@@ -20,6 +20,7 @@ const VOCI = {
   animali: () => import('../mappa/animali.mjs'),
   bharata: () => import('../mappa/bharata.mjs'),
   dharma: () => import('../mappa/dharma.mjs'),
+  buddha: () => import('../mappa/buddha.mjs'),
   rama: () => import('../mappa/rama.mjs'),
   oceano: () => import('../mappa/oceano.mjs'),
 };

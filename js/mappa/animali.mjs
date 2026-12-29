@@ -6,9 +6,9 @@ export const MITI = traduci([
     titolo: 'La scommessa di Kadrū e Vinatā',
     testo:
       'Due sorelle guardavano il cavallo bianco uscito dall’oceano, e scommisero sul colore della coda: chi avesse perduto sarebbe stata schiava dell’altra. È bianca, disse Vinatā. È nera, disse Kadrū, che era madre di mille serpenti, e ordinò ai figli di avvolgersi alla coda come crini. Alcuni si rifiutarono, ed ella li maledisse a bruciare nel sacrificio di un re. Al mattino la coda era nera. Vinatā servì la sorella per cinquecento anni, finché non si schiuse il suo secondo uovo. Nei Brāhmaṇa le due sono la Terra e la Parola, e si gareggia a chi vede più lontano.',
-    sigle: 'M 1.14, 1.18–20; OS 22; A XXI',
+    sigle: 'M 1.14, 1.18–20; OS 22; A XXI; KA I',
   },
-  {esteso: 'garuda', sigle: 'M 1.20–30; OS 22'},
+  {esteso: 'garuda', sigle: 'M 1.20–30; OS 22; KA I'},
   {
     titolo: 'L’orgoglio di Garuḍa',
     testo:
@@ -204,5 +204,11 @@ export const MITI = traduci([
     testo:
       'Una colomba si è posata sul focolare. È stata mandata, dicono i versi, da Nirṛti, la Dissoluzione, e porta l’inviato di Yama. Che sia benevola, chiede il poeta; che non faccia male, in questa casa, agli uomini né agli animali; e poi, più deciso, invita a scacciarla con il canto, e a condurre intorno una vacca. Il gufo grida invano. La paura di un uccello comune, entrato dove non doveva, ha lasciato un inno di cinque strofe. I ritualisti lo recitavano ancora quando una colomba si posava sul fuoco.',
     sigle: 'ṚV 10.165',
+  },
+  {
+    titolo: 'Garuḍa studia i Veda',
+    testo:
+      'Quando Indra gli offrì una grazia in cambio del soma, Garuḍa chiese i serpenti come cibo; poi, dopo una pausa, confessò che avrebbe voluto studiare i Veda. Finita l’impresa si nascose fra le fronde dell’albero Rauhiṇa e lesse per anni senza alzare il becco, finché gli artigli si fermarono su un inno e su una sola sillaba, Ka, chi. R. Calasso fa della lettura dell’aquila la cornice della mitologia indiana: tutte le storie si trovano fra il primo volo e la ripresa del volo, e la domanda che le tiene insieme rimane aperta.',
+    sigle: 'KA I, XV',
   },
 ]);

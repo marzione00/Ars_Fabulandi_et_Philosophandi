@@ -18,7 +18,7 @@ export const MITI = traduci([
     titolo: 'Saraṇyū, l’ombra e la nascita degli Aśvin',
     testo:
       'Tvaṣṭṛ diede la figlia Saraṇyū al Sole, e tutto il mondo venne alle nozze. Dopo avere partorito due gemelli, Yama e Yamī, ella non sopportò più il marito, mise al proprio posto una donna uguale a lei e fuggì in forma di giumenta. Il Sole visse a lungo con l’Ombra. Lo scoprì quando ella maltrattò il figlio di un’altra. Allora si fece cavallo, raggiunse la giumenta, e dalle loro narici nacquero gli Aśvin. In una versione tarda il suocero pose il Sole al tornio e ne limò lo splendore, perché la moglie potesse guardarlo.',
-    sigle: 'ṚV 10.17; HM 15–17',
+    sigle: 'ṚV 10.17; HM 15–17; KA IX',
   },
   {
     titolo: 'Yama e Yamī',
@@ -66,7 +66,7 @@ export const MITI = traduci([
     titolo: 'Cyavana, Sukanyā e gli Aśvin',
     testo:
       'Cyavana era rimasto immobile tanto a lungo che le formiche lo avevano coperto di terra. Una principessa, Sukanyā, vide due luci nel formicaio e le punse con una spina: erano gli occhi. Per placarlo il re gliela diede in moglie, ed ella servì con cura il vecchio cieco. Gli Aśvin la videro al bagno e le proposero di scegliere uno di loro. Poi entrarono nello stagno con il marito, e ne uscirono tre giovani uguali. Sukanyā lo riconobbe. Cyavana, ringiovanito, ricompensò i gemelli facendoli ammettere alla bevanda degli dèi.',
-    sigle: 'M 3.121–125; ṚV 1.116, 5.74; Ś II',
+    sigle: 'M 3.121–125; ṚV 1.116, 5.74; Ś II; KA IX',
   },
   {
     titolo: 'Atri e il sole eclissato',
@@ -121,7 +121,7 @@ export const MITI = traduci([
     titolo: 'Dadhyañc rivela il miele con una testa di cavallo',
     testo:
       'Dadhyañc conosceva il miele, la dottrina che completa il sacrificio, e Indra aveva giurato di tagliargli la testa se l’avesse rivelata. Gli Aśvin volevano impararla. Trovarono un espediente: gli staccarono la testa, la misero in serbo, e gli posero sul collo quella di un cavallo. Con la bocca di cavallo Dadhyañc insegnò. Indra mantenne la minaccia e decapitò il cavallo; i gemelli rimisero la testa vera al suo posto. L’altra giacque in un lago fra i monti, e con le sue ossa il dio abbatté novantanove nemici.',
-    sigle: 'ṚV 1.84, 1.116, 1.117; HM 13',
+    sigle: 'ṚV 1.84, 1.116, 1.117; HM 13; KA IX',
   },
   {
     titolo: 'Ṛjrāśva, accecato dal padre',
