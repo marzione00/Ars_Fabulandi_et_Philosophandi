@@ -47,7 +47,7 @@ test('le traduzioni conservano valori e collegamenti', () => {
 
 test('i segni di scrittura sono quelli della lingua', () => {
   for (const {nome, it, en} of coppie) {
-    assert.ok(!/[—"]/.test(en + it) || nome === 'idee/kolmogorov', `${nome}: «${en}»`);
+    assert.ok(!/[—"]/.test(en + it), `${nome}: «${en}»`);
     if (en !== it) assert.ok(!/[«»]| \d+,\d+ per cent/.test(en), `${nome}: «${en}»`);
   }
 });

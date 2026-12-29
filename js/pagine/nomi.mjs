@@ -1,6 +1,6 @@
 // The ancient names beside the forms of today, and the graph that joins them.
 import {el, h} from '../interfaccia/dom.mjs';
-import {figura, glifo} from '../interfaccia/figure.mjs';
+
 import {FORME_PERDUTE, componenti, omonimi, sinonimi} from '../contenuti/nomi.mjs';
 import {asana} from '../nucleo/repertorio.mjs';
 import {tr} from '../nucleo/lingua.mjs';
@@ -17,7 +17,7 @@ const elencoSinonimi = () =>
       h(
         'li',
         {},
-        h('a', {href: `#asana-${x.forma}`}, glifo(x.forma), h('strong', {}, x.antico), h('q', {}, x.senso)),
+        h('a', {href: `#asana-${x.forma}`}, h('strong', {}, x.antico), h('q', {}, x.senso)),
         h('span', {}, tr`oggi ${asana(x.forma).n}`),
         fonte(x),
       ),
@@ -30,7 +30,7 @@ const casella = (k, sopra, ...sotto) =>
     'div',
     {class: 'form'},
     h('span', {class: 'k'}, sopra),
-    h('a', {href: `#asana-${k}`, 'aria-label': asana(k).n}, glifo(k)),
+    h('a', {href: `#asana-${k}`, 'aria-label': asana(k).n}, asana(k).n),
     ...sotto,
   );
 const elencoOmonimi = () =>
@@ -45,7 +45,7 @@ const elencoOmonimi = () =>
         h(
           'div',
           {class: 'forms'},
-          antiche.map(x => casella(x.forma, tr`forma antica`, h('span', {}, asana(x.forma).n), fonte(x))),
+          antiche.map(x => casella(x.forma, tr`forma antica`, fonte(x))),
           h('span', {class: 'arrow', 'aria-hidden': 'true'}, '→'),
           casella(k, tr`forma odierna`),
         ),
@@ -57,9 +57,9 @@ const elencoPerdute = () =>
   h(
     'dl',
     {class: 'facts lost'},
-    FORME_PERDUTE.flatMap(({k, fonte: f, descrizione}) => [
+    FORME_PERDUTE.flatMap(({k, fonte: f}) => [
       h('dt', {}, h('a', {href: `#asana-${k}`}, asana(k).n)),
-      h('dd', {}, descrizione, ' ', h('span', {class: 'source'}, sigle(f))),
+      h('dd', {}, h('span', {class: 'source'}, sigle(f))),
     ]),
   );
 
@@ -84,7 +84,7 @@ function grafo() {
   const nomi = ordina(c.nomi, NOMI);
   const forme = ordina(c.forme, FORME);
   const ALTO = 236;
-  const [X1, X2] = [104, 206];
+  const [X1, X2] = [103, 166];
   const passo = v => i => 10 + ((ALTO - 20) * (i + 0.5)) / v.length;
   const [yNome, yForma] = [passo(nomi), passo(forme)];
   const linea = ({nome, forma, antica}) =>
@@ -101,7 +101,7 @@ function grafo() {
   const svg = el(
     'svg',
     {
-      viewBox: `0 0 260 ${ALTO}`,
+      viewBox: `0 0 280 ${ALTO}`,
       role: 'img',
       'aria-label': tr`Grafo di ${nomi.length} nomi e ${forme.length} forme: ogni nome è unito alle forme che ha designato`,
     },
@@ -121,7 +121,14 @@ function grafo() {
         n,
       ),
     ]),
-    ...forme.flatMap((k, i) => [punto(X2, yForma(i)), figura(k, X2 + 28, yForma(i) + 12, 46)]),
+    ...forme.flatMap((k, i) => [
+      punto(X2, yForma(i)),
+      el(
+        'text',
+        {x: X2 + 6, y: yForma(i) + 3, 'font-size': 9, 'font-family': 'Vidya Sans', fill: 'var(--bright)'},
+        asana(k).n,
+      ),
+    ]),
   );
   const chiave = (antica, testo) =>
     h(

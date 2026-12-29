@@ -11,7 +11,7 @@ const barra = (g, x, y, width, height) => {
   const misure = {x: x + s / 2, y: y + s / 2, width: width - s, height: height - s};
   return el('rect', {...misure, 'stroke-width': s, ...TINTE[g]});
 };
-const quante = n => (n === 1 ? tr`1 posizione` : tr`${n} posizioni`);
+const quante = n => (n === 1 ? tr`1 voce` : tr`${n} voci`);
 
 export function barreCronologia() {
   const v = cronologia();
@@ -55,10 +55,19 @@ export function barreCronologia() {
 }
 
 export function elencoCronologia() {
+  const gruppi = cronologia();
+  const antiche = gruppi.filter(e => !e.moderna && !e.fuori).flatMap(e => e.asana);
+  const totale = gruppi.flatMap(e => e.asana).length;
+  const diverse = antiche.filter(a => a.diversa).length;
   return h(
     'div',
     {class: 'periods'},
-    cronologia().map(e =>
+    h(
+      'p',
+      {class: 'note'},
+      tr`Su ${totale} voci, ${antiche.length} hanno un riscontro anteriore al Novecento. In ${diverse} di queste il primo riscontro segnala una differenza o attesta soltanto il nome.`,
+    ),
+    gruppi.map(e =>
       h(
         'details',
         {},

@@ -66,15 +66,15 @@ export function collocazione(attestazione = '') {
 }
 
 /** The groups of the drawing, by family: standing, seated, all the others. */
-export const GRUPPO = f => (f < 2 ? 0 : f === 2 ? 1 : 2);
+
 export const GRUPPI_CRONOLOGIA = traduci(['In piedi e in equilibrio', 'Sedute e loto', 'Tutte le altre']);
 /** Every period in which some asana is first attested: [{...epoca, asana: [{k, gruppo, diversa}]}]. */
 export function cronologia() {
   const v = new Map(EPOCHE.map(e => [e.id, {...e, asana: []}]));
   for (const a of REP) {
-    if (a.f > 10) continue;
+    if (a.f > 2) continue;
     const {epoca, diversa} = collocazione(SCHEDE[a.k].fonti);
-    v.get(epoca).asana.push({k: a.k, gruppo: GRUPPO(a.f), diversa});
+    v.get(epoca).asana.push({k: a.k, gruppo: a.f, diversa});
   }
   return [...v.values()].filter(e => e.asana.length);
 }

@@ -1,8 +1,9 @@
-# Provenienza e licenze
+# Provenienza e licenze · Credits and licences
 
-- **Testi, codice, figure:** © 2026 Marzio De Corato, [CC BY-NC-SA 4.0](LICENSE).
-- **Aspetto:** da [Ars Programmandi](https://github.com/marzione00/Ars_Programmandi) di Marzio De Corato, che segue SistemiLab di Marzio De Corato e Danilo Bruschi, CC BY-NC-SA 4.0. `css/tema.css` e `css/firma.css` sono copie con i soli caratteri cambiati; `css/pagine.css` e `css/compositore.css` sono adattamenti.
-- **Sfondo:** `js/sfondo.js` è un adattamento dell’«alveare» di SistemiLab, © 2026 Marzio De Corato e Danilo Bruschi, CC BY-NC-SA 4.0. Esagoni sostituiti da cerchi intrecciati, nodi da fiori di loto, onde da un respiro.
-- **Repertorio:** l’elenco di partenza e le chiavi vengono da [YogaAsanaLaTex](https://github.com/marzione00/YogaAsanaLaTex), dello stesso autore. Le figure di questa repository sono tutte nuove.
-- **Schede e lezioni:** testi originali. Attestazioni, conteggi dei vinyāsa, elenchi delle serie e dati sulla sicurezza vengono dalle opere citate in fondo a ogni lezione.
-- **Caratteri:** Vidya Title deriva da Chakra Petch; Vidya Sans e Vidya Mono da IBM Plex, ridotti e completati con le lettere della traslitterazione, sotto altro nome come richiede la SIL Open Font License 1.1. Testi in `caratteri/`.
+Vinyāsa Vidyā © 2026 Marzio De Corato. [CC BY-NC-SA 4.0](LICENSE).
+
+La tavolozza di `css/tema.css` deriva da [Ars Programmandi](https://github.com/marzione00/Ars_Programmandi) di Marzio De Corato, che riprende SistemiLab di Marzio De Corato e Danilo Bruschi, CC BY-NC-SA 4.0. Le chiavi originarie del lessico provengono dal progetto YogaAsanaLaTex dello stesso autore. Le fonti dei saggi, dei racconti e dei modelli sono indicate nelle rispettive pagine.
+
+The colour palette in `css/tema.css` derives from Ars Programmandi by Marzio De Corato, based on SistemiLab by Marzio De Corato and Danilo Bruschi, CC BY-NC-SA 4.0. The lexicon identifiers originate in the author’s YogaAsanaLaTex project. Individual essays, stories and models list their sources.
+
+Vidya Title deriva da Chakra Petch. Vidya Sans e Vidya Mono derivano da IBM Plex. I caratteri sono stati adattati per la traslitterazione e rinominati. The typefaces were adapted for transliteration and renamed under SIL Open Font License 1.1. The licence texts accompany the fonts in `caratteri/`.

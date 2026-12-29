@@ -1,53 +1,8 @@
-// What the forces of an asana mean, and how they compare with measures and descriptions made by others.
-// giunti: names of the joints, in the order of dati/forze.json; esito: a key of ESITI; studi: keys of STUDI.
 import {traduci} from '../nucleo/lingua.mjs';
-
-// Each support: the name of its reaction, and its own.
-export const APPOGGI = traduci({
-  piedi: ['Reazione sui due piedi', 'piedi'],
-  piede: ['Reazione sul piede d’appoggio', 'piede'],
-  posteriore: ['Reazione sul piede posteriore', 'piede posteriore'],
-  anteriore: ['Reazione sul piede anteriore', 'piede anteriore'],
-  mano: ['Reazione sulla mano', 'mano'],
-  mani: ['Reazione sulle due mani', 'mani'],
-  avambracci: ['Reazione sui due avambracci', 'avambracci'],
-  bacino: ['Reazione sul bacino', 'bacino'],
-  base: ['Reazione su capo e avambracci', 'capo e avambracci'],
-});
-export const ESITI = traduci({
-  concorda: [
-    'Concorda',
-    'Le grandezze calcolate delle quali esiste una misura rientrano nell’intervallo misurato, e la forma corrisponde alle descrizioni consultate.',
-  ],
-  parziale: [
-    'Concorda in parte',
-    'Una parte delle grandezze corrisponde alle misure, mentre per le altre la misura manca oppure si riferisce a condizioni diverse.',
-  ],
-  diverge: [
-    'Diverge',
-    'La grandezza principale è esterna all’intervallo misurato, e la ragione della differenza è discussa nella scheda.',
-  ],
-  assente: [
-    'Senza misura',
-    'La forma corrisponde alle descrizioni consultate, mentre manca una misura con cui confrontare le grandezze.',
-  ],
-  misura: [
-    'Affidato alla misura',
-    'Il modello non determina la grandezza, per la quale si riportano soltanto valori misurati.',
-  ],
-});
 export const STUDI = traduci({
   winter: [
     'D. A. Winter, Biomechanics and Motor Control of Human Movement, quarta edizione, 2009',
     'https://onlinelibrary.wiley.com/book/10.1002/9780470549148',
-  ],
-  keil: [
-    'D. Keil, Functional Anatomy of Yoga, 2014, capitolo 12',
-    'https://www.overdrive.com/media/8795797/functional-anatomy-of-yoga',
-  ],
-  keilAnca: [
-    'D. Keil, Functional Anatomy of Yoga, 2014, capitoli 1 e 4',
-    'https://www.overdrive.com/media/8795797/functional-anatomy-of-yoga',
   ],
   mears: [
     'S. C. Mears e altri, Ankle Motion in Common Yoga Poses, 2019',
@@ -77,312 +32,194 @@ export const STUDI = traduci({
     'C. M. Mier e altri, piegamenti sulle braccia, confronto fra uomini e donne, 2014',
     'https://digitalcommons.wku.edu/ijes/vol7/iss2/7/',
   ],
-  hector: [
-    'R. Hector, J. L. Jensen, Sirsasana (Headstand) Technique Alters Head/Neck Loading, Università del Texas',
-    'https://repositories.lib.utexas.edu/items/d8124225-c143-4209-8256-8211166e72da',
-  ],
-  capo: [
-    'Headstand and Neck Safety, YogaUOnline, sintesi dello studio dell’Università del Texas',
-    'https://yogauonline.com/yoga-research/headstand-and-neck-safety-yoga-what-you-need-know',
-  ],
   taiwan: [
     'Biomechanical Characteristics in Yoga Sirsasana, National Taiwan Normal University',
     'https://scholar.lib.ntnu.edu.tw/en/publications/biomechanical-characteristics-in-yoga-sirsasana-2/',
   ],
-  braccia: [
-    'Arm Balances, corso di yoga della North Carolina State University',
-    'https://yoga.chass.ncsu.edu/asana/arm-balances/',
+  hector: [
+    'R. Hector, J. L. Jensen, Sirsasana (headstand) technique alters head/neck loading, 2015',
+    'https://pubmed.ncbi.nlm.nih.gov/26118514/',
   ],
-  equilibri: [
-    'Balances, corso di yoga della North Carolina State University',
-    'https://yoga.dasa.ncsu.edu/asana/balances',
-  ],
-  crandell: [
-    'Yoga Pose Notebook: Lean In to Bakasana, Jason Crandell',
-    'https://jasonyoga.com/2015/10/08/pose-notebook-bakasana',
-  ],
-  chaturanga: [
-    'Rethink Your Chaturanga Alignment, Yoga International',
-    'https://yogainternational.com/article/view/realign-chaturanga',
-  ],
-  ponte: [
-    'Floor 6, Bridge, corso di ginnastica della Masaryk University',
-    'https://is.muni.cz/do/fsps/e-learning/safe_gymnastics_4all/pages_en/floor_6_bridge.html',
-  ],
-  tavola: ['Upward Plank Pose, Ekhart Yoga', 'https://ekhartyoga.com/more-yoga/yoga-poses/upward-plank-pose'],
-  pavone: ['Peacock Pose, Yoga International', 'https://yogainternational.com/article/view/peacock-pose'],
-  luna: ['Half Moon Pose, Yoga Journal', 'https://www.yogajournal.com/practice/beginners/how-to/half-moon-pose/'],
-  guerriero: ['Virabhadrasana III, Inside Yoga', 'https://insideyoga.org/asana-library/virabhadrasana-iii/'],
 });
 export const RISCONTRI = traduci({
   'ardha-uttanasana': {
-    giunti: ['Ciascuna anca'],
-    lettura:
-      'Il busto, proteso in avanti quasi in orizzontale, è compensato dall’arretramento del bacino, che riconduce il baricentro sopra i piedi. Su ciascuna anca grava un momento che tende a flettere ulteriormente il busto e che devono sostenere i glutei e gli ischiocrurali, questi ultimi in condizioni di allungamento.',
-    esito: 'assente',
+    giunti: ['Anca'],
     confronto:
-      'Keil attribuisce agli ischiocrurali il compito di trattenere il peso del busto durante la flessione in avanti, che altrimenti procederebbe per sola gravità, in accordo con il verso del momento calcolato. Manca una misura della sua ampiezza, che nel modello è pari a 1,04 N·m per chilogrammo per ciascuna anca.',
-    studi: ['keilAnca'],
+      'Il momento dell’anca dipende dalla scala geometrica adottata. Il valore di 1,04 N·m/kg vale per la statura teorica di 1,75 m. Manca una misura diretta comparabile.',
+    studi: ['winter'],
   },
   'virabhadrasana-i': {
     giunti: [],
-    lettura:
-      'Il busto è verticale e il baricentro cade fra i due piedi, più vicino a quello anteriore. Rispetto a Vīrabhadrāsana II è lievemente arretrato, e la differenza di carico fra i piedi risulta di conseguenza minore.',
-    esito: 'concorda',
     confronto:
-      'Le misure con pedane di forza, riportate per l’insieme delle posizioni in piedi con le gambe divaricate, attribuiscono fra il 52 e il 68 per cento del peso al piede anteriore e fra il 32 e il 47 a quello posteriore; il modello fornisce 56 e 44.',
+      'La tabella 4 di Wilcox raggruppa più condizioni. I valori estremi delle medie del gruppo non descrivono la variabilità individuale di questa singola voce.',
     studi: ['wilcox'],
   },
   'viparita-virabhadrasana': {
     giunti: [],
-    lettura:
-      'Le gambe conservano la disposizione di Vīrabhadrāsana II, mentre il busto si inclina verso la gamba posteriore e riporta indietro il baricentro. Il carico dei due piedi tende perciò a uguagliarsi, sebbene quello anteriore ne sostenga ancora la parte maggiore.',
-    esito: 'concorda',
     confronto:
-      'La posizione è compresa fra quelle esaminate da Wilcox, nelle quali il piede anteriore sostiene fra il 52 e il 68 per cento del peso e quello posteriore fra il 32 e il 47; il modello fornisce 53 e 47, valori collocati al margine dei due intervalli.',
+      'La ripartizione quasi simmetrica è una previsione geometrica. Lo studio di Wilcox riporta un intervallo di medie per una famiglia più ampia.',
     studi: ['wilcox'],
   },
   trikonasana: {
     giunti: [],
-    lettura:
-      'Il bacino si sposta verso la gamba posteriore mentre il busto si estende sopra quella anteriore, e il baricentro rimane fra i due piedi, più vicino a quello anteriore. La mano posata sulla gamba esercita una forza interna al corpo, che lascia inalterata la ripartizione fra i piedi.',
-    esito: 'concorda',
     confronto:
-      'Per l’insieme delle posizioni a gambe divaricate, fra cui questa, le misure assegnano al piede anteriore fra il 52 e il 68 per cento del peso e a quello posteriore fra il 32 e il 47; il modello fornisce 61 e 39.',
+      'Il modello assume due sole reazioni verticali. Una terza reazione incognita renderebbe insufficiente il solo bilancio planare delle forze verticali e dei momenti.',
     studi: ['wilcox'],
   },
   parsvottanasana: {
     giunti: [],
-    lettura:
-      'Il busto si flette sopra la gamba anteriore e ne accresce il carico, che raggiunge quasi due terzi del peso. L’intervallo indicato è ampio perché i piedi sono ravvicinati, cosicché un piccolo spostamento del centro di pressione modifica sensibilmente la ripartizione.',
-    esito: 'concorda',
     confronto:
-      'Il modello attribuisce 65 per cento del peso al piede anteriore e 35 a quello posteriore, entro gli intervalli misurati per le posizioni a gambe divaricate, compresi fra 52 e 68 per il primo e fra 32 e 47 per il secondo.',
+      'La ripartizione 65/35 deriva dal modello. La compatibilità numerica con le medie di gruppo di Wilcox lascia indeterminato l’errore per il singolo caso.',
     studi: ['wilcox'],
   },
   garudasana: {
-    giunti: ['Caviglia della gamba d’appoggio'],
-    lettura:
-      'Le gambe intrecciate raccolgono il corpo attorno alla verticale del piede d’appoggio, sul quale grava l’intero peso. Il baricentro cade poco davanti alla caviglia, e i flessori plantari esercitano il momento corrispondente. Quello all’anca è omesso, poiché la gamba avvolta preme su quella d’appoggio con una forza che il modello non può stabilire.',
-    esito: 'parziale',
+    giunti: ['Caviglia'],
     confronto:
-      'Il carico sul piede corrisponde alle misure, comprese fra l’84 e il 99 per cento del peso. Alla caviglia Mears registra un momento di flessione plantare di 0,79 N·m per chilogrammo, con una variabilità ampia, contro 0,24 del modello: la differenza equivale a un centro di pressione più avanzato di cinque o sei centimetri, posizione che la statica ammette al pari di quella disegnata, purché l’intero corpo si inclini in avanti di altrettanto.',
-    studi: ['wilcox', 'mears', 'equilibri'],
+      'Il picco del momento alla caviglia in Mears e il valore statico del modello sono statistiche diverse. Lo scarto fra i due non identifica una causa posturale.',
+    studi: ['wilcox', 'mears'],
   },
   'utthita-hasta-padangusthasana': {
-    giunti: ['Anca della gamba d’appoggio', 'Caviglia della gamba d’appoggio'],
-    lettura:
-      'La gamba sollevata in avanti sposta il baricentro nella stessa direzione, e il bacino arretra finché la verticale non ritorna sopra il piede d’appoggio. L’anca di questo lato deve sostenere sia la tendenza del bacino ad abbassarsi verso la gamba sollevata, affidata agli abduttori, sia quella a flettersi, affidata agli estensori. La mano che trattiene il piede trasmette una forza interna, priva di effetto su questi momenti.',
-    esito: 'parziale',
+    giunti: ['Anca', 'Caviglia'],
     confronto:
-      'Il carico sul piede corrisponde alle misure, comprese fra l’84 e il 99 per cento del peso, e Keil indica nell’ileopsoas il muscolo che solleva la gamba. Dei momenti all’anca e alla caviglia manca una misura; per altri equilibri su una gamba Mears trova alla caviglia fra 0,79 e 1,03 N·m per chilogrammo, contro 0,57 del modello.',
-    studi: ['wilcox', 'keilAnca', 'mears'],
+      'Il 100% discende dal vincolo del modello ed è esterno all’intervallo 84–99% delle medie di gruppo di Wilcox. I picchi articolari di Mears riguardano un’altra grandezza.',
+    studi: ['wilcox', 'mears'],
   },
   'utthita-parsvasahita': {
-    giunti: ['Anca della gamba d’appoggio', 'Caviglia della gamba d’appoggio'],
-    lettura:
-      'L’apertura laterale della gamba allontana il baricentro dall’anca d’appoggio, che si trova quindici centimetri all’esterno della sua verticale. Il momento, superiore a quello di Vṛkṣāsana, è affidato quasi per intero agli abduttori, mentre alla caviglia rimane modesto.',
-    esito: 'parziale',
+    giunti: ['Anca', 'Caviglia'],
     confronto:
-      'Il carico sul piede corrisponde alle misure degli equilibri su una gamba, comprese fra l’84 e il 99 per cento del peso. La funzione degli abduttori è coerente con lo studio sugli anziani, che in Vṛkṣāsana registra all’anca un momento abduttore superiore al massimo del cammino, ma per questa posizione manca una misura.',
+      'La ricerca di Wang riguarda un campione di persone anziane. L’attività muscolare non misura direttamente il momento articolare. Il 100% teorico supera il massimo delle medie di gruppo di Wilcox.',
     studi: ['wilcox', 'anziani'],
   },
   natarajasana: {
-    giunti: ['Anca della gamba d’appoggio', 'Caviglia della gamba d’appoggio'],
-    lettura:
-      'Il busto e il braccio protesi in avanti sono compensati dalla gamba sollevata all’indietro, cosicché il baricentro si trova quasi sopra la caviglia. La mano e il piede si trattengono a vicenda con forze interne, che inarcano il corpo e lasciano invariato il momento all’anca d’appoggio.',
-    esito: 'assente',
+    giunti: ['Anca', 'Caviglia'],
     confronto:
-      'La forma corrisponde alle indicazioni del corso della North Carolina State University, che prescrive la gamba d’appoggio tesa e il bacino rivolto in avanti e attribuisce a quella gamba il lavoro principale. Le misure eseguite su altri equilibri a gamba singola riportano alla caviglia momenti maggiori di quello calcolato.',
-    studi: ['equilibri', 'mears'],
+      'Le misure dinamiche della caviglia descrivono l’andamento nel tempo. Non offrono un riscontro diretto per entrambi i momenti statici di questa idealizzazione.',
+    studi: ['mears'],
   },
   'parivrtta-ardha-chandrasana': {
-    giunti: ['Anca della gamba sollevata'],
-    lettura:
-      'La ripartizione è la stessa di Ardha Candrāsana, poiché la torsione del busto modifica l’orientamento dei segmenti e lascia quasi immutata la posizione del baricentro. La gamba sollevata è però rivolta verso il basso, e il momento che ne sostiene il peso passa dagli abduttori agli estensori dell’anca.',
-    esito: 'parziale',
+    giunti: ['Anca'],
     confronto:
-      'Le misure disponibili riguardano la forma non ruotata, per la quale attribuiscono alla gamba d’appoggio fra l’84 e il 99 per cento del peso, contro 85 del modello. Per entrambe il corso della North Carolina State University ammette che la mano inferiore si stacchi dal suolo, in accordo con l’estremo inferiore dell’intervallo calcolato.',
-    studi: ['wilcox', 'equilibri'],
+      'Il confronto disponibile riguarda Ardha Candrāsana. Estendere alla voce Parivṛtta una misura riferita a un’altra variante richiederebbe dati ulteriori.',
+    studi: ['wilcox'],
   },
   navasana: {
-    giunti: ['Ciascuna anca'],
-    lettura:
-      'Il busto inclinato all’indietro e le gambe sollevate si bilanciano ai due lati del bacino, unica base di appoggio. Il peso di ciascuna gamba produce all’anca un momento che tende ad abbassarla e che i flessori devono sostenere; piegando le ginocchia la distanza dei piedi dall’anca diminuisce, e il momento con essa.',
-    esito: 'assente',
+    giunti: ['Anca'],
     confronto:
-      'Keil attribuisce all’ileopsoas il sostegno delle gambe, al quadricipite l’estensione del ginocchio e agli addominali la stabilità del bacino, in accordo con il verso del momento calcolato. Manca una misura della sua ampiezza.',
-    studi: ['keilAnca'],
+      'Un momento netto all’anca è compatibile con combinazioni diverse di forze muscolari. L’equilibrio meccanico da solo non consente di identificarle.',
+    studi: ['winter'],
   },
   'urdhva-mukha-svanasana': {
-    giunti: ['Ciascun polso', 'Ciascuna spalla'],
-    lettura:
-      'Le mani e il dorso dei piedi sono i soli appoggi, e il baricentro è più vicino alle prime, che sostengono oltre due terzi del peso. Con le braccia tese e verticali il carico si trasmette lungo le ossa, e i momenti ai polsi e alle spalle rimangono prossimi a quelli di Phalakāsana.',
-    esito: 'concorda',
+    giunti: ['Polso', 'Spalla'],
     confronto:
-      'Per l’insieme delle posizioni su quattro arti, fra cui questa, le misure assegnano alle braccia fra il 50 e il 76 per cento del peso e alle gambe fra il 21 e il 48; il modello fornisce 70 e 30.',
+      'La ripartizione 70/30 è calcolata. La tabella di Wilcox aggrega più casi e non costituisce una misura specifica di questa coppia di valori.',
     studi: ['wilcox'],
   },
   'urdhva-dhanurasana': {
     giunti: [],
-    lettura:
-      'L’arco del corpo poggia su mani e piedi, e il peso si ripartisce fra essi in misura quasi uguale, con una lieve prevalenza delle mani. Come in ogni arco, gli appoggi ricevono anche una spinta orizzontale verso l’esterno, che l’attrito deve compensare e che la sola statica lascia indeterminata: i momenti sono perciò omessi.',
-    esito: 'assente',
     confronto:
-      'Il corso della Masaryk University prescrive le spalle sopra le mani e insiste sull’attrito, senza il quale mani e piedi scivolerebbero, a conferma della spinta orizzontale. Nella figura le spalle si trovano ancora diciotto centimetri all’interno delle mani; manca una misura della ripartizione del peso.',
-    studi: ['ponte'],
+      'Il bilancio verticale non determina le componenti orizzontali della reazione. Forze di attrito opposte possono avere risultante nulla e modificare i momenti interni.',
+    studi: ['winter'],
   },
   purvottanasana: {
-    giunti: ['Ciascun polso', 'Ciascuna spalla'],
-    lettura:
-      'La disposizione è quella di Phalakāsana con il corpo rivolto verso l’alto. I piedi distesi poggiano con l’avampiede, più lontano dal baricentro, e le mani ricevono una quota maggiore del peso, superiore ai tre quarti.',
-    esito: 'assente',
+    giunti: ['Polso', 'Spalla'],
     confronto:
-      'La forma corrisponde all’indicazione didattica di tenere i polsi sotto le spalle. Le misure disponibili riguardano la posizione prona, nella quale le mani sostengono fra il 65 e il 69 per cento della massa, e quella supina non risulta finora misurata nelle fonti consultate.',
-    studi: ['tavola', 'suprak', 'mier'],
+      'Gli studi di Suprak e Mier riguardano un compito motorio diverso. Il confronto è indiretto e non convalida la ripartizione calcolata qui.',
+    studi: ['suprak', 'mier'],
   },
   vasisthasana: {
-    giunti: ['Polso d’appoggio', 'Spalla d’appoggio'],
-    lettura:
-      'Il corpo è una trave inclinata, sorretta da una sola mano e dal bordo del piede. La mano sostiene quasi due terzi del peso, pressappoco quanto le due mani insieme in Phalakāsana, e ciascuna articolazione del braccio riceve pertanto un carico quasi doppio.',
-    esito: 'concorda',
+    giunti: ['Polso', 'Spalla'],
     confronto:
-      'La posizione è misurata singolarmente: la mano sostiene il 62 per cento del peso con entrambi i piedi al suolo e il 66 con una gamba sollevata, mentre i piedi ne sostengono il 36. Il modello fornisce 65 e 35.',
+      'I valori medi di Wilcox provengono da prove distinte. Trattarli come estremi di un unico intervallo di confidenza cancellerebbe la differenza fra le condizioni sperimentali.',
     studi: ['wilcox'],
   },
   tittibhasana: {
-    giunti: ['Ciascun polso'],
-    lettura:
-      'Il bacino si trova al di sotto delle spalle e dietro le mani, mentre le gambe distese in avanti e in fuori ne compensano il peso, finché il baricentro non cade fra i due palmi. I flessori del polso regolano la posizione della verticale. Il momento al gomito è omesso, poiché le cosce premono sulle braccia in un punto che il modello non precisa.',
-    esito: 'assente',
+    giunti: ['Polso'],
     confronto:
-      'Keil distingue gli equilibri sulle braccia secondo la posizione del bacino rispetto alla linea delle spalle e colloca Ṭiṭṭibhāsana fra quelli in cui rimane inferiore, come nella figura. Manca una misura delle forze.',
-    studi: ['keil'],
+      'Il momento del polso è una stima del modello. Una somiglianza iconografica non permette di verificarne l’ampiezza.',
+    studi: ['winter'],
   },
   mayurasana: {
-    giunti: ['Ciascun polso'],
-    lettura:
-      'Il corpo orizzontale è sorretto dai gomiti, premuti contro l’addome, e la verticale del baricentro deve attraversare i palmi. Le spalle avanzano perciò di circa trenta centimetri oltre i polsi, e il peso del busto e del capo compensa quello delle gambe. Il momento al polso supera il doppio di quello di Bakāsana.',
-    esito: 'assente',
+    giunti: ['Polso'],
     confronto:
-      'La forma corrisponde alle indicazioni di Yoga International, che prescrive le dita rivolte verso il bacino, il busto inclinato in avanti e i gomiti accostati all’addome, più in basso possibile. Manca una misura delle forze.',
-    studi: ['pavone'],
+      'Per ricavare una pressione locale servirebbero dati sull’area di contatto e sulla distribuzione della forza. Il momento calcolato non li contiene.',
+    studi: ['winter'],
   },
   'pincha-mayurasana': {
-    giunti: ['Ciascuna spalla'],
-    lettura:
-      'Gli avambracci offrono un appoggio più lungo di quello delle mani, e il baricentro cade davanti ai gomiti, dalla parte delle dita. Le spalle si trovano poco dietro quella verticale, e il peso del corpo tende ad aprirle oltre la linea delle braccia: il gran dorsale e gli altri muscoli che vi si oppongono sostengono un momento modesto, che cresce quando il bacino si sposta verso le dita.',
-    esito: 'assente',
+    giunti: ['Spalla'],
     confronto:
-      'Keil richiede che il bacino sia allineato sopra la base degli avambracci e attribuisce al dentato anteriore e al deltoide la stabilità delle spalle. La posizione che Wilcox indica con lo stesso nome conserva i piedi al suolo e non è confrontabile; manca una misura della forma completa.',
-    studi: ['keil', 'wilcox'],
+      'Le denominazioni delle varianti differiscono fra i repertori. Il nome da solo non basta a identificare una condizione sperimentale equivalente nella tabella di Wilcox.',
+    studi: ['wilcox'],
   },
   tadasana: {
     giunti: [],
-    lettura:
-      'La verticale del baricentro cade all’interno dell’area delimitata dai piedi, e la reazione del pavimento, uguale e contraria al peso, agisce sulla stessa retta: è la condizione di riferimento per tutte le altre posizioni.',
-    esito: 'concorda',
     confronto:
-      'Winter descrive la stazione quieta come un’oscillazione minima attorno a questo stato, nella quale peso e reazione hanno la stessa intensità mentre il centro di pressione si sposta di continuo davanti e dietro al baricentro. Il modello rappresenta la posizione media e trascura l’oscillazione. Il baricentro vi cade quattro centimetri davanti alle caviglie, con il 54 per cento del carico sul tallone, valore prossimo alla metà indicata da Keil.',
-    studi: ['winter', 'keil'],
+      'In equilibrio statico la somma delle reazioni verticali uguaglia il peso per definizione. Una verifica indipendente richiederebbe un’altra grandezza, per esempio la posizione del centro di pressione.',
+    studi: ['winter'],
   },
   utkatasana: {
-    giunti: ['Ciascuna anca', 'Ciascun ginocchio'],
-    lettura:
-      'Il bacino arretra e il busto si inclina in avanti quanto basta a mantenere il baricentro sopra i piedi. Il peso tende a flettere ulteriormente le anche e le ginocchia, e i muscoli estensori devono opporre il momento indicato per tutta la durata della posizione.',
-    esito: 'parziale',
+    giunti: ['Anca', 'Ginocchio'],
     confronto:
-      'Il verso corrisponde alle misure, che registrano momenti estensori all’anca e al ginocchio, mentre l’ampiezza differisce: lo studio condotto su insegnanti riporta all’anca 0,24 N·m per chilogrammo, contro 0,74 del modello, e al ginocchio un valore molto più basso; quello condotto su praticanti anziani trova invece al ginocchio un momento prossimo al massimo del cammino. La profondità della seduta, dalla quale tali valori dipendono, è precisata in modo soltanto qualitativo.',
+      'Lo studio su undici insegnanti riporta 0,24 N·m/kg all’anca. Il modello a 1,75 m restituisce 0,74 N·m/kg. Le differenze di geometria e campione impediscono di isolare una causa dello scarto.',
     studi: ['insegnanti', 'anziani'],
   },
   'virabhadrasana-ii': {
-    giunti: ['Ciascuna spalla'],
-    lettura:
-      'Il baricentro cade fra i due piedi, più vicino a quello anteriore, che sostiene la parte maggiore del peso. Le braccia orizzontali esercitano su ciascuna spalla un momento modesto ma costante. I momenti alle gambe sono omessi, poiché i piedi divaricati premono sul suolo anche in direzione orizzontale, con un’intensità che la sola statica lascia indeterminata.',
-    esito: 'concorda',
+    giunti: ['Spalla'],
     confronto:
-      'Le misure eseguite con pedane di forza attribuiscono, per le posizioni del guerriero, fra il 52 e il 68 per cento del peso al piede anteriore e fra il 32 e il 47 a quello posteriore; il modello fornisce 59 e 41.',
+      'Il confronto con Wilcox riguarda reazioni esterne aggregate. Il momento alla spalla è un altro risultato del modello e richiede una verifica distinta.',
     studi: ['wilcox'],
   },
   vrksasana: {
-    giunti: ['Anca della gamba d’appoggio', 'Caviglia della gamba d’appoggio'],
-    lettura:
-      'L’intero peso grava su un solo piede, e il bacino si sposta verso la gamba d’appoggio finché il baricentro non si trova sopra la pianta. L’articolazione dell’anca rimane tuttavia all’esterno di quella verticale, cosicché i muscoli abduttori devono impedire al bacino di abbassarsi dal lato della gamba sollevata.',
-    esito: 'parziale',
+    giunti: ['Anca', 'Caviglia'],
     confronto:
-      'Concordano il carico sul piede, misurato fra l’84 e il 99 per cento del peso, e la funzione degli abduttori: fra le sette posizioni esaminate nello studio sugli anziani questa richiede il momento abduttore più elevato all’anca, superiore del 12 per cento al massimo del cammino. Lo studio sugli insegnanti riporta un valore assai minore, e le due ricerche divergono pertanto fra loro. Alla caviglia Mears misura 0,86 N·m per chilogrammo contro 0,27 del modello: i praticanti portano il centro di pressione quasi nove centimetri davanti alla caviglia, mentre nella figura il baricentro vi cade a tre.',
+      'La reazione teorica del 100% supera il massimo del 99% fra le medie di gruppo di Wilcox. Il picco alla caviglia di Mears non equivale al momento statico qui calcolato.',
     studi: ['wilcox', 'anziani', 'insegnanti', 'mears'],
   },
   'virabhadrasana-iii': {
-    giunti: ['Anca della gamba d’appoggio', 'Anca della gamba sollevata', 'Ciascuna spalla'],
-    lettura:
-      'Il busto, il capo e le braccia, protesi in avanti, sono controbilanciati dalla gamba sollevata e dall’arretramento del bacino, che riconduce il baricentro sopra il piede. L’anca d’appoggio sostiene il momento maggiore, affidato ai glutei e agli ischiocrurali.',
-    esito: 'diverge',
+    giunti: ['Anca', 'Anca', 'Spalla'],
     confronto:
-      'Il carico sul piede corrisponde alle misure, comprese fra l’84 e il 99 per cento, e l’arretramento del bacino all’indicazione didattica di portare il peso verso il tallone. Il momento all’anca d’appoggio è invece molto superiore a quello dello studio sugli insegnanti, 0,07 N·m per chilogrammo contro 1,97, che gli autori spiegano con una reazione del pavimento diretta quasi attraverso l’articolazione. Con le masse di Winter e il busto orizzontale tale condizione risulta irraggiungibile, e il medesimo studio registra negli ischiocrurali l’attività più intensa fra le posizioni esaminate, coerente con un momento elevato; la questione rimane aperta.',
-    studi: ['wilcox', 'guerriero', 'insegnanti', 'winter'],
+      'Il momento all’anca riportato nello studio sugli insegnanti è 0,07 N·m/kg. Il primo valore del modello è 1,97 N·m/kg. La differenza resta irrisolta. L’attività elettrica muscolare non misura direttamente questo momento.',
+    studi: ['wilcox', 'insegnanti', 'winter'],
   },
   'ardha-chandrasana': {
-    giunti: ['Anca della gamba sollevata'],
-    lettura:
-      'La verticale del baricentro cade già all’interno del piede, cosicché la mano riceve una frazione modesta del peso e potrebbe essere sollevata senza compromettere l’equilibrio, come indica l’estremo inferiore dell’intervallo. La gamba orizzontale esercita sulla propria anca un momento che gli abduttori devono sostenere.',
-    esito: 'concorda',
+    giunti: ['Anca'],
     confronto:
-      'Le misure attribuiscono alla gamba d’appoggio fra l’84 e il 99 per cento del peso, e il modello l’85. Yoga Journal assegna a quella gamba la funzione di sostenere il corpo, e il corso della North Carolina State University precisa che la mano inferiore può staccarsi dal suolo.',
-    studi: ['wilcox', 'luna', 'equilibri'],
+      'Il modello aggrega due reazioni. Il valore maggiore, circa 85%, è confrontabile solo con statistiche che adottino la stessa definizione delle forze misurate.',
+    studi: ['wilcox'],
   },
   phalakasana: {
-    giunti: ['Ciascun polso', 'Ciascun gomito', 'Ciascuna spalla'],
-    lettura:
-      'Il corpo si comporta come una trave appoggiata agli estremi, con il baricentro più vicino alle mani, che sostengono perciò circa due terzi del peso. Essendo le braccia verticali sotto le spalle, i momenti alle articolazioni rimangono contenuti, e il carico si trasmette lungo le ossa.',
-    esito: 'concorda',
+    giunti: ['Polso', 'Gomito', 'Spalla'],
     confronto:
-      'Nella posizione alta dei piegamenti sulle braccia, equivalente a questa, le mani sostengono il 69 per cento della massa secondo Suprak e il 65–67 secondo Mier; il modello fornisce il 68.',
+      'La quota maggiore del modello è circa 68%. Suprak e Mier riportano dati con protocolli distinti. Riunirli in un solo intervallo darebbe una falsa impressione di precisione.',
     studi: ['suprak', 'mier', 'wilcox'],
   },
   'chaturanga-dandasana': {
-    giunti: ['Ciascun polso', 'Ciascun gomito', 'Ciascuna spalla'],
-    lettura:
-      'Con gli avambracci verticali e i gomiti accostati al busto le mani si trovano all’altezza della vita, in prossimità della verticale del baricentro, e sostengono quasi tutto il peso. La distanza fra le mani e le spalle, pari alla lunghezza del braccio, rende il momento alla spalla quasi quattro volte quello di Phalakāsana, eseguita a braccia tese.',
-    esito: 'diverge',
+    giunti: ['Polso', 'Gomito', 'Spalla'],
     confronto:
-      'La forma corrisponde alle indicazioni didattiche, che prescrivono i gomiti sopra i polsi e un angolo non inferiore a novanta gradi. La quota sostenuta dalle mani supera invece le misure: 75 per cento nella posizione bassa dei piegamenti sulle braccia secondo Suprak, fra 70 e 75 secondo Mier, al massimo 76 nelle posizioni di yoga analoghe. Nel piegamento ordinario le mani sono collocate più avanti, sotto il petto, e con le mani sotto le spalle il modello darebbe il 70 per cento.',
-    studi: ['braccia', 'chaturanga', 'suprak', 'mier', 'wilcox'],
+      'La quota maggiore, circa 84%, supera i valori medi dei confronti indiretti. La sensibilità alle ipotesi geometriche limita la trasferibilità del risultato.',
+    studi: ['suprak', 'mier', 'wilcox'],
   },
   bakasana: {
-    giunti: ['Ciascun polso', 'Ciascun gomito'],
-    lettura:
-      'Le spalle oltrepassano i polsi finché il baricentro non giunge sopra i palmi, unica base di appoggio. Lo spostamento in avanti, che precede il distacco dei piedi, è la condizione dell’equilibrio, mentre la forza delle braccia interviene nel conservarlo.',
-    esito: 'parziale',
+    giunti: ['Polso', 'Gomito'],
     confronto:
-      'Il calcolo ha consentito di correggere la figura del repertorio, che in origine collocava il baricentro 15 centimetri dietro le mani ed era pertanto incompatibile con l’equilibrio. La forma attuale segue le indicazioni didattiche: spalle davanti ai polsi secondo la North Carolina State University, inclinazione in avanti finché i piedi si sollevano da soli secondo Jason Crandell. Keil colloca di norma le spalle fra il polso e la punta delle dita, mentre nel modello l’equilibrio richiede un avanzamento maggiore, compreso fra 25 e 28 centimetri quando l’inclinazione del busto varia fino a 40 gradi. La pedana di forza registra in media il 73 per cento del peso, contro l’intero del modello: la differenza dipende verosimilmente dall’inclusione della fase di ingresso, nella quale i piedi sono ancora appoggiati, ma manca un dato che lo confermi.',
-    studi: ['braccia', 'crandell', 'keil', 'wilcox'],
+      'La media di Wilcox è inferiore al 100% imposto dal modello. Una possibile influenza della finestra temporale di misura resta un’ipotesi da verificare sui dati originali.',
+    studi: ['wilcox'],
   },
   'adho-mukha-svanasana': {
     giunti: [],
-    lettura:
-      'Il corpo forma un angolo con il vertice nel bacino, e il peso si ripartisce fra mani e piedi con prevalenza dei secondi. I momenti alle articolazioni sono omessi, poiché mani e piedi premono sul suolo anche in orizzontale, in versi opposti, con un’intensità che dipende dall’azione muscolare e dall’attrito.',
-    esito: 'diverge',
     confronto:
-      'Le misure, riferite a un gruppo di posizioni che comprende questa, attribuiscono alle mani almeno la metà del peso, mentre il modello ne attribuisce loro il 38 per cento, con un estremo superiore di 48. La figura rappresenta una forma raccolta, con i talloni al suolo e il bacino alto; allungando la distanza fra mani e piedi e abbassando il bacino la quota calcolata sale al 44 per cento, con un estremo superiore di 52, e la differenza si riduce senza annullarsi.',
+      'La quota minore del modello è circa 38%. Il 50% citato per confronto è un estremo delle medie di un gruppo in Wilcox. Non rappresenta una misura individuale né una soglia.',
     studi: ['wilcox'],
   },
   sirsasana: {
     giunti: [],
-    lettura:
-      'La verticale del baricentro cade all’interno del triangolo formato dal capo e dagli avambracci. La ripartizione del peso fra l’uno e gli altri dipende dalla spinta delle braccia, che il modello non può stabilire, e il disegno riporta perciò la sola reazione complessiva.',
-    esito: 'misura',
     confronto:
-      'Le misure con pedane di forza assegnano al capo, durante la posizione stabile, fra il 40 e il 48 per cento del peso, mentre uno studio della National Taiwan Normal University, condotto su dodici praticanti esperti, ne attribuisce in media il 38 per cento al capo, il 29 e il 33 ai due gomiti, con differenze ampie da una persona all’altra. Per una persona di 70 chilogrammi il tratto cervicale trasmette dunque un carico compreso fra 260 e 330 newton, ragione della cautela indicata nella scheda.',
-    studi: ['hector', 'capo', 'taiwan'],
+      'Hector e Jensen riportano massimi del 40–48% del peso corporeo per la forza esterna sul capo. Chen e colleghi riportano una quota media del 38 ± 19% nella distribuzione delle pressioni in dodici partecipanti. Sono statistiche e protocolli distinti. La reazione aggregata del modello non consente di stimare il carico cervicale interno.',
+    studi: ['hector', 'taiwan'],
   },
   'adho-mukha-vrksasana': {
-    giunti: ['Ciascun polso'],
-    lettura:
-      'I segmenti del corpo sono quasi allineati sulla verticale, e i momenti a gomiti e spalle risultano piccoli. Il baricentro si trova sopra il palmo, davanti al polso, e il momento corrispondente è esercitato dai flessori delle dita e del polso, con i quali si corregge l’oscillazione.',
-    esito: 'parziale',
+    giunti: ['Polso'],
     confronto:
-      'La forma corrisponde alle indicazioni del corso della North Carolina State University, che prescrive le mani sotto le spalle e le braccia tese, e a quella di Keil, secondo il quale la verticale del margine anteriore della spalla cade fra il polso e la punta delle dita. La funzione attribuita al polso trova riscontro in Blenkinsop, secondo il quale l’equilibrio è governato da questa articolazione per oltre tre quarti del tempo; per l’ampiezza del momento manca un valore con cui confrontare il calcolo.',
-    studi: ['braccia', 'keil', 'blenkinsop'],
+      'Blenkinsop e colleghi studiano la frazione di tempo attribuita a una strategia di controllo. Una percentuale di tempo non esprime una quota di forza e non determina il momento del polso.',
+    studi: ['blenkinsop'],
   },
 });

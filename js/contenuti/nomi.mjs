@@ -90,41 +90,34 @@ export const FORME_PERDUTE = traduci([
   {
     k: 'kurmasana',
     fonte: 'VS 1.80',
-    descrizione: 'Seduta con le caviglie incrociate sotto il bacino, a contrasto del perineo.',
   },
   {
     k: 'garudasana',
     fonte: 'GhS 2.37',
-    descrizione: 'Seduta con gambe e cosce premute al suolo e le mani sulle ginocchia.',
   },
   {
     k: 'gorakshasana',
     fonte: 'GhS 2.24–25',
-    descrizione: 'Seduta con i piedi rivolti in alto fra ginocchia e cosce e i malleoli coperti dalle mani.',
   },
   {
     k: 'garbha-pindasana',
     fonte: 'BH 4.7',
-    descrizione: 'Seduta sui piedi sovrapposti, con il capo fra le ginocchia e le mani sulle orecchie.',
   },
-  {k: 'bharadvajasana', fonte: 'HAP 36, ŚT', descrizione: 'Equilibrio sulle mani con le gambe nel loto.'},
-  {k: 'hamsasana', fonte: 'HAP 58, ŚT', descrizione: 'Dalla posizione del gallo le cosce salgono fino alle spalle.'},
+  {k: 'bharadvajasana', fonte: 'HAP 36, ŚT'},
+  {k: 'hamsasana', fonte: 'HAP 58, ŚT'},
   {
     k: 'pasasana',
     fonte: 'HAP 61, ŚT',
-    descrizione: 'Accosciata nella quale le braccia, dietro la schiena, legano le cosce alle caviglie.',
   },
-  {k: 'ustrasana', fonte: 'HAP 91, ŚT', descrizione: 'In punta di piedi, con le braccia levate.'},
-  {k: 'krounchasana', fonte: 'HAP 103, ŚT', descrizione: 'Salita lungo due corde con un peso trattenuto fra i denti.'},
+  {k: 'ustrasana', fonte: 'HAP 91, ŚT'},
+  {k: 'krounchasana', fonte: 'HAP 103, ŚT'},
   {
     k: 'parighasana',
     fonte: 'HAP 2, ŚT',
-    descrizione: 'Supini a gambe tese, con le mani dietro il collo e il respiro trattenuto.',
   },
   {
     k: 'uttanasana',
     fonte: 'ŚT',
-    descrizione: 'Supini, ginocchia raccolte e braccia attorno al collo, con un movimento di dondolio.',
   },
 ]);
 

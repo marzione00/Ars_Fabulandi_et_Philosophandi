@@ -30,9 +30,11 @@ export function allaSezione(k) {
 export function sezioneMito(k) {
   const m = mito(k);
   if (!m) return [];
+  return [h('h2', {id: 'mito', tabindex: '-1'}, titoloParte(m)), h('h3', {}, m.titolo), ...racconto(m)];
+}
+function racconto(m) {
   const paragrafi = testi => testi.map(x => h('p', {}, x));
   return [
-    h('h2', {id: 'mito', tabindex: '-1'}, titoloParte(m)),
     ...(m.cosa
       ? [
           h(
@@ -44,7 +46,6 @@ export function sezioneMito(k) {
           ),
         ]
       : []),
-    h('h3', {}, m.titolo),
     h(
       'div',
       {class: 'myth'},
@@ -56,14 +57,19 @@ export function sezioneMito(k) {
       ),
     ),
     ...(m.versioni ? [h('h3', {}, tr`Le versioni`), h('p', {class: 'tale'}, m.versioni)] : []),
-    h('h3', {}, tr`Il nome accanto alla posizione`),
+    h('h3', {}, tr`Storia del nome`),
     h('p', {class: 'tale'}, m.nome),
-    h('h3', {}, tr`Passi e fonti`),
+    h('h3', {}, tr`Testi e riferimenti`),
+    h(
+      'p',
+      {class: 'note'},
+      tr`Le traduzioni e le edizioni documentano i testi. Le sintesi enciclopediche orientano la lettura. Un rinvio moderno attesta l’uso di un nome, senza provare un legame con il mito.`,
+    ),
     elencoFonti(m.fonti),
   ];
 }
 
-const quante = n => (n === 1 ? tr`1 posizione` : tr`${n} posizioni`);
+const quante = n => (n === 1 ? tr`1 voce` : tr`${n} voci`);
 
 /** All the stories, work by work, each with the asanas that bear its name. */
 export const elencoMiti = () =>
@@ -84,6 +90,8 @@ export const elencoMiti = () =>
             h('small', {}, m.personaggi.map(([nome]) => nome).join(', ')),
             m.cosa && h('small', {}, COSE[m.cosa]),
           ),
+          ...racconto(m),
+          h('h3', {}, tr`Voci del lessico`),
           h('ul', {class: 'gallery'}, m.figure.map(tesseraScheda)),
         ),
       ),

@@ -2,7 +2,7 @@
 
 Vinyāsa Vidyā, © 2026 Marzio De Corato.
 
-Testi, figure, sequenze, codice e pacchetti LaTeX sono distribuiti con licenza **Creative Commons Attribuzione – Non commerciale – Condividi allo stesso modo 4.0 Internazionale (CC BY-NC-SA 4.0)**.
+Testi, elementi grafici e codice sono distribuiti con licenza **Creative Commons Attribuzione – Non commerciale – Condividi allo stesso modo 4.0 Internazionale (CC BY-NC-SA 4.0)**.
 
 - [Sintesi in italiano](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it)
 - [Testo legale in italiano](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.it)

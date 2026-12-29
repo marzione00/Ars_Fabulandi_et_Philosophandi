@@ -1,5 +1,5 @@
-"""Builds dati/repertorio.json and dati/schede.json from repertorio.txt, alias.txt and schede.txt.
-python3 tools/testi.py               (costruisci.py calls it too)
+"""Builds dati/repertorio.json and dati/schede.json from repertorio.txt and schede.txt.
+python3 tools/testi.py
 python3 tools/testi.py --verifica    (writes nothing: checks that the JSON files are up to date)"""
 
 import json
@@ -20,44 +20,24 @@ def uguale(percorso, dati):
 
 
 def scrivi(scrivi_json=scrivi_json):
-    fams, asana, alias = [], [], dict(l.split('|') for l in righe('alias.txt'))
-    for l in righe('repertorio.txt'):
-        if l[0] == '[':
-            fams.append(l[1:-1])
+    fams, asana, cards = [], [], {}
+    for row in righe('repertorio.txt'):
+        if row.startswith('[') and row.endswith(']'):
+            fams.append(row[1:-1])
             continue
-        k, n, it, *due = l.split('|')
-        asana.append(
-            dict(
-                k=k, n=n, i=it, f=len(fams) - 1, **({'d': 1} if due else {}), **({'e': alias[k]} if k in alias else {})
-            )
-        )
-    keys = [a['k'] for a in asana]
-    assert len(set(keys)) == len(keys) and set(alias) <= set(keys), set(alias) - set(keys)
-    G = {}
-    for l in righe('livelli.txt'):
-        n, *ks = l.split()
-        assert set(ks) <= set(keys), set(ks) - set(keys)
-        for k in ks:
-            assert k not in G, k
-            G[k] = int(n)
-    for a in asana:
-        a['g'] = G.get(a['k'], 1)
-    S = {}
-    for l in righe('schede.txt'):
-        k, sig, forma, dr, vin, orig, caut, prima, dopo = l.split('|')
-        assert k in keys and k not in S, k
-        assert set(dr) <= set('NBPHLUAV') and set(caut) <= set('itefgpcrq'), k
-        assert all(x in keys for x in (prima + ' ' + dopo).split()), k
-        d = dict(s=sig, c=forma, d=dr, o=orig, x=caut, p=prima.split(), q=dopo.split())
-        if vin:
-            v = vin.split(':')
-            assert v[0] in '12F'
-            d['v'] = [v[0], int(v[1]) if len(v) > 1 else 0, v[2] if len(v) > 2 else '']
-        S[k] = {a: b for a, b in d.items() if b}
-    assert set(S) == set(keys), set(keys) - set(S)
-    for f, d in (('repertorio.json', dict(famiglie=fams, asana=asana)), ('schede.json', S)):
+        key, name = row.split('|')
+        assert key and name and fams
+        asana.append(dict(k=key, n=name, f=len(fams) - 1))
+    keys = {a['k'] for a in asana}
+    assert len(keys) == len(asana)
+    for row in righe('schede.txt'):
+        key, gloss, reference = row.split('|')
+        assert key in keys and key not in cards and gloss
+        cards[key] = dict(s=gloss, o=reference)
+    assert keys == set(cards), keys - set(cards)
+    for f, d in (('repertorio.json', dict(asana=asana)), ('schede.json', cards)):
         scrivi_json(DATI / f, d)
-    print(len(asana), 'asanas in', len(fams), 'families, with their cards')
+    print(len(asana), 'entries in', len(fams), 'families, with their cards')
     return asana
 
 

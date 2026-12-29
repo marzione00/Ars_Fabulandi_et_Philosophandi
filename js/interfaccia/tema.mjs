@@ -9,7 +9,7 @@ const etichetta = () => {
   $('theme').textContent = chiaro() ? tr`Tema scuro` : tr`Tema chiaro`;
 };
 
-export function avviaTema(cambiato) {
+export function avviaTema() {
   etichetta();
   $('theme').onclick = () => {
     if (chiaro()) delete radice.dataset.theme;
@@ -20,6 +20,5 @@ export function avviaTema(cambiato) {
       /* the theme lasts for this visit */
     }
     etichetta();
-    cambiato();
   };
 }

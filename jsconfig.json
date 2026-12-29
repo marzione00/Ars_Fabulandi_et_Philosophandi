@@ -11,12 +11,5 @@
     "skipLibCheck": true,
     "types": []
   },
-  "include": [
-    "js/tipi.d.ts",
-    "js/nucleo/*.mjs",
-    "js/contenuti/*.mjs",
-    "js/idee/indice.mjs",
-    "js/letture/calcolo.mjs",
-    "js/compositore/stato.mjs"
-  ]
+  "include": ["js/**/*.mjs", "js/tipi.d.ts"]
 }

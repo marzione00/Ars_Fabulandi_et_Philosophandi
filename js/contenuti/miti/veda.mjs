@@ -17,7 +17,7 @@ export const VEDA = [
     ],
     versioni:
       'Una nota di Griffith alla propria traduzione ricorda l’interpretazione solare del mito, secondo la quale i tre passi corrispondono al sorgere, al culmine e al tramonto dell’astro.',
-    nome: 'Una figura affine compare fra le statue di danza dei templi, databili dal XIII al XVIII secolo, mentre la Haṭhābhyāsapaddhati, nel XVIII, attribuisce il nome Trivikramāsana alla posizione con la gamba dietro la nuca oggi detta Durvāsāsana. La gamba levata in verticale riproduce il passo che raggiunge il cielo, motivo consueto nella scultura dedicata a questa forma di Viṣṇu; la variante supina è annoverata nel 1941 fra le posizioni insegnate da Krishnamacharya.',
+    nome: 'Trivikrama, «dai tre passi», è un epiteto di Viṣṇu. Le sculture di danza dei secoli XIII–XVIII appartengono alla storia dell’iconografia. La testimonianza testuale della Haṭhābhyāsapaddhati, nel XVIII secolo, documenta un uso diverso del nome.',
     fonti: [
       ['Ṛgveda, I, 154, traduzione di R. T. H. Griffith, 1896', 'https://sacred-texts.com/hin/rigveda/rv01154.htm'],
       [
@@ -40,7 +40,7 @@ export const VEDA = [
       ['Indra', 're degli dèi, che istruisce il veggente'],
       ['Sāvitra', 'altare del fuoco che contiene la conoscenza'],
     ],
-    nome: 'Nella Haṭhābhyāsapaddhati, del XVIII secolo, e nello Śrītattvanidhi, del XIX, il nome Bhāradvājāsana designa un equilibrio sulle mani con le gambe nel loto, che Norman Sjoman intende intitolato a un uccello, il bhāradvāja; le due torsioni qui raffigurate sono documentate nel Novecento, dalla scuola di Krishnamacharya e da Light on Yoga. Il veggente è ricordato nel Mahābhārata come padre di Droṇa, il maestro d’armi, ed è annoverato fra i sette ṛṣi, come Vasiṣṭha, Viśvāmitra e Kaśyapa, ai quali sono intitolate altre posizioni del repertorio.',
+    nome: 'Bhāradvāja è un patronimico. Il nome Bhāradvājāsana compare nella Haṭhābhyāsapaddhati e nello Śrītattvanidhi con un significato diverso da quello corrente nel Novecento.',
     fonti: [
       [
         'Taittirīyabrāhmaṇa, III, 10, 11, riassunto di S. Saxena, Advaita-L',
@@ -67,7 +67,7 @@ export const VEDA = [
       ['Kaśyapa', 'figlio di Marīci'],
       ['Dharmavratā', 'sposa di Marīci'],
     ],
-    nome: 'Le quattro Marīcyāsana compaiono dagli anni Trenta con la scuola di Krishnamacharya, e i trattati anteriori consultati ne tacciono. Nessuna delle fonti mette in relazione con la vicenda del veggente la forma, nella quale il braccio avvolge il ginocchio sollevato.',
+    nome: 'Il nome del veggente Marīci ricorre in quattro voci della scuola di Mysore. Le lettere che le distinguono appartengono alla classificazione moderna. Le fonti consultate non le collegano a episodi della sua vita.',
     fonti: [
       ['Mahābhārata, I, sezione 65, traduzione di K. M. Ganguli', 'https://sacred-texts.com/hin/m01/m01066.htm'],
       [
@@ -82,13 +82,13 @@ export const VEDA = [
     titolo: 'Brahmā nello stelo del loto',
     racconto: [
       'Virañci è uno dei nomi di Brahmā. Il Bhāgavatapurāṇa narra che dall’ombelico di Viṣṇu, disteso sul serpente nelle acque della dissoluzione, si leva un loto, nel quale nasce il creatore. Assiso sulla corolla, egli volge lo sguardo in ogni direzione in cerca del mondo, e ottiene così quattro volti, uno per ciascun punto cardinale.',
-      'Ignaro della propria origine, Brahmā suppone che il fiore poggi su qualcosa e discende attraverso i canali dello stelo, senza mai raggiungerne la radice, per un tempo lunghissimo. Ritornato al proprio seggio, raccoglie la mente vincendo a poco a poco il respiro, e scorge infine nel cuore ciò che la ricerca esteriore gli aveva negato: dopo una discesa rimasta senza esito la conoscenza è affidata al raccoglimento, che il testo descrive nel linguaggio dello yoga.',
+      'Brahmā ignora la propria origine. Convinto che il fiore debba poggiare su qualcosa, discende lungo lo stelo senza raggiungerne la radice. Dopo il ritorno al seggio, nel suo cuore si manifesta ciò che la ricerca esteriore gli aveva negato. Il racconto oppone così due modi di conoscere.',
     ],
     personaggi: [
       ['Brahmā', 'dio creatore'],
       ['Viṣṇu', 'il dio dal quale nasce il loto'],
     ],
-    nome: 'Virañcyāsana è compresa nella tavola che Krishnamacharya pubblica nel 1941, fra le posizioni destinate ai praticanti più esperti, e Light on Yoga ne descrive due forme. Il nome appartiene alla serie delle posizioni intitolate agli dèi e ai veggenti, e il mezzo loto di una delle gambe è il solo elemento che rammenti il racconto, coincidenza priva di conferma nelle fonti.',
+    nome: 'Virañci è uno dei nomi di Brahmā. La tavola pubblicata da Krishnamacharya nel 1941 registra Virañcyāsana. Iyengar distingue poi due voci omonime in Light on Yoga.',
     fonti: [
       [
         'Bhāgavatapurāṇa, III, 8, 10–22, testo sanscrito, GRETIL',
@@ -111,7 +111,7 @@ export const VEDA = [
       ['Gautama', 'veggente che officia in luogo di Vasiṣṭha'],
       ['Mitra e Varuṇa', 'dèi del patto e delle acque'],
     ],
-    nome: 'Vasiṣṭhāsana compare con la scuola di Krishnamacharya, dagli anni Trenta. Al veggente è attribuito inoltre un trattato, la Vasiṣṭhasaṃhitā, che nel XIII secolo insegna alcune fra le prime posizioni diverse dalla seduta, e dal quale la forma a lui intitolata è assente. La contesa con Viśvāmitra è narrata nella scheda di Viśvāmitrāsana.',
+    nome: 'Al veggente la tradizione attribuisce la Vasiṣṭhasaṃhitā. La storia del titolo di quest’opera è distinta da quella del composto Vasiṣṭhāsana, documentato nella scuola di Mysore nel Novecento.',
     fonti: [
       [
         'Viṣṇupurāṇa, IV, 5, traduzione di H. H. Wilson, 1840',
@@ -140,7 +140,7 @@ export const VEDA = [
       ['Airāvata', 'elefante di Indra'],
       ['Viṣṇu', 'il dio che consiglia di rimescolare l’oceano'],
     ],
-    nome: 'La Haṭhābhyāsapaddhati, nel XVIII secolo, e lo Śrītattvanidhi, nel XIX, descrivono la posizione con il nome di Trivikramāsana, mentre versioni della figura sono scolpite nei templi del Karnataka e del Tamil Nadu a partire dall’VIII. Il nome attuale compare nello Yoga Makaranda di Krishnamacharya, del 1934. Le fonti consultate tacciono sulla scelta del veggente, cosicché ogni accostamento fra la sua indole e la difficoltà della forma rimane una congettura.',
+    nome: 'Durvāsas e Trivikrama designano rispettivamente un veggente e un aspetto di Viṣṇu. Il confronto con Durvāsāsana si basa su voci che la Haṭhābhyāsapaddhati e lo Śrītattvanidhi chiamano Trivikramāsana.',
     fonti: [
       ['Viṣṇupurāṇa, I, 9, traduzione di H. H. Wilson, 1840', 'https://sacred-texts.com/hin/vp/vp044.htm'],
       [
@@ -164,7 +164,7 @@ export const VEDA = [
       ['Nārāyaṇa', 'Viṣṇu, che contende il primato a Brahmā'],
       ['Kālabhairava', 'forma terribile di Śiva'],
     ],
-    nome: 'Il nome Bhairavāsana è compreso nell’elenco della Haṭharatnāvalī, nel XVII secolo, mentre la forma supina qui raffigurata è descritta dalla Haṭhābhyāsapaddhati, nel XVIII, e dallo Śrītattvanidhi, nel XIX, come Aṅkuśāsana, «posizione del pungolo»; il nome attuale compare nello Yoga Makaranda di Krishnamacharya, del 1934, e Kāla Bhairavāsana compare in Light on Yoga, nel 1966. La Haṭhapradīpikā, nel XV secolo, annovera inoltre un Bhairava fra i maestri della disciplina. Le due forme hanno in comune la gamba portata dietro la testa, in posizione supina nella prima e in appoggio laterale nella seconda.',
+    nome: 'La Haṭharatnāvalī del XVII secolo elenca il nome Bhairavāsana. Un secolo più tardi la Haṭhābhyāsapaddhati offre un termine di confronto sotto un altro nome, Aṅkuśāsana, «pungolo».',
     fonti: [
       [
         'Kūrmapurāṇa, II, 31, testo sanscrito, GRETIL',
@@ -188,14 +188,14 @@ export const VEDA = [
     titolo: 'La danza di Śiva davanti ai veggenti',
     racconto: [
       'Secondo il Kōyil Purāṇam, opera tamil riassunta da Ananda Coomaraswamy, Śiva si reca nella foresta di Tāragam per confutare una moltitudine di veggenti eterodossi, accompagnato da Viṣṇu in aspetto di donna e dal serpente Ādiśeṣa. I veggenti suscitano contro di lui, dal fuoco del sacrificio, una tigre, un serpente e un nano maligno: il dio si cinge della pelle della prima, si adorna del secondo e, posto il piede sul dorso del terzo, prosegue la danza al cospetto degli avversari ormai vinti.',
-      'Il Kūrmapurāṇa conserva una scena affine e di contenuto yogico. Nel corso dell’Īśvaragītā, l’insegnamento impartito agli asceti, il signore degli yogin danza nel cielo limpido con mille teste, mille piedi e mille braccia, e lo contemplano coloro che hanno vinto il sonno e il respiro; la danza è l’atto con il quale il dio emette il mondo e lo arde, avvolgendo nel proprio splendore l’intero uovo cosmico.',
+      'Il Kūrmapurāṇa conserva una scena affine. Nell’Īśvaragītā il signore degli yogin danza nel cielo limpido con mille teste, mille piedi e mille braccia. Agli asceti si rivela il senso cosmico della danza con cui il dio emana il mondo e lo consuma nel fuoco, avvolgendo nel proprio splendore l’intero uovo cosmico.',
     ],
     personaggi: [
       ['Viṣṇu', 'compagno di Śiva, in aspetto di donna'],
       ['Ādiśeṣa', 'il serpente che assiste alla danza'],
       ['Tāragam', 'foresta dei veggenti eterodossi'],
     ],
-    nome: 'Naṭarājāsana manca nei testi medievali di haṭhayoga; una figura di danza corrispondente è scolpita nel tempio di Cidambaram, fra statue databili dal XIII al XVIII secolo, e l’ingresso nello yoga è attribuito a Krishnamacharya. Nei bronzi il dio solleva una gamba davanti al corpo, mentre la posizione la porta alle spalle, cosicché il nome richiama la danza nel suo insieme.',
+    nome: 'Naṭarāja significa «re della danza». Le sculture di Cidambaram testimoniano la storia della danza templare. L’uso del composto Naṭarājāsana nella letteratura moderna ha una sua storia documentaria.',
     fonti: [
       [
         'A. K. Coomaraswamy, The Dance of Śiva, con il riassunto del Kōyil Purāṇam',
@@ -222,7 +222,7 @@ export const VEDA = [
     ],
     versioni:
       'Il racconto è riferito tanto al Bhaviṣyottarapurāṇa quanto al Mahābhārata. Il nome Kauṇḍinya designa inoltre una stirpe di brahmani, il cui capostipite è ascritto alla famiglia di Vasiṣṭha, e uno dei primi cinque discepoli del Buddha, cosicché l’identità del personaggio è incerta.',
-    nome: 'Le tre Kauṇḍinyāsana sono descritte in Light on Yoga, nel 1966, e insegnate nella scuola Ashtanga; il nome ricorre inoltre nella seconda parte dello Yoga Makaranda di Krishnamacharya, di data incerta, mentre i testi medievali ne tacciono. Quale Kauṇḍinya avessero in mente i maestri del Novecento è questione che le fonti consultate lasciano aperta, e il racconto qui riportato è il più noto fra quelli legati al nome.',
+    nome: 'Il nome Kauṇḍinya può riferirsi a più persone di uno stesso lignaggio. Light on Yoga registra tre voci nel 1966. La dedica al protagonista di questo racconto rimane un’ipotesi.',
     fonti: [
       ['Voce «Ananta Chaturdashi», Wikipedia', 'https://en.wikipedia.org/wiki/Ananta_Chaturdashi'],
       ['Voce «Kaundinya», Wikipedia, per gli omonimi', 'https://en.wikipedia.org/wiki/Kaundinya'],

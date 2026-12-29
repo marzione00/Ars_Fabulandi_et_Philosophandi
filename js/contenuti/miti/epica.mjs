@@ -24,7 +24,7 @@ export const EPICA = [
     ],
     versioni:
       'Il racconto è stato trasmesso in forme assai diverse. L’edizione critica del Mahābhārata colloca in appendice, come aggiunta tarda, il passo qui riassunto, che ricorre con poche differenze nel Vāyupurāṇa, e conserva nel testo quella in cui è Śiva stesso a distruggere il rito. Nel Bhāgavatapurāṇa, vicino alla narrazione oggi più diffusa, il guerriero sorge dopo la morte di Satī da una ciocca di capelli scagliata al suolo, recide il capo di Dakṣa e lo getta nel fuoco, e al corpo è poi unita la testa di un capro.',
-    nome: 'Vīrabhadrāsana manca nei trattati di haṭhayoga e compare nel Novecento, con la scuola di Krishnamacharya. Una spiegazione corrente associa le tre forme a tre momenti, ossia il guerriero che emerge dal suolo, che scorge Dakṣa e che lo decapita: il primo e il terzo sono estranei al passo del Mahābhārata e provengono dalla versione dei Purāṇa, mentre l’associazione con le posizioni è moderna al pari delle posizioni stesse. Le varianti con il busto inclinato indietro e con le mani intrecciate sono ancora più recenti.',
+    nome: 'La scuola di Mysore documenta il nome Vīrabhadrāsana nel Novecento. Le interpretazioni che associano le sue varianti a momenti successivi del sacrificio di Dakṣa sono letture moderne. Le fonti narrative divergono già sulla nascita dell’eroe.',
     fonti: [
       [
         'Mahābhārata, XII, sezione 284, traduzione di K. M. Ganguli, 1883–1896',
@@ -67,7 +67,7 @@ export const EPICA = [
       ['Kaśyapa', 'veggente, sposo di entrambe'],
       ['Indra', 're degli dèi, al quale l’amṛta è restituita'],
     ],
-    nome: 'Il nome è più antico della forma attuale. Nel commento allo Yogaśāstra, fra l’XI e il XII secolo, Hemacandra menziona il modo di sedere del garuḍa fra quelli che si apprendono osservando gli animali, senza descriverlo; la Gheraṇḍasaṃhitā, nel XVIII, chiama Garuḍāsana una posizione seduta, con gambe e cosce premute al suolo e le mani sulle ginocchia; lo Śrītattvanidhi, nel XIX, un equilibrio su una gamba prossimo a Vṛkṣāsana. L’intreccio di braccia e gambe oggi associato al nome è documentato nel Novecento, fra l’altro in Light on Yoga.',
+    nome: 'Il commento di Hemacandra allo Yogaśāstra menziona il garuḍa. La Gheraṇḍasaṃhitā, la Haṭhābhyāsapaddhati e lo Śrītattvanidhi attestano usi diversi del nome. La sua continuità lessicale lascia aperta la questione della continuità del significato.',
     fonti: [
       [
         'Mahābhārata, I, sezione 20, la scommessa, traduzione di K. M. Ganguli',
@@ -103,7 +103,7 @@ export const EPICA = [
     ],
     versioni:
       'Una tradizione riferita da B. K. S. Iyengar lega il serpente alla storia dello yoga. Meravigliato dell’effetto che la danza di Śiva produce sul corpo di Viṣṇu, Ādiśeṣa desidera apprenderla e nasce sulla terra fra le mani giunte dell’asceta Goṇikā, che lo chiama Patañjali, da pata, «caduto», e añjali, il gesto delle mani congiunte; nella leggenda di Cidambaram la madre è invece Anasūyā.',
-    nome: 'Nella Haṭhābhyāsapaddhati, del XVIII secolo, e nello Śrītattvanidhi, del XIX, Anantāsana è una posizione supina con un piede dietro la testa, prossima a Bhairavāsana; la forma attuale è descritta in Light on Yoga, nel 1966. Il corpo disteso su un fianco, con il capo sostenuto dalla mano, corrisponde all’immagine di Viṣṇu coricato sul serpente, consueta nella scultura dei templi: la forma moderna raffigura dunque il dio, mentre il nome ne designa il giaciglio.',
+    nome: 'Ananta, «senza fine», è un nome del serpente Śeṣa. L’Anantāsana della Haṭhābhyāsapaddhati e dello Śrītattvanidhi è stata accostata alla moderna Bhairavāsana. La voce moderna Anantāsana ha un referente diverso.',
     fonti: [
       ['Mahābhārata, I, sezione 36, traduzione di K. M. Ganguli', 'https://sacred-texts.com/hin/m01/m01037.htm'],
       [
@@ -127,7 +127,7 @@ export const EPICA = [
       ['Paraśurāma', 'brahmano guerriero, avatāra di Viṣṇu'],
       ['Urvī', 'la Terra'],
     ],
-    nome: 'Kaśyapāsana è documentata dal 1941, quando Krishnamacharya la pone fra le posizioni avanzate della propria tavola. Figlio di Marīci, padre di Garuḍa e dei serpenti, fra i quali Ananta, Kaśyapa riunisce in una sola genealogia numerosi eponimi del repertorio, circostanza che lascia supporre una scelta dei nomi guidata dalla familiarità con i testi epici.',
+    nome: 'Kaśyapāsana figura nella tavola di Krishnamacharya del 1941. La donazione della terra a Kaśyapa appartiene alla sua biografia mitica. Le fonti consultate non spiegano la scelta di questo episodio come possibile dedica.',
     fonti: [
       ['Mahābhārata, XII, sezione 50, traduzione di K. M. Ganguli', 'https://sacred-texts.com/hin/m12/m12a049.htm'],
       ['Mahābhārata, I, sezione 65, la genealogia', 'https://sacred-texts.com/hin/m01/m01066.htm'],
@@ -150,7 +150,7 @@ export const EPICA = [
     ],
     versioni:
       'Altre tradizioni fanno di Skanda il figlio di Śiva e di Pārvatī. Il Mahābhārata concilia le due paternità identificando Agni con Rudra, una delle forme di Śiva, e riconoscendo così al fanciullo una pluralità di genitori.',
-    nome: 'Il nome designa oggi due forme distinte, l’affondo laterale qui raffigurato, di uso recente, e la flessione con una gamba dietro la testa insegnata da Krishnamacharya nello Yoga Makaranda, del 1934, e in seguito da Light on Yoga e dalla scuola Ashtanga. La seconda corrisponde a una posizione che lo Śrītattvanidhi, nel XIX secolo, chiama Ūrdhva Paścimottānāsana, cosicché la dedica al dio guerriero è successiva alla forma, e le fonti ne tacciono il motivo.',
+    nome: 'Skandāsana è un caso di omonimia. Il nome del dio ricorre nella terminologia di Krishnamacharya e in un uso più recente, con due referenti distinti.',
     fonti: [
       [
         'Mahābhārata, III, sezione 224, la nascita, traduzione di K. M. Ganguli',
@@ -163,10 +163,6 @@ export const EPICA = [
       ],
       RINVII.st,
       RINVII.mysore,
-      [
-        'Skandāsana nella scuola Ashtanga, AshtangaYoga.info',
-        'https://www.ashtangayoga.info/practice/advanced-a-series-sthira-bhaga/item/skandasana/',
-      ],
     ],
   },
   {
@@ -183,7 +179,7 @@ export const EPICA = [
       ['Yayāti', 're, padre di Mādhavī'],
       ['Mādhavī', 'sposa di quattro uomini, madre di quattro re'],
     ],
-    nome: 'Fra le fonti consultate la prima a descrivere Gālavāsana è Light on Yoga, nel 1966. Il personaggio appartiene alla cerchia di Viśvāmitra, al quale è intitolata un’altra posizione del repertorio, e le fonti tacciono su un eventuale rapporto fra il racconto e l’equilibrio sulle braccia.',
+    nome: 'Light on Yoga, pubblicato nel 1966, è il primo riscontro di Gālavāsana individuato in questa raccolta. Gli ottocento cavalli appartengono al racconto epico. La data in cui il nome entrò nell’uso resta incerta.',
     fonti: [
       [
         'Mahābhārata, V, sezione 106, la richiesta, traduzione di K. M. Ganguli',
@@ -208,7 +204,7 @@ export const EPICA = [
       ['Janaka', 're che presiede la disputa'],
       ['Varuṇa', 'dio delle acque'],
     ],
-    nome: 'La forma risulta documentata prima del nome: un equilibrio corrispondente figura nella Vyāyāma Dīpikā, manuale di ginnastica del 1896, e secondo Norman Sjoman sarebbe passato da opere di tale genere alla scuola di Mysore, mentre il nome compare nel 1941 nella tavola di Krishnamacharya. Il richiamo al sapiente si fonda sulle membra piegate, tratto dal quale il racconto si allontana nella conclusione, quando le membra di Aṣṭāvakra sono infine raddrizzate.',
+    nome: 'Aṣṭa significa «otto» e vakra «curvo». Norman Sjoman propone un confronto iconografico con la Vyāyāma Dīpikā del 1896. L’uso del nome Aṣṭāvakrāsana è documentato separatamente nella scuola di Mysore.',
     fonti: [
       [
         'Mahābhārata, III, sezione 132, la maledizione, traduzione di K. M. Ganguli',
@@ -234,14 +230,14 @@ export const EPICA = [
       ['Surasā', 'madre dei serpenti'],
       ['Siṃhikā', 'demone che afferra le ombre'],
     ],
-    nome: 'Il poema descrive con precisione il corpo che si prepara al salto: Hanumān irrigidisce le braccia, simili a grandi sbarre, si raccoglie sui fianchi, ritrae i piedi, contrae il collo e, con lo sguardo al cielo, trattiene nel cuore i soffi, prāṇa, lo stesso termine che designa il respiro nella disciplina dello yoga. È la figura di un corpo raccolto, opposta alla spaccata, nella quale le gambe divaricate evocano la distanza fra le due rive. Hanumānāsana manca nei trattati medievali ed è attestata nel Novecento, a partire dalla scuola di Krishnamacharya, cosicché l’immagine appartiene agli interpreti moderni della posizione.',
+    nome: 'Nel quinto libro del Rāmāyaṇa il viaggio di Hanumān unisce le due rive dell’oceano. Il salto è il motivo letterario più spesso associato al suo nome. L’attestazione moderna di Hanumānāsana appartiene a un altro genere di testi.',
     fonti: [
       [
         'Rāmāyaṇa, V, canto 1, traduzione di R. T. H. Griffith, 1870–1874',
         'https://sacred-texts.com/hin/rama/ry344.htm',
       ],
       [
-        'Rāmāyaṇa, V, 1, 35–38, testo sanscrito con versione inglese, per la postura che precede il salto',
+        'Rāmāyaṇa, V, 1, 35–38, testo sanscrito con traduzione inglese',
         'https://sanskritdocuments.org/sites/valmikiramayan/sundara/sarga1/sundarasans1.htm',
       ],
       ['Voce «Hanumanasana», Wikipedia', 'https://en.wikipedia.org/wiki/Hanumanasana'],
@@ -261,7 +257,7 @@ export const EPICA = [
       ['Kesarin', 'sposo di Añjanā'],
       ['Indra', 're degli dèi'],
     ],
-    nome: 'Āñjaneyāsana è un nome del Novecento, assente dai trattati di haṭhayoga, e indica un affondo con il ginocchio posteriore a terra, dal quale deriva la variante in torsione. Le braccia levate si prestano al ricordo del balzo verso il sole, accostamento che le fonti consultate non documentano.',
+    nome: 'Āñjaneya, «figlio di Añjanā», è un matronimico di Hanumān. L’antichità del personaggio e dell’epiteto non consente di datare il composto moderno Āñjaneyāsana.',
     fonti: [
       [
         'Rāmāyaṇa, IV, canto 66, traduzione di R. T. H. Griffith, 1870–1874',
@@ -276,7 +272,7 @@ export const EPICA = [
     titolo: 'Viśvāmitra, da re a veggente',
     racconto: [
       'Nel primo libro del Rāmāyaṇa il re Viśvāmitra, ospite del veggente Vasiṣṭha, desidera la vacca che esaudisce ogni richiesta e, di fronte al rifiuto, tenta di sottrarla con la forza. Gli eserciti generati dall’animale annientano il suo, e le armi divine ottenute da Śiva mediante l’ascesi sono assorbite a una a una dal bastone di Vasiṣṭha. Il re ne conclude che la forza dei guerrieri è inferiore a quella dei brahmani, e si propone di conquistare tale condizione con la sola disciplina.',
-      'Il percorso dura migliaia di anni ed è segnato da ricadute: la ninfa Menakā lo distoglie per dieci anni dall’ascesi, e la collera contro Rambhā, che Indra gli ha inviato e che egli muta in pietra, consuma il merito accumulato. Viśvāmitra si impone allora il silenzio e il dominio del respiro; quando, dopo mille anni, Indra travestito da brahmano gli chiede il pasto appena preparato, glielo cede senza una parola. Brahmā gli riconosce infine il rango desiderato, e Vasiṣṭha, l’antico avversario, lo conferma e lo accoglie come amico.',
+      'La vicenda si estende per millenni. La ninfa Menakā distoglie Viśvāmitra dall’ascesi per dieci anni. In un accesso di collera il re muta in pietra Rambhā, inviata da Indra, e perde il merito accumulato. Mille anni più tardi, quando Indra travestito da brahmano gli chiede il pasto appena preparato, glielo cede senza una parola. Brahmā gli riconosce infine il rango desiderato e Vasiṣṭha, l’antico avversario, lo accoglie come amico.',
     ],
     personaggi: [
       ['Vasiṣṭha', 'veggente, custode della vacca'],
@@ -284,7 +280,7 @@ export const EPICA = [
       ['Indra', 're degli dèi, che mette alla prova l’asceta'],
       ['Brahmā', 'dio creatore'],
     ],
-    nome: 'Viśvāmitrāsana figura, accanto a Vasiṣṭhāsana, fra le posizioni avanzate che Krishnamacharya elenca nel 1941. In opere meno recenti della scuola Ashtanga i nomi di Viśvāmitrāsana e di Vasiṣṭhāsana risultano spesso scambiati, circostanza che rivela il carattere convenzionale del legame fra la forma e il personaggio: le due posizioni hanno in comune l’appoggio su una mano, e l’attribuzione dell’una o dell’altra ai due antichi rivali è dipesa dall’uso delle scuole.',
+    nome: 'Nell’elenco del 1941 di Krishnamacharya compaiono sia Viśvāmitrāsana sia Vasiṣṭhāsana. Lo scambio dei due nomi in alcune fonti moderne è un problema di trasmissione terminologica. La rivalità tra i veggenti è invece un tema epico.',
     fonti: [
       [
         'Rāmāyaṇa, I, canto 53, la richiesta, traduzione di R. T. H. Griffith, 1870–1874',
@@ -295,10 +291,6 @@ export const EPICA = [
       ['Rāmāyaṇa, I, canto 63, Menakā', 'https://sacred-texts.com/hin/rama/ry063.htm'],
       ['Rāmāyaṇa, I, canto 64, Rambhā', 'https://sacred-texts.com/hin/rama/ry064.htm'],
       ['Rāmāyaṇa, I, canto 65, il riconoscimento', 'https://sacred-texts.com/hin/rama/ry065.htm'],
-      [
-        'R. Steiner, «Viśvāmitrāsana», AshtangaYoga.info, per lo scambio dei nomi',
-        'https://ayi.info/ashtanga-yoga/3-serie-sthira-bhaga/vishvamitrasana-ronald-1',
-      ],
       RINVII.mysore,
     ],
   },

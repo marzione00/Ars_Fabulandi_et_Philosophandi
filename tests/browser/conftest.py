@@ -4,21 +4,17 @@ A test fails also when the page writes an error in the console or asks something
 VINYASA_FOTO names a folder.
 """
 
-import base64
 import functools
 import http.server
-import json
 import os
 import re
 import threading
-import zlib
 from pathlib import Path
 
 import pytest
 from playwright.sync_api import sync_playwright
 
 RADICE = Path(__file__).resolve().parents[2]
-CAMPIONI = RADICE / 'tests' / 'campioni'
 VERSIONE = re.search(r'data-versione="([^"]+)"', (RADICE / 'index.html').read_text(encoding='utf8'))[1]
 # The visitors of the tests have accepted the disclaimer, except those of test_soglia.py.
 ACCETTATE = f'try {{ localStorage.setItem(\'vinyasa-avvertenze\', \'{{"versione":"{VERSIONE}"}}\') }} catch {{}}'
@@ -42,7 +38,9 @@ def sito():
 @pytest.fixture(scope='session')
 def browser():
     with sync_playwright() as p:
-        b = p.chromium.launch()
+        b = getattr(p, os.environ.get('VINYASA_BROWSER', 'chromium')).launch(
+            executable_path=os.environ.get('VINYASA_BROWSER_PATH')
+        )
         yield b
         b.close()
 
@@ -80,20 +78,6 @@ class Visita:
             self.p.screenshot(path=f'{cartella}/{self.nome}_{nome}.png', **k)
 
 
-def in_link(dati):
-    c = zlib.compressobj(wbits=-15)
-    testo = c.compress(json.dumps(dati).encode()) + c.flush()
-    return base64.urlsafe_b64encode(testo).decode().rstrip('=')
-
-
-def apri_campione(visita):
-    """Opens in the composer the sample sequence, which has thirty asanas."""
-    p = visita.vai('sequenza=' + in_link(json.loads((CAMPIONI / 'sequenza.json').read_text(encoding='utf8'))))
-    p.wait_for_selector('.row .tile')
-    assert p.locator('.row .tile').count() == 30
-    return p
-
-
 @pytest.fixture
 def nuova_visita(browser, sito):
     aperte, contesti = [], []
@@ -118,17 +102,3 @@ def nuova_visita(browser, sito):
 @pytest.fixture
 def visita(nuova_visita):
     return nuova_visita()
-
-
-@pytest.fixture
-def telefono(nuova_visita):
-    return nuova_visita(
-        'telefono', viewport={'width': 390, 'height': 844}, has_touch=True, is_mobile=True, device_scale_factor=2
-    )
-
-
-@pytest.fixture
-def compositore(visita):
-    """The composer with «Sequenza di prova» open: thirty asanas."""
-    apri_campione(visita)
-    return visita

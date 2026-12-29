@@ -14,7 +14,7 @@ export const LEGGENDE = [
       ['Śiva', 'il dio, primo maestro dello yoga'],
       ['Pārvatī', 'sposa di Śiva'],
     ],
-    nome: 'La posizione è fra le poche che i trattati riconducono a un maestro. La Haṭhapradīpikā, nel XV secolo, annovera Matsyendra fra i primi conoscitori dello haṭhayoga e gli attribuisce l’insegnamento della torsione, con un piede alla radice della coscia opposta, corrispondente alla forma oggi detta completa. La versione dimezzata ne è un adattamento, e quella supina è di uso recente.',
+    nome: 'La Haṭhapradīpikā annovera Matsyendra fra i maestri e gli attribuisce Matsyendrāsana. Il racconto del pesce appartiene alla leggenda dei nātha. Le specificazioni ardha e paripūrṇa distinguono voci successive.',
     fonti: [
       [
         'Voce «Matsyendranatha», Wikipedia, con rinvio a G. Feuerstein',
@@ -40,7 +40,7 @@ export const LEGGENDE = [
     ],
     versioni:
       'Le leggende sono tarde e discordi, e gli studi collocano Matsyendra intorno al IX o al X secolo e Gorakṣa intorno al XII, intervallo che rende improbabile un insegnamento diretto.',
-    nome: 'Il nome è fra i più antichi del repertorio. La Haṭhapradīpikā riferisce che alcuni maestri chiamano Gorakṣāsana la posizione Bhadrāsana, mentre la Gheraṇḍasaṃhitā descrive una seduta con i piedi rivolti in alto fra ginocchia e cosce, i malleoli coperti dalle mani, la gola contratta e lo sguardo alla punta del naso. L’equilibrio sulle ginocchia nel loto, qui raffigurato, è documentato nel Novecento.',
+    nome: 'La Haṭhapradīpikā riferisce che alcuni maestri impiegano Gorakṣāsana come sinonimo di Bhadrāsana. La Gheraṇḍasaṃhitā ne fa una voce autonoma. È un caso in cui la tradizione registra esplicitamente una divergenza lessicale.',
     fonti: [
       [
         'Voce «Gorakhnāth», Encyclopedia of Religion, per il racconto di Kadalī',
@@ -71,7 +71,7 @@ export const LEGGENDE = [
     personaggi: [['bhāruṇḍa', 'l’uccello con un ventre e due colli']],
     versioni:
       'Con il nome di Gaṇḍabheruṇḍa l’uccello assume nella tradizione viṣṇuita un rango divino: è la forma in cui Narasiṃha, l’avatāra dal volto leonino, affronta Śarabha, manifestazione di Śiva, in un episodio che riflette la rivalità fra i due culti. La figura compare sulle monete di Vijayanagara e nei templi del Karnataka, e fu adottata come emblema dai sovrani di Mysore.',
-    nome: 'Gaṇḍa Bheruṇḍāsana figura nello Yoga Makaranda di Krishnamacharya, del 1934, e B. K. S. Iyengar, suo allievo, la descrive in Light on Yoga. La circostanza che il nome compaia proprio a Mysore, in una scuola protetta dai sovrani che portavano l’uccello come insegna, rende plausibile un legame con l’emblema, del quale tuttavia manca una testimonianza.',
+    nome: 'Il composto Gaṇḍa Bheruṇḍāsana è attestato nello Yoga Makaranda del 1934. L’uccello bicipite offre un parallelo iconografico. Il rapporto con il protagonista della favola è congetturale.',
     fonti: [
       [
         'Pañcatantra, V, racconto 13, testo sanscrito, GRETIL',
@@ -93,7 +93,7 @@ export const LEGGENDE = [
       ['cakora', 'pernice che si nutre di luce lunare'],
       ['Mandāravatī', 'la giovane contesa dai tre brahmani'],
     ],
-    nome: 'Cakorāsana compare nello Yoga Makaranda di Krishnamacharya, del 1934, e poi in Light on Yoga. Le fonti tacciono sulla ragione del nome, e l’accostamento fra la gamba levata verso l’alto e l’uccello che contempla la luna rimane un’ipotesi.',
+    nome: 'La cakora si nutre di raggi lunari nell’immaginario dei poeti. Il nome Cakorāsana compare nello Yoga Makaranda del 1934. La fonte moderna lascia aperta la questione di una possibile allusione letteraria.',
     fonti: [
       [
         'Kathāsaritsāgara, XII, 9, 11, testo sanscrito, GRETIL',

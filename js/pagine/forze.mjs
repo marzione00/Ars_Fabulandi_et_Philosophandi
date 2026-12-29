@@ -1,92 +1,105 @@
-// The forces of an asana: the part of its card, and the table of the lesson.
 import {h} from '../interfaccia/dom.mjs';
-import {elencoFonti} from '../interfaccia/parti.mjs';
-import {asana} from '../nucleo/repertorio.mjs';
-import {arrotonda, inCifre, maiuscola} from '../nucleo/testo.mjs';
-import {APPOGGI, ESITI, RISCONTRI, STUDI} from '../contenuti/forze.mjs';
-import {FORZE, haForze, statica} from '../letture/forze.mjs';
-import {SEGNI, forze} from '../letture/viste/forze.mjs';
-import {misureDelCorpo} from './corpo.mjs';
+import {leggiJson} from '../nucleo/config.mjs';
 import {tr} from '../nucleo/lingua.mjs';
+import {inCifre} from '../nucleo/testo.mjs';
+import {REP} from '../nucleo/repertorio.mjs';
+import {RISCONTRI, STUDI} from '../contenuti/forze.mjs';
+import {tesseraScheda} from '../interfaccia/figure.mjs';
+import {elencoFonti} from '../interfaccia/parti.mjs';
 
-const percento = x => arrotonda(x * 100);
-/** «68 per cento del peso, fra 64 e 73» */
-function quota({quota, min, max}) {
-  if (quota === 1) return tr`tutto il peso`;
-  return tr`${percento(quota)} per cento del peso, fra ${percento(min)} e ${percento(max)}`;
+/** @type {Record<string,import('../tipi').Modello>} */
+const modelli = {};
+export const haForze = k => Object.hasOwn(RISCONTRI, k);
+export async function caricaForze() {
+  try {
+    const dati = await leggiJson('forze.json');
+    for (const [k, {giunti}] of Object.entries(RISCONTRI)) {
+      const {quote, momenti} = dati[k] ?? {};
+      if (!Array.isArray(quote) || !Array.isArray(momenti)) continue;
+      if (
+        quote.length &&
+        quote.every(x => Number.isFinite(x) && x >= 0 && x <= 1) &&
+        Math.abs(quote.reduce((a, b) => a + b, 0) - 1) < 0.001 &&
+        momenti.length === giunti.length &&
+        momenti.every(x => Number.isFinite(x) && x >= 0)
+      ) {
+        modelli[k] = {quote, momenti};
+      }
+    }
+  } catch {
+    /* The qualitative notes and bibliography remain available. */
+  }
 }
-const giudizio = esito => h('span', {class: `grade ${esito}`}, ESITI[esito][0]);
-
-function valori(k) {
-  const {peso, appoggi, momenti} = statica(k);
-  const nomeR = i => (appoggi.length > 1 ? `R${'₁₂'[i]}` : 'R');
-  const righe = [
-    [tr`P · Peso`, tr`${inCifre(peso)} N, applicato nel baricentro`],
-    ...appoggi.map((a, i) => [`${nomeR(i)} · ${APPOGGI[a.nome][0]}`, `${inCifre(a.forza)} N, ${quota(a)}`]),
-    ...momenti.map((m, i) => [`${SEGNI[i]} · ${RISCONTRI[k].giunti[i]}`, tr`momento di ${inCifre(m.valore)} N·m`]),
-  ];
-  return righe.flatMap(([nome, valore]) => [h('dt', {}, nome), h('dd', {}, valore)]);
-}
-
-export function sezioneForze(k) {
-  if (!haForze(k)) return [];
-  const {lettura, esito, confronto, studi} = RISCONTRI[k];
-  const dati = h('dl', {class: 'facts', role: 'status'}, valori(k));
+const avviso = () =>
+  h(
+    'p',
+    {class: 'note'},
+    tr`Il modello descrive un caso ideale. Le cifre non sono obiettivi, limiti di sicurezza o valutazioni individuali.`,
+  );
+export function indiceForze() {
   return [
-    h('h2', {id: 'forze'}, tr`Forze`),
-    h(
-      'div',
-      {class: 'forces'},
-      h('div', {class: 'plate'}, forze(k)),
-      h(
-        'div',
-        {},
-        h('p', {}, lettura),
-        dati,
-        misureDelCorpo(() => dati.replaceChildren(...valori(k))),
-        h(
-          'p',
-          {class: 'note'},
-          tr`In celeste i pesi dei segmenti e il peso complessivo, in oro le reazioni del suolo, nella stessa scala. L’intervallo indica come varia la quota spostando il centro di pressione da un estremo all’altro degli appoggi.`,
-        ),
-      ),
-    ),
-    h('h3', {}, tr`Riscontro con altre fonti`, ' ', giudizio(esito)),
-    h('p', {}, confronto),
-    elencoFonti(studi.map(x => STUDI[x])),
+    h('p', {class: 'k'}, tr`Studi e modelli`),
+    h('h1', {}, tr`Biomeccanica teorica`),
     h(
       'p',
-      {class: 'note caution'},
-      tr`Calcolo teorico su un corpo medio e immobile, privo di valore medico, diagnostico o prescrittivo. `,
-      h('a', {href: '#lezione-forze'}, tr`Metodo e limiti`),
-      '. ',
-      h('a', {href: '#avvertenze'}, tr`Avvertenze e limitazione di responsabilità`),
-      '.',
+      {class: 'lead'},
+      tr`Quanto può dirci l’equilibrio delle forze? Trenta casi mettono a confronto un modello statico, misure sperimentali e limiti delle fonti.`,
     ),
+    avviso(),
+    h('h2', {}, tr`Metodo e unità`),
+    h(
+      'p',
+      {},
+      tr`Il modello originario rappresentava il corpo con segmenti rigidi e frazioni di massa derivate da Winter. L’archivio conserva solo risultati numerici aggregati. Le reazioni verticali sono espresse in percentuale del peso e ordinate per grandezza. La loro somma vale 100% per costruzione.`,
+    ),
+    h(
+      'p',
+      {},
+      tr`Il momento misura l’effetto rotatorio di una forza. Il coefficiente adimensionale è il modulo del momento diviso per il prodotto di peso e statura. Moltiplicandolo per 9,80665 m/s² e per la statura convenzionale di 1,75 m si ottiene il momento per unità di massa (N·m/kg). Due valori per la stessa articolazione distinguono i due lati del modello.`,
+    ),
+    h(
+      'p',
+      {},
+      tr`Il modello trascura accelerazioni e reazioni orizzontali. Non stima la pressione sui tessuti o la forza di un singolo muscolo. Le medie di gruppo, i picchi nel tempo e i risultati statici rispondono a domande diverse.`,
+    ),
+    h('h2', {}, tr`Indice dei casi`),
+    h(
+      'ul',
+      {class: 'gallery'},
+      REP.filter(a => haForze(a.k)).map(a => tesseraScheda(a.k)),
+    ),
+    h('h2', {}, tr`Bibliografia scientifica`),
+    elencoFonti(Object.values(STUDI)),
   ];
 }
-
-/** All the calculated asanas, for the lesson. */
-export function tabellaForze() {
-  const appoggi = k =>
-    maiuscola(
-      statica(k)
-        .appoggi.map(a => tr`${APPOGGI[a.nome][1]}, ${percento(a.quota)} per cento`)
-        .join('; '),
-    );
-  const riga = k =>
+export function sezioneForze(k) {
+  if (!haForze(k)) return [];
+  const {giunti, confronto, studi} = RISCONTRI[k];
+  const m = modelli[k];
+  return [
+    h('h2', {}, tr`Biomeccanica teorica`),
+    avviso(),
+    m
+      ? h(
+          'dl',
+          {class: 'facts'},
+          h('dt', {}, tr`Reazioni aggregate (% del peso)`),
+          h('dd', {}, m.quote.map(q => `${inCifre(q * 100, 1)}%`).join(' · ')),
+          m.momenti.flatMap((v, i) => [
+            h('dt', {}, giunti[i]),
+            h('dd', {}, `${inCifre(v * 9.80665 * 1.75, 2)} N·m/kg`),
+          ]),
+        )
+      : h('p', {role: 'status'}, tr`Dati numerici non disponibili.`),
     h(
-      'tr',
-      {},
-      h('th', {scope: 'row'}, h('a', {href: `#asana-${k}`}, asana(k).n), h('br'), giudizio(RISCONTRI[k].esito)),
-      h('td', {}, appoggi(k)),
-    );
-  const capo = h('tr', {}, h('th', {scope: 'col'}, 'Āsana'), h('th', {scope: 'col'}, tr`Appoggi e quota del peso`));
-  return h('div', {class: 'table'}, h('table', {}, h('thead', {}, capo), h('tbody', {}, Object.keys(FORZE).map(riga))));
+      'p',
+      {class: 'note'},
+      tr`Modello statico con statura teorica di 1,75 m. Valori arrotondati.`,
+      ' ',
+      h('a', {href: '#forze'}, tr`Metodo e unità`),
+    ),
+    h('h3', {}, tr`Limiti del confronto`),
+    h('p', {}, confronto),
+    elencoFonti(studi.map(id => STUDI[id])),
+  ];
 }
-export const legendaEsiti = () =>
-  h(
-    'dl',
-    {class: 'facts'},
-    Object.entries(ESITI).flatMap(([k, [, spiega]]) => [h('dt', {}, giudizio(k)), h('dd', {}, spiega)]),
-  );

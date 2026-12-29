@@ -30,8 +30,11 @@ jobs:
       - run: npm run controlla
       - run: npm run controlla:python
       - run: npm test
-      - run: python -m playwright install --with-deps chromium
+      - run: python -m playwright install --with-deps chromium firefox
       - run: npm run test:browser
+      - run: npm run test:browser
+        env:
+          VINYASA_BROWSER: firefox
 
   # GitHub Pages: only what has passed the checks, and only the files the site needs.
   pubblica:
@@ -52,12 +55,9 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          fetch-depth: 0
           persist-credentials: false
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
-      - run: python3 tools/pubblica.py _sito $PRIMA
-        env:
-          PRIMA: ${{ github.event.before }}
+      - run: python3 tools/pubblica.py _sito
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
           path: _sito

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-versione="2026-12-27b">
+<html lang="en" data-versione="2026-12-29-cultura">
 <head>
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
@@ -8,8 +8,8 @@
 <meta name="author" content="Marzio De Corato">
 <meta name="theme-color" content="#0c0b09">
 <meta name="color-scheme" content="dark light">
-<meta name="description" content="Sequences of āsanas interpreted as motion, molecule, proof and message, to be studied and composed with the figures, with printing in PDF.">
-<title>Vinyāsa Vidyā · Sequences of āsanas between physics, chemistry, mathematics and computer science</title>
+<meta name="description" content="Sanskrit sources, mythology and Indian philosophy. A bilingual archive of yoga terminology with studies in theoretical biomechanics.">
+<title>Vinyāsa Vidyā · History, myths and philosophy of yoga</title>
 <link rel="canonical" href="https://marzione00.github.io/Vinyasa_Vidya/en/">
 <link rel="alternate" hreflang="it" href="https://marzione00.github.io/Vinyasa_Vidya/">
 <link rel="alternate" hreflang="en" href="https://marzione00.github.io/Vinyasa_Vidya/en/">
@@ -21,146 +21,55 @@
 <link rel="stylesheet" href="../css/caratteri.css">
 <link rel="stylesheet" href="../css/tema.css">
 <link rel="stylesheet" href="../css/pagine.css">
-<link rel="stylesheet" href="../css/compositore.css">
-<link rel="stylesheet" href="../css/studio.css">
-<link rel="stylesheet" href="../css/apertura.css">
-<link rel="stylesheet" href="../css/letture.css">
-<link rel="stylesheet" href="../css/idee.css">
-<link rel="stylesheet" href="../css/firma.css">
 <script type="module" src="../js/avvio.mjs"></script>
-<script defer src="../js/sfondo.js"></script>
 </head>
-<body data-vista="home">
-<a class="skip" href="#quattro-letture">Go to the four readings</a>
-<header class="top">
-  <a class="brand" href="#home"><img src="../immagini/mark.svg" width="32" height="32" alt=""><span>Vinyāsa <strong>Vidyā</strong></span></a>
-  <nav class="languages" aria-label="Pages"><a href="#letture">Readings</a><a href="#sequenze">Sequences</a><a href="#repertorio">Repertoire</a><a href="#componi">Compose</a><a href="#lezioni">Study</a></nav>
-  <div class="switches"><a id="lingua" href="../" lang="it" hreflang="it">Italiano</a><button type="button" id="theme" class="quiet">Light theme</button></div>
-</header>
-<p id="guasto" class="notice" role="alert" hidden>The site has not loaded completely. Check the connection and reload the page.</p>
-<p id="cornice" class="notice" role="alert" hidden>This page is shown inside another site and, for security, remains inactive. <a href="#home" target="_blank" rel="noopener">Open the site in a new tab</a>.</p>
-
-<section id="soglia" class="gate" role="dialog" aria-modal="true" aria-labelledby="h-soglia" tabindex="-1">
-  <h2 id="h-soglia">Before entering</h2>
-  <p class="ask">Access to the site is subject to the reading and acceptance of the disclaimer, whose essential points are summarised here.</p>
-  <ul>
-    <li><strong>The author is not a yoga master.</strong> The site is a free work of popular science, written outside any teaching, health or sports activity, and does not establish with the user any relationship of instruction, consultancy or reliance.</li>
-    <li><strong>The calculations are theoretical.</strong> Forces, moments and energies describe an average, motionless body, may depart from reality and do not allow it to be established whether a posture is safe.</li>
-    <li><strong>The sequences are an object of study.</strong> The site examines them and makes it possible to compose others, without proposing or recommending that they be performed; their presence does not attest their suitability for any particular person.</li>
-    <li><strong>The practice involves risks, including serious injury.</strong> Before undertaking it one must consult a doctor and rely on a qualified teacher; anyone who performs it does so by free choice and at their own risk.</li>
-    <li><strong>The author is not liable</strong> for accidents, injuries or other damage arising from the use of the site and of the documents it generates.</li>
-  </ul>
-  <details><summary>Full text of the disclaimer</summary><div id="testo-avvertenze"></div></details>
-  <form id="modulo-soglia">
-    <label><input type="checkbox" required> <span>I declare that I have read and understood the disclaimer, and that I am aware that the author is not a yoga master and that calculations and sequences have no medical or prescriptive value.</span></label>
-    <label><input type="checkbox" required> <span>I declare that I know the risks of the practice and assume them, and I specifically approve clauses 5 (Health and practice), 6 (Assumption of risk) and 7 (Limitation of liability).</span></label>
-    <p class="note">By pressing the button I further declare that I am of legal age, or that I am consulting the site under the supervision of a person holding parental responsibility. The declaration is kept only in this browser. Anyone who does not intend to make it is requested to close the page.</p>
-    <button type="submit" class="primary" disabled>I understand and accept</button>
-  </form>
+<body>
+<a href="#pagina" id="salta">Skip to content</a>
+<header><div class="wrap top">
+<a class="brand" href="#home"><img src="../immagini/mark.svg" alt="" width="42" height="42"><span>Vinyāsa Vidyā</span></a>
+<div class="switches"><a id="lingua" href="../" lang="it" hreflang="it">Italiano</a><button type="button" id="theme" hidden>Light theme</button></div>
+</div></header>
+<noscript><p>JavaScript is required to browse the archive.</p></noscript>
+<section id="guasto" role="alert" hidden><p>Unable to load the archive. Check your connection and try again.</p><button type="button" id="riprova">Reload</button></section>
+<section id="soglia" class="wrap">
+<p class="k">History and philosophy of yoga</p>
+<h1 id="h-soglia">Vinyāsa Vidyā</h1>
+<div id="testo-avvertenze"></div>
+<form id="modulo-soglia">
+<label><input type="checkbox" required>I have read and understood the editorial note.</label>
+<button class="primary" type="submit" disabled>Enter the archive →</button>
+</form>
 </section>
-
-<main id="home" class="page vista">
-  <section id="apertura" class="overture" aria-label="The sun salutation">
-    <div><h1>Vinyāsa <em>Vidyā</em></h1><p class="lead">A sequence of āsanas interpreted as motion, molecule, proof and message.</p>
-      <p class="tools"><a class="button primary" href="#letture">Explore the readings</a><a class="button" href="#componi">Compose a sequence</a><a id="again" class="button" href="#componi" hidden>Resume</a></p></div>
-    <div class="stage"><canvas id="saluto" width="1024" height="1008" role="img" aria-label="A figure performs Sūrya Namaskāra A to the rhythm of the breath"></canvas></div>
-    <p class="caption"><a id="posa" href="#asana-tadasana">Samasthiti</a><span id="conteggio">Sūrya Namaskāra A</span><span id="fase"></span><button type="button" id="ferma-saluto" class="quiet">Stop</button></p>
-  </section>
-  <section class="lenses" aria-label="The sun salutation in five views"><div id="lenti" class="chips lens" role="group" aria-label="View"></div><div id="spartito"></div><div id="spiega" class="caption-lens"></div></section>
-  <section id="quattro-letture" class="when" aria-labelledby="h-campi" tabindex="-1"><h2 id="h-campi">Four readings</h2><p class="under">The same sequence can be examined with the instruments of four disciplines, through a comparison calculated from the figures and from the order of the āsanas, of which a judgement states the degree of validity.</p><ol id="porte" class="doors four"></ol></section>
-  <section class="when" aria-labelledby="h-idee"><h2 id="h-idee">Proofs and algorithms</h2><p class="under">Pages for the general reader, with complete proofs and experiments, accessible without specific preparation. <a href="#idee">Complete list</a>.</p><ol id="idee-casa" class="ideas"></ol></section>
-  <p class="note">The durations are calculated with five seconds per breath. The site studies sequences and makes it possible to compose them, without proposing that they be performed; the calculations are theoretical, and the author is not a yoga master and, within the limits of the law, is not liable for any accidents. In the presence of pain or illness, and in pregnancy, prior medical advice and the guidance of a teacher are necessary. <a href="#avvertenze">Disclaimer and limitation of liability</a>.</p>
-</main>
-
-<main id="letture" class="page vista"><h1>Readings</h1><p>Every sequence is set beside an idea from physics, chemistry, mathematics or computer science, of which the corresponding page presents the foundation, the limits and the elements to examine; the ideas are treated systematically in <a href="#idee">Proofs and algorithms</a>.</p><p id="gradi" class="degrees"></p><div id="campi" class="chips" role="group" aria-label="Field"></div><ol id="atlante" class="atlas"></ol><p class="again"><a class="button" href="#lettura-mia">Reading of the sequence open in the composer</a></p><p class="note">The method is described in the lesson <a href="#lezione-processi">How to read a sequence</a>.</p></main>
-<main id="lettura" class="page vista"></main>
-<main id="idee" class="page vista"><h1>Proofs and algorithms</h1><p>Pages on physics, chemistry, mathematics and theoretical computer science, accessible without specific preparation, each of which sets out a problem, carries out its proof in full and includes an experiment.</p><div id="campi-idee" class="chips" role="group" aria-label="Subject"></div><ol id="elenco-idee" class="ideas"></ol></main>
-<main id="idea" class="page vista"></main>
-<main id="repertorio" class="page vista"><h1>Repertoire</h1><p>The figures are generated from a single model of the body, with constant proportions, in which the fainter shades indicate the limbs farthest from the observer and the outline of a mat indicates a lying body seen from above.</p><div id="filtri" class="filters" role="search" aria-label="Filters of the repertoire"></div><p id="quante" class="note" role="status"></p><div id="famiglie"></div></main>
-<main id="asana" class="page vista"></main>
-<main id="sequenze" class="page vista"><h1>Sequences</h1><p>The collection comprises forms codified by the schools, some of their parts considered separately and a list drawn from the texts, and for each it sets out the structure and the corresponding reading. The sequences are examined as objects of study, and their presence is not an invitation to perform them; a copy can be opened in the composer, where it can be freely modified.</p>
-  <section aria-labelledby="h-esaminate"><h2 id="h-esaminate">Sequences examined</h2><div id="filtri-sequenze" class="filters few" role="search" aria-label="Filters of the sequences"></div><p id="quante-sequenze" class="note" role="status"></p><div id="gruppi"></div></section><p class="note">The sequences are without prescriptive value. <a href="#avvertenze">Disclaimer and limitation of liability</a>.</p></main>
-<main id="lezioni" class="page vista"><h1>Study</h1><p>Short lessons, accompanied by their sources, and a guide to the texts on which the site is based.</p><h2>Lessons</h2><ol id="indice" class="index"></ol><h2>Proofs and algorithms</h2><p class="under">Pages on physics, chemistry, mathematics and theoretical computer science, with complete proofs and experiments. <a href="#idee">Open the collection</a>.</p><h2>Texts and sources</h2><p class="under">From the Sanskrit works to recent studies, with an indication of the use made of them in the site. <a href="#testi">Open the page of the texts</a>.</p><h2>Repertoire</h2><p class="under">One card for each āsana, with the movements for entering and leaving. <a href="#repertorio">Open the repertoire</a>.</p></main>
-<main id="testi" class="page vista"></main>
-<main id="lezione" class="page vista"></main>
-
-<main id="crediti" class="page vista credits">
-  <h1>Licence and credits</h1>
-  <div class="licence"><strong>CC BY-NC-SA 4.0</strong><p>Vinyāsa Vidyā, © 2026 Marzio De Corato. Texts, figures and code may be reproduced and modified by citing the author, for non-commercial purposes and under the same licence. <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en">Summary of the licence</a>.</p></div>
-  <h2>Figures</h2><p>The drawings are generated from a three-dimensional model of the body with fixed lengths, starting from the repertoire of the LaTeX package <a href="https://github.com/marzione00/YogaAsanaLaTex">yogasana</a>, by the same author.</p>
-  <h2>Texts</h2><p>Cards and lessons are written for the site, with the sources indicated at the end of each lesson, while the lists of attestations and counts are taken from the works cited in <a href="#lezione-storia">History and texts</a> and in <a href="#lezione-respiro">Breath and vinyāsa</a>.</p>
-  <h2>Appearance</h2><p>Colours, shapes and layout of the pages derive from <a href="https://marzione00.github.io/Ars_Programmandi/">Ars Programmandi</a> by Marzio De Corato and follow SistemiLab, by Marzio De Corato and Danilo Bruschi, from which the background is also taken, with adaptations; the licence is the same.</p>
-  <h2>Typefaces</h2><p>Vidya Title derives from Chakra Petch; Vidya Sans and Vidya Mono derive from IBM Plex, with the addition of the letters for transliteration. SIL Open Font License 1.1.</p>
-  <h2>Data</h2><p>The site has no accounts, collects no statistics and does not transmit the sequences, which remain in the browser until they are deleted from the File tab. A shared link contains the sequence itself, which can therefore be read by whoever receives it. The access declaration, with the version of the disclaimer and the date, is likewise kept only in the browser. GitHub Pages, which hosts the site, processes IP addresses according to its own rules.</p>
-</main>
-
-<main id="avvertenze" class="page vista credits legal">
-  <h1>Disclaimer and limitation of liability</h1>
-  <p class="ask">Consulting and using the site presupposes the reading of this disclaimer, which applies to every page, figure, calculation, sequence and document produced with the composer.</p>
-  <h2>1. Nature of the contents</h2><p>Vinyāsa Vidyā (hereinafter the “Site”) is a work of a cultural, popular-science and experimental character, made available free of charge. Its contents are provided solely for information and study and do not constitute, nor may they be construed as, yoga instruction, a training programme, a prescription of exercises, or medical, physiotherapeutic or other professional advice.</p>
-  <h2>2. Capacity of the author</h2><p>The author, Marzio De Corato, is not a yoga master and, in publishing the Site, does not act in the capacity of teacher or instructor. The Site is not published in the exercise of a health or sports profession and does not establish with the user any relationship of instruction, care, consultancy or reliance.</p>
-  <h2>3. Theoretical character of the calculations</h2><p>The values of force, moment, energy, centre of mass and distribution of weight are theoretical estimates, obtained by applying data drawn from the literature to a simplified, motionless model of average proportions. Such values do not describe the body of any particular person, do not take account of age, physical condition, illness, movement or fatigue, and may depart, even to a significant extent, from what happens in reality, as the comparisons given on the cards attest. They do not allow it to be established whether a posture is safe, suitable or free of risk.</p>
-  <h2>4. The sequences as an object of study</h2><p>The Site examines sequences of āsanas and makes available a tool for composing them, without proposing, recommending or prescribing that they be performed. The sequences presented, the durations, the preparations and the counterposes, as well as the remarks of the composer, have descriptive or illustrative value. The absence of a remark does not attest that a sequence is suitable or safe. Sequences composed, modified, printed or shared by the user fall under the user’s sole responsibility.</p>
-  <h2>5. Health and practice</h2><p>The practice of āsanas and of breathing techniques involves risks, including serious injury, and may be contraindicated in certain conditions. Before undertaking it the user is required to consult a doctor and to be guided by a qualified teacher, in particular during pregnancy and in the presence of illness, pain, or recent surgery or trauma. In the event of pain, dizziness or malaise the practice must be interrupted immediately. Minors may practise only under the supervision of a responsible adult and of a qualified teacher.</p>
-  <h2>6. Assumption of risk</h2><p>Anyone who performs postures, sequences or techniques described on the Site does so by free choice and at their own risk, having independently assessed their own fitness, the environment and the equipment.</p>
-  <h2>7. Limitation of liability</h2><p>To the maximum extent permitted by applicable law, the author accepts no liability for accidents, injuries, damage to health, or damage to persons or property, direct or indirect, nor for any other consequence arising from the use, misuse or inability to use the Site, its contents and the documents generated by it. This is without prejudice to any liability that cannot be excluded or limited by law, in particular for wilful misconduct or gross negligence pursuant to Article 1229 of the Italian Civil Code, and to the mandatory rights granted to consumers.</p>
-  <h2>8. Absence of warranties and third-party sources</h2><p>The Site is provided as it stands, without any express or implied warranty of accuracy, completeness, currency, continuity or fitness for a particular purpose. The works cited and the sites linked belong to their respective owners; a link does not imply endorsement, and the author is not answerable for their contents.</p>
-  <h2>9. Access declaration</h2><p>Access to the pages of the Site is subject to the declaration, made by selecting the relevant boxes and pressing the corresponding button, of having read and understood this disclaimer and of accepting it. The declaration attests knowledge of the nature of the contents, of the capacity of the author and of the risks of the practice; it is made without consideration and gives rise to no obligation on the part of the author. The version accepted and the date are kept only in the user’s browser, and the declaration is requested again whenever the disclaimer is modified.</p>
-  <h2>10. Final provisions</h2><p>The author may modify the contents and this disclaimer at any time, with effect from publication. The invalidity of any clause leaves the validity of the others unaffected. This disclaimer is governed by Italian law, without prejudice to mandatory provisions affording greater protection; in the event of any discrepancy between the language versions, the Italian version prevails.</p>
-  <p class="note">Version of 27 December 2026.</p>
-</main>
-
-<main id="componi" class="vista" data-area="sequenza">
-  <h1 class="sr-only">Composer of sequences</h1>
-  <section id="studio" class="area" aria-label="Materials">
-    <div class="tabs"><div role="tablist" id="schede-studio" aria-label="Materials">
-      <button type="button" role="tab" data-scheda="repertorio" aria-controls="studio-repertorio" aria-selected="true">Repertoire</button>
-      <button type="button" role="tab" data-scheda="blocchi" aria-controls="studio-blocchi" aria-selected="false" tabindex="-1">Blocks</button>
-      <button type="button" role="tab" data-scheda="file" aria-controls="studio-file" aria-selected="false" tabindex="-1">File</button>
-      <button type="button" role="tab" data-scheda="guida" aria-controls="studio-guida" aria-selected="false" tabindex="-1">Guide</button>
-    </div></div>
-    <div id="studio-repertorio" class="panel" role="tabpanel" aria-label="Repertoire" tabindex="0">
-      <div class="find"><input type="search" id="cerca" placeholder="Search: sirsasana, triangle" aria-label="Search for an āsana" autocomplete="off" spellcheck="false"><select id="famiglia" aria-label="Family"></select></div>
-      <ul id="elenco" class="tiles"></ul>
-    </div>
-    <div id="studio-blocchi" class="panel" role="tabpanel" aria-label="Blocks" tabindex="0" hidden><h2>Blocks</h2><p>The selected block is added at the end of the sequence, with its repetitions. Every part can then be freely modified.</p><ul id="blocchi" class="cards"></ul></div>
-    <div id="studio-file" class="panel" role="tabpanel" aria-label="File" tabindex="0" hidden>
-      <h2>Your sequences</h2><p>The sequences are kept in this browser. The downloaded file makes it possible to keep a copy or to transfer it to another device.</p>
-      <div class="tools"><button type="button" id="nuova">New</button><button type="button" id="file-scarica">Download file</button><button type="button" id="file-apri">Open file</button><button type="button" id="link">Create link</button></div>
-      <p id="link-riga" hidden><label for="link-testo">Whoever opens this link receives a copy of the sequence</label><input id="link-testo" readonly></p>
-      <input type="file" id="file" accept=".json,application/json" hidden>
-      <ul id="mie" class="cards"></ul>
-      <h3>Data in the browser</h3><p>The command deletes all the sequences kept here.</p><button type="button" id="cancella">Delete all sequences</button>
-    </div>
-    <div id="studio-guida" class="panel guide" role="tabpanel" aria-label="Guide" tabindex="0" hidden>
-      <h2>Guide</h2>
-      <h3>Composing</h3><ul><li>Touching an āsana of the repertoire inserts it after the selected one or, when none is selected, at the end.</li><li>The order is changed by dragging the figures, also from one part to another. On a phone, press and hold before dragging.</li><li>Keyboard commands: Alt with the left or right arrow moves the selected figure, Delete removes it, Ctrl or ⌘ with Z undoes the last operation.</li></ul>
-      <h3>Times</h3><ul><li>A held posture is measured in breaths or in minutes. In a sun salutation each figure corresponds to an inhalation or an exhalation.</li><li>The option “Both sides” doubles the duration. The repetitions refer to the entire part.</li></ul>
-      <h3>Printing</h3><ul><li>In the Preview tab one selects format, figures per row and ink. The PDF coincides with the preview.</li><li>The score arranges the figures on a line that follows the breath: rising during inhalation, falling during exhalation, with one wave for each breath in held postures. In PDF it occupies an A3 sheet.</li><li>The LaTeX source requires the package <a href="../latex/vinyasa.sty" download>vinyasa.sty</a>.</li></ul>
-      <h3>Reading</h3><p>The Readings tab represents the sequence as score, energy, chain, derivation and graph.</p><h3>Checking</h3><p>The Balance tab shows the time assigned to each family and reports missing preparations, counterposes, sides or rests. The Āsana panel gives access to the study card of the selected posture.</p>
-    </div>
-  </section>
-  <section id="sequenza" class="area" aria-label="Sequence">
-    <div class="title-row"><input id="titolo" maxlength="120" aria-label="Title of the sequence" autocomplete="off"><output id="tempo"></output></div>
-    <div class="tools run-tools"><button type="button" id="pdf" class="primary">Create PDF</button><button type="button" id="scorri">Go through the figures</button><button type="button" id="parte">New part</button><button type="button" id="annulla">Undo</button><button type="button" id="ripeti">Redo</button></div>
-    <div id="tavolo" class="board"></div>
-    <div class="status-line"><span id="conto"></span><span id="salvato">Saved in the browser</span></div>
-  </section>
-  <section id="documento" class="area" aria-label="Document">
-    <div class="tabs"><div role="tablist" id="schede-documento" aria-label="Document">
-      <button type="button" role="tab" data-scheda="asana" aria-controls="pannello" aria-selected="true">Āsana</button>
-      <button type="button" role="tab" data-scheda="testi" aria-controls="pannello" aria-selected="false" tabindex="-1">Texts</button>
-      <button type="button" role="tab" data-scheda="partitura" aria-controls="pannello" aria-selected="false" tabindex="-1">Readings</button>
-      <button type="button" role="tab" data-scheda="equilibrio" aria-controls="pannello" aria-selected="false" tabindex="-1">Balance</button>
-      <button type="button" role="tab" data-scheda="anteprima" aria-controls="pannello" aria-selected="false" tabindex="-1">Preview</button>
-      <button type="button" role="tab" data-scheda="scorrimento" aria-controls="pannello" aria-selected="false" tabindex="-1">Playback</button>
-    </div><button type="button" id="largo" class="quiet">Widen</button></div>
-    <div id="pannello" class="panel" role="tabpanel" aria-label="Document" tabindex="0"></div>
-  </section>
-</main>
-<footer class="signature"><div><p><strong>Marzio De Corato</strong> · Licence <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en">CC BY-NC-SA 4.0</a></p><nav aria-label="Information about the site"><a href="#avvertenze">Disclaimer</a><a href="#crediti">Licence and credits</a></nav></div></footer>
-<footer class="signature slim"><a href="#crediti"><strong>Marzio De Corato</strong> · Licence CC BY-NC-SA 4.0</a><a href="#avvertenze">Disclaimer</a></footer>
-<nav class="areas-bar" aria-label="Parts of the composer"><button type="button" data-area="studio" aria-pressed="false">Repertoire</button><button type="button" data-area="sequenza" aria-pressed="true">Sequence</button><button type="button" data-area="documento" aria-pressed="false">Document</button></nav>
-<noscript><p class="notice">The site requires a browser with JavaScript enabled.</p></noscript>
+<div id="archivio" hidden>
+<nav id="menu" class="wrap" aria-label="Sections">
+<a href="#home">Contents</a>
+<a href="#lezione-storia">History</a>
+<a href="#lezione-nomi">Philology</a>
+<a href="#lezione-mitologia">Mythology</a>
+<a href="#lezione-filosofia">Philosophy</a>
+<a href="#repertorio">Lexicon</a>
+<a href="#forze">Theoretical biomechanics</a>
+<a href="#fonti">Sources</a>
+</nav>
+<main id="pagina" class="wrap" tabindex="-1"></main>
+<footer><div class="wrap">
+<p>© 2026 Marzio De Corato</p>
+<nav aria-label="Information about the site"><a href="#avvertenze">Editorial note</a><a href="#crediti">Licence and credits</a></nav>
+</div></footer>
+</div>
+<section id="avvertenze" hidden>
+<h1>Editorial note</h1>
+<p>This archive explores the history, language, myths and philosophies of India and yoga. We study Sanskrit names and trace their translations and links to stories across different sources and periods.</p>
+<p>The biomechanics section compares theoretical models with published research. The data provide no exercise instructions, safety thresholds, medical advice or individual guidance.</p>
+<p class="note">The site stores the theme and your acknowledgement with its date and version in your browser. It requires no account and uses no analytics. GitHub Pages provides hosting.</p>
+</section>
+<section id="crediti" hidden>
+<h1>Licence and credits</h1>
+<p>Vinyāsa Vidyā © 2026 Marzio De Corato</p>
+<p><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en">Creative Commons BY-NC-SA 4.0</a></p>
+<p>The colour palette draws on Ars Programmandi by Marzio De Corato and SistemiLab by Marzio De Corato and Danilo Bruschi. The typefaces retain their respective licences.</p>
+<p><a href="../NOTICE.md">Attributions and typefaces</a></p>
+<p><a href="https://github.com/marzione00/Vinyasa_Vidya">Source code</a></p>
+</section>
 </body>
 </html>

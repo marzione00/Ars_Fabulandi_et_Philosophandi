@@ -5,7 +5,6 @@ Usage: python3 caratteri.py folder-with-merged-ttf caratteri"""
 
 import sys
 import os
-from percorsi import DATI, scrivi_json
 from fontTools.ttLib import TTFont
 from fontTools.ttLib.tables._g_l_y_f import Glyph, GlyphComponent
 
@@ -36,7 +35,6 @@ BELOW = {
     'Ḥ': 'H',
 }
 ABOVE = {'ṅ': 'n', 'Ṅ': 'N'}
-metrics = {}
 for name, family, weight in JOBS:
     f = TTFont(f'{src}/{name}.ttf')
     cm = f.getBestCmap()
@@ -106,19 +104,8 @@ for name, family, weight in JOBS:
     slug = family.lower().replace(' ', '-') + f'-{weight}'
     f.save(f'{out}/{slug}.ttf')
     f = TTFont(f'{out}/{slug}.ttf')
-    order = {n: i for i, n in enumerate(f.getGlyphOrder())}
     cm = f.getBestCmap()
-    metrics[slug] = dict(
-        name=ps,
-        asc=f['hhea'].ascent,
-        desc=f['hhea'].descent,
-        bbox=[f['head'].xMin, f['head'].yMin, f['head'].xMax, f['head'].yMax],
-        cap=getattr(f['OS/2'], 'sCapHeight', 700),
-        n=len(order),
-        glyphs={str(c): [order[g], f['hmtx'][g][0]] for c, g in sorted(cm.items())},
-    )
     f.flavor = 'woff2'
     f.save(f'{out}/{slug}.woff2')
     missing = [c for c in 'āīūṛṣṭḍṇṅñśṃḥĀĪŪṚṢṬḌṆÑŚṂḤ’·–×àèéìòù«»' if ord(c) not in cm]
     print(slug, len(cm), os.path.getsize(f'{out}/{slug}.woff2'), 'missing', missing)
-scrivi_json(DATI / 'metriche.json', metrics)

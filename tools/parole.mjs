@@ -46,7 +46,7 @@ export function dimenticate(file) {
   return trovate;
 }
 
-/** The keys of each dictionary: «sito», «repertorio» and one for each idea. */
+/** The keys of each dictionary: «sito», «repertorio». */
 export async function raccogli() {
   // An English page without words: every text asked for is noted as missing.
   Object.assign(globalThis, {
@@ -63,20 +63,13 @@ export async function raccogli() {
   const moduli = readdirSync(new URL('js/', RADICE), {recursive: true})
     .filter(f => f.endsWith('.mjs'))
     .sort();
-  const sito = new Set(moduli.filter(f => !/^idee\/\w+\//.test(f)).flatMap(f => scritte(`js/${f}`)));
+  const sito = new Set(moduli.flatMap(f => scritte(`js/${f}`)));
   for (const f of moduli.filter(x => x.startsWith('contenuti/'))) await carica(f.slice(0, -4));
-  const {CONTATE, movimenti} = await carica('contenuti/vinyasa');
-  CONTATE.forEach(movimenti);
-  const {IDEE} = await carica('idee/indice');
   const {installa} = await carica('nucleo/repertorio');
   chieste().forEach(k => sito.add(k));
-  const [repertorio, glifi, schede] = ['repertorio', 'glifi', 'schede'].map(n => JSON.parse(leggi(`dati/${n}.json`)));
-  installa({repertorio, glifi, schede});
+  const [repertorio, schede] = ['repertorio', 'schede'].map(n => JSON.parse(leggi(`dati/${n}.json`)));
+  installa({repertorio, schede});
   const gruppi = {sito, repertorio: new Set(chieste())};
-  for (const {id, campo} of IDEE) {
-    await carica(`idee/${campo}/${id}`);
-    gruppi[`idee/${id}`] = new Set([...scritte(`js/idee/${campo}/${id}.mjs`), ...chieste()]);
-  }
   for (const [nome, chiavi] of Object.entries(gruppi)) {
     if (nome !== 'sito') for (const k of chiavi) if (sito.has(k)) chiavi.delete(k);
   }

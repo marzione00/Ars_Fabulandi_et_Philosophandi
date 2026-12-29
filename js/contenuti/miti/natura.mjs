@@ -15,7 +15,7 @@ export const NATURA = [
       ['Vālmīki', 'veggente, autore del poema'],
       ['Brahmā', 'dio creatore'],
     ],
-    nome: 'Il nome è fra i più antichi. Il commento agli Yogasūtra, fra il IV e il V secolo, menziona la seduta del krauñca, che il Vivaraṇa, nell’VIII, invita a intendere per somiglianza con l’uccello, senza descriverla. La Haṭharatnāvalī, nel XVII, lo comprende fra le ottantaquattro posizioni; la Haṭhābhyāsapaddhati, nel XVIII, e lo Śrītattvanidhi, nel XIX, chiamano invece Krauñcāsana la salita lungo due corde con un peso trattenuto fra i denti, e la forma attuale è documentata nel Novecento. Krauñca è inoltre il monte che Skanda spacca con le proprie frecce, cosicché il termine rinvia a più di un’immagine.',
+    nome: 'La vicinanza fra śoka, «dolore», e śloka, «strofa», spiega la nascita della poesia all’interno del racconto. Il commento agli Yogasūtra menziona il krauñca in un altro contesto. I due passi illustrano la fortuna del nome dell’uccello.',
     fonti: [
       [
         'Rāmāyaṇa, I, canto 2, traduzione di R. T. H. Griffith, Project Gutenberg',
@@ -44,7 +44,7 @@ export const NATURA = [
       ['Nala', 'costruttore del ponte'],
       ['Viśvakarman', 'artefice divino, padre di Nala'],
     ],
-    nome: 'Il poema stesso chiama l’impresa setubandhana, e Setubandha, «costruzione del ponte», è il titolo con il quale è noto un poema pracrito del V secolo sul medesimo argomento, attribuito a Pravarasena. Il termine conserva tuttavia il significato comune, sufficiente a descrivere l’arco del corpo sorretto alle due estremità. Lo Śrītattvanidhi, nel XIX secolo, raffigura la forma che segue la candela con il nome di Kāmapīṭhāsana, mentre Setu Bandhāsana figura nella tavola che Krishnamacharya pubblica a Mysore nel 1941.',
+    nome: 'Setubandhana indica la costruzione del ponte nell’epica. Setubandha è anche il titolo di un poema pracrito attribuito a Pravarasena. Lo Śrītattvanidhi offre un confronto sotto il nome Kāmapīṭhāsana, distinto dalle denominazioni moderne.',
     fonti: [
       [
         'Rāmāyaṇa, VI, canto 22, traduzione di R. T. H. Griffith, 1870–1874',
@@ -74,7 +74,7 @@ export const NATURA = [
     personaggi: [['Manu', 'progenitore degli uomini']],
     versioni:
       'L’identità del pesce varia con l’epoca dei testi. Nello Śatapathabrāhmaṇa, che conserva la redazione più antica, l’animale tace il proprio nome; nel Mahābhārata si rivela come Brahmā, e nel Bhāgavatapurāṇa è una discesa di Viṣṇu, secondo la versione divenuta consueta, che ne fa il primo degli avatāra.',
-    nome: 'Nel XVIII secolo il nome designa due forme lontane fra loro: la Gheraṇḍasaṃhitā descrive una posizione supina con le gambe nel loto e il capo cinto dai gomiti, mentre la Haṭhābhyāsapaddhati prescrive un sollevamento ripetuto del corpo prono. Il riferimento all’animale è sufficiente a spiegarlo, e la dedica all’avatāra, frequente nell’insegnamento odierno, manca nei trattati. Matsya Krīḍāsana, «il gioco del pesce», è una forma di riposo assente dagli elenchi consultati.',
+    nome: 'Nel XVIII secolo la Gheraṇḍasaṃhitā e la Haṭhābhyāsapaddhati impiegano Matsyāsana con significati diversi. Matsya è il pesce. Il diluvio è una delle storie che la letteratura indiana associa a questo animale.',
     fonti: [
       ['Mahābhārata, III, sezione 186, traduzione di K. M. Ganguli', 'https://sacred-texts.com/hin/m03/m03186.htm'],
       [
@@ -111,7 +111,7 @@ export const NATURA = [
     ],
     versioni:
       'Nel Mahābhārata la tartaruga è un essere distinto dagli dèi maggiori, mentre il Viṣṇupurāṇa e il Bhāgavatapurāṇa vi riconoscono Viṣṇu stesso. Il secondo racconta che il monte, privo di un appoggio, era già sprofondato, e che al dio la rotazione della roccia sul dorso parve un gradevole sfregamento.',
-    nome: 'Il nome è antico e designa dapprima una seduta con i talloni incrociati sotto il corpo e il busto eretto, descritta dalla Vasiṣṭhasaṃhitā, nel XIII secolo, e dalla Gheraṇḍasaṃhitā, nel XVIII. La flessione con le braccia sotto le gambe, che ricorda l’animale ritratto nel guscio, è documentata nel Novecento, e B. K. S. Iyengar la dedica all’avatāra. L’immagine ha tuttavia un precedente illustre, poiché la Bhagavadgītā paragona il raccoglimento dei sensi alla tartaruga che ritrae le membra.',
+    nome: 'La Vasiṣṭhasaṃhitā e la Gheraṇḍasaṃhitā conoscono il nome Kūrmāsana. La tartaruga è anche una metafora del raccoglimento nella Bhagavadgītā 2.58. L’immagine filosofica e l’episodio cosmologico hanno funzioni diverse.',
     fonti: [
       ['Mahābhārata, I, sezione 18, traduzione di K. M. Ganguli', 'https://sacred-texts.com/hin/m01/m01019.htm'],
       [
@@ -145,7 +145,7 @@ export const NATURA = [
       ['Indra', 're degli dèi'],
       ['Vṛtra', 'avversario degli dèi'],
     ],
-    nome: 'Il termine designa tanto la folgore quanto il diamante, e nella fonte più antica fra quelle consultate, lo Yogaśāstra di Hemacandra, fra l’XI e il XII secolo, il legame fra il nome e la forma è esplicito: a gambe incrociate nel loto, le braccia passano dietro la schiena, disposte in croce al modo di un vajra, e le mani afferrano gli alluci, figura oggi detta Baddha Padmāsana. La Haṭhapradīpikā, nel XV secolo, riferisce che alcuni maestri chiamano Vajrāsana la posizione Siddhāsana, mentre la Gheraṇḍasaṃhitā, nel XVIII, prescrive di rendere le gambe simili a un vajra, con i piedi ai lati del bacino, indicazione compatibile tanto con la seduta sui talloni, alla quale il nome è oggi riservato, quanto con quella fra i talloni, detta Vīrāsana. Il veggente, con il nome di Dadhīci, compare anche nel racconto di Vīrabhadra, nel quale ammonisce Dakṣa.',
+    nome: 'Vajra può significare «folgore» o «diamante». Il racconto delle ossa di Dadhīci riguarda la folgore di Indra. Gli usi di Vajrāsana in Hemacandra e nelle fonti successive mostrano quanto possa variare il referente di uno stesso nome.',
     fonti: [
       ['Mahābhārata, III, sezione 100, traduzione di K. M. Ganguli', 'https://sacred-texts.com/hin/m03/m03100.htm'],
       ['Mahābhārata, III, sezione 101, la morte di Vṛtra', 'https://sacred-texts.com/hin/m03/m03101.htm'],
@@ -179,7 +179,7 @@ export const NATURA = [
       ['Dakṣa', 'padre delle ventisette spose'],
       ['Rohiṇī', 'la sposa prediletta'],
     ],
-    nome: 'Il nome descrive una figura, la mezza luna, e il racconto riguarda l’astro. Una «mezza luna», ardhacandra, priva di descrizione, figura già fra le otto sedute raccomandate per la meditazione dalla Niśvāsatattvasaṃhitā, forse il più antico dei tantra conservati, del V o del VI secolo. Le fonti successive attribuiscono il nome a posizioni diverse: lo Śrītattvanidhi, nel XIX secolo, a quella oggi detta Vṛkṣāsana, la scuola di Sivananda all’affondo Āñjaneyāsana, e Light on Yoga, nel 1966, all’equilibrio laterale qui raffigurato, dal quale deriva la variante in torsione.',
+    nome: 'Ardhacandra significa «mezza luna». La Niśvāsatattvasaṃhitā ne conserva il nome senza una descrizione. Il racconto di Candra riguarda l’alternarsi delle fasi lunari e la genealogia delle costellazioni.',
     fonti: [
       ['Mahābhārata, IX, sezione 35, traduzione di K. M. Ganguli', 'https://sacred-texts.com/hin/m09/m09035.htm'],
       ['Voce «Ardha Chandrasana», Wikipedia', 'https://en.wikipedia.org/wiki/Ardha_Chandrasana'],
@@ -203,7 +203,7 @@ export const NATURA = [
       ['Garuḍa', 're degli uccelli'],
       ['Viṣṇu', 'il dio servito da Garuḍa'],
     ],
-    nome: 'Nel medesimo passo l’oceano cita un proverbio, secondo il quale la ṭiṭṭibha riposa con le zampe levate, per timore che il cielo precipiti. L’immagine si accorda con la forma, nella quale le gambe si protendono lontano dal suolo, e offre un riscontro testuale che manca alla resa «lucciola», diffusa dai manuali moderni. Manca tuttavia una fonte che colleghi il proverbio alla posizione, descritta già nel XVIII secolo dalla Haṭhābhyāsapaddhati, e poi dallo Śrītattvanidhi, con il nome di Mālāsana.',
+    nome: 'La ṭiṭṭibha è protagonista di una favola e di un proverbio. Nella storia del lessico dello yoga, la Haṭhābhyāsapaddhati offre un confronto sotto il nome Mālāsana. Il rapporto con la favola rimane un’associazione letteraria.',
     fonti: [
       [
         'Pañcatantra, I, la coppia di ṭiṭṭibha, testo sanscrito, GRETIL',

@@ -6,7 +6,6 @@ RADICE = Path(__file__).resolve().parent.parent
 STRUMENTI = RADICE / 'tools'
 DATI = RADICE / 'dati'
 IMMAGINI = RADICE / 'immagini'
-LATEX = RADICE / 'latex'
 
 
 def scrivi_json(percorso, dati):

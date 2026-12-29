@@ -1,7 +1,7 @@
 {
   "name": "vinyasa-vidya",
   "version": "1.0.0",
-  "description": "Sito statico per comporre e studiare sequenze di āsana. Nessuna dipendenza in produzione: questi strumenti servono a chi sviluppa.",
+  "description": "Archivio bilingue di filologia, storia, mitologia, filosofia indiana e biomeccanica teorica.",
   "private": true,
   "type": "module",
   "license": "CC-BY-NC-SA-4.0",
@@ -13,7 +13,7 @@
     "avvia": "python3 -m http.server 8000",
     "formatta": "prettier --write . && eslint --fix .",
     "pagine": "python3 tools/pagine.py",
-    "controlla": "prettier --check . && eslint . && tsc -p jsconfig.json && python3 tools/pagine.py --verifica && python3 tools/testi.py --verifica",
+    "controlla": "prettier --check . && eslint . && tsc -p jsconfig.json && python3 tools/pagine.py --verifica && python3 tools/testi.py --verifica && node tools/parole.mjs",
     "test": "node --test \"tests/unita/*.test.mjs\"",
     "test:browser": "python3 -m pytest tests/browser",
     "tutto": "npm run controlla && npm run controlla:python && npm test && npm run test:browser",

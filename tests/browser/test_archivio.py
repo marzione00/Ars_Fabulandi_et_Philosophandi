@@ -1,0 +1,134 @@
+import json
+import subprocess
+import sys
+from pathlib import Path
+import pytest
+from playwright.sync_api import expect
+
+ROOT = Path(__file__).resolve().parents[2]
+
+
+@pytest.mark.parametrize('lang', ['', 'en/'])
+def test_soglia(nuova_visita, lang):
+    v = nuova_visita(accettate=False)
+    p = v.p
+    p.add_init_script("Object.defineProperty(window,'localStorage',{get(){throw Error('disabled')}})")
+    p.goto(v.sito + lang + '#sequenza=legacy')
+    expect(p.locator('#testo-avvertenze p').first).to_be_visible()
+    assert p.url.endswith('#home')
+    assert not p.evaluate("performance.getEntriesByType('resource').some(r=>r.name.includes('/dati/'))")
+    submit = p.locator('#modulo-soglia button')
+    expect(submit).to_be_disabled()
+    p.get_by_role('checkbox').check()
+    submit.click()
+    expect(p.locator('main h1')).to_be_focused()
+    expect(p.locator('#soglia')).to_be_hidden()
+    p.locator('#theme').click()
+    expect(p.locator('html')).to_have_attribute('data-theme', 'chiaro')
+
+
+def test_indirizzi_e_lingua(visita):
+    p = visita.vai('compositore')
+    assert p.url.endswith('#home')
+    p.locator('a[href="#repertorio"]').first.click()
+    p.get_by_role('searchbox').fill('garudasana')
+    expect(p.locator('.gallery li')).to_have_count(1)
+    p.locator('.gallery a').click()
+    expect(p.locator('main h1')).to_be_focused()
+    p.locator('#lingua').click()
+    expect(p.locator('main h1')).to_have_text('Garuḍāsana')
+    assert p.url.endswith('/en/#asana-garudasana')
+    expect(p.locator('main')).to_contain_text('History of the name')
+    p.locator('main button').click()
+    expect(p.locator('#mito')).to_be_focused()
+    p.evaluate("document.getElementById('salta').focus()")
+    p.keyboard.press('Enter')
+    expect(p.locator('main')).to_be_focused()
+    assert p.url.endswith('#asana-garudasana')
+
+
+def test_filtri(visita):
+    p = visita.vai('repertorio')
+    rows = p.locator('.gallery li')
+    expect(rows).to_have_count(222)
+    p.locator('select').first.select_option('miti')
+    expect(rows).to_have_count(54)
+    p.locator('select').first.select_option('forze')
+    expect(rows).to_have_count(30)
+    p.get_by_role('searchbox').fill('<img src=x>')
+    expect(rows).to_have_count(0)
+    expect(p.locator('main img')).to_have_count(0)
+
+
+@pytest.mark.parametrize(('lang', 'width'), [('', 320), ('en/', 320), ('', 1280), ('en/', 1280)])
+def test_tutte_le_pagine(nuova_visita, lang, width):
+    v = nuova_visita(viewport={'width': width, 'height': 810})
+    p = v.p
+    p.goto(v.sito + lang)
+    p.wait_for_selector('body[data-pronto]')
+    p.evaluate('document.fonts.ready')
+    ids = [
+        'home',
+        'lezione-mitologia',
+        'lezione-filosofia',
+        'lezione-cronologia',
+        'lezione-nomi',
+        'lezione-storia',
+        'lezione-nomi-antichi',
+        'repertorio',
+        'fonti',
+        'forze',
+        'crediti',
+        'avvertenze',
+    ]
+    ids += ['asana-' + a['k'] for a in json.loads((ROOT / 'dati/repertorio.json').read_text(encoding='utf8'))['asana']]
+    errors = p.evaluate(
+        r"""async ids=>{
+    const errors=[];
+    for(const id of ids){
+       if(location.hash!=='#'+id)await new Promise(r=>{addEventListener('hashchange',r,{once:true});location.hash=id});
+       const q=document.querySelector('main');
+       q.querySelectorAll('details').forEach(e=>e.open=true);
+       if(document.body.dataset.pronto!==id||!document.getElementById('guasto').hidden||document.documentElement.scrollWidth>innerWidth||!q.innerText||/undefined|\[object Object\]/.test(q.innerText))errors.push(id);
+       if(q.querySelector('canvas,video,iframe,[download],input:not([type=search]),svg path'))errors.push(id);
+       for(const a of q.querySelectorAll('a[href^="#"]')) if(!ids.includes(a.hash.slice(1)))errors.push(a.hash);
+    }
+    return errors}""",
+        ids,
+    )
+    assert not errors
+
+
+def test_forze_non_disponibili(visita):
+    p = visita.p
+    p.route('**/forze.json', lambda r: r.fulfill(status=200, body='{}', content_type='application/json'))
+    visita.vai('asana-sirsasana')
+    expect(p.locator('main')).to_contain_text('Dati numerici non disponibili')
+    p.locator('#menu a[href="#lezione-filosofia"]').click()
+    expect(p.locator('main')).to_contain_text('Patañjali')
+
+
+def test_dizionario_e_recupero(visita):
+    p = visita.p
+    p.route('**/sito.json', lambda r: r.fulfill(status=200, body='{', content_type='application/json'), times=1)
+    p.goto(visita.sito + 'en/')
+    expect(p.locator('#riprova')).to_be_visible()
+    p.locator('#riprova').click()
+    expect(p.locator('main h1')).to_be_visible()
+
+
+def test_pubblicazione(tmp_path):
+    out = tmp_path / 'site'
+    old = out / 'v' / 'obsolete'
+    old.mkdir(parents=True)
+    (old / 'old.txt').write_text('legacy')
+    (out / 'index.html').write_text('legacy')
+    version = subprocess.check_output([sys.executable, str(ROOT / 'tools/pubblica.py'), str(out)], text=True).strip()
+    assert list((out / 'v').iterdir()) == [out / version]
+    assets = out / version
+    assert {x.name for x in (assets / 'dati').iterdir()} == {'forze.json', 'repertorio.json', 'schede.json'}
+    assert not (out / 'latex').exists()
+    for path in ('js/compositore', 'js/idee', 'js/stampa', 'lingue/en/idee'):
+        assert not any((assets / path).glob('**/*.*'))
+    for lang in ('', 'en'):
+        assert version + '/js/avvio.mjs' in (out / lang / 'index.html').read_text(encoding='utf8')

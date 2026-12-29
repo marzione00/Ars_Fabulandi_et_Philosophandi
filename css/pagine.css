@@ -1,467 +1,254 @@
-/* Entry page, repertoire and credits. Derived from assets/entry.css of Ars Programmandi. */
-.page {
-  max-width: 1240px;
-  margin: 0 auto;
-  padding: clamp(24px, 4vw, 44px) clamp(14px, 3vw, 24px) 48px;
+#pagina {
+  padding: clamp(1.7rem, 5vw, 4rem) 0 5rem;
+  min-height: 70vh;
 }
-.opening {
-  display: grid;
-  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-  gap: 14px 40px;
-  align-items: end;
+body:not([data-pronto='home'], [data-pronto='repertorio']) #pagina {
+  max-width: 840px;
 }
-.opening h1 {
-  font-size: clamp(2.5rem, 5.4vw, 4.1rem);
-  line-height: 1.04;
-  font-weight: 700;
+.k,
+.readings small {
+  font: 600 0.85rem/1.45 var(--mono);
+  letter-spacing: 0.13em;
   text-transform: uppercase;
-  letter-spacing: 0.01em;
-}
-.opening h1 em {
-  display: block;
-  font-style: normal;
   color: var(--gold);
-  text-shadow: 0 0 34px var(--glow);
-}
-.ask {
-  margin-top: 14px;
-  padding-left: 14px;
-  border-left: 3px solid var(--cyan);
-  font-size: 1.2rem;
-  color: var(--ink);
+  margin: 0 0 1rem;
 }
 .lead {
+  font-size: clamp(1.18rem, 2.1vw, 1.42rem);
   color: var(--soft);
-  font-size: 1.1rem;
+  line-height: 1.5;
+  max-width: 58ch;
 }
-.again {
-  margin-top: 22px;
-}
-.again .button {
-  min-height: 48px;
-  padding: 0 22px;
-}
-.choices {
-  list-style: none;
-  padding: 0;
-  margin-top: 28px;
+.intro {
   display: grid;
-  gap: 12px;
-}
-.choices li {
-  position: relative;
-  display: grid;
-  grid-template-columns: 96px minmax(0, 5fr) minmax(0, 8fr);
-  gap: 8px 26px;
+  grid-template-columns: 1fr 30%;
+  gap: 6%;
   align-items: center;
-  padding: 18px 22px;
-  background: var(--surface);
-  border: 1px solid var(--line-2);
 }
-.choices li:hover,
-.choices li:focus-within {
-  border-color: var(--gold);
-  box-shadow: 0 0 22px var(--glow);
-  background:
-    linear-gradient(135deg, var(--gold) 8px, transparent 8px) 0 0 / 16px 16px no-repeat,
-    var(--raised);
+.intro h1 {
+  font-size: clamp(2.4rem, 7.3vw, 5.6rem);
+  letter-spacing: -0.035em;
 }
-.stand {
-  width: 96px;
-  height: 96px;
+.rosette {
+  width: 100%;
+  color: var(--gold);
+  background: radial-gradient(circle, var(--gold-bg), transparent 68%);
 }
-.stand svg {
-  width: 78px;
-  height: 84px;
-  color: #f2bd59;
+.numbers {
+  margin-top: 2rem;
+  padding-block: 1.15rem;
+  border-block: 1px solid var(--line-2);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
 }
-.choices h2 {
-  font-size: 1.6rem;
-}
-.choices h2 a {
-  color: var(--bright);
-  text-decoration: none;
-}
-.choices h2 a::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-}
-.choices h2 a:focus-visible {
-  outline: none;
-}
-.choices li:has(a:focus-visible) {
-  outline: 2px solid var(--gold-2);
-  outline-offset: 3px;
-}
-.choices p {
-  color: var(--soft);
-  max-width: 54ch;
-}
-.choices .use {
-  color: var(--ink);
-  font-weight: 600;
-}
-.strip {
+.numbers a {
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 2px;
-  padding: 10px 12px;
-  min-height: 76px;
-  align-content: center;
-  color: var(--soft);
-  background: var(--deep) linear-gradient(var(--grid) 1px, transparent 1px) 0 0 / 28px 28px;
-  background-image:
-    linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
-  border: 1px solid var(--line);
-}
-.strip svg {
-  width: 48px;
-  height: 55px;
-}
-.strip .more {
-  align-self: center;
-  margin-left: 8px;
-  font: 500 0.8rem var(--mono);
-  color: var(--gold);
-}
-.machine-path {
-  position: relative;
-  display: grid;
-  grid-template-columns: 96px minmax(0, 1fr);
-  gap: 8px 26px;
+  column-gap: 1rem;
   align-items: center;
-  margin-top: 28px;
-  padding: 18px 22px;
-  border: 1px solid var(--line-2);
-  border-left: 3px solid var(--cyan);
+  text-decoration: none;
+  line-height: 1.3;
+}
+.numbers strong {
+  font: 600 2.45rem var(--title);
+  color: var(--bright);
+}
+.readings,
+.gallery,
+.shifts,
+.filters {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+}
+.readings a,
+.gallery li,
+.shifts li {
+  margin: 0;
+  padding: 1.25rem;
   background: var(--surface);
+  border: 1px solid var(--line);
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.4rem;
+  line-height: 1.45;
 }
-.machine-path h2 {
-  font-size: 1.45rem;
+.readings a:hover,
+.gallery li:hover {
+  border-color: var(--edge);
+  background: var(--raised);
 }
-.machine-path p {
-  margin-top: 4px;
-  max-width: 84ch;
+.readings strong {
+  font: 600 1.4rem var(--title);
+}
+.readings span,
+.source,
+.form span {
   color: var(--soft);
-}
-.note {
-  max-width: 80ch;
-  margin-top: 18px;
-  font-size: 0.92rem;
-  color: var(--muted);
-}
-/* The background is drawn by background.js on wide screens; the veil keeps the text legible. */
-#sfondo,
-#sfondo-velo {
-  position: fixed;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  z-index: -1;
-  pointer-events: none;
-}
-#sfondo-velo {
-  background: linear-gradient(
-    90deg,
-    rgb(12 11 9 / 0) 0,
-    rgb(12 11 9 / 0.78) 22%,
-    rgb(12 11 9 / 0.78) 78%,
-    rgb(12 11 9 / 0) 100%
-  );
-}
-:root[data-theme='chiaro'] #sfondo,
-:root[data-theme='chiaro'] #sfondo-velo,
-body[data-vista='componi'] #sfondo,
-body[data-vista='componi'] #sfondo-velo {
-  display: none;
-}
-/* Repertoire */
-.page > h1 {
-  font-size: clamp(2rem, 5vw, 2.9rem);
-}
-.page > h1 + p {
-  margin-top: 8px;
-  max-width: 74ch;
-  color: var(--soft);
-}
-.family {
-  margin-top: 34px;
-}
-.family h2 {
-  font-size: 1.45rem;
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--line-2);
-}
-.family h2 small {
-  font: 500 0.8rem var(--mono);
-  color: var(--gold);
-  margin-left: 10px;
+  font-size: 1rem;
 }
 .gallery {
-  list-style: none;
-  padding: 0;
-  margin-top: 14px;
-  display: grid;
-  gap: 10px;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 235px), 1fr));
+  gap: 0.7rem;
 }
-.gallery li {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  justify-items: center;
-  align-content: start;
-  gap: 4px;
-  padding: 12px 8px;
-  text-align: center;
-  background: var(--surface);
-  border: 1px solid var(--line);
+.gallery a {
+  font-weight: 600;
 }
-.gallery li:hover {
-  border-color: var(--gold);
+.filters {
+  margin: 2rem 0;
+  font-size: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
 }
-.gallery svg {
-  width: 110px;
-  height: 126px;
-  color: var(--gold);
-}
-.gallery strong,
-.gallery span {
-  max-width: 100%;
-  overflow-wrap: break-word;
-}
-.gallery strong {
-  font: 600 1rem/1.25 var(--title);
-  color: var(--bright);
-}
-.gallery span {
-  font-size: 0.85rem;
-  line-height: 1.35;
-  color: var(--muted);
-}
-/* The chronology of the asanas */
-.chronology {
-  margin: 22px 0;
-  max-width: 640px;
-}
-.chronology > svg {
+.filters input,
+.filters select {
   display: block;
+  margin-top: 0.35rem;
   width: 100%;
-  height: auto;
 }
-.chronology figcaption {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px 20px;
-  margin-top: 10px;
-  color: var(--soft);
+.turn {
+  margin-top: 3rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+  justify-content: space-between;
 }
-.chronology figcaption svg {
-  width: 0.75em;
-  height: 0.75em;
-  margin-right: 0.5em;
+.sources {
+  font-size: 0.98rem;
+  line-height: 1.5;
 }
-.periods h3 {
-  margin: 28px 0 10px;
-  color: var(--gold);
+.works dt {
+  font-size: 1.2rem;
+  margin-top: 1.3rem;
+  font-weight: 600;
 }
-.periods details {
+.works dd {
+  margin: 0;
+  border-bottom: 1px solid var(--line);
+}
+.facts {
+  display: grid;
+  grid-template-columns: minmax(5rem, 29%) 1fr;
   border-top: 1px solid var(--line);
 }
-.periods summary {
-  padding: 12px 0;
-  cursor: pointer;
+.facts > * {
+  padding: 0.65rem 0.45rem;
+  border-bottom: 1px solid var(--line);
+  margin: 0;
 }
-.periods summary strong {
-  color: var(--bright);
+.facts dt {
+  color: var(--gold-2);
+  font-weight: 600;
 }
-.periods summary span {
-  margin-left: 0.8em;
-  color: var(--soft);
+.note {
+  border-left: 2px solid var(--edge);
+  padding: 0.25em 0 0.25em 1rem;
 }
-.periods summary small {
+details {
+  border-top: 1px solid var(--line);
+}
+summary {
+  padding: 0.9rem 0;
+  color: var(--gold-2);
+}
+summary span,
+.grade {
+  font-size: 0.93rem;
+  margin-left: 0.7em;
+  color: var(--cyan);
+}
+summary small,
+q,
+.form > * {
   display: block;
-  color: var(--muted);
 }
-.periods .gallery {
-  margin: 0 0 18px;
+summary small {
+  margin-top: 0.4rem;
 }
-.periods .gallery li > .grade {
-  margin: 0 6px 8px;
-  text-align: center;
+.chronology {
+  margin: 2rem auto;
+  max-width: 620px;
 }
-/* The ancient names and the forms of today */
-.gallery.names li {
-  padding-bottom: 14px;
-}
-.names a {
-  display: grid;
-  justify-items: center;
-  gap: 4px;
-  max-width: 100%;
-  text-decoration: none;
-}
-.names q {
-  font-size: 0.9rem;
-  line-height: 1.35;
-  color: var(--soft);
-}
-.source {
-  font-size: 0.85rem;
-  color: var(--muted);
-}
-.source .grade {
+.chronology > svg {
+  width: 100%;
   display: block;
-  width: max-content;
-  margin: 5px auto 0;
-  padding: 0 6px;
-  font-size: 0.72rem;
 }
-.shifts {
-  list-style: none;
-  padding: 0;
-  margin-top: 14px;
-  display: grid;
-  gap: 10px;
-  grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+figcaption {
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem 1rem;
+  flex-wrap: wrap;
+  color: var(--soft);
+  font-size: 0.95rem;
 }
-.shifts li {
-  padding: 14px 12px;
-  background: var(--surface);
-  border: 1px solid var(--line);
+figcaption svg {
+  width: 1em;
+  margin-right: 0.45em;
+  vertical-align: middle;
+}
+.graph figcaption svg {
+  width: 2em;
 }
 .shifts h3 {
-  margin: 0 0 8px;
-  text-align: center;
+  margin: 0.25rem 0;
 }
 .forms {
   display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  gap: 8px;
-}
-.form {
-  flex: 0 1 112px;
-  min-width: 0;
-  display: grid;
-  justify-items: center;
-  gap: 3px;
-  text-align: center;
-  font-size: 0.85rem;
-  line-height: 1.35;
-  overflow-wrap: anywhere;
+  flex-wrap: wrap;
+  gap: 0.65rem;
 }
 .form .k {
-  font: 500 0.75rem var(--mono);
-  color: var(--soft);
+  font-size: 0.8rem;
+  margin: 0;
 }
-.form svg {
-  display: block;
-  width: 84px;
-  height: 96px;
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1.6rem 0;
+  text-align: left;
+  table-layout: fixed;
+  font-size: 1rem;
+}
+td,
+th {
+  border-bottom: 1px solid var(--line);
+  padding: 0.65rem;
+  vertical-align: top;
+}
+th {
+  background: var(--raised);
   color: var(--gold);
 }
-.forms .arrow {
-  margin-top: 78px;
-  color: var(--cyan);
-  font-size: 1.3rem;
-}
-.graph figcaption svg {
-  width: 1.8em;
-}
-/* Credits */
-.credits {
-  max-width: 900px;
-}
-.credits h2 {
-  margin: 30px 0 8px;
-  font-size: 1.45rem;
-}
-.credits p {
-  max-width: 74ch;
-}
-.credits p + p {
-  margin-top: 12px;
-}
-.credits .licence {
-  margin-top: 22px;
-  padding: 18px 22px;
-  border: 1px solid var(--gold);
-  background:
-    linear-gradient(135deg, var(--gold) 8px, transparent 8px) 0 0 / 16px 16px no-repeat,
-    var(--raised);
-}
-.licence strong {
-  font: 600 1.25rem var(--title);
-  color: var(--bright);
-}
-@media (max-width: 899.98px), print {
-  #sfondo,
-  #sfondo-velo {
+@media (max-width: 650px) {
+  .intro {
+    display: block;
+  }
+  .rosette {
     display: none;
   }
-}
-@media (max-width: 760px) {
-  .opening {
-    grid-template-columns: minmax(0, 1fr);
+  .numbers {
+    gap: 0.6rem;
+    align-items: start;
   }
-  .lead {
+  .numbers a {
+    display: block;
+    font-size: 0.95rem;
+  }
+  .numbers strong {
+    display: block;
+    font-size: 1.75rem;
+  }
+  table {
+    font-size: 0.93rem;
+  }
+  td,
+  th {
+    padding: 0.45rem 0.25rem;
+  }
+  .facts {
+    grid-template-columns: minmax(5rem, 35%) 1fr;
     font-size: 1rem;
-  }
-  .choices li {
-    grid-template-columns: 56px minmax(0, 1fr);
-    gap: 6px 14px;
-    padding: 12px 14px;
-  }
-  .stand {
-    width: 56px;
-    height: 56px;
-  }
-  .stand svg {
-    width: 46px;
-    height: 50px;
-  }
-  .choices h2 {
-    font-size: 1.3rem;
-  }
-  .choices p,
-  .machine-path p {
-    font-size: 0.94rem;
-    line-height: 1.45;
-  }
-  .choices .strip {
-    grid-column: 1 / -1;
-    padding: 6px 8px;
-    min-height: 0;
-  }
-  .strip svg {
-    width: 38px;
-    height: 44px;
-  }
-  .machine-path {
-    grid-template-columns: 56px minmax(0, 1fr);
-    gap: 6px 14px;
-    padding: 12px 14px;
-  }
-  .machine-path h2 {
-    font-size: 1.2rem;
-  }
-  .gallery {
-    grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
-    gap: 6px;
-  }
-  .gallery svg {
-    width: 78px;
-    height: 90px;
-  }
-  .gallery strong {
-    font-size: 0.82rem;
-  }
-  .gallery span {
-    font-size: 0.78rem;
-  }
-  .gallery li {
-    padding: 6px 4px 8px;
   }
 }

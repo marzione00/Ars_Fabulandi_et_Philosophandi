@@ -12,7 +12,7 @@ const moduli = readdirSync(join(RADICE, 'js'), {recursive: true})
 const importa = new Map(
   moduli.map(f => {
     const testo = readFileSync(join(RADICE, f), 'utf8');
-    const nomi = [...testo.matchAll(/^(?:import|export)[^'\n]*(?:\n[^'\n]*)*? from '(\.[^']+)'/gm)].map(m => m[1]);
+    const nomi = [...testo.matchAll(/(?:from |import\()'(\.[^']+)'/g)].map(m => m[1]).filter(x => x.endsWith('.mjs'));
     return [f, nomi.map(n => relative(RADICE, join(RADICE, dirname(f), n)))];
   }),
 );
@@ -22,12 +22,8 @@ const strato = f => f.split('/')[1];
 const PERMESSI = {
   nucleo: [],
   contenuti: ['nucleo'],
-  stampa: ['nucleo', 'interfaccia'],
-  interfaccia: ['nucleo', 'contenuti', 'stampa'],
-  letture: ['nucleo', 'interfaccia', 'stampa'],
-  idee: ['nucleo', 'contenuti', 'interfaccia', 'letture'],
-  compositore: ['nucleo', 'contenuti', 'interfaccia', 'letture', 'stampa'],
-  pagine: ['nucleo', 'contenuti', 'interfaccia', 'letture', 'idee', 'stampa', 'compositore'],
+  interfaccia: ['nucleo', 'contenuti'],
+  pagine: ['nucleo', 'contenuti', 'interfaccia'],
 };
 
 test('ogni modulo importa file che esistono', () => {
@@ -65,7 +61,6 @@ test('nessun modulo dimenticato', () => {
     (importa.get(f) ?? []).forEach(visita);
   };
   visita('js/avvio.mjs');
-  moduli.filter(f => /^js\/idee\/\w+\//.test(f)).forEach(visita); // loaded when their page is opened
   assert.deepEqual(
     moduli.filter(f => !raggiunti.has(f)),
     [],

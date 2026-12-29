@@ -24,7 +24,7 @@ export function dichiarazione() {
       ricorda('avvertenze', {versione: radice.dataset.versione, data: new Date().toISOString()});
       radice.dataset.avvertenze = 'accettate';
       scrollTo(0, 0);
-      risolvi();
+      risolvi(undefined);
     });
   });
 }
