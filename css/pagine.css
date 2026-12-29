@@ -10,7 +10,7 @@ body:not([data-pronto='home'], [data-pronto='repertorio']) #pagina {
   font: 600 0.85rem/1.45 var(--mono);
   letter-spacing: 0.13em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--accent);
   margin: 0 0 1rem;
 }
 .lead {
@@ -105,7 +105,7 @@ body:not([data-pronto='home'], [data-pronto='repertorio']) #pagina {
   margin: 0;
 }
 .facts dt {
-  color: var(--gold-2);
+  color: var(--accent-2);
   font-weight: 600;
 }
 .note {
@@ -117,7 +117,7 @@ details {
 }
 summary {
   padding: 0.9rem 0;
-  color: var(--gold-2);
+  color: var(--accent-2);
 }
 summary span,
 .grade {
@@ -185,7 +185,7 @@ th {
 }
 th {
   background: var(--raised);
-  color: var(--gold);
+  color: var(--accent);
 }
 @media (max-width: 650px) {
   table {

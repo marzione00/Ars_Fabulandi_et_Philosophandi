@@ -26,7 +26,7 @@
   color: var(--bright);
 }
 .brand strong {
-  color: var(--gold);
+  color: var(--accent);
   font-weight: 700;
 }
 .modules {
@@ -86,8 +86,8 @@
   color: var(--bright);
 }
 .modules a[aria-current] {
-  color: var(--gold);
-  border-color: var(--gold);
+  color: var(--accent);
+  border-color: var(--accent);
   font-weight: 600;
 }
 .top .tongue {
@@ -111,7 +111,7 @@
 }
 .tongue:hover {
   color: var(--bright);
-  border-bottom-color: var(--gold);
+  border-bottom-color: var(--accent);
 }
 /* The names of the parts on a line of their own, when they do not fit next to the title. */
 @media (max-width: 1719.98px) {
@@ -185,7 +185,7 @@
 .opening h1 em {
   display: block;
   font-style: normal;
-  color: var(--gold);
+  color: var(--accent);
   text-shadow: 0 0 34px var(--glow);
 }
 .opening .ask {
@@ -216,7 +216,7 @@
   font-size: 1.05rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--accent);
 }
 .choices {
   list-style: none;
@@ -238,15 +238,15 @@
 }
 .choices li:not(.soon):hover,
 .choices li:focus-within {
-  border-color: var(--gold);
+  border-color: var(--accent);
   box-shadow: 0 0 22px var(--glow);
   background:
-    linear-gradient(135deg, var(--gold) 8px, transparent 8px) 0 0 / 16px 16px no-repeat,
+    linear-gradient(135deg, var(--accent) 8px, transparent 8px) 0 0 / 16px 16px no-repeat,
     var(--raised);
 }
 .symbol {
   flex: none;
-  color: #f2bd59;
+  color: #f98269;
 }
 /* The stand of a symbol stays dark in both themes, because the symbols are drawn for a dark background. */
 .stand {
@@ -255,11 +255,11 @@
   place-items: center;
   width: 96px;
   height: 96px;
-  background: #1b1812 linear-gradient(rgb(242 182 72 / 0.08) 1px, transparent 1px) 0 0 / 16px 16px;
+  background: #1b1812 linear-gradient(rgb(249 130 105 / 0.08) 1px, transparent 1px) 0 0 / 16px 16px;
   background-image:
-    linear-gradient(rgb(242 182 72 / 0.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(242 182 72 / 0.08) 1px, transparent 1px);
-  border: 1px solid var(--gold);
+    linear-gradient(rgb(249 130 105 / 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(249 130 105 / 0.08) 1px, transparent 1px);
+  border: 1px solid var(--accent);
 }
 .choices h3 {
   margin: 2px 0 0;
@@ -279,7 +279,7 @@
   outline: none;
 }
 .choices li:has(a:focus-visible) {
-  outline: 2px solid var(--gold-2);
+  outline: 2px solid var(--accent-2);
   outline-offset: 3px;
 }
 .choices p {

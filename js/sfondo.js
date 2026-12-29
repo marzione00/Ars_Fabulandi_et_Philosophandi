@@ -9,7 +9,7 @@
   const FORZA = 1; // intensità del disegno: 0.6 tenue, 1 media, 1.6 marcata
   const PERIODO = 3.4; // secondi fra due onde successive
   const PASSO_MS = 40; // intervallo minimo fra due fotogrammi
-  const AMB = '242,182,72';
+  const TINTA = '249,130,105';
   const CIA = '90,209,230';
 
   if (!window.matchMedia || !window.requestAnimationFrame) return;
@@ -69,7 +69,7 @@
           y: s * hh + (q & 1 ? hh / 2 : 0),
           nodo: h2(q + 50, s + 50) % 13 === 0,
           b: 0,
-          rgb: AMB,
+          rgb: TINTA,
         });
   };
 
@@ -83,13 +83,13 @@
         x: R() * W,
         y: R() * H,
         eta: tempo - m * PERIODO,
-        rgb: ((m % 3) + 3) % 3 === 0 ? CIA : AMB,
+        rgb: ((m % 3) + 3) % 3 === 0 ? CIA : TINTA,
       });
     }
     const vive = [];
     celle.forEach(e => {
       let b = 0;
-      let rgb = AMB;
+      let rgb = TINTA;
       onde.forEach(o => {
         if (o.eta < 0) return;
         const d = Math.hypot(e.x - o.x, e.y - o.y);
@@ -109,22 +109,22 @@
     celle.forEach(e => {
       if (e.b <= 0.004) esagono(e.x, e.y, raggio - 2);
     });
-    c.strokeStyle = col(AMB, 0.06);
+    c.strokeStyle = col(TINTA, 0.06);
     c.stroke();
     c.beginPath();
     celle.forEach(e => {
       if (e.nodo && e.b <= 0.004) esagono(e.x, e.y, raggio * 0.42);
     });
-    c.strokeStyle = col(AMB, 0.2);
+    c.strokeStyle = col(TINTA, 0.2);
     c.stroke();
-    c.fillStyle = col(AMB, 0.1);
+    c.fillStyle = col(TINTA, 0.1);
     celle.forEach(e => {
       if (e.nodo && e.b <= 0.004) c.fillRect(e.x - 2, e.y - 2, 4, 4);
     });
     // Celle raggiunte da un'onda.
     vive.forEach(e => {
       const acceso = e.b > 0.03;
-      const tinta = acceso ? e.rgb : AMB;
+      const tinta = acceso ? e.rgb : TINTA;
       c.beginPath();
       esagono(e.x, e.y, raggio - 2);
       if (acceso) {

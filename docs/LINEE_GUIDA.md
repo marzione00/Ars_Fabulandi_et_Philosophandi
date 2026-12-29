@@ -93,7 +93,7 @@ Dopo la raccolta delle stringhe, tradurre le nuove chiavi in `lingue/en/`. Il va
 
 ## Aspetto
 
-L’aspetto è quello comune ai siti Ars e non viene modificato qui. I valori di `css/ars.css` e della prima parte di `css/tema.css` sono quelli di Ars Programmandi e di Ars Cyberspatii Custodiendi: fondo nero caldo, ambra, ciano per ciò che deve distinguersene, Chakra Petch per i titoli, IBM Plex per il testo e per le etichette, angoli vivi, menu a gruppi, sfondo esagonale. Un cambiamento nasce in quei siti e viene poi riportato qui.
+L’aspetto è quello comune ai siti Ars e non viene modificato qui. I valori di `css/ars.css` e della prima parte di `css/tema.css` sono quelli di Ars Programmandi e di Ars Cyberspatii Custodiendi: fondo nero caldo, ciano per ciò che deve distinguersi, Chakra Petch per i titoli, IBM Plex per il testo e per le etichette, angoli vivi, menu a gruppi, sfondo esagonale. Un cambiamento nasce in quei siti e viene poi riportato qui. Fa eccezione la tinta: `--accent` e i colori che ne derivano sono il corallo che il tema «Forme e miti» ha nel sito dell’autore (`src/hues.css`), perché ogni sito Ars porta il colore del proprio tema. Se la tinta cambia là, si aggiornano `css/tema.css`, `css/ars.css`, `js/sfondo.js`, `tools/simboli.py` e il segno in `immagini/`.
 
 I simboli delle tradizioni sono piccole scene isometriche, scritte da `tools/simboli.py` in `immagini/simboli.svg`. Il segno del sito è un serpente che si morde la coda intorno a un uovo, entro l’esagono comune agli altri siti.
 

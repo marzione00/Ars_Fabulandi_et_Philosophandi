@@ -93,7 +93,7 @@ function grafo() {
       y1: yNome(nomi.indexOf(nome)),
       x2: X2,
       y2: yForma(forme.indexOf(forma)),
-      stroke: antica ? 'var(--cyan)' : 'var(--gold)',
+      stroke: antica ? 'var(--cyan)' : 'var(--accent)',
       'stroke-width': antica ? 1 : 1.6,
       'stroke-dasharray': antica ? '4 2.6' : undefined,
     });
@@ -142,7 +142,7 @@ function grafo() {
           x2: 22,
           y1: 5,
           y2: 5,
-          stroke: antica ? 'var(--cyan)' : 'var(--gold)',
+          stroke: antica ? 'var(--cyan)' : 'var(--accent)',
           'stroke-width': antica ? 1.6 : 2.4,
           'stroke-dasharray': antica ? '5 3' : undefined,
         }),

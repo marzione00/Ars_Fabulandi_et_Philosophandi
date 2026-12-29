@@ -1,5 +1,6 @@
-/* Colours, type and controls, from Ars Programmandi (assets/theme.css), whose look follows SistemiLab: warm
-   black, amber, cyan, cut corners. Only the typefaces change: they have the letters of transliteration. */
+/* Colours, type and controls, from Ars Programmandi (assets/theme.css), whose look follows SistemiLab: warm black, cyan,
+   cut corners. Two things change. The typefaces have the letters of transliteration. The accent is the coral that the
+   theme of this site has in the author's website: there it is --vivid of "corpo", in src/hues.css. */
 :root {
   color-scheme: dark;
   --bg: #0c0b09;
@@ -7,14 +8,14 @@
   --surface: #14120e;
   --raised: #1b1812;
   --field: #0f0d0a;
-  --line: #3a3120;
-  --line-2: #6b5425;
-  --line-3: #4a4233;
-  --edge: #8a6a2c;
-  --gold: #f2b648;
-  --gold-2: #ffd98a;
-  --gold-bg: #2a2110;
-  --on-gold: #14110a;
+  --line: #412d28;
+  --line-2: #7a493e;
+  --line-3: #503e3a;
+  --edge: #9d5c4d;
+  --accent: #f98269;
+  --accent-2: #fed3c9;
+  --accent-bg: #301d18;
+  --on-accent: #14110a;
   --cyan: #5ad1e6;
   --cyan-bg: #10201f;
   --cyan-line: #2c5560;
@@ -26,8 +27,8 @@
   --soft: #c9bfa6;
   --muted: #a69a80;
   --bright: #fbf4e2;
-  --grid: rgb(242 182 72 / 0.05);
-  --glow: rgb(242 182 72 / 0.22);
+  --grid: rgb(249 130 105 / 0.05);
+  --glow: rgb(249 130 105 / 0.22);
   --title: 'Ars Title', system-ui, sans-serif;
   --sans: 'Ars Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --mono: 'Ars Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
@@ -40,14 +41,14 @@
   --surface: #fffdf7;
   --raised: #f3ecdb;
   --field: #fffdf7;
-  --line: #d8ccb0;
-  --line-2: #b39a62;
-  --line-3: #c4b48e;
-  --edge: #8a6a2c;
-  --gold: #764e00;
-  --gold-2: #5c3d00;
-  --gold-bg: #f8e6bd;
-  --on-gold: #ffffff;
+  --line: #e6c4bc;
+  --line-2: #ca8b7d;
+  --line-3: #d6a99f;
+  --edge: #9d5c4d;
+  --accent: #893826;
+  --accent-2: #642213;
+  --accent-bg: #ffe0d9;
+  --on-accent: #ffffff;
   --cyan: #0a5c6c;
   --cyan-bg: #e0f2f4;
   --cyan-line: #7fb6c0;
@@ -59,8 +60,8 @@
   --soft: #40372a;
   --muted: #5d523d;
   --bright: #14100a;
-  --grid: rgb(118 78 0 / 0.05);
-  --glow: rgb(118 78 0 / 0.14);
+  --grid: rgb(137 56 38 / 0.05);
+  --glow: rgb(137 56 38 / 0.14);
 }
 
 * {
@@ -77,11 +78,11 @@ body {
   overflow-wrap: anywhere;
 }
 a {
-  color: var(--gold);
+  color: var(--accent);
   text-underline-offset: 3px;
 }
 a:hover {
-  color: var(--gold-2);
+  color: var(--accent-2);
 }
 button,
 input,
@@ -120,14 +121,14 @@ input[type='checkbox'] {
   width: 1.25rem;
   height: 1.25rem;
   min-height: auto;
-  accent-color: var(--gold);
+  accent-color: var(--accent);
   margin: 0 0.7rem 0 0;
   vertical-align: middle;
 }
 button:hover:enabled,
 .button:hover {
   color: var(--bright);
-  border-color: var(--gold);
+  border-color: var(--accent);
 }
 button:disabled {
   opacity: 0.55;
@@ -135,20 +136,20 @@ button:disabled {
 }
 .primary,
 .primary:hover:enabled {
-  background: var(--gold);
-  border-color: var(--gold);
-  color: var(--on-gold);
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
   font-weight: 600;
   padding: 0.75rem 1.5rem;
   margin-top: 1.45rem;
   clip-path: var(--cut);
 }
 .primary:hover:enabled {
-  background: var(--gold-2);
+  background: var(--accent-2);
 }
 /* The cut corners also cut the outline: the focus is drawn inside. */
 .primary:focus-visible {
-  outline: 3px solid var(--on-gold);
+  outline: 3px solid var(--on-accent);
   outline-offset: -6px;
 }
 .quiet {
@@ -157,7 +158,7 @@ button:disabled {
   color: var(--soft);
 }
 :focus-visible {
-  outline: 2px solid var(--gold-2);
+  outline: 2px solid var(--accent-2);
   outline-offset: 2px;
 }
 h1:focus,
@@ -184,7 +185,7 @@ h1 {
 h2 {
   font-size: clamp(1.6rem, 3vw, 2.1rem);
   margin: 1.7em 0 0.6em;
-  color: var(--gold-2);
+  color: var(--accent-2);
 }
 h3 {
   font-size: 1.35rem;
@@ -194,7 +195,7 @@ ul {
   padding-left: 1.3em;
 }
 li::marker {
-  color: var(--gold);
+  color: var(--accent);
 }
 li + li {
   margin-top: 0.45rem;
@@ -227,12 +228,12 @@ nav {
 }
 #guasto,
 #soglia {
-  background: radial-gradient(ellipse at 90% 0%, var(--gold-bg), transparent 55%), var(--surface);
+  background: radial-gradient(ellipse at 90% 0%, var(--accent-bg), transparent 55%), var(--surface);
   border: 1px solid var(--line-2);
   padding: clamp(1.35rem, 5vw, 3rem);
   margin: clamp(1.5rem, 5vw, 4rem) auto;
   width: min(91%, 820px);
-  border-top: 3px solid var(--gold);
+  border-top: 3px solid var(--accent);
 }
 #soglia {
   width: min(100%, 820px);
