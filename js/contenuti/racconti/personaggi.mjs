@@ -57,4 +57,17 @@ export const PERSONAGGI = traduci({
   ganga: {nome: 'Gaṅgā', chi: 'Fiume del cielo e della terra, che scorre fra i capelli di Śiva.'},
   himalaya: {nome: 'Himālaya', chi: 'Re dei monti, padre di Pārvatī.'},
   mena: {nome: 'Menā', chi: 'Sposa dell’Himālaya e madre di Pārvatī, che avrebbe voluto un altro genero.'},
+  skanda: {nome: 'Skanda', chi: 'Il fanciullo con sei teste, comandante degli dèi, detto anche Kārttikeya e Kumāra.'},
+  ganesa: {
+    nome: 'Gaṇeśa',
+    chi: 'Dio con la testa di elefante, signore degli ostacoli e degli inizi, figlio di Pārvatī.',
+  },
+  agni: {nome: 'Agni', chi: 'Dio del fuoco, che porta agli dèi le offerte del sacrificio.'},
+  marut: {nome: 'Marut', chi: 'Schiere della tempesta, figli di Rudra e di Pṛśni.'},
+  taraka: {nome: 'Tāraka', chi: 'Asura che solo un figlio di Śiva poteva uccidere.'},
+  dea: {
+    nome: 'Durgā',
+    chi: 'La Dea guerriera, nata dall’ardore di tutti gli dèi; in altri racconti è una forma di Pārvatī.',
+  },
+  mahisa: {nome: 'Mahiṣa', chi: 'Asura dalla forma di bufalo, che scacciò gli dèi dal cielo.'},
 });

@@ -8,6 +8,7 @@ export const EDIZIONI = traduci({
   hindu: ['in W. Doniger O’Flaherty, Hindu Myths, Penguin, 1975'],
   asceta: ['in W. Doniger, Śiva, l’asceta erotico, Adelphi, 1997'],
   ardore: ['in R. Calasso, L’ardore, Adelphi, 2010'],
+  ka: ['in R. Calasso, Ka, Adelphi, 1996'],
   oceano: ['traduzione di C. H. Tawney, 1880–1884', 'https://www.gutenberg.org/ebooks/40588'],
 });
 

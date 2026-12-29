@@ -38,6 +38,11 @@ export const CICLI = traduci([
     sommario: 'Le forme assunte dal dio per ristabilire l’ordine turbato.',
   },
   {
+    id: 'dea',
+    nome: 'La Dea',
+    sommario: 'Durgā e le dee dei Veda, la Parola, la Notte, la Fortuna e le vacche che esaudiscono i desideri.',
+  },
+  {
     id: 'veggenti',
     nome: 'Veggenti e asceti',
     sommario: 'I ṛṣi vedici, i maestri dello yoga, la conoscenza e le sue prove.',

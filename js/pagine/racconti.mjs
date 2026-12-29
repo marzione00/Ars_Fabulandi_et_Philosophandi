@@ -13,6 +13,8 @@ import {narrazione, storiaDelNome} from './mito.mjs';
 /** The cycles with a file of texts. */
 const TESTI = {
   siva: () => import('../racconti/siva.mjs'),
+  skanda: () => import('../racconti/skanda.mjs'),
+  dea: () => import('../racconti/dea.mjs'),
 };
 async function testoDi(r) {
   if (r.della) return r.della;

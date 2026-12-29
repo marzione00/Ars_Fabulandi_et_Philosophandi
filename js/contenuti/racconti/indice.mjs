@@ -23,7 +23,7 @@ const VOCI = traduci([
     presenti: ['brahma', 'visnu'],
     sommario:
       'Nato in un fiore, il creatore ne discende lo stelo in cerca della radice, e la trova soltanto nel raccoglimento.',
-    vedi: ['linga-fuoco', 'siva-acque'],
+    vedi: ['linga-fuoco', 'siva-acque', 'adya'],
   },
   {
     id: 'diluvio',
@@ -64,8 +64,8 @@ const VOCI = traduci([
     id: 'rudra-arco',
     ciclo: 'siva',
     raccolte: ['ved'],
-    presenti: ['siva'],
-    altri: ['Rudra', 'Marut', 'Gṛtsamada', 'Paśupati'],
+    presenti: ['siva', 'marut'],
+    altri: ['Rudra', 'Gṛtsamada', 'Paśupati'],
     titolo: 'Rudra dall’arco e dai rimedi',
     sommario:
       'L’arciere vedico che scaglia la malattia è anche il migliore dei medici, e il poeta ne teme l’arco e ne cerca la mano.',
@@ -146,18 +146,18 @@ const VOCI = traduci([
     titolo: 'Tilottamā e i quattro volti di Śiva',
     sommario:
       'Una donna fatta con le particelle più belle del mondo gira intorno agli dèi, e al dio spunta un volto per ogni suo passo.',
-    vedi: ['legge-eremiti', 'bhairava', 'rudrakoti'],
+    vedi: ['legge-eremiti', 'bhairava', 'rudrakoti', 'nascita-dea'],
   },
   {
     id: 'tre-citta',
     ciclo: 'siva',
     raccolte: ['mbh'],
-    presenti: ['siva', 'brahma', 'visnu', 'jalandhara'],
-    altri: ['Tāraka', 'Tārakākṣa', 'Kamalākṣa', 'Vidyunmālin', 'Maya', 'Duryodhana', 'Śalya', 'Karṇa'],
+    presenti: ['siva', 'brahma', 'visnu', 'jalandhara', 'taraka'],
+    altri: ['Tārakākṣa', 'Kamalākṣa', 'Vidyunmālin', 'Maya', 'Duryodhana', 'Śalya', 'Karṇa'],
     titolo: 'Śiva distrugge le tre città',
     sommario:
       'Tre re degli asura vivono in città volanti che si uniscono una volta ogni mille anni; il dio le attende con una sola freccia.',
-    vedi: ['fanciullo-uma', 'kama-incenerito', 'jalandhara'],
+    vedi: ['fanciullo-uma', 'kama-incenerito', 'jalandhara', 'taraka-guerra'],
   },
   {
     id: 'bhairava',
@@ -247,7 +247,7 @@ const VOCI = traduci([
     titolo: 'Śiva mette alla prova Arundhatī',
     sommario:
       'Di tutte le donne della foresta una sola cura il mendicante; più tardi ella cuoce una manciata di frutti per dodici anni.',
-    vedi: ['foresta-pini', 'vasistha'],
+    vedi: ['foresta-pini', 'vasistha', 'svaha'],
   },
   {
     id: 'danza-siva',
@@ -262,23 +262,23 @@ const VOCI = traduci([
     id: 'mankanaka',
     ciclo: 'siva',
     raccolte: ['mbh', 'pur'],
-    presenti: ['siva', 'brahma'],
-    altri: ['Maṅkaṇaka', 'Marut'],
+    presenti: ['siva', 'brahma', 'marut'],
+    altri: ['Maṅkaṇaka'],
     titolo: 'Maṅkaṇaka danza davanti a Śiva',
     sommario:
       'Un asceta vede scorrere linfa dalla propria ferita e danza finché tutto danza con lui; Śiva gli mostra che cosa scorre nella sua.',
-    vedi: ['danza-siva', 'bhrngin'],
+    vedi: ['danza-siva', 'bhrngin', 'prsni'],
   },
   {
     id: 'kama-incenerito',
     ciclo: 'siva',
     raccolte: ['pur', 'kss'],
-    presenti: ['kama', 'siva', 'indra', 'rati', 'nandin', 'parvati', 'brahma', 'visnu'],
-    altri: ['Tāraka', 'Vasanta', 'Primavera'],
+    presenti: ['kama', 'siva', 'indra', 'rati', 'nandin', 'parvati', 'brahma', 'visnu', 'taraka'],
+    altri: ['Vasanta', 'Primavera'],
     titolo: 'Kāma incenerito',
     sommario:
       'Gli dèi mandano il Desiderio a turbare l’asceta dal quale deve nascere il loro salvatore, e la fiamma di un occhio lo consuma.',
-    vedi: ['maledizione-kama', 'cavalla-fuoco', 'skanda'],
+    vedi: ['maledizione-kama', 'cavalla-fuoco', 'skanda', 'dei-sterili'],
   },
   {
     id: 'cavalla-fuoco',
@@ -300,7 +300,7 @@ const VOCI = traduci([
     titolo: 'L’ascesi di Pārvatī e le nozze',
     sommario:
       'La figlia della montagna conquista l’asceta percorrendo la sua stessa via, e la madre di lei sviene alla vista dello sposo.',
-    vedi: ['morte-sati', 'kama-in-vita', 'casa-madre', 'parvati-oro'],
+    vedi: ['morte-sati', 'kama-in-vita', 'casa-madre', 'parvati-oro', 'dei-sterili'],
   },
   {
     id: 'casa-madre',
@@ -310,7 +310,7 @@ const VOCI = traduci([
     altri: [],
     titolo: 'Pārvatī lascia la casa della madre',
     sommario: 'Una sposa chiede un tetto a un dio che non ne ha mai avuto uno, e riceve un monte, una città, una nube.',
-    vedi: ['nozze-parvati', 'legge-eremiti', 'annapurna'],
+    vedi: ['nozze-parvati', 'legge-eremiti', 'annapurna', 'ganesa-stoffa'],
   },
   {
     id: 'kama-in-vita',
@@ -353,7 +353,7 @@ const VOCI = traduci([
     titolo: 'Pārvatī d’oro e il demone Āḍi',
     sommario:
       'Offesa da uno scherzo, la dea parte per mutare il colore della pelle, e un demone ne assume le sembianze accanto allo sposo.',
-    vedi: ['nozze-parvati', 'vetala-bhairava', 'andhaka', 'skanda'],
+    vedi: ['nozze-parvati', 'vetala-bhairava', 'andhaka', 'skanda', 'notte'],
   },
   {
     id: 'dadi',
@@ -392,12 +392,12 @@ const VOCI = traduci([
     id: 'gange-chioma',
     ciclo: 'siva',
     raccolte: ['mbh', 'pur'],
-    presenti: ['ganga', 'siva', 'parvati', 'sati'],
-    altri: ['Bhagīratha', 'Sagara', 'Kapila', 'Skanda', 'Gaṇeśa', 'Gautama'],
+    presenti: ['ganga', 'siva', 'parvati', 'sati', 'skanda', 'ganesa'],
+    altri: ['Bhagīratha', 'Sagara', 'Kapila', 'Gautama'],
     titolo: 'La Gaṅgā nella chioma di Śiva',
     sommario:
       'Un fiume cade dal cielo per lavare sessantamila ceneri, e il dio che ne ferma l’urto ne trattiene una parte fra i capelli.',
-    vedi: ['yamuna-nera', 'veleno-fiumi', 'annapurna'],
+    vedi: ['yamuna-nera', 'veleno-fiumi', 'annapurna', 'origine-oro'],
   },
   {
     id: 'bhrngin',
@@ -452,7 +452,7 @@ const VOCI = traduci([
     titolo: 'Andhaka, il figlio cieco',
     sommario:
       'Nato quando gli occhi del dio erano chiusi, un asura desidera la propria madre e comincia a vedere sulla punta del tridente.',
-    vedi: ['occhi-uma', 'usanas', 'bhrngin', 'foresta-pini'],
+    vedi: ['occhi-uma', 'usanas', 'bhrngin', 'foresta-pini', 'skanda-mogli'],
   },
   {
     id: 'usanas',
@@ -612,7 +612,7 @@ const VOCI = traduci([
     titolo: 'Il fanciullo in grembo a Umā',
     sommario:
       'Indra leva la folgore contro un bambino sconosciuto, e il braccio gli rimane sospeso; Arjuna impara chi lo precedeva in battaglia.',
-    vedi: ['tre-citta', 'campo-notturno'],
+    vedi: ['tre-citta', 'campo-notturno', 'ganesa-dimenticato'],
   },
   {
     id: 'campo-notturno',
@@ -629,10 +629,119 @@ const VOCI = traduci([
     id: 'skanda',
     ciclo: 'skanda',
     raccolte: ['mbh'],
-    presenti: ['indra', 'siva', 'parvati'],
+    presenti: ['skanda', 'agni', 'indra', 'siva', 'parvati'],
     sommario:
       'Nato dal fuoco con sei teste, il fanciullo sconfigge il re degli dèi, ne rifiuta il trono e accetta il comando delle armate.',
-    vedi: ['kama-incenerito', 'folgore'],
+    vedi: ['svaha', 'taraka-guerra', 'kama-incenerito', 'folgore'],
+  },
+  {
+    id: 'svaha',
+    ciclo: 'skanda',
+    raccolte: ['mbh', 'pur'],
+    presenti: ['agni', 'skanda', 'visvamitra', 'siva', 'ganga'],
+    altri: ['Svāhā', 'Sette Veggenti', 'Aṅgiras', 'Arundhatī', 'Kṛttikā', 'Kārttikeya'],
+    titolo: 'Svāhā e le mogli dei Sette Veggenti',
+    sommario:
+      'Il Fuoco desidera le spose dei veggenti; una donna che lo ama ne prende l’aspetto, sei volte, e chiede di rimanere con lui.',
+    vedi: ['skanda', 'origine-oro', 'arundhati'],
+  },
+  {
+    id: 'origine-oro',
+    ciclo: 'skanda',
+    raccolte: ['mbh', 'pur'],
+    presenti: ['agni', 'ganga', 'skanda', 'vasistha', 'siva'],
+    altri: ['Bhīṣma', 'Rudra', 'Jamadagni', 'Suvarṇa', 'Suvarṇā'],
+    titolo: 'L’origine dell’oro',
+    sommario:
+      'Un braccio esce dall’erba, un guerriero cerca sollievo alle proprie colpe, e un fiume depone sul monte ciò che non può più portare.',
+    vedi: ['svaha', 'gange-chioma', 'taraka-guerra'],
+  },
+  {
+    id: 'taraka-guerra',
+    ciclo: 'skanda',
+    raccolte: ['mbh', 'kss'],
+    presenti: ['skanda', 'taraka', 'siva', 'parvati', 'ganga', 'agni', 'brahma', 'garuda', 'mahisa'],
+    altri: ['Rudra', 'Varuṇa', 'Bṛhaspati', 'Aruṇa', 'Bāṇa', 'Krauñca'],
+    titolo: 'Skanda riceve un esercito',
+    sommario:
+      'Il fanciullo si divide fra quattro genitori, riceve soldati con teste di ogni bestia e scaglia la lancia contro una montagna.',
+    vedi: ['skanda', 'kraunca', 'dea-mahisa', 'ganesa-dimenticato'],
+  },
+  {
+    id: 'dei-sterili',
+    ciclo: 'skanda',
+    raccolte: ['mbh', 'pur'],
+    presenti: ['parvati', 'siva', 'agni', 'narada', 'visnu', 'indra', 'skanda'],
+    altri: ['Desiderio'],
+    titolo: 'Pārvatī toglie i figli agli dèi',
+    sommario:
+      'Gli dèi, che avevano voluto quelle nozze, vengono a interromperle, e nessuno di loro avrà più discendenza; uno solo era assente.',
+    vedi: ['nozze-parvati', 'svaha', 'kama-incenerito'],
+  },
+  {
+    id: 'skanda-mogli',
+    ciclo: 'skanda',
+    raccolte: ['pur'],
+    presenti: ['skanda', 'parvati', 'taraka', 'indra', 'andhaka'],
+    altri: ['Varuṇa', 'Devasenā', 'Kumāra'],
+    titolo: 'Skanda e il volto della madre',
+    sommario: 'Il vincitore di Tāraka si concede le spose degli dèi, finché in ognuna gli appare lo stesso volto.',
+    vedi: ['skanda', 'andhaka', 'occhi-uma'],
+  },
+  {
+    id: 'prsni',
+    ciclo: 'skanda',
+    raccolte: ['ved', 'mbh'],
+    presenti: ['marut', 'siva'],
+    altri: ['Pṛśni', 'Rudra', 'Bharadvāja', 'Maṅkaṇaka'],
+    titolo: 'Pṛśni e il latte dei Marut',
+    sommario:
+      'Un indovinello su due che portano lo stesso nome, e una nascita alla quale i figli si preparano da soli.',
+    vedi: ['rodasi', 'rudra-arco', 'mankanaka'],
+  },
+  {
+    id: 'rodasi',
+    ciclo: 'skanda',
+    raccolte: ['ved'],
+    presenti: ['marut'],
+    altri: ['Rodasī', 'Agastya', 'Sūryā', 'Draupadī'],
+    titolo: 'Rodasī, la lancia dei Marut',
+    sommario:
+      'Una donna vestita d’oro viaggia sul carro della tempesta, e il suo nome è quasi quello del cielo e della terra.',
+    vedi: ['prsni', 'rudra-arco'],
+  },
+  {
+    id: 'ganesa-stoffa',
+    ciclo: 'skanda',
+    raccolte: ['pur'],
+    presenti: ['ganesa', 'parvati', 'siva'],
+    altri: ['Jayā', 'Vijayā', 'Vināyaka'],
+    titolo: 'Gaṇeśa nato da un lembo di veste',
+    sommario:
+      'Śiva, che non ha morte, non ha bisogno di figli; per scherzo dà alla sposa un pezzo di stoffa, e la stoffa comincia a respirare.',
+    vedi: ['ganesa-testa', 'casa-madre', 'dei-sterili'],
+  },
+  {
+    id: 'ganesa-testa',
+    ciclo: 'skanda',
+    raccolte: ['pur'],
+    presenti: ['ganesa', 'parvati', 'siva', 'nandin', 'indra', 'marut'],
+    altri: ['Airāvata', 'Saturno', 'Sarasvatī'],
+    titolo: 'Come Gaṇeśa ebbe la testa di elefante',
+    sommario:
+      'Śiva esamina il neonato e la testa cade; per averne un’altra Nandin combatte da solo contro tutti gli dèi.',
+    vedi: ['ganesa-stoffa', 'tartaruga', 'virabhadra'],
+  },
+  {
+    id: 'ganesa-dimenticato',
+    ciclo: 'skanda',
+    raccolte: ['kss', 'mbh'],
+    presenti: ['ganesa', 'parvati', 'siva', 'agni', 'indra', 'skanda', 'taraka'],
+    altri: ['Kuvalayāvalī'],
+    titolo: 'Gaṇeśa dimenticato',
+    sommario:
+      'Una dea attende un figlio per secoli e un re non può abbassare il braccio, perché nessuno dei due ha pensato al signore degli ostacoli.',
+    vedi: ['fanciullo-uma', 'taraka-guerra', 'ganesa-testa'],
   },
   {
     id: 'tre-passi',
@@ -653,13 +762,122 @@ const VOCI = traduci([
     vedi: ['tre-passi', 'marici'],
   },
   {
+    id: 'parola',
+    ciclo: 'dea',
+    raccolte: ['ved'],
+    presenti: ['indra', 'agni', 'siva'],
+    altri: ['Vāc', 'Ambhṛṇa', 'Rudra', 'Mitra', 'Varuṇa', 'gandharva'],
+    titolo: 'La Parola dice «io»',
+    sommario:
+      'In un inno di otto strofe una dea si presenta, e avverte chi mangia, vede e respira che tutto questo avviene per mezzo di lei.',
+    vedi: ['notte', 'aranyani', 'rudra-arco'],
+  },
+  {
+    id: 'notte',
+    ciclo: 'dea',
+    raccolte: ['ved', 'pur'],
+    presenti: ['parvati', 'mena', 'himalaya'],
+    altri: ['Notte', 'Aurora'],
+    titolo: 'La Notte e i suoi occhi',
+    sommario:
+      'Una dea carica di luce manda via la sorella e riconduce a casa villaggi, uccelli e viandanti; il buio è un’altra cosa.',
+    vedi: ['aranyani', 'parola', 'parvati-oro'],
+  },
+  {
+    id: 'aranyani',
+    ciclo: 'dea',
+    raccolte: ['ved'],
+    presenti: [],
+    altri: ['Araṇyānī'],
+    titolo: 'La signora della foresta',
+    sommario:
+      'Di sera, fra gli alberi, un uomo spiega a sé stesso ogni rumore, e alla fine crede di avere udito un grido.',
+    vedi: ['notte', 'parola'],
+  },
+  {
+    id: 'nascita-dea',
+    ciclo: 'dea',
+    raccolte: ['pur', 'ved', 'mbh'],
+    presenti: ['dea', 'mahisa', 'brahma', 'visnu', 'siva', 'indra', 'agni'],
+    altri: ['Diti', 'Supārśva', 'Yama', 'Kubera', 'Rudra', 'Tilottamā'],
+    titolo: 'Come nacque Durgā',
+    sommario:
+      'Un bufalo ha preso il posto di tutti gli dèi; dalla loro collera, raccolta in un solo fuoco, esce una donna che nessuno conosce.',
+    vedi: ['dea-bufalo', 'rudra-arco', 'tilottama'],
+  },
+  {
+    id: 'dea-bufalo',
+    ciclo: 'dea',
+    raccolte: ['pur'],
+    presenti: ['dea', 'mahisa', 'parvati', 'indra', 'siva'],
+    altri: ['Gaurī', 'Airāvata', 'Yama'],
+    titolo: 'La Dea e il corteggiatore',
+    sommario:
+      'Un bufalo re dei tre mondi si presenta come vecchio a una ragazza in ascesi, si offre come marito e viene invitato a dimostrarlo.',
+    vedi: ['nascita-dea', 'dea-mahisa', 'legge-eremiti'],
+  },
+  {
+    id: 'dea-mahisa',
+    ciclo: 'dea',
+    raccolte: ['pur', 'mbh'],
+    presenti: ['dea', 'mahisa', 'skanda'],
+    altri: [],
+    titolo: 'Durgā uccide il bufalo',
+    sommario:
+      'Leone, guerriero, elefante, di nuovo bufalo: il nemico cambia forma a ogni colpo, e la Dea si ferma a bere.',
+    vedi: ['nascita-dea', 'dea-bufalo', 'taraka-guerra'],
+  },
+  {
+    id: 'adya',
+    ciclo: 'dea',
+    raccolte: ['pop'],
+    presenti: ['kama', 'brahma', 'visnu', 'siva'],
+    altri: ['Ādyā', 'Dharma'],
+    titolo: 'Ādyā, la Prima',
+    sommario:
+      'In un racconto del Bengala i tre grandi dèi hanno una madre, che li concepisce credendo di bere un veleno.',
+    vedi: ['linga-fuoco', 'brahma-loto', 'maledizione-kama'],
+  },
+  {
+    id: 'surabhi',
+    ciclo: 'dea',
+    raccolte: ['mbh'],
+    presenti: ['indra', 'brahma', 'visnu', 'daksa'],
+    altri: ['Surabhi', 'Aditi', 'Bhīṣma'],
+    titolo: 'Surabhi non chiede nulla',
+    sommario: 'Indra scopre che le vacche abitano più in alto degli dèi, e ne chiede la ragione a chi l’ha voluto.',
+    vedi: ['vacche-sacre', 'sri-vacche', 'vasistha'],
+  },
+  {
+    id: 'sri-vacche',
+    ciclo: 'dea',
+    raccolte: ['mbh'],
+    presenti: ['indra', 'visnu'],
+    altri: ['Śrī', 'Bhīṣma', 'Yudhiṣṭhira'],
+    titolo: 'La Fortuna chiede asilo alle vacche',
+    sommario:
+      'La dea che tutti cercano si offre a una mandria, viene respinta con cortesia e si accontenta del posto più umile.',
+    vedi: ['surabhi', 'vacche-sacre'],
+  },
+  {
+    id: 'vacche-sacre',
+    ciclo: 'dea',
+    raccolte: ['mbh', 'ved'],
+    presenti: ['vasistha', 'brahma', 'indra'],
+    altri: ['Saudāsa', 'Yama', 'Varuṇa', 'Kubera'],
+    titolo: 'Le vacche davanti alle creature',
+    sommario:
+      'Un re domanda che cosa vi sia di puro nel mondo; il sacerdote risponde con una preghiera e con una mappa di colori.',
+    vedi: ['surabhi', 'sri-vacche', 'vasistha'],
+  },
+  {
     id: 'vasistha',
     ciclo: 'veggenti',
     raccolte: ['pur'],
     presenti: ['vasistha', 'indra'],
     sommario:
       'Un re e un veggente si condannano a vicenda a perdere il corpo; l’uno rinasce, l’altro sceglie di abitare negli occhi dei viventi.',
-    vedi: ['visvamitra', 'durvasas'],
+    vedi: ['visvamitra', 'durvasas', 'surabhi'],
   },
   {
     id: 'visvamitra',
@@ -721,7 +939,7 @@ const VOCI = traduci([
     presenti: ['brahma', 'rama'],
     sommario:
       'Il lamento di un uccello per il compagno ucciso strappa al veggente Vālmīki una maledizione, che risulta essere un verso.',
-    vedi: ['ponte'],
+    vedi: ['ponte', 'taraka-guerra'],
   },
   {
     id: 'matsyendra',
