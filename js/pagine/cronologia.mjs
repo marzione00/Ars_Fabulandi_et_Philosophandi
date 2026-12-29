@@ -5,7 +5,7 @@ import {GRUPPI_CRONOLOGIA, cronologia} from '../contenuti/cronologia.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
 // Two full colours and an empty bar, which stay distinct in both themes.
-const TINTE = [{fill: 'var(--gold)'}, {fill: 'var(--cyan)'}, {fill: 'var(--raised)', stroke: 'var(--soft)'}];
+const TINTE = [{fill: 'var(--accent)'}, {fill: 'var(--cyan)'}, {fill: 'var(--raised)', stroke: 'var(--soft)'}];
 const barra = (g, x, y, width, height) => {
   const s = TINTE[g].stroke ? 0.7 : 0;
   const misure = {x: x + s / 2, y: y + s / 2, width: width - s, height: height - s};
@@ -36,7 +36,7 @@ export function barreCronologia() {
     });
     svg.append(scritta(x + 4, y + 9.6, String(e.asana.length), {fill: 'var(--bright)'}));
     if (e.moderna && !v[i - 1].moderna) {
-      const linea = {stroke: 'var(--gold)', 'stroke-width': 0.6, 'stroke-dasharray': '2 2'};
+      const linea = {stroke: 'var(--accent)', 'stroke-width': 0.6, 'stroke-dasharray': '2 2'};
       svg.append(el('line', {x1: 0, x2: 260, y1: y - 2.5, y2: y - 2.5, ...linea}));
     }
   });

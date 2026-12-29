@@ -8,7 +8,7 @@ import re
 from math import cos, pi, sin, sqrt
 from pathlib import Path
 
-DARK, LOW, MID, HIGH, ICE = '#17130b', '#33280f', '#6b4f1c', '#b0842f', '#4fb3c6'
+DARK, LOW, MID, HIGH, ICE = '#1a110f', '#3c221c', '#794438', '#c7715f', '#4fb3c6'
 C, S = sqrt(3) / 2, 0.5
 
 
