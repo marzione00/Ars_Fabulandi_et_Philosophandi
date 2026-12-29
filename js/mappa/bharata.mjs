@@ -180,6 +180,7 @@ export const MITI = traduci([
     titolo: 'L’ultimo viaggio e il cane',
     testo:
       'I cinque fratelli e Draupadī lasciarono il regno e camminarono verso nord, vestiti di corteccia, seguiti da un cane. Cadde Draupadī, poi Sahadeva, Nakula, Arjuna, Bhīma, e a ogni caduta Yudhiṣṭhira ne diceva la colpa senza voltarsi. Indra venne a prenderlo con il carro. Il cane verrà con me, disse il re. Non vi è posto in cielo per i cani, rispose il dio. Yudhiṣṭhira rifiutò di salire: abbandonare chi ti è devoto è come uccidere un brahmano. Il cane riprese allora il proprio aspetto, ed era Dharma. Per la seconda volta il padre lo aveva messo alla prova.',
+    esteso: 'cane',
     sigle: 'M 17.1–3; KA XIII',
   },
   {
@@ -276,6 +277,7 @@ export const MITI = traduci([
     titolo: 'La veste senza fine di Draupadī',
     testo:
       'La fecero venire per i capelli, con una sola veste macchiata, poiché era nei suoi giorni. Draupadī pose una domanda all’assemblea: mi ha perduta prima o dopo avere perduto sé stesso? Chi non è più padrone di sé può disporre di un’altra? Nessuno rispondeva; Bhīṣma disse che la legge è sottile. Duḥśāsana cominciò a toglierle la veste, e sotto ve n’era un’altra, e un’altra ancora, di ogni colore, finché si sedette stanco davanti a un mucchio di stoffa. La domanda rimase sospesa. Uno sciacallo ululò nella casa del re, e soltanto allora egli ebbe paura e le concesse di chiedere.',
+    esteso: 'dadi-draupadi',
     sigle: 'M 2.61',
   },
   {

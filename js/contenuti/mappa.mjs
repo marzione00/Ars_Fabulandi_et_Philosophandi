@@ -42,11 +42,6 @@ export const LIBRI = traduci({
 
 const PROPRI = traduci([
   {
-    id: 'bharata',
-    nome: 'L’epopea dei Bharata',
-    sommario: 'La guerra fra i cugini, dalle nascite divine dei cinque fratelli alla salita verso il cielo.',
-  },
-  {
     id: 'dharma',
     nome: 'Dharma, legge e origini delle cose',
     sommario:

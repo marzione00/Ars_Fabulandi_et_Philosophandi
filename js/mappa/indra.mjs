@@ -12,6 +12,7 @@ export const MITI = traduci([
     titolo: 'Indra uccide Vṛtra e libera le acque',
     testo:
       'Vṛtra, il primogenito dei serpenti, giaceva sulla montagna e teneva chiuse le acque. Indra bevve il soma da tre coppe, prese la folgore che Tvaṣṭṛ gli aveva foggiato e colpì. Il serpente, senza piedi e senza mani, combatteva ancora; poi rimase sparso in molti luoghi, e le acque gli corsero sopra come vacche che muggono verso il vitello. È l’impresa che gli inni ripetono più spesso, e da essa dipende che scorrano i fiumi e sorga il sole. Un verso soltanto chiede a Indra chi abbia visto dietro di sé, quando la paura lo prese e fuggì oltre novantanove fiumi.',
+    esteso: 'vrtra',
     sigle: 'M 5.9–10; ṚV 1.32; HM 24, 25; KA X',
   },
   {esteso: 'folgore', sigle: 'M 3.98–99, 9.50; ṚV 1.84; HM 13, 14'},
@@ -91,12 +92,14 @@ export const MITI = traduci([
     titolo: 'Ahalyā, Gautama e Indra',
     testo:
       'Ahalyā era la più bella delle donne e la sposa di un asceta. Indra attese che Gautama uscisse, ne prese l’aspetto e si unì a lei. Il marito, tornato, maledisse entrambi. Il corpo del dio si coprì di mille segni del sesso femminile, che più tardi divennero occhi, e da allora Indra è il dio dai mille occhi; altri dicono che perse i testicoli ed ebbe quelli di un ariete. Ahalyā divenne invisibile, o pietra, fino al giorno in cui la sfiorò il piede di Rāma. Nell’Oceano dei racconti Indra fugge in forma di gatto, e lei risponde al marito con un gioco di parole.',
+    esteso: 'ahalya',
     sigle: 'HM 28; OS 17; KA VIII',
   },
   {
     titolo: 'Nahuṣa re degli dèi e la sua caduta',
     testo:
       'Dopo l’uccisione di Vṛtra, Indra si era nascosto dalla colpa in un gambo di loto, e il trono era vuoto. Gli dèi vi posero un uomo, Nahuṣa, che assorbiva la forza di chiunque guardasse. Era giusto. Poi vide Śacī, la moglie di Indra, e la pretese. Ella chiese tempo, e gli suggerì di recarsi da lei su un carro mai visto, tirato dai veggenti. Nahuṣa li aggiogò. Durante il tragitto toccò con il piede la testa di Agastya, e fu maledetto a strisciare sulla terra come serpente per diecimila anni. Indra uscì dal loto.',
+    esteso: 'nahusa',
     sigle: 'M 5.11–18, 13.102–103',
   },
   {

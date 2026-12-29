@@ -6,12 +6,14 @@ export const MITI = traduci([
     titolo: 'Purūravas e Urvaśī',
     testo:
       'Un re aveva sposato un’apsaras, e la perdette: i gandharva fecero balenare la luce mentre egli era nudo, e l’accordo voleva che ella non lo vedesse così. L’inno comincia quando la ritrova. «Fermati, donna crudele, parliamo.» «Sono passata come la prima delle aurore, difficile da prendere come il vento.» Egli minaccia di darsi ai lupi. Non morire, gli dice Urvaśī, non precipitare; con le donne non vi è amicizia, il loro cuore è di iena. I Brāhmaṇa le attribuirono un pentimento, un rito e un lieto fine. Nel Ṛgveda ella promette soltanto che il figlio, un giorno, lo cercherà.',
+    esteso: 'urvasi',
     sigle: 'ṚV 10.95; OS 17; KA XI',
   },
   {
     titolo: 'Śakuntalā e Duḥṣanta',
     testo:
       'Inseguendo un cervo, il re Duḥṣanta giunse a un eremo e vi trovò una ragazza abbandonata alla nascita, nutrita dagli uccelli. Le propose di sposarla subito, senza riti. Ella pose una condizione: che il figlio nato da lei fosse re. Egli acconsentì e partì. Anni dopo Śakuntalā si presentò a corte con il bambino, e il re finse di non conoscerla. Ella parlò a lungo, della verità, che sola pesa sulla bilancia; poi si voltò per andarsene, e una voce dal cielo le diede ragione. Sapevo tutto, disse Duḥṣanta, volevo che lo sapessero gli altri. L’anello smarrito lo inventò Kālidāsa.',
+    esteso: 'sakuntala',
     sigle: 'M 1.62–69',
   },
   {
@@ -67,6 +69,7 @@ export const MITI = traduci([
     titolo: 'Nala e Damayantī',
     testo:
       'Un’oca dalle ali d’oro raccontò a Nala di Damayantī e a lei di Nala, ed essi si amarono senza essersi visti. Quattro dèi si presentarono allo svayaṃvara con il volto di lui; ella pregò di poterlo riconoscere, e vide chi sudava e proiettava ombra. Kali, giunto in ritardo, entrò nel re per vendetta. Nala perse ai dadi il regno, abbandonò la sposa addormentata tagliandone a metà la veste, divenne un nano cocchiere. Imparò da un altro re a contare in un istante le foglie di un albero, e con quella scienza vomitò il demone. Damayantī lo ritrovò dal sapore di un piatto.',
+    esteso: 'nala',
     sigle: 'M 3.50–78; OS 56',
   },
   {

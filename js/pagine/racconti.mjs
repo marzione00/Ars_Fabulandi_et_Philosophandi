@@ -17,6 +17,11 @@ const TESTI = {
   siva: () => import('../racconti/siva.mjs'),
   skanda: () => import('../racconti/skanda.mjs'),
   dea: () => import('../racconti/dea.mjs'),
+  indra: () => import('../racconti/indra.mjs'),
+  astri: () => import('../racconti/astri.mjs'),
+  visnu: () => import('../racconti/visnu.mjs'),
+  re: () => import('../racconti/re.mjs'),
+  bharata: () => import('../racconti/bharata.mjs'),
   titani: () => import('../racconti/titani.mjs'),
   platone: () => import('../racconti/platone.mjs'),
 };

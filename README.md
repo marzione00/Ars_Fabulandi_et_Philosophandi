@@ -7,7 +7,7 @@ Mitologia e filosofia comparate, in italiano e in inglese. I miti sono narrati d
 | Tradizione                                                                           | Contenuto                                                                              |
 | ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------- |
 | [Confronti](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/#confronti)  | Nove saggi che accostano un passo sanscrito o pāli a un problema delle scienze moderne |
-| [India](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/#india)          | Mappa di 978 miti e storie, centoventuno racconti estesi, filosofia, filologia, yoga   |
+| [India](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/#india)          | Mappa di 978 miti e storie, centotrentatré racconti estesi, filosofia, filologia, yoga |
 | [Grecia e Roma](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/#grecia) | Sette racconti, da Esiodo ai miti di Platone                                           |
 | Vicino Oriente antico, Cina, Giappone, Nord                                          | In preparazione                                                                        |
 

@@ -111,6 +111,7 @@ export const MITI = traduci([
     testo:
       'Alla prima luna piena d’autunno un flauto suonò nella foresta. Le pastore lasciarono il latte nel secchio, il fuoco acceso, il marito nel letto, e ciascuna credette di essere la sola a correre. Kṛṣṇa le esortò a tornare a casa, e nessuna gli ubbidì. Tutte volevano danzargli accanto, e il cerchio non si formava. Allora egli si moltiplicò: fra ogni donna e la successiva vi fu un Kṛṣṇa, che le teneva entrambe per mano, e ognuna lo ebbe per sé. Al centro, dove avrebbe dovuto trovarsi, le danzatrici vedevano il vuoto.',
     sigle: 'KA XII',
+    esteso: 'danza-krsna',
   },
   {
     titolo: 'Rādhā abbandonata nella radura',

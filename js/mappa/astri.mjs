@@ -18,6 +18,7 @@ export const MITI = traduci([
     titolo: 'Saraṇyū, l’ombra e la nascita degli Aśvin',
     testo:
       'Tvaṣṭṛ diede la figlia Saraṇyū al Sole, e tutto il mondo venne alle nozze. Dopo avere partorito due gemelli, Yama e Yamī, ella non sopportò più il marito, mise al proprio posto una donna uguale a lei e fuggì in forma di giumenta. Il Sole visse a lungo con l’Ombra. Lo scoprì quando ella maltrattò il figlio di un’altra. Allora si fece cavallo, raggiunse la giumenta, e dalle loro narici nacquero gli Aśvin. In una versione tarda il suocero pose il Sole al tornio e ne limò lo splendore, perché la moglie potesse guardarlo.',
+    esteso: 'saranyu',
     sigle: 'ṚV 10.17; HM 15–17; KA IX',
   },
   {
@@ -42,6 +43,7 @@ export const MITI = traduci([
     titolo: 'Sāvitrī riconduce lo sposo dalla morte',
     testo:
       'Sāvitrī scelse Satyavat sapendo che gli restava un anno di vita. Il giorno stabilito lo seguì nel bosco. Egli posò la testa sul suo grembo, e venne Yama in persona, vestito di rosso, a trarne con un laccio una persona grande come un pollice. Ella camminò dietro al dio, parlando di amicizia e di legge, e parlava bene: Yama le concesse la vista del suocero, il regno, cento fratelli, poi cento figli suoi e di Satyavat. Allora gli fece notare che, per averli, le occorreva il marito. La Morte sciolse il laccio, lodandola.',
+    esteso: 'savitri',
     sigle: 'M 3.277–283',
   },
   {
@@ -66,6 +68,7 @@ export const MITI = traduci([
     titolo: 'Cyavana, Sukanyā e gli Aśvin',
     testo:
       'Cyavana era rimasto immobile tanto a lungo che le formiche lo avevano coperto di terra. Una principessa, Sukanyā, vide due luci nel formicaio e le punse con una spina: erano gli occhi. Per placarlo il re gliela diede in moglie, ed ella servì con cura il vecchio cieco. Gli Aśvin la videro al bagno e le proposero di scegliere uno di loro. Poi entrarono nello stagno con il marito, e ne uscirono tre giovani uguali. Sukanyā lo riconobbe. Cyavana, ringiovanito, ricompensò i gemelli facendoli ammettere alla bevanda degli dèi.',
+    esteso: 'sukanya',
     sigle: 'M 3.121–125; ṚV 1.116, 5.74; Ś II; KA IX',
   },
   {

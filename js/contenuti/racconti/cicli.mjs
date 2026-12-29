@@ -71,6 +71,12 @@ export const CICLI = traduci([
     sommario: 'Garuḍa, i serpenti e le creature della favola.',
   },
   {
+    id: 'bharata',
+    tradizione: 'india',
+    nome: 'L’epopea dei Bharata',
+    sommario: 'La guerra fra i cugini, dalle nascite divine dei cinque fratelli alla salita verso il cielo.',
+  },
+  {
     id: 'rama',
     tradizione: 'india',
     nome: 'Rāmāyaṇa e Oceano dei fiumi dei racconti',
