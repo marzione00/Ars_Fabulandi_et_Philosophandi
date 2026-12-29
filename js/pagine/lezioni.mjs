@@ -66,6 +66,7 @@ export const saggio = l => [
   h(
     'nav',
     {class: 'turn'},
+    h('a', {href: '#dialoghi'}, tr`Dialoghi`),
     LEZIONI.filter(x => x !== l).map(x => h('a', {href: `#lezione-${x.id}`}, x.titolo)),
   ),
 ];
@@ -92,6 +93,7 @@ export const bibliografia = () => [
     'nav',
     {class: 'turn'},
     h('a', {href: '#lezione-filosofia'}, tr`Filosofia`),
+    h('a', {href: '#dialoghi'}, tr`Dialoghi`),
     h('a', {href: '#forze'}, tr`Bibliografia scientifica`),
   ),
 ];

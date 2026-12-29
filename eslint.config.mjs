@@ -4,7 +4,7 @@ import globals from 'globals';
 const markup = 'Text never becomes markup: build elements with h() and el().';
 
 export default [
-  {ignores: ['node_modules/']},
+  {ignores: ['node_modules/', '_sito/']},
   js.configs.recommended,
   {
     files: ['js/**/*.mjs'],

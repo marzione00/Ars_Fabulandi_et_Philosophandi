@@ -51,6 +51,17 @@ export function home() {
       collegamento('#lezione-mitologia', MITI.length, tr`Racconti`),
       collegamento('#forze', Object.keys(RISCONTRI).length, tr`Modelli teorici`),
     ),
+    h(
+      'a',
+      {class: 'feature-link', href: '#dialoghi'},
+      h('small', {}, tr`Nove saggi e sei note critiche`),
+      h('strong', {}, tr`Dialoghi tra pensiero indiano e scienze moderne`, ' →'),
+      h(
+        'span',
+        {},
+        tr`Dalla metrica di Piṅgala alle cosmologie cicliche. Testi originali, traduzioni e limiti delle analogie.`,
+      ),
+    ),
     h('h2', {}, tr`Letture`),
     h(
       'div',

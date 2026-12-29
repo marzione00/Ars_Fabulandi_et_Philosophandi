@@ -69,6 +69,12 @@ def test_tutte_le_pagine(nuova_visita, lang, width):
     p.evaluate('document.fonts.ready')
     ids = [
         'home',
+        'dialoghi',
+        'dialoghi-limiti',
+        *[
+            'dialogo-' + k
+            for k in ('panini', 'metrica', 'nomi', 'guna', 'memoria', 'maya', 'condizioni', 'yuga', 'siva')
+        ],
         'lezione-mitologia',
         'lezione-filosofia',
         'lezione-cronologia',
@@ -132,3 +138,33 @@ def test_pubblicazione(tmp_path):
         assert not any((assets / path).glob('**/*.*'))
     for lang in ('', 'en'):
         assert version + '/js/avvio.mjs' in (out / lang / 'index.html').read_text(encoding='utf8')
+
+
+def test_dialoghi(visita):
+    p = visita.vai('home')
+    p.locator('main a[href="#dialoghi"]').click()
+    expect(p.locator('.dialogue-list a')).to_have_count(9)
+    p.locator('a[href="#dialogo-metrica"]').click()
+    expect(p.locator('main h1')).to_be_focused()
+    expect(p.locator('blockquote')).to_have_attribute('lang', 'sa-Latn')
+    expect(p.locator('.boundary')).to_contain_text('Fibonacci')
+    rows = p.locator('.counts tbody tr').evaluate_all('rows=>rows.map(r=>Array.from(r.cells,c=>Number(c.textContent)))')
+
+    def count(n):
+        return 1 if n < 2 else count(n - 1) + count(n - 2)
+
+    assert rows == [[n, 2**n, count(n)] for n in range(1, 6)]
+    p.locator('#lingua').click()
+    expect(p.locator('.passage')).to_contain_text('Two heavy syllables')
+    assert p.url.endswith('/en/#dialogo-metrica')
+    expect(p.locator('#menu [aria-current]')).to_have_text('Dialogues')
+    p.locator('main a[href="#dialoghi"]').first.click()
+    p.locator('a[href="#dialogo-condizioni"]').click()
+    expect(p.locator('blockquote')).to_have_attribute('lang', 'pi-Latn')
+    expect(p.locator('main')).to_contain_text('Pāli source')
+    p.locator('main a[href="#dialoghi-limiti"]').click()
+    expect(p.locator('section.critical')).to_have_count(6)
+    expect(p.locator('main')).to_contain_text('Non-duality and entanglement')
+    p.locator('#lingua').click()
+    expect(p.locator('main h1')).to_have_text('Sei equivalenze da evitare')
+    expect(p.locator('main')).to_contain_text('terza legge di Newton')

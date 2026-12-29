@@ -6,6 +6,10 @@ A bilingual archive of Indian and yogic history, philology, mythology and philos
 
 The biomechanics section compares 30 theoretical cases with published research. It retains only aggregate values and discusses estimates, measurements and limitations separately. The archive offers no practice instructions or individual assessments.
 
+## Dialogues between Indian thought and modern science
+
+[Nine essays](https://marzione00.github.io/Vinyasa_Vidya/en/#dialoghi) compare Sanskrit and Pāli sources with modern scholarship. [Six critical notes](https://marzione00.github.io/Vinyasa_Vidya/en/#dialoghi-limiti) examine the risks of conflating historical meanings with physical quantities or anatomical structures. The [editorial review](docs/DIALOGHI.md) also documents decisions on all 37 experiments from the previous edition.
+
 ## Development
 
 The static site has no external runtime dependencies. Run `python3 -m http.server 8000 --bind 127.0.0.1` and open [the local site](http://127.0.0.1:8000/en/).

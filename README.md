@@ -6,6 +6,10 @@ Archivio bilingue dedicato alla storia, alla filologia, ai miti e alle filosofie
 
 La sezione di biomeccanica confronta 30 casi teorici con la letteratura scientifica. Conserva soltanto valori aggregati e discute separatamente stime, misure e limiti. L’archivio non fornisce istruzioni di pratica o valutazioni personali.
 
+## Dialoghi tra pensiero indiano e scienze moderne
+
+[Nove saggi](https://marzione00.github.io/Vinyasa_Vidya/#dialoghi) confrontano fonti in sanscrito e pāli con studi moderni. [Sei note critiche](https://marzione00.github.io/Vinyasa_Vidya/#dialoghi-limiti) esaminano i rischi di confondere i significati storici con grandezze fisiche o strutture anatomiche. La [revisione editoriale](docs/DIALOGHI.md) documenta anche le scelte sui 37 esperimenti dell’edizione precedente.
+
 ## Sviluppo
 
 Il sito statico non richiede librerie esterne in produzione. Per consultarlo in locale si può usare `python3 -m http.server 8000 --bind 127.0.0.1` e aprire [l’indirizzo locale](http://127.0.0.1:8000/).
