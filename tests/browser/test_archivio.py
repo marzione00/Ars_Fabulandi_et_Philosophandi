@@ -220,11 +220,11 @@ def test_racconti(visita):
     cicli = p.locator('.cycles details')
     voci = p.locator('.cycles .dialogue-list a')
     tutti = voci.count()
-    assert cicli.count() >= 11 and tutti >= 42
+    assert cicli.count() >= 11 and tutti >= 61
     expect(p.locator('.cycles details[open]')).to_have_count(0)
     # The search reaches a character named in one story; the menus narrow the list and open the cycles.
-    p.get_by_role('searchbox').fill('narada')
-    expect(voci.locator('strong')).to_have_text(['L’ascesi di Pārvatī e le nozze'])
+    p.get_by_role('searchbox').fill('sandhya')
+    expect(voci.locator('strong')).to_have_text(['Brahmā maledice Śiva e Kāma'])
     p.get_by_role('searchbox').fill('')
     p.get_by_label('Personaggio').select_option('kama')
     expect(voci).to_have_count(3)

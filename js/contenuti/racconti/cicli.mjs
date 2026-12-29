@@ -25,7 +25,7 @@ export const CICLI = traduci([
   {
     id: 'siva',
     nome: 'Śiva e Pārvatī',
-    sommario: 'Il dio asceta e la dea che lo riconduce al mondo, dall’arciere vedico alle nozze sull’Himālaya.',
+    sommario: 'Il dio asceta e la dea che lo riconduce al mondo, dall’arciere vedico alla porta del campo notturno.',
   },
   {
     id: 'skanda',

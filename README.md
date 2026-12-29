@@ -2,7 +2,7 @@
 
 [Edizione italiana](https://marzione00.github.io/Vinyasa_Vidya/) · [English edition](https://marzione00.github.io/Vinyasa_Vidya/en/) · [English README](README.en.md)
 
-Archivio bilingue dedicato alla storia, alla filologia, ai miti e alle filosofie dell’India e dello yoga. Il lessico raccoglie 222 voci. La cronologia confronta 213 nomi di āsana nelle fonti classificate. Quarantadue racconti, ordinati per cicli, seguono nomi e personaggi nelle fonti letterarie.
+Archivio bilingue dedicato alla storia, alla filologia, ai miti e alle filosofie dell’India e dello yoga. Il lessico raccoglie 222 voci. La cronologia confronta 213 nomi di āsana nelle fonti classificate. Sessantuno racconti, ordinati per cicli, seguono nomi e personaggi nelle fonti letterarie.
 
 La sezione di biomeccanica confronta 30 casi teorici con la letteratura scientifica. Conserva soltanto valori aggregati e discute separatamente stime, misure e limiti. L’archivio non fornisce istruzioni di pratica o valutazioni personali.
 

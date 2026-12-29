@@ -43,4 +43,15 @@ export const PERSONAGGI = traduci({
   matsyendra: {nome: 'Matsyendra', chi: 'Primo maestro umano dei nātha, istruito nel ventre di un pesce.'},
   nandin: {nome: 'Nandin', chi: 'Custode della soglia di Śiva.'},
   oceano: {nome: 'Oceano', chi: 'Signore delle acque, che parla agli dèi in aspetto umano.'},
+  andhaka: {nome: 'Andhaka', chi: 'Il Cieco, asura nato quando gli occhi di Śiva erano chiusi.'},
+  jalandhara: {nome: 'Jalandhara', chi: 'Asura nato dal fuoco di Śiva caduto nell’oceano.'},
+  mohini: {nome: 'Mohinī', chi: 'L’Incantatrice, forma femminile assunta da Viṣṇu per ingannare gli asura.'},
+  narada: {nome: 'Nārada', chi: 'Veggente che passa da un mondo all’altro e vi porta notizie, domande e desideri.'},
+  krsna: {nome: 'Kṛṣṇa', chi: 'Discesa di Viṣṇu, auriga di Arjuna nella guerra del Mahābhārata.'},
+  arjuna: {nome: 'Arjuna', chi: 'Guerriero dei Pāṇḍava, che in una vita anteriore fu l’asceta Nara.'},
+  asvatthaman: {
+    nome: 'Aśvatthāman',
+    chi: 'Figlio di Droṇa, il maestro d’armi, che compie la strage notturna del Mahābhārata.',
+  },
+  vyasa: {nome: 'Vyāsa', chi: 'Veggente, autore e personaggio del Mahābhārata.'},
 });
