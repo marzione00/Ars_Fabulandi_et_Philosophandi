@@ -9,6 +9,14 @@ export const voltaPagina = (etichetta, prima, dopo) =>
     dopo ? h('a', {href: dopo.href}, `${dopo.testo} →`) : h('span'),
   );
 
+/** Links as cards: each is [href, title, text]. */
+export const schede = voci =>
+  h(
+    'div',
+    {class: 'readings'},
+    voci.map(([href, titolo, testo]) => h('a', {href}, h('strong', {}, titolo), h('span', {}, testo))),
+  );
+
 export const elencoFonti = fonti =>
   h(
     'ul',

@@ -6,6 +6,7 @@ import {MITI, OPERE, mito} from '../../js/contenuti/miti.mjs';
 import {NOMI_ANTICHI, FORME_PERDUTE, componenti} from '../../js/contenuti/nomi.mjs';
 import {RISCONTRI, STUDI} from '../../js/contenuti/forze.mjs';
 import {LEZIONI} from '../../js/contenuti/lezioni.mjs';
+import {SAGGI} from '../../js/contenuti/filosofia.mjs';
 import {cronologia, collocazione} from '../../js/contenuti/cronologia.mjs';
 import {installa, esiste, REP, SCHEDE, trova, asana} from '../../js/nucleo/repertorio.mjs';
 import {destinazione} from '../../js/pagine/instradamento.mjs';
@@ -30,6 +31,7 @@ const moduli = async (cartella, nome) =>
 /** The texts of the stories written for their cycles, cycle by cycle, and the entries of the map by chapter. */
 const TESTI = await moduli('racconti', 'RACCONTI');
 const MAPPA = await moduli('mappa', 'MITI');
+const FILOSOFIA = await moduli('filosofia', 'SAGGIO');
 installa(structuredClone({repertorio, schede}));
 
 test('only the cultural fields survive serialisation', () => {
@@ -50,6 +52,7 @@ test('bilingual corpus excludes procedural material and tutorial links', () => {
     'repertorio',
     ...Object.keys(TESTI).map(k => 'racconti/' + k),
     ...Object.keys(MAPPA).map(k => 'mappa/' + k),
+    ...Object.keys(FILOSOFIA).map(k => 'filosofia/' + k),
   ];
   const testi = dizionari.map(k => leggi('lingue/en/' + k + '.json'));
   const corpus = JSON.stringify([
@@ -61,6 +64,8 @@ test('bilingual corpus excludes procedural material and tutorial links', () => {
     RACCONTI,
     TESTI,
     MAPPA,
+    SAGGI,
+    FILOSOFIA,
     RISCONTRI,
     DIALOGHI,
   ]);
@@ -76,11 +81,24 @@ test('bilingual corpus excludes procedural material and tutorial links', () => {
     'nomi-antichi',
     'storia',
   ]);
-  for (const {fonti} of [...LEZIONI, ...MITI, ...DIALOGHI])
+  for (const {fonti} of [...LEZIONI, ...MITI, ...DIALOGHI, ...Object.values(FILOSOFIA)])
     for (const [t, u] of fonti) {
       assert.ok(t);
       if (u !== null) assert.equal(new URL(u).protocol, 'https:');
     }
+});
+test('each essay has its text, its sources and the pages near it', () => {
+  assert.deepEqual(SAGGI.map(s => s.id).sort(), Object.keys(FILOSOFIA).sort());
+  for (const {id, titolo, sommario} of SAGGI) {
+    const {testo, fonti, vedi} = FILOSOFIA[id];
+    assert.ok(titolo && sommario.length < 140 && sommario.endsWith('.'), id);
+    assert.ok(destinazione('filosofia-' + id));
+    assert.ok(testo[0].titolo && testo.filter(x => x.titolo).length >= 4, id);
+    assert.ok(testo.filter(x => typeof x === 'string').length >= 7, id);
+    assert.ok(fonti.length >= 5 && fonti.some(([, u]) => u), id);
+    assert.ok(vedi.length >= 3 && new Set(vedi).size === vedi.length, id);
+    for (const v of vedi) assert.ok(v !== 'filosofia-' + id && destinazione(v), `${id}: ${v}`);
+  }
 });
 test('unique narrative links and explicit uncertainty', () => {
   assert.equal(MITI.length, 30);

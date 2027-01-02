@@ -1,14 +1,17 @@
 // The traditions: the rows of the entry page and the page of each.
 import {el, h} from '../interfaccia/dom.mjs';
+import {schede} from '../interfaccia/parti.mjs';
 import {PARTI} from '../contenuti/tradizioni.mjs';
 import {CICLI} from '../contenuti/racconti/cicli.mjs';
 import {RACCONTI} from '../contenuti/racconti/indice.mjs';
 import {LEZIONI} from '../contenuti/lezioni.mjs';
+import {SAGGI} from '../contenuti/filosofia.mjs';
 import {REP} from '../nucleo/repertorio.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 import {elenco, quanti} from './racconti.mjs';
 import {CAPITOLI} from '../contenuti/mappa.mjs';
 import {elencoDialoghi} from './dialoghi.mjs';
+import {schedaSaggio} from './filosofia.mjs';
 
 const cicliDi = t => CICLI.filter(c => c.tradizione === t);
 /** The symbols are beside the mark in the head of the page, for every language and version. */
@@ -51,12 +54,6 @@ export const scelta = () => [
   ),
 ];
 
-const schede = voci =>
-  h(
-    'div',
-    {class: 'readings'},
-    voci.map(([href, titolo, testo]) => h('a', {href}, h('strong', {}, titolo), h('span', {}, testo))),
-  );
 const lezione = id => {
   const l = LEZIONI.find(x => x.id === id);
   return [`#lezione-${id}`, l.titolo, l.sommario];
@@ -80,9 +77,10 @@ const sezioni = {
         `${quanti(RACCONTI.filter(r => r.ciclo === c.id).length)}. ${c.sommario}`,
       ]),
     ),
-    h('h2', {}, tr`Filosofia e filologia`),
+    h('h2', {}, tr`Filosofia`),
+    schede([...SAGGI.slice(0, 2).map(schedaSaggio), lezione('filosofia'), ...SAGGI.slice(2).map(schedaSaggio)]),
+    h('h2', {}, tr`Filologia e dialoghi`),
     schede([
-      lezione('filosofia'),
       lezione('mitologia'),
       lezione('nomi'),
       [

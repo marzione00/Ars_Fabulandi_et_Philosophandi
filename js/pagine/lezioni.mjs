@@ -7,7 +7,7 @@ import {barreCronologia, elencoCronologia} from './cronologia.mjs';
 import {parteNomi} from './nomi.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
-function parte(x) {
+export function parte(x) {
   if (typeof x === 'string') return h('p', {}, x);
   if (x.titolo) return h('h2', {}, x.titolo);
   if (x.miti) return elencoMiti();

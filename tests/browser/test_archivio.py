@@ -52,7 +52,7 @@ def test_soglia(nuova_visita, lang):
 def test_pagine_libere(nuova_visita):
     """Myths, tales and philosophy ask for nothing; yoga does, at any address, and lets the reader go back."""
     v = nuova_visita(accettate=False)
-    libere = 'home india grecia confronti dialoghi miti mappa mappa-siva mito-kicaka lezione-mitologia fonti avvertenze'
+    libere = 'home india grecia confronti dialoghi miti mappa mappa-siva mito-kicaka filosofia-fumo fonti avvertenze'
     for id in libere.split():
         p = v.vai(id)
         p.wait_for_selector(f"body[data-pronto='{id}']")
@@ -163,6 +163,7 @@ def test_tutte_le_pagine(nuova_visita, lang, width):
     }
     ids += ['mito-' + k for k in re.findall(r"^    id: '([^']+)'", sorgente['indice'], re.M)]
     ids += ['mappa-' + f.stem for f in (ROOT / 'js/mappa').glob('*.mjs')]
+    ids += ['filosofia-' + f.stem for f in (ROOT / 'js/filosofia').glob('*.mjs')]
     ids += ['miti-' + k for k in re.findall(r"^    id: '([^']+)'", sorgente['cicli'], re.M)]
     ids += ['personaggio-' + k for k in re.findall(r'^  (\w+): \{', sorgente['personaggi'], re.M)]
     assert len(ids) > 90
@@ -245,10 +246,32 @@ def test_dialoghi(visita):
     p.locator('a[href="#dialogo-condizioni"]').click()
     expect(p.locator('blockquote')).to_have_attribute('lang', 'pi-Latn')
     expect(p.locator('main')).to_contain_text('Pāli source')
-    expect(p.locator('main nav.related')).to_have_count(0)
+    expect(p.locator('main nav.related a')).to_have_text('The clay and the pot')
     p.locator('#lingua').click()
     expect(p.locator('main h1')).to_have_text('Origine dipendente e grafi causali')
     expect(p.locator('main')).to_contain_text('Fonte in pāli')
+
+
+def test_filosofia(nuova_visita):
+    """An essay opens without the disclaimer, leads to the one on yoga through it, and has the same page in English."""
+    p = nuova_visita(accettate=False).vai('india')
+    saggi = p.locator('main a[href^="#filosofia-"]')
+    expect(saggi).to_have_count(12)
+    p.locator('main a[href="#filosofia-spettatore"]').click()
+    expect(p.locator('main h1')).to_have_text('Lo spettatore e la danzatrice')
+    expect(p.locator('#menu [aria-current]')).to_have_text('India')
+    expect(p.locator('main .readings a')).to_have_count(4)
+    p.locator('#lingua').click()
+    expect(p.locator('main h1')).to_have_text('The spectator and the dancer')
+    expect(p.locator('main')).to_contain_text('The lame man and the blind man')
+    p.locator('main nav.turn a').last.click()
+    expect(p.locator('main h1')).to_have_text('The clay and the pot')
+    p.locator('main a[href="#filosofia-essere"]').first.click()
+    expect(p.locator('main nav.turn a')).to_have_count(1)
+    p.go_back()
+    p.go_back()
+    p.locator('main .readings a[href="#lezione-filosofia"]').click()
+    expect(p.locator('#soglia')).to_be_visible()
 
 
 def test_racconti(visita):

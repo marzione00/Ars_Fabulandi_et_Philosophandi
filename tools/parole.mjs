@@ -46,8 +46,8 @@ export function dimenticate(file) {
   return trovate;
 }
 
-/** The keys of each dictionary: «sito», «repertorio» and one for each cycle of tales and
- * chapter of the map with a file of texts. */
+/** The keys of each dictionary: «sito», «repertorio» and one for each cycle of tales,
+ * chapter of the map and essay with a file of texts. */
 export async function raccogli() {
   // An English page without words: every text asked for is noted as missing.
   Object.assign(globalThis, {
@@ -64,7 +64,7 @@ export async function raccogli() {
   const moduli = readdirSync(new URL('js/', RADICE), {recursive: true})
     .filter(f => f.endsWith('.mjs'))
     .sort();
-  const cicli = moduli.filter(f => /^(?:racconti|mappa)\//.test(f));
+  const cicli = moduli.filter(f => /^(?:racconti|mappa|filosofia)\//.test(f));
   const sito = new Set(moduli.filter(f => !cicli.includes(f)).flatMap(f => scritte(`js/${f}`)));
   for (const f of moduli.filter(x => x.startsWith('contenuti/'))) await carica(f.slice(0, -4));
   const {installa} = await carica('nucleo/repertorio');

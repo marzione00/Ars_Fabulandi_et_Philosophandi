@@ -1,10 +1,12 @@
 import {DIALOGHI} from '../contenuti/dialoghi.mjs';
 import {dialogo, indiceDialoghi} from './dialoghi.mjs';
 import {LEZIONI} from '../contenuti/lezioni.mjs';
+import {SAGGI} from '../contenuti/filosofia.mjs';
 import {esiste} from '../nucleo/repertorio.mjs';
 import {home} from './home.mjs';
 import {lessico} from './repertorio.mjs';
 import {saggio, bibliografia} from './lezioni.mjs';
+import {paginaSaggio} from './filosofia.mjs';
 import {indiceForze} from './forze.mjs';
 import {schedaAsana} from './asana.mjs';
 import {CICLI} from '../contenuti/racconti/cicli.mjs';
@@ -31,6 +33,7 @@ const pagine = new Map([
 ]);
 for (const t of TRADIZIONI) if (t.aperta) pagine.set(t.id, () => paginaTradizione(t));
 for (const l of LEZIONI) pagine.set(`lezione-${l.id}`, () => saggio(l));
+for (const s of SAGGI) pagine.set(`filosofia-${s.id}`, () => paginaSaggio(s));
 for (const s of DIALOGHI) pagine.set(`dialogo-${s.id}`, () => dialogo(s));
 for (const c of CICLI) pagine.set(`miti-${c.id}`, () => indiceRacconti(c.id));
 for (const c of CAPITOLI) pagine.set(`mappa-${c.id}`, () => capitoloMappa(c));
@@ -42,7 +45,7 @@ const cicloDi = id =>
 export function sezioneDi(id) {
   if (/^mit[io]-/.test(id)) return cicloDi(id)?.tradizione;
   if (/^dialog(hi$|o-)/.test(id)) return 'confronti';
-  if (/^(mappa|lezione-|asana-|repertorio$|forze$)/.test(id)) return 'india';
+  if (/^(mappa|filosofia-|lezione-|asana-|repertorio$|forze$)/.test(id)) return 'india';
   return id.startsWith('personaggio-') ? 'miti' : id;
 }
 /** The pages about yoga and the āsanas, which open after the disclaimer (js/interfaccia/soglia.mjs). */

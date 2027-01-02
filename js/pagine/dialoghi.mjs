@@ -1,6 +1,7 @@
 import {h} from '../interfaccia/dom.mjs';
 import {elencoFonti, voltaPagina} from '../interfaccia/parti.mjs';
 import {DIALOGHI} from '../contenuti/dialoghi.mjs';
+import {SAGGI} from '../contenuti/filosofia.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
 const titolo = tr`Dialoghi tra pensiero indiano e scienze moderne`;
@@ -42,14 +43,17 @@ function metrica() {
     ),
   );
 }
+const saggio = id => [`#filosofia-${id}`, SAGGI.find(x => x.id === id).titolo];
 const correlati = {
   nomi: ['#lezione-nomi-antichi', tr`Il grafo dei nomi nel lessico`],
   siva: ['#asana-natarajasana', tr`Il racconto della danza di Śiva`],
   panini: ['#lezione-nomi', tr`Traslitterazione e lessico`],
   metrica: ['#lezione-nomi', tr`Traslitterazione e lessico`],
-  guna: ['#lezione-filosofia', tr`Filosofia`],
-  memoria: ['#lezione-filosofia', tr`Filosofia`],
-  yuga: ['#lezione-filosofia', tr`Filosofia`],
+  guna: saggio('spettatore'),
+  memoria: saggio('io'),
+  maya: saggio('madreperla'),
+  condizioni: saggio('argilla'),
+  yuga: saggio('gomitolo'),
 };
 export function dialogo(s) {
   const i = DIALOGHI.indexOf(s);

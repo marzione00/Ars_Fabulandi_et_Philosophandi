@@ -36,6 +36,15 @@ La pagina `#mappa` raccoglie tutti i miti trovati nelle opere consultate, anche 
 - Quando un mito riceve un racconto esteso, la sua voce ne riporta l’identificatore nel campo `esteso`. Titolo e testo propri si conservano solo se aggiungono qualcosa.
 - Il numero delle voci di ciascun capitolo è dichiarato in `CAPITOLI`, e una prova lo confronta con i file.
 
+## Saggi di filosofia
+
+`js/contenuti/filosofia.mjs` elenca i saggi sulle filosofie dell’India, con titolo e sommario, nell’ordine della pagina della tradizione. Il testo, le fonti e le letture collegate sono in `js/filosofia/<id>.mjs`, caricato all’apertura della pagina, e la traduzione in `lingue/en/filosofia/<id>.json`. «Che cosa significa yoga?» rimane fra le lezioni, perché le pagine sullo yoga si aprono dopo le avvertenze.
+
+- Un saggio tratta un solo problema, ne dichiara l’origine e fa parlare le scuole nell’ordine in cui si risposero.
+- Ogni tesi attribuita a un autore porta il luogo del testo, riscontrato sull’originale o su una traduzione indicata fra le fonti.
+- Il confronto con un filosofo europeo occupa un periodo o due, e dice dove cessa di valere.
+- Per aggiungerne uno: voce nell’indice, file dei testi, riga in `js/pagine/filosofia.mjs`, traduzione.
+
 ## Prosa
 
 Ogni genere di testo ha un modello. Se ne adotta il procedimento. Frasi, immagini e formule non vengono riprese.

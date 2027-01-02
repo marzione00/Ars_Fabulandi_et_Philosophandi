@@ -25,7 +25,8 @@ const PERMESSI = {
   interfaccia: ['nucleo', 'contenuti'],
   racconti: ['nucleo', 'contenuti'],
   mappa: ['nucleo'],
-  pagine: ['nucleo', 'contenuti', 'interfaccia', 'racconti', 'mappa'],
+  filosofia: ['nucleo'],
+  pagine: ['nucleo', 'contenuti', 'interfaccia', 'racconti', 'mappa', 'filosofia'],
 };
 
 test('ogni modulo importa file che esistono', () => {
