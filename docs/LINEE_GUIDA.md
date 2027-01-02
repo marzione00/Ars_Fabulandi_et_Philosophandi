@@ -27,6 +27,23 @@ Per aggiungere un racconto:
 4. se il ciclo è nuovo, dichiararlo in `cicli.mjs` con la sua tradizione e aggiungerne il file di testi a `js/pagine/racconti.mjs`;
 5. eseguire `node tools/parole.mjs --scrivi`, tradurre, rileggere l’inglese come testo autonomo.
 
+### I racconti in capitoli
+
+La misura di un racconto narrato per intero è di almeno 5.000 parole, e cresce con la fonte: una storia lunga il doppio ne richiede 10.000. Gli episodi vicini, dei quali i testi conservano poche righe, si riuniscono in un solo racconto, in modo che ogni pagina abbia un luogo preciso.
+
+- Il testo è in `js/racconti/lunghi/<id>.mjs`, la traduzione in `lingue/en/racconti/lunghi/<id>.json`. Nell’indice la voce ha `lungo: true`, e `accoglie` elenca gli identificatori dei racconti brevi che vi sono confluiti: i loro vecchi indirizzi vi conducono.
+- Ogni capitolo ha un titolo, da tre a sette capoversi e, dove occorre, le sue tavole.
+- La nota sulle fonti dice da quale opera proviene ciascuna parte e dove le fonti discordano.
+
+### Le tavole
+
+Ogni racconto ha almeno tre o quattro tavole. Una tavola coglie un solo istante, con i protagonisti grandi e in primo piano e il mondo intorno a loro: non porta scritte, e sotto ha un titolo breve e un periodo che ne aggiunge un particolare. Le figure umane sono tornite, senza volto; morte, sangue e nudità si lasciano intendere.
+
+- La scena è in TikZ, scritta in Lua: `tools/tavole/scene/<nome>.lua`. `ars.lua` contiene lo spazio isometrico e la luce, `fiaba.lua` le figure, gli animali, gli alberi, le case e il cielo, `ars.sty` i colori.
+- `python3 tools/tavole/disegna.py <nome>` ne ricava `immagini/tavole/<nome>.svg`, nel quale i colori sono le variabili `--f-…` di `css/tema.css`, diverse nei due temi. Occorre LuaLaTeX.
+- Nei dati la tavola è `{id, dopo, misura, titolo, testo}`; `dopo` è il numero del capoverso che la precede. `js/interfaccia/tavole.mjs` la mostra nella cornice delle figure degli altri siti Ars e la carica quando il lettore vi si avvicina.
+- I tre materiali sono pietra, corallo e ghiaccio, con cinque toni ciascuno. Un disegno pesa meno di 140 KB. Una prova controlla colori, peso, didascalia e che ogni file sia usato una volta.
+
 ### La mappa dei miti
 
 La pagina `#mappa` raccoglie tutti i miti trovati nelle opere consultate, anche quelli privi di un racconto esteso. I capitoli sono in `js/contenuti/mappa.mjs`, le voci in `js/mappa/<capitolo>.mjs`, le traduzioni in `lingue/en/mappa/<capitolo>.json`.
@@ -59,6 +76,14 @@ _Le nozze di Cadmo e Armonia_, _K._, _L’ardore_ e _Ka_, alternati per variare 
 - Passato remoto e imperfetto per ciò che accade, presente per ciò che il racconto significa.
 - Le varianti hanno pari dignità, ciascuna attribuita alla propria opera.
 - Un’osservazione generale è breve e giunge dopo i fatti. Morali e riepiloghi finali sono esclusi.
+
+### Andamento dei racconti lunghi: Thomas Bulfinch
+
+_Bulfinch’s Mythology_, soprattutto per l’inglese.
+
+- I fatti si succedono nell’ordine in cui accadono, e il lettore sa sempre dove si trova e chi parla.
+- I personaggi parlano in discorso diretto, con battute brevi, e chi narra ne riferisce il gesto.
+- Una spiegazione occupa un periodo, dopo l’episodio che la richiede.
 
 ### Descrizioni scientifiche: Douglas R. Hofstadter
 

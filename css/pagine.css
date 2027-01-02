@@ -157,6 +157,54 @@ figcaption svg {
 .graph figcaption svg {
   width: 2em;
 }
+/* The plates, in the frame that the figures have in the other Ars sites. */
+.figure {
+  margin: 2rem 0;
+  border: 1px solid var(--line-2);
+  background: var(--deep);
+  break-inside: avoid;
+}
+.stage {
+  background:
+    linear-gradient(var(--accent), var(--accent)) 0 0 / 20px 2px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) 0 0 / 2px 20px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) 100% 100% / 20px 2px no-repeat,
+    linear-gradient(var(--accent), var(--accent)) 100% 100% / 2px 20px no-repeat,
+    linear-gradient(var(--grid) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px) 0 0 / 28px 28px,
+    var(--field);
+}
+.scene {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 84vh;
+}
+.figure figcaption {
+  display: block;
+  padding: 0.7rem 1.1rem 0.8rem;
+  border-top: 1px solid var(--line);
+  line-height: 1.5;
+}
+.figure figcaption strong {
+  display: block;
+  font: 600 1.1rem var(--title);
+  color: var(--ink);
+}
+.chapters {
+  columns: 2 16rem;
+  margin: 0.6rem 0 0.9rem;
+}
+.chapters button {
+  width: 100%;
+  min-height: 38px;
+  padding: 2px 0;
+  justify-content: flex-start;
+  text-align: left;
+  color: var(--cyan);
+  background: none;
+  border: 0;
+}
 .shifts h3 {
   margin: 0.25rem 0;
 }

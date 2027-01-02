@@ -22,14 +22,15 @@ const schede = leggi('dati/schede.json');
 const moduli = async (cartella, nome) =>
   Object.fromEntries(
     await Promise.all(
-      readdirSync(file(`js/${cartella}/`)).map(async f => [
-        f.slice(0, -4),
-        (await import(`../../js/${cartella}/${f}`))[nome],
-      ]),
+      readdirSync(file(`js/${cartella}/`))
+        .filter(f => f.endsWith('.mjs'))
+        .map(async f => [f.slice(0, -4), (await import(`../../js/${cartella}/${f}`))[nome]]),
     ),
   );
 /** The texts of the stories written for their cycles, cycle by cycle, and the entries of the map by chapter. */
 const TESTI = await moduli('racconti', 'RACCONTI');
+/** The stories in chapters, each with a file of its own. */
+const LUNGHI = await moduli('racconti/lunghi', 'RACCONTO');
 const MAPPA = await moduli('mappa', 'MITI');
 const FILOSOFIA = await moduli('filosofia', 'SAGGIO');
 installa(structuredClone({repertorio, schede}));
@@ -51,6 +52,7 @@ test('bilingual corpus excludes procedural material and tutorial links', () => {
     'pagina',
     'repertorio',
     ...Object.keys(TESTI).map(k => 'racconti/' + k),
+    ...Object.keys(LUNGHI).map(k => 'racconti/lunghi/' + k),
     ...Object.keys(MAPPA).map(k => 'mappa/' + k),
     ...Object.keys(FILOSOFIA).map(k => 'filosofia/' + k),
   ];
@@ -188,9 +190,10 @@ test('every story is complete, and its links stay within the archive', () => {
   // The stories of the lexicon are all here. The others have a text of their own in the file of their cycle.
   assert.deepEqual(RACCONTI.flatMap(r => r.della?.id ?? []).sort(), MITI.map(m => m.id).sort());
   for (const [ciclo, suoi] of Object.entries(TESTI)) {
-    const voci = RACCONTI.filter(r => r.ciclo === ciclo && !r.della);
+    const voci = RACCONTI.filter(r => r.ciclo === ciclo && !r.della && !r.lungo);
     assert.deepEqual(Object.keys(suoi).sort(), voci.map(r => r.id).sort());
   }
+  assert.deepEqual(Object.keys(LUNGHI).sort(), RACCONTI.flatMap(r => (r.lungo ? r.id : [])).sort());
   // A cycle appears with its first story, a character with the second.
   assert.deepEqual(new Set(RACCONTI.map(r => r.ciclo)), new Set(CICLI.map(c => c.id)));
   for (const k of Object.keys(PERSONAGGI)) {
@@ -205,10 +208,16 @@ test('every story is complete, and its links stay within the archive', () => {
     assert.ok(unici(r.presenti) && r.presenti.every(k => Object.hasOwn(PERSONAGGI, k)), r.id);
     assert.ok(r.vedi.length && unici(r.vedi) && r.vedi.every(v => v !== r.id && racconto(v)), r.id);
     if (r.della) continue;
-    const x = TESTI[r.ciclo][r.id];
-    assert.ok(x.racconto.length >= 2 && x.racconto.length <= 4 && x.versioni.length && x.luoghi.length, r.id);
+    const x = r.lungo ? LUNGHI[r.id] : TESTI[r.ciclo][r.id];
+    const testo = r.lungo ? x.capitoli.flatMap(k => [k.titolo, ...k.testo]) : x.racconto;
+    assert.ok(testo.length >= 2 && x.versioni.length && x.luoghi.length, r.id);
+    if (r.lungo) {
+      // The length that the author asks of a story told in full, and the pages that lead to it under their old names.
+      assert.ok(testo.join(' ').split(/\s+/).length >= 5000, r.id);
+      for (const k of r.accoglie) assert.ok(destinazione('mito-' + k) && !racconto(k), k);
+    } else assert.ok(testo.length <= 4, r.id);
     // Whoever is named beside the story is named in it.
-    const scritto = [r.titolo, r.sommario, ...x.racconto, ...x.versioni].join(' ');
+    const scritto = [r.titolo, r.sommario, ...testo, ...x.versioni].join(' ');
     const nomi = [...x.personaggi.flatMap(([n]) => n.split(' e ')), ...(r.altri ?? [])];
     for (const n of nomi) assert.ok(scritto.includes(n), `${r.id}: ${n}`);
     for (const l of x.luoghi) {
@@ -217,6 +226,34 @@ test('every story is complete, and its links stay within the archive', () => {
     }
   }
   for (const id of ['mito-__proto__', 'miti-x', 'personaggio-constructor']) assert.equal(destinazione(id), null);
+});
+test('every plate has its drawing, its place in the story and a caption', () => {
+  const colori = new Set([...readFileSync(file('css/tema.css'), 'utf8').matchAll(/^ {2}(--f-\w+):/gm)].map(m => m[1]));
+  const tema = readFileSync(file('css/tema.css'), 'utf8').split(":root[data-theme='chiaro']");
+  for (const k of colori)
+    assert.ok(
+      tema.every(t => t.includes(`${k}: #`)),
+      `${k}: one theme only`,
+    );
+  const disegni = new Set(readdirSync(file('immagini/tavole/')));
+  const gruppi = [
+    ...Object.values(TESTI).flatMap(t => Object.values(t).map(x => [x.racconto, x.tavole])),
+    ...Object.values(LUNGHI).flatMap(x => x.capitoli.map(k => [k.testo, k.tavole])),
+    ...MITI.map(m => [m.racconto, m.tavole]),
+  ];
+  for (const [testo, tavole = []] of gruppi) {
+    for (const t of tavole) {
+      assert.ok(t.dopo >= 1 && t.dopo <= testo.length, t.id);
+      assert.ok(t.titolo.length < 50 && t.testo.length <= 170 && t.testo.endsWith('.'), t.id);
+      assert.ok(disegni.delete(`${t.id}.svg`), `${t.id}: no drawing, or used twice`);
+      const svg = readFileSync(file(`immagini/tavole/${t.id}.svg`), 'utf8');
+      assert.ok(svg.includes(`<symbol id="${t.id}" viewBox="0 0 ${t.misura.join(' ')}">`), t.id);
+      assert.ok(svg.length < 140000, `${t.id}: ${svg.length}`);
+      assert.match(svg, /^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg">(?:<\/?(?:symbol|g|path)[^<>]*>)+<\/svg>\s*$/);
+      for (const [, k] of svg.matchAll(/(?:fill|stroke)="(?!none)([^"]+)"/g)) assert.ok(colori.has(k.slice(4, -1)), k);
+    }
+  }
+  assert.deepEqual([...disegni], [], 'drawings that no story shows');
 });
 test('the map holds every Indian story, each explained and placed', () => {
   assert.deepEqual(CAPITOLI.map(c => c.id).sort(), Object.keys(MAPPA).sort());

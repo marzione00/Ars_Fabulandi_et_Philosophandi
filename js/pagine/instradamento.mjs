@@ -37,10 +37,17 @@ for (const s of SAGGI) pagine.set(`filosofia-${s.id}`, () => paginaSaggio(s));
 for (const s of DIALOGHI) pagine.set(`dialogo-${s.id}`, () => dialogo(s));
 for (const c of CICLI) pagine.set(`miti-${c.id}`, () => indiceRacconti(c.id));
 for (const c of CAPITOLI) pagine.set(`mappa-${c.id}`, () => capitoloMappa(c));
-for (const r of RACCONTI) pagine.set(`mito-${r.id}`, () => paginaRacconto(r));
+for (const r of RACCONTI) {
+  for (const id of [r.id, ...(r.accoglie ?? [])]) pagine.set(`mito-${id}`, () => paginaRacconto(r));
+}
 for (const k of Object.keys(PERSONAGGI)) pagine.set(`personaggio-${k}`, () => paginaPersonaggio(k));
 const cicloDi = id =>
-  CICLI.find(c => (id.startsWith('mito-') ? RACCONTI.find(r => r.id === id.slice(5))?.ciclo : id.slice(5)) === c.id);
+  CICLI.find(
+    c =>
+      (id.startsWith('mito-')
+        ? RACCONTI.find(r => [r.id, ...(r.accoglie ?? [])].includes(id.slice(5)))?.ciclo
+        : id.slice(5)) === c.id,
+  );
 /** The entry of the menu to which a page belongs: a tradition, or the page itself. */
 export function sezioneDi(id) {
   if (/^mit[io]-/.test(id)) return cicloDi(id)?.tradizione;

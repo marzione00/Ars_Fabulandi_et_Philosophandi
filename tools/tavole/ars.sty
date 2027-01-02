@@ -1,0 +1,13 @@
+\ProvidesPackage{ars}
+\RequirePackage{tikz}
+\pdfvariable compresslevel=0 \pdfvariable objcompresslevel=0
+\newcommand\arscolore[2]{\definecolor{#1}{HTML}{#2}}
+% stone, coral, ice: five tones each, from the side in the shade to the side in the light
+\arscolore{p1}{1D1512}\arscolore{p2}{2B1F1A}\arscolore{p3}{3D2C26}\arscolore{p4}{533D34}\arscolore{p5}{6F5347}
+\arscolore{e1}{4A231A}\arscolore{e2}{6B3528}\arscolore{e3}{8F4A3A}\arscolore{e4}{B96450}\arscolore{e5}{E07C65}
+\arscolore{c1}{10262B}\arscolore{c2}{1A4049}\arscolore{c3}{28626F}\arscolore{c4}{3A8E9F}\arscolore{c5}{52BDD1}
+\arscolore{linea}{9D5C4D}\arscolore{accento}{F98269}\arscolore{ciano}{5AD1E6}\arscolore{chiaro}{FBF4E2}\arscolore{stella}{FBF4E3}\arscolore{tenue}{503E3A}\arscolore{fondo}{0F0D0A}\arscolore{grigio}{A69A80}
+\pagestyle{empty}\parindent0pt\topskip0pt\hoffset-1in\voffset-1in\oddsidemargin0pt\topmargin0pt\headheight0pt\headsep0pt\textwidth2000pt\textheight2000pt
+\newenvironment{scena}[2]{\global\pagewidth=#1bp\global\pageheight=#2bp\begin{tikzpicture}[x=1bp,y=-1bp]\useasboundingbox (0,0) rectangle (#1,#2);}{\end{tikzpicture}}
+\directlua{ars=dofile('fiaba.lua')}
+\tikzset{every path/.style={line width=0.9bp}}

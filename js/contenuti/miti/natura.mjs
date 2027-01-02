@@ -144,6 +144,31 @@ export const NATURA = [
       'Secondo il terzo libro del Mahābhārata gli asura Kālakeya, guidati da Vṛtra, incalzano gli dèi da ogni parte. Brahmā rivela che il solo rimedio è un’arma ricavata dalle ossa del veggente Dadhīca, e gli dèi si recano al suo eremo, sulla riva della Sarasvatī, per chiederne il dono, che egli concede con animo lieto per il bene dei tre mondi.',
       'Tvaṣṭṛ, l’artefice celeste, foggia con esse il vajra, una folgore a sei facce, e la consegna a Indra, che affronta Vṛtra, disteso fino a occupare la terra e il cielo, e lo abbatte. Il motivo è già noto al Ṛgveda, nel quale Indra sconfigge i nemici con le ossa di Dadhyañc, forma vedica del medesimo nome.',
     ],
+    tavole: [
+      {
+        id: 'folgore-1',
+        dopo: 1,
+        misura: [2560, 2416],
+        titolo: 'Sulla riva della Sarasvatī',
+        testo:
+          'Gli dèi, giunti all’eremo di Dadhīca, gli chiedono le ossa; il veggente le concede con animo lieto per il bene dei tre mondi.',
+      },
+      {
+        id: 'folgore-2',
+        dopo: 2,
+        misura: [2560, 2300],
+        titolo: 'La fucina di Tvaṣṭṛ',
+        testo: 'Tvaṣṭṛ foggia con le ossa del veggente una folgore a sei facce, e Indra tende le mani per riceverla.',
+      },
+      {
+        id: 'folgore-3',
+        dopo: 2,
+        misura: [2560, 2360],
+        titolo: 'Fra la terra e il cielo',
+        testo:
+          'Vṛtra è disteso fino a occupare la terra e il cielo; dal centro del cerchio Indra scaglia la folgore di ossa.',
+      },
+    ],
     personaggi: [
       ['Dadhīca', 'veggente che dona le proprie ossa'],
       ['Tvaṣṭṛ', 'artefice degli dèi'],

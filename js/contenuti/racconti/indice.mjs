@@ -1367,25 +1367,32 @@ const VOCI = traduci([
   },
   {
     id: 'vrtra',
+    lungo: true,
+    accoglie: ['nahusa'],
     ciclo: 'indra',
     raccolte: ['ved', 'mbh'],
-    presenti: ['indra', 'visnu'],
-    altri: ['Vṛtra', 'Tvaṣṭṛ', 'Triśiras', 'Sbadiglio'],
-    titolo: 'Né secco né umido',
-    sommario:
-      'Indra giura al nemico che non lo ucciderà di giorno né di notte, con nulla di secco e nulla di umido; poi, una sera, guarda il mare.',
-    vedi: ['nahusa', 'folgore', 'luna', 'uomo-leone'],
-  },
-  {
-    id: 'nahusa',
-    ciclo: 'indra',
-    raccolte: ['mbh'],
-    presenti: ['indra', 'brhaspati', 'visnu'],
-    altri: ['Nahuṣa', 'Śacī', 'Agastya', 'Upaśruti'],
-    titolo: 'Il re che si fece portare dai veggenti',
-    sommario:
-      'Il trono del cielo è vuoto, e gli dèi vi mettono un uomo; egli chiede anche la regina, che gli suggerisce una portantina.',
-    vedi: ['vrtra', 'galava', 'ahalya'],
+    presenti: ['indra', 'visnu', 'agni', 'brahma', 'brhaspati'],
+    altri: [
+      'Vṛtra',
+      'Tvaṣṭṛ',
+      'Viśvarūpa',
+      'Triśiras',
+      'Nahuṣa',
+      'Śacī',
+      'Upaśruti',
+      'Dadhīca',
+      'Agastya',
+      'Vāyu',
+      'Bhīma',
+      'Yudhiṣṭhira',
+      'Śalya',
+      'Uśanas',
+      'Sanatkumāra',
+      'Sbadiglio',
+    ],
+    titolo: 'Il patto con il serpente',
+    sommario: 'Un artefice genera un nemico per il re degli dèi, e la vittoria del dio dura meno della sua paura.',
+    vedi: ['folgore', 'namuci', 'luna', 'uomo-leone'],
   },
   {
     id: 'saranyu',
@@ -1450,7 +1457,7 @@ const VOCI = traduci([
     titolo: 'Mille anni di giovinezza in prestito',
     sommario:
       'Un re colpito dalla vecchiaia per una maledizione chiede ai cinque figli di portarla al suo posto; accetta il più giovane.',
-    vedi: ['usanas', 'galava', 'nahusa', 'sakuntala'],
+    vedi: ['usanas', 'galava', 'vrtra', 'sakuntala'],
   },
   {
     id: 'parasurama',
@@ -1515,7 +1522,7 @@ const VOCI = traduci([
     titolo: 'Il veggente che bevve il mare',
     sommario:
       'Una montagna cresce per invidia fino a fermare il sole; poi l’oceano nasconde degli assassini. Un solo uomo rimedia.',
-    vedi: ['lopamudra', 'nahusa', 'gange-chioma', 'tartaruga'],
+    vedi: ['lopamudra', 'vrtra', 'gange-chioma', 'tartaruga'],
   },
   {
     id: 'lopamudra',
@@ -1728,7 +1735,7 @@ const VOCI = traduci([
     altri: ['Ahalyā', 'Gautama'],
     titolo: 'Ahalyā e il falso marito',
     sommario: 'Un dio assume l’aspetto di un asceta per ingannarne la sposa; ella lo riconosce subito, e tace.',
-    vedi: ['vrtra', 'nahusa', 'foresta-pini', 'tilottama'],
+    vedi: ['vrtra', 'foresta-pini', 'tilottama'],
   },
   {
     id: 'sarama',
@@ -1969,7 +1976,7 @@ const VOCI = traduci([
     titolo: 'Un re nella stalla',
     sommario:
       'Indra va a cercare il re che ha spodestato e lo trova in una stalla, in forma d’asino, che mangia la pula e non si lamenta.',
-    vedi: ['tre-passi', 'sri-vacche', 'nahusa', 'gautami'],
+    vedi: ['tre-passi', 'sri-vacche', 'vrtra', 'gautami'],
   },
   {
     id: 'apala',
@@ -2090,7 +2097,7 @@ const VOCI = traduci([
     titolo: 'La sala della danza',
     sommario:
       'Una regina travestita da cameriera fissa un appuntamento notturno al generale che la perseguita; nel letto l’aspetta un cuoco.',
-    vedi: ['svayamvara', 'upakosa', 'dadi-draupadi', 'nahusa'],
+    vedi: ['svayamvara', 'upakosa', 'dadi-draupadi', 'vrtra'],
   },
   {
     id: 'abhimanyu',
@@ -2915,7 +2922,7 @@ const VOCI = traduci([
     titolo: 'Dodici anni senza pioggia',
     sommario:
       'Un re siede sul trono che spettava al fratello maggiore, e il cielo si chiude; il fratello rifiuta la corona e offre una preghiera.',
-    vedi: ['rsyasrnga', 'nahusa', 'bhisma', 'vrtra'],
+    vedi: ['rsyasrnga', 'vrtra', 'bhisma'],
   },
   {
     id: 'verme',
@@ -3135,28 +3142,6 @@ const VOCI = traduci([
     vedi: ['parola', 'theuth', 'parola-trovata', 'testa-cavallo'],
   },
   {
-    id: 'brahmanicidio',
-    ciclo: 'indra',
-    raccolte: ['mbh'],
-    presenti: ['indra', 'brahma', 'agni'],
-    altri: ['Vṛtra'],
-    titolo: 'La donna che uscì dal cadavere di Vṛtra',
-    sommario:
-      'Il delitto di Indra prende corpo, gli si avvinghia al collo, e accetta di lasciarlo soltanto se le si dà una casa.',
-    vedi: ['vrtra', 'namuci', 'vacche-sacre', 'bhairava'],
-  },
-  {
-    id: 'serpente-antenato',
-    ciclo: 'indra',
-    raccolte: ['mbh'],
-    presenti: [],
-    altri: ['Nahuṣa', 'Agastya'],
-    titolo: 'L’antenato nel serpente',
-    sommario:
-      'Bhīma è stretto da un serpente che una volta fu re degli dèi, e che lo lascerà a chi sappia dirgli chi è un brahmano.',
-    vedi: ['nahusa', 'lago', 'casa-lacca', 'sunahsepa'],
-  },
-  {
     id: 'latte-scoperto',
     ciclo: 'indra',
     raccolte: ['mbh'],
@@ -3281,7 +3266,7 @@ const VOCI = traduci([
     titolo: 'Il dio dei cento riti',
     sommario:
       'Indra sacrificò cento cavalli di seguito, e da allora sorveglia chiunque si avvicini allo stesso numero.',
-    vedi: ['nahusa', 'prthu', 'jantu', 'gange-chioma'],
+    vedi: ['vrtra', 'prthu', 'jantu', 'gange-chioma'],
   },
   {
     id: 'pioggia-agastya',

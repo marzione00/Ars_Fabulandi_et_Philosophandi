@@ -36,7 +36,7 @@ export const MITI = traduci([
     testo:
       'Dal cadavere di Vṛtra uscì una donna magra, scarmigliata, coperta di sangue e di stracci, con una collana di teschi: era l’Uccisione del brahmano. Vide Indra e gli si gettò al collo. Il dio fuggì nello stelo di un loto e vi passò molti anni, senza riuscire a liberarsene. Brahmā la persuase a dividersi. Un quarto lo prese il fuoco, un quarto gli alberi e le erbe, un quarto le donne del cielo, un quarto le acque; ciascuno poté trasmetterlo a chi lo offendesse. Il delitto di Indra è rimasto nel mondo, ed è distribuito secondo le regole.',
     sigle: 'M 12.270–273; HM 26',
-    esteso: 'brahmanicidio',
+    esteso: 'vrtra',
   },
   {
     titolo: 'Indra apre la grotta di Vala',
@@ -107,7 +107,7 @@ export const MITI = traduci([
     titolo: 'Nahuṣa re degli dèi e la sua caduta',
     testo:
       'Dopo l’uccisione di Vṛtra, Indra si era nascosto dalla colpa in un gambo di loto, e il trono era vuoto. Gli dèi vi posero un uomo, Nahuṣa, che assorbiva la forza di chiunque guardasse. Era giusto. Poi vide Śacī, la moglie di Indra, e la pretese. Ella chiese tempo, e gli suggerì di recarsi da lei su un carro mai visto, tirato dai veggenti. Nahuṣa li aggiogò. Durante il tragitto toccò con il piede la testa di Agastya, e fu maledetto a strisciare sulla terra come serpente per diecimila anni. Indra uscì dal loto.',
-    esteso: 'nahusa',
+    esteso: 'vrtra',
     sigle: 'M 5.11–18, 13.102–103',
   },
   {
@@ -115,7 +115,7 @@ export const MITI = traduci([
     testo:
       'Bhīma, che uccide gli elefanti con le mani, è stretto da un pitone e scopre di non avere forze. Il serpente spiega di essere un suo antenato, il re che aveva regnato sugli dèi: gli resta un privilegio, che chi egli afferra diventa debole, e una speranza, che qualcuno risponda alle sue domande. Giunge Yudhiṣṭhira. Chi è un brahmano, chiede il serpente. Colui nel quale si vedono verità, pazienza e mitezza, risponde il re, quale che sia la nascita. Nahuṣa lascia Bhīma, abbandona la pelle e risale al cielo.',
     sigle: 'M 3.174–178',
-    esteso: 'serpente-antenato',
+    esteso: 'vrtra',
   },
   {
     titolo: 'I cinque Indra',

@@ -2,6 +2,7 @@
 import {h} from '../interfaccia/dom.mjs';
 import {tesseraScheda} from '../interfaccia/figure.mjs';
 import {elencoFonti} from '../interfaccia/parti.mjs';
+import {conTavole} from '../interfaccia/tavole.mjs';
 import {MITI, OPERE, mito} from '../contenuti/miti.mjs';
 import {tr} from '../nucleo/lingua.mjs';
 
@@ -27,15 +28,14 @@ export function allaSezione(k) {
   return h('button', {type: 'button', onclick: vai}, titoloParte(m));
 }
 
-/** The tale, then those who appear in it. */
-export const narrazione = m => [
-  ...m.racconto.map(x => h('p', {}, x)),
+/** The tale with its plates, then those who appear in it. */
+export const nomiDelRacconto = m =>
   h(
     'dl',
     {class: 'facts', 'aria-label': tr`Nomi del racconto`},
     m.personaggi.flatMap(([nome, chi]) => [h('dt', {}, nome), h('dd', {}, chi)]),
-  ),
-];
+  );
+export const narrazione = m => [...conTavole(m.racconto, m.tavole), nomiDelRacconto(m)];
 /** For an animal or a thing: that the tale accompanies the name and does not explain it. */
 const avvertenza = m =>
   m.cosa

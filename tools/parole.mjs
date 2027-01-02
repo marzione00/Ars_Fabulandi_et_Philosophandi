@@ -5,7 +5,7 @@
 //                                    and adds the new texts with the value null, to be translated
 //
 // The texts inside the code are found by reading it; those of the contents by loading them as an English page does.
-import {existsSync, readFileSync, readdirSync, writeFileSync} from 'node:fs';
+import {existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {parse} from 'espree';
 
@@ -100,7 +100,9 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       guasti += nuove.length + vecchie.length;
       if (process.argv.includes('--scrivi')) {
         const ordinate = Object.fromEntries([...chiavi].map(k => [k, parole[k] ?? null]));
-        writeFileSync(new URL(`lingue/${lingua}/${nome}.json`, RADICE), `${JSON.stringify(ordinate, null, 2)}\n`);
+        const file = new URL(`lingue/${lingua}/${nome}.json`, RADICE);
+        mkdirSync(new URL('./', file), {recursive: true});
+        writeFileSync(file, `${JSON.stringify(ordinate, null, 2)}\n`);
       }
     }
   }

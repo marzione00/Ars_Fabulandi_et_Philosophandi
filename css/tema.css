@@ -32,6 +32,30 @@
   --title: 'Ars Title', system-ui, sans-serif;
   --sans: 'Ars Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --mono: 'Ars Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  /* The plates of the tales: stone, coral and ice in five tones each, then the lines (js/interfaccia/tavole.mjs). */
+  --f-p1: #1d1512;
+  --f-p2: #2b1f1a;
+  --f-p3: #3d2c26;
+  --f-p4: #533d34;
+  --f-p5: #6f5347;
+  --f-e1: #4a231a;
+  --f-e2: #6b3528;
+  --f-e3: #8f4a3a;
+  --f-e4: #b96450;
+  --f-e5: #e07c65;
+  --f-c1: #10262b;
+  --f-c2: #1a4049;
+  --f-c3: #28626f;
+  --f-c4: #3a8e9f;
+  --f-c5: #52bdd1;
+  --f-linea: #9d5c4d;
+  --f-accento: #f98269;
+  --f-ciano: #5ad1e6;
+  --f-chiaro: #fbf4e2;
+  --f-stella: #fbf4e3;
+  --f-tenue: #503e3a;
+  --f-fondo: #0f0d0a;
+  --f-grigio: #a69a80;
   --cut: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
 }
 :root[data-theme='chiaro'] {
@@ -62,6 +86,29 @@
   --bright: #14100a;
   --grid: rgb(137 56 38 / 0.05);
   --glow: rgb(137 56 38 / 0.14);
+  --f-p1: #c9afa0;
+  --f-p2: #d8c3b4;
+  --f-p3: #e3d2c4;
+  --f-p4: #ede0d3;
+  --f-p5: #f7eee3;
+  --f-e1: #8a4434;
+  --f-e2: #a65643;
+  --f-e3: #bf6b56;
+  --f-e4: #d58771;
+  --f-e5: #eba793;
+  --f-c1: #2c6c79;
+  --f-c2: #3f8796;
+  --f-c3: #5ca2b0;
+  --f-c4: #84bfca;
+  --f-c5: #aedce4;
+  --f-linea: #7a493e;
+  --f-accento: #893826;
+  --f-ciano: #0a5c6c;
+  --f-chiaro: #fffdf7;
+  --f-stella: #c9854f;
+  --f-tenue: #ca8b7d;
+  --f-fondo: #fffdf7;
+  --f-grigio: #5d523d;
 }
 
 * {

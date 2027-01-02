@@ -51,6 +51,7 @@ export function tr(testo, ...valori) {
 // Properties that hold names for the code, not words for the reader.
 const NOMI = new Set([
   'id',
+  'accoglie',
   'figure',
   'studi',
   'sigle',

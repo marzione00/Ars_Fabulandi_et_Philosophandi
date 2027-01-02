@@ -312,6 +312,30 @@ def test_racconti(visita):
     assert p.url.endswith('/en/#mito-sthanu')
 
 
+def test_tavole(visita):
+    """A tale in chapters, its plates in the colours of both themes, and the old address of a tale it has taken in."""
+    p = visita.vai('mito-nahusa')
+    expect(p.locator('main h1')).to_have_text('Il patto con il serpente')
+    titoli = p.locator('main h2[tabindex]')
+    tavole = p.locator('main .figure')
+    assert titoli.count() == p.locator('.chapters button').count() >= 15
+    assert tavole.count() >= 4
+    # Far from the reader a plate has its place on the page and no drawing yet.
+    expect(tavole.last.locator('use')).to_have_count(0)
+    p.locator('main summary').first.click()
+    p.locator('.chapters button', has_text='Lo Sbadiglio').click()
+    expect(titoli.filter(has_text='Lo Sbadiglio')).to_be_focused()
+    vicina = tavole.filter(has_text='Lo Sbadiglio')
+    expect(vicina.locator('use')).to_have_count(1)
+    p.wait_for_function(
+        "() => [...document.querySelectorAll('.figure use')].some(u => u.getBBox().width > 300 && u.getBBox().height > 300)"
+    )
+    tinte = "() => ['p3', 'e5', 'c5'].map(k => getComputedStyle(document.documentElement).getPropertyValue('--f-' + k))"
+    scure = p.evaluate(tinte)
+    p.locator('#theme').click()
+    assert all(a and b and a != b for a, b in zip(scure, p.evaluate(tinte), strict=True))
+
+
 def test_tradizioni(visita):
     """Each tradition has its symbol. Those without texts are announced, in the menu too, and have no link."""
     p = visita.vai('home')

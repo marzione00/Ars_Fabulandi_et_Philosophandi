@@ -9,7 +9,8 @@ import {PERSONAGGI} from '../contenuti/racconti/personaggi.mjs';
 import {RACCOLTE, RACCONTI, racconto} from '../contenuti/racconti/indice.mjs';
 import {parole, piega} from '../nucleo/testo.mjs';
 import {caricaParole, tr} from '../nucleo/lingua.mjs';
-import {narrazione, storiaDelNome} from './mito.mjs';
+import {conTavole} from '../interfaccia/tavole.mjs';
+import {narrazione, nomiDelRacconto, storiaDelNome} from './mito.mjs';
 
 /** The cycles with a file of texts. */
 const TESTI = {
@@ -31,8 +32,16 @@ const TESTI = {
   titani: () => import('../racconti/titani.mjs'),
   platone: () => import('../racconti/platone.mjs'),
 };
+/** The tales divided into chapters, each with a file of its own in js/racconti/lunghi/. */
+const LUNGHI = {
+  vrtra: () => import('../racconti/lunghi/vrtra.mjs'),
+};
 async function testoDi(r) {
   if (r.della) return r.della;
+  if (r.lungo) {
+    await caricaParole(`racconti/lunghi/${r.id}`);
+    return (await LUNGHI[r.id]()).RACCONTO;
+  }
   await caricaParole(`racconti/${r.ciclo}`);
   return (await TESTI[r.ciclo]()).RACCONTI[r.id];
 }
@@ -159,6 +168,28 @@ const luogo = l => {
 };
 const vicino = r => r && {href: link(r), testo: r.titolo};
 
+/** A tale in chapters: their list, then the chapters one after another. */
+function capitoli({capitoli: tutti}) {
+  const titoli = tutti.map(c => h('h2', {tabindex: '-1'}, c.titolo));
+  const vai = t => () => {
+    t.scrollIntoView({block: 'start'});
+    t.focus({preventScroll: true});
+  };
+  return [
+    h(
+      'details',
+      {},
+      h('summary', {}, h('strong', {}, tr`Capitoli`), h('span', {}, tutti.length)),
+      h(
+        'ol',
+        {class: 'chapters'},
+        tutti.map((c, i) => h('li', {}, h('button', {type: 'button', onclick: vai(titoli[i])}, c.titolo))),
+      ),
+    ),
+    ...tutti.flatMap((c, i) => [titoli[i], ...conTavole(c.testo, c.tavole)]),
+  ];
+}
+
 export async function paginaRacconto(r) {
   const t = await testoDi(r);
   const ciclo = CICLI.find(c => c.id === r.ciclo);
@@ -174,7 +205,7 @@ export async function paginaRacconto(r) {
     ),
     h('h1', {}, r.titolo),
     h('p', {class: 'lead'}, r.sommario),
-    ...narrazione(t),
+    ...(t.capitoli ? [...capitoli(t), nomiDelRacconto(t)] : narrazione(t)),
     ...(t.versioni ? [h('h2', {}, tr`Le versioni`), ...[t.versioni].flat().map(x => h('p', {}, x))] : []),
     ...(r.della ? storiaDelNome(r.della) : []),
     h('h2', {}, tr`Passi e fonti`),
