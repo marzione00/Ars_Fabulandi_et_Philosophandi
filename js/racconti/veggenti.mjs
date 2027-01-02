@@ -631,7 +631,7 @@ export const RACCONTI = traduci({
     ],
     versioni: [
       'La tradizione assegna ogni verso a un veggente diverso; l’ultimo è di Ṛśyaśṛṅga, il ragazzo con il corno che non aveva mai veduto una donna. Secondo Jamison e Brereton il rito vi è presentato come l’immagine allo specchio del sacrificio del soma.',
-      'Erodoto (IV, 14–15) narra di Aristea di Proconneso, che morì nella bottega di un lavandaio, non vi fu più trovato, riapparve dopo sette anni, e disse di avere seguito Apollo nella forma di un corvo.',
+      'Erodoto (IV, 14–15) narra di Aristea di Proconneso, che morì nella bottega di un lavandaio e non vi fu più trovato. Riapparve al settimo anno, compose un poema, scomparve ancora; due secoli e mezzo più tardi si presentò agli abitanti di Metaponto, e disse loro di avere già seguito Apollo in quel paese, nella forma di un corvo.',
     ],
     luoghi: [passo('Ṛgveda, X, 136', 'rigveda')],
   },
@@ -953,7 +953,7 @@ export const RACCONTI = traduci({
     ],
     versioni: [
       'L’errore del messaggero ebbe fortuna anche a occidente, e in tre versioni lo scambio avviene con un fabbro. In Luciano (L’amante della menzogna, 25) Plutone rimanda indietro Cleodemo: doveva morire Demilo, il fabbro.',
-      'Agostino conosceva il caso di due abitanti dei dintorni di Ippona che si chiamavano Curma, l’uno consigliere e l’altro fabbro (De cura pro mortuis gerenda, 15). Gregorio Magno ripeté la storia di un nobile Stefano e di uno Stefano fabbro (Dialoghi, IV, 37).',
+      'Agostino conosceva il caso di due abitanti dei dintorni di Ippona che si chiamavano Curma, l’uno consigliere e l’altro fabbro (De cura pro mortuis gerenda, 15). Gregorio Magno ripeté la storia di un nobile Stefano e di uno Stefano fabbro (Dialoghi, IV, 36).',
     ],
     luoghi: [passo('Mahābhārata, XIII, 67', 'debroy')],
   },
@@ -1055,7 +1055,7 @@ export const RACCONTI = traduci({
     ],
     versioni: [
       'R. Calasso (L’ardore, cap. V) fa risalire l’odio alla guerra dei dieci re, nella quale Vasiṣṭha prese il posto dell’altro come sacerdote dei Bharata. L’ascesi, in entrambi, aveva consumato ogni desiderio tranne uno.',
-      'In Irlanda due guardiani di porci, maestri di magia, si combatterono per anni in forma di uccelli da preda, poi di mostri marini, di cervi, di guerrieri, di fantasmi, di draghi, e infine di due vermi. Due vacche li inghiottirono, e nacquero i tori per i quali i popoli si sarebbero uccisi.',
+      'In Irlanda due guardiani di porci, maestri di magia, si combatterono in forma di uccelli, poi di creature d’acqua, di cervi, di guerrieri, due anni per ciascuna, e infine divennero due vermi. Due vacche li inghiottirono, e nacquero i tori per i quali i popoli si sarebbero uccisi.',
     ],
     luoghi: [passo('Mārkaṇḍeya Purāṇa, 9', 'ardore', 'cap. V')],
   },
@@ -1117,7 +1117,7 @@ export const RACCONTI = traduci({
       ['Ka', 'Chi, nome segreto di Prajāpati'],
     ],
     versioni: [
-      'Le strofe sono dell’inno al cavallo che la tradizione attribuisce a Dīrghatamas stesso (Ṛgveda, I, 162). R. Calasso accosta il ragazzo ad Arjuna, fermo sul carro davanti ai parenti che deve uccidere, e il cieco a Kṛṣṇa, il suo auriga.',
+      'La domanda del ragazzo si legge ancora nelle formule del sacrificio (Vājasaneyi Saṃhitā, XXIII, 39), e a Dīrghatamas la tradizione attribuisce l’inno per il cavallo (Ṛgveda, I, 162). R. Calasso accosta il ragazzo ad Arjuna, fermo sul carro davanti ai parenti che deve uccidere, e il cieco a Kṛṣṇa, il suo auriga.',
       'Un pronome salvò anche Odisseo. Il mio nome è Nessuno, aveva detto al Ciclope; e quando questi gridò che Nessuno lo uccideva, i vicini tornarono a dormire (Odissea, IX, 366–412).',
     ],
     luoghi: [passo('Vādhūla Sūtra, III, 94', 'ka', 'cap. VII'), passo('Ṛgveda, I, 162', 'rigveda')],

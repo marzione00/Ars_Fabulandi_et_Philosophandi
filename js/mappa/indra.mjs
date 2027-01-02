@@ -22,18 +22,21 @@ export const MITI = traduci([
     testo:
       'Il figlio di Tvaṣṭṛ aveva tre teste: con una beveva il soma, con una il vino, con la terza mangiava. Era sacerdote degli dèi, e di nascosto prometteva una parte agli asura, parenti di sua madre. Indra ne ebbe timore e lo decapitò. Dalle tre teste volarono via tre uccelli, il francolino, il passero, la pernice. Il morto era un brahmano, e l’uccisore ne portò la colpa. Tvaṣṭṛ, privato del figlio, versò nel fuoco il resto del soma e gridò un nome: ne nacque Vṛtra. Ogni vittoria di Indra genera il nemico successivo.',
     sigle: 'M 5.9; ṚV 10.8; HM 20, 21; KA X',
+    esteso: 'vrtra',
   },
   {
     titolo: 'Lo Sbadiglio libera Indra dalle fauci di Vṛtra',
     testo:
       'Nel duello Vṛtra afferrò Indra e lo inghiottì. Gli dèi rimasero senza re, a guardare un ventre. Crearono allora lo Sbadiglio e lo mandarono contro il demone; Vṛtra aprì la bocca, e Indra, che si era fatto piccolo, ne uscì. Da quel giorno lo sbadiglio abita nel respiro dei viventi. La battaglia ricominciò, e il dio, vinto, si ritirò a chiedere consiglio. Lo aveva salvato la noia di un mostro.',
     sigle: 'M 5.9; HM 25',
+    esteso: 'vrtra',
   },
   {
     titolo: 'Il brahmanicidio di Indra',
     testo:
       'Dal cadavere di Vṛtra uscì una donna magra, scarmigliata, coperta di sangue e di stracci, con una collana di teschi: era l’Uccisione del brahmano. Vide Indra e gli si gettò al collo. Il dio fuggì nello stelo di un loto e vi passò molti anni, senza riuscire a liberarsene. Brahmā la persuase a dividersi. Un quarto lo prese il fuoco, un quarto gli alberi e le erbe, un quarto le donne del cielo, un quarto le acque; ciascuno poté trasmetterlo a chi lo offendesse. Il delitto di Indra è rimasto nel mondo, ed è distribuito secondo le regole.',
     sigle: 'M 12.270–273; HM 26',
+    esteso: 'brahmanicidio',
   },
   {
     titolo: 'Indra apre la grotta di Vala',
@@ -112,6 +115,7 @@ export const MITI = traduci([
     testo:
       'Bhīma, che uccide gli elefanti con le mani, è stretto da un pitone e scopre di non avere forze. Il serpente spiega di essere un suo antenato, il re che aveva regnato sugli dèi: gli resta un privilegio, che chi egli afferra diventa debole, e una speranza, che qualcuno risponda alle sue domande. Giunge Yudhiṣṭhira. Chi è un brahmano, chiede il serpente. Colui nel quale si vedono verità, pazienza e mitezza, risponde il re, quale che sia la nascita. Nahuṣa lascia Bhīma, abbandona la pelle e risale al cielo.',
     sigle: 'M 3.174–178',
+    esteso: 'serpente-antenato',
   },
   {
     titolo: 'I cinque Indra',
@@ -132,18 +136,21 @@ export const MITI = traduci([
     testo:
       'Sulla riva della Gaṅgā, all’alba, Indra e Nārada videro scendere dal cielo una donna vestita di stelle. Era Śrī, e veniva dalla casa degli asura. Vi aveva abitato a lungo, spiegò, poiché erano veritieri, generosi, mattinieri, onoravano gli anziani e non mangiavano di nascosto. Con il tempo avevano cominciato a ridere dei vecchi, a dormire fino a tardi, a lasciare scoperto il latte. L’elenco delle piccole trascuratezze è lunghissimo. La Fortuna cambia dimora per ragioni domestiche.',
     sigle: 'M 12.221',
+    esteso: 'latte-scoperto',
   },
   {
     titolo: 'Prahlāda cede la propria condotta',
     testo:
       'Prahlāda aveva tolto a Indra i tre mondi, e li governava bene. Il dio si presentò a lui come discepolo, in veste di brahmano, e lo servì finché il maestro gli offrì un dono. Indra chiese la sua condotta. Prahlāda, che manteneva la parola, acconsentì con angoscia. Dal suo corpo uscì una figura luminosa, e disse di essere la Condotta; dietro di lei uscirono la Legge, che abita dove è la Condotta, poi la Verità, le Buone Azioni, la Forza, e ultima la Fortuna. Tutte si trasferirono nel discepolo. Il demone aveva perso ogni cosa per essere stato virtuoso.',
     sigle: 'M 12.124',
+    esteso: 'condotta-prahlada',
   },
   {
     titolo: 'Il demone Mada, l’ebbrezza',
     testo:
       'Il vecchio Cyavana aveva promesso agli Aśvin una coppa di soma, e Indra la negava loro, poiché guarivano i mortali e vivevano in mezzo a essi. Il dio alzò la folgore. Cyavana gli paralizzò il braccio e trasse dal fuoco un mostro, Mada, l’Ebbrezza, con una mascella sulla terra e l’altra nel cielo, che avanzava leccandosi le labbra. Indra cedette. Rimaneva da sistemare il mostro, e il veggente lo divise in quattro: nel bere, nelle donne, nei dadi, nella caccia, dove si può ancora incontrare.',
     sigle: 'M 3.124–125; KA IX',
+    esteso: 'mada',
   },
   {
     titolo: 'Dèi e demoni: l’inizio della contesa',
@@ -156,72 +163,84 @@ export const MITI = traduci([
     testo:
       'Alcuni ragazzi di buona famiglia avevano lasciato i genitori per farsi asceti nella foresta, prima ancora che spuntasse loro la barba. Indra ne ebbe pietà e si posò accanto a loro in forma di uccello d’oro. Lodò chi vive di avanzi. Essi credettero che parlasse di loro. Siete coperti di polvere, li corresse l’uccello, e mangiate rifiuti: vive di avanzi chi nutre gli dèi, gli antenati, gli ospiti, la famiglia, e mangia ciò che rimane. I ragazzi tornarono a casa. Lo racconta Arjuna, per trattenere il fratello che vuole rinunciare al regno.',
     sigle: 'M 12.11',
+    esteso: 'uccello-avanzi',
   },
   {
     titolo: 'Indra in forma di sciacallo e l’uomo che voleva morire',
     testo:
       'Un ricco, passando con il carro, travolse un giovane brahmano di nome Kāśyapa, che rimase nella polvere e decise di lasciarsi morire. Si avvicinò uno sciacallo. Tu hai le mani, gli disse; io non posso nemmeno togliermi le spine, né scacciare gli insetti che mi mordono, eppure non mi uccido, perché vi sono nascite peggiori. Chi è uomo vuole essere re, chi è re vuole essere dio, e nessuno si sazia. L’uomo si alzò, stupito che uno sciacallo sapesse tanto, lo guardò meglio e riconobbe Indra.',
     sigle: 'M 12.173',
+    esteso: 'sciacallo-mani',
   },
   {
     titolo: 'Surabhi piange per il bue',
     testo:
       'Surabhi, madre delle vacche, piangeva nel cielo, e Indra le chiese se fosse accaduta una sventura agli dèi. No, rispose; sulla terra un contadino batte con il pungolo uno dei suoi figli, il più debole, aggiogato con uno forte, e quello cade sotto l’aratro. Ne hai migliaia, osservò il dio, e molti soffrono così. Sono tutti uguali per me, disse la vacca, e più caro mi è chi soffre. Indra mandò la pioggia, e il contadino dovette smettere. Vyāsa narra l’episodio a un re che ama troppo un figlio solo, il peggiore.',
     sigle: 'M 3.10',
+    esteso: 'figlio-debole',
   },
   {
     titolo: 'Namuci in catene',
     testo:
       'Indra visitò un nemico vinto, Namuci, legato e privo di ogni bene, e gli domandò se non lo tormentasse il ricordo. L’asura rispose che il dolore consuma il corpo e rallegra gli avversari, e che uno solo è il maestro, colui che istruisce l’uomo nel grembo e lo muove come l’acqua lungo un pendio. Ciò che doveva giungere è giunto. Chi conosce il giorno e la notte non si meraviglia che si alternino. Il dio era venuto per compiacersi, e se ne andò con una lezione.',
     sigle: 'M 12.219',
+    esteso: 'namuci-catene',
   },
   {
     titolo: 'Prahlāda nella casa vuota',
     testo:
       'Anche Prahlāda, spodestato, viveva in una casa vuota, e Indra andò a chiedergli come facesse a essere sereno. Chi crede di agire, rispose, ha una mente malata. Ogni cosa viene dalla propria natura e vi ritorna; se l’uomo fosse l’autore, tutte le sue imprese riuscirebbero. Io guardo gli esseri sorgere e svanire, e non vedo di che cosa inorgoglirmi o lamentarmi. Indra insistette per sapere da chi l’avesse imparato, e la risposta fu: dalla rettitudine, dalla calma, dal servire i vecchi. Le dottrine più ferme sulla sovranità, nel poema, sono affidate a chi l’ha perduta.',
     sigle: 'M 12.215',
+    esteso: 'prahlada-vuoto',
   },
   {
     titolo: 'Prahlāda insegna a Bali la misura del perdono',
     testo:
       'Bali domandò al nonno Prahlāda se valga di più la forza o il perdono. Né sempre l’una, rispose, né sempre l’altro. I servi disprezzano chi perdona ogni volta, gli portano via le vesti e gli guardano la moglie; ma chi punisce sempre vive in mezzo a gente che lo teme come un serpente in casa. Vi è un tempo per ciascuno dei due: si perdona chi ha reso un servizio, chi ha errato per ignoranza, chi sbaglia la prima volta. Draupadī ricorda il discorso al marito, che perdona da troppo tempo.',
     sigle: 'M 3.29',
+    esteso: 'misura-perdono',
   },
   {
     titolo: 'Śambara spiega la propria fortuna',
     testo:
       'Indra, travestito da asceta, chiese all’asura Śambara come avesse superato tutti i suoi pari. Non parlo male dei brahmani, rispose, li ascolto quando insegnano, tocco loro i piedi e domando. Essi mi riempiono di conoscenza come le api un favo. Il dio imitò quella condotta, e gli toccò la sovranità. Altrove Śambara è il nemico che Indra getta dalla montagna; qui gli è maestro, e del modo in cui morì non si fa parola.',
     sigle: 'M 13.36',
+    esteso: 'api-sambara',
   },
   {
     titolo: 'Gautama e l’elefante rubato',
     testo:
       'Un asceta aveva allevato un piccolo elefante rimasto senza madre, che gli portava la legna e l’acqua. Quando fu cresciuto, un re venne a prenderlo. Era Indra, sotto l’aspetto di Dhṛtarāṣṭra. Gautama rifiutò oro, vacche e ancelle, e disse che glielo avrebbe richiesto presso Yama. Io andrò più in alto, rispose il re. L’altro nominò allora i cieli, uno dopo l’altro, sempre più lontani, e per ciascuno il re indicava chi vi giunge, e assicurava di salire oltre. Al mondo di Brahmā si fermò: quello, ammise, è riservato ad altri. Gautama lo riconobbe, e l’elefante tornò, piangendo, da chi lo aveva cresciuto.',
     sigle: 'M 13.105',
+    esteso: 'elefante-gautama',
   },
   {
     titolo: 'I cento sacrifici di Indra',
     testo:
       'Sulla riva della Sarasvatī Indra celebrò cento volte il sacrificio del cavallo, senza interruzione, secondo le istruzioni di Bṛhaspati e con doni a ogni sacerdote. Ne ebbe il nome di Śatakratu, colui dei cento riti, e il luogo quello di Indratīrtha, dove ci si purifica da ogni colpa. Da quel numero dipendono molte storie successive. Quando un re si avvicina al centesimo sacrificio, il dio ruba il cavallo, poiché un altro cento farebbe un altro Indra.',
     sigle: 'M 9.48',
+    esteso: 'cento-riti',
   },
   {
     titolo: 'Agastya e la pioggia trattenuta',
     testo:
       'Agastya aveva cominciato un sacrificio di dodici anni, nutrendo tutti, e Indra decise di non far piovere per dodici anni. I sacerdoti temevano per il grano. Il veggente rispose che avrebbe sacrificato con il pensiero, o con lo sguardo, o con ciò che aveva già in casa; e se il dio non faceva la propria parte, si sarebbe fatto Indra egli stesso. Che oggi venga qui, disse, ogni ricchezza della terra. Venne. Gli altri asceti rifiutarono di consumarla, poiché desideravano un rito senza violenza, e Indra, vinto, mandò la pioggia.',
     sigle: 'M 14.95',
+    esteso: 'pioggia-agastya',
   },
   {
     titolo: 'Bṛhaspati insegna a Indra la dolcezza verso il nemico',
     testo:
       'Indra chiese al maestro come ci si comporti con un nemico. L’inimicizia aperta è cosa da fanciulli, rispose Bṛhaspati. Chi vuole distruggere l’avversario non lo dichiara: gli parla con dolcezza, lo serve come se gli credesse, e aspetta, come l’uccellatore che imita il verso degli uccelli. In altri due dialoghi lo stesso maestro insegna al dio che la parola gentile giova più del dono, e che la felicità più alta è la contentezza. Il poema li riporta tutti, a poche pagine di distanza, senza cercare di accordarli.',
     sigle: 'M 12.21, 12.85, 12.104',
+    esteso: 'consigli-brhaspati',
   },
   {
     titolo: 'Ambarīṣa e il generale che lo precedette in cielo',
     testo:
       'Il re Ambarīṣa giunse nel cielo di Indra dopo una vita di sacrifici, studio e doni, e vide salire molto più in alto di lui, su un carro lucente, Sudeva, che era stato il suo generale. Domandò come fosse possibile, dato che quell’uomo non aveva mai compiuto un rito. Ha celebrato il più grande, rispose Indra, quello della battaglia. Gli elefanti sono i sacerdoti, le frecce i mestoli, il sangue il burro fuso, e chi muore volto al nemico è al tempo stesso chi offre e ciò che è offerto.',
     sigle: 'M 12.99',
+    esteso: 'sacrificio-battaglia',
   },
   {
     titolo: 'Indra strappa la ruota al carro del Sole',
