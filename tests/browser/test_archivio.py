@@ -288,7 +288,7 @@ def test_racconti(visita):
     expect(voci.locator('strong')).to_have_text(['Il Crepuscolo diviene Arundhatī', 'Brahmā maledice Śiva e Kāma'])
     p.get_by_role('searchbox').fill('')
     p.get_by_label('Personaggio').select_option('kama')
-    expect(voci).to_have_count(6)
+    expect(voci).to_have_count(7)
     expect(p.locator('.cycles details:not([open])')).to_have_count(0)
     p.get_by_label('Personaggio').select_option('')
     p.get_by_label('Tradizione').select_option('grecia')

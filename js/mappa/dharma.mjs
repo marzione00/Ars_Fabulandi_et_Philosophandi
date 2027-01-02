@@ -7,6 +7,7 @@ export const MITI = traduci([
     testo:
       'Una gru sporcò l’asceta Kauśika, che la guardò con ira, e l’uccello cadde morto. Poco dopo una donna lo fece aspettare alla porta, perché serviva il marito. Egli si accese. Non sono una gru, gli disse lei; se vuoi imparare la legge va’ a Mithilā, da un macellaio. Lo trovò al mercato, fra la carne di cervo e di bufalo. Vendo ciò che altri hanno ucciso, spiegò questi, ed è il mestiere della mia casta; il mio altare sono due vecchi. Gli mostrò i genitori, seduti su un seggio pulito. Kauśika si ricordò di averne anche lui, e tornò a casa.',
     sigle: 'M 3.196–206; OS 56',
+    esteso: 'macellaio',
   },
   {
     titolo: 'Sudarśana, Oghavatī e l’ospite',
@@ -20,30 +21,35 @@ export const MITI = traduci([
     testo:
       'Il demone Virocana e il brahmano Sudhanvan volevano la stessa ragazza, Keśinī, e giocarono la vita su chi dei due fosse il migliore. Chiesero il giudizio a Prahlāda, che era il padre di Virocana. Questi domandò tempo e un parere: che cosa accade a chi è interrogato e risponde il falso, o tace? Passa la notte, gli fu detto, come la donna abbandonata, come chi ha perso tutto ai dadi; e mentendo per la terra uccide ogni cosa. Allora disse al figlio: Sudhanvan è migliore di te, la tua vita è sua. Il brahmano gliela rese, perché il padre non aveva mentito.',
     sigle: 'M 2.61, 5.33–35',
+    esteso: 'virocana',
   },
   {
     titolo: 'Sanatsujāta sulla morte',
     testo:
       'Il re cieco non dormiva, e Vidura, che non osava insegnargli oltre per la propria nascita, chiamò con il pensiero un veggente rimasto sempre fanciullo. Ho udito dire, chiese il re, che la morte non esiste, eppure gli dèi vivono in castità per sfuggirle. Entrambe le cose sono vere, rispose Sanatsujāta: la morte è la distrazione, e l’attenzione è l’immortalità. Non è una tigre che divori gli esseri; nessuno ne ha visto la forma. Nel mondo dei padri qualcuno la chiama Yama, e anche quello è un modo di dire. Un re come Dhṛtarāṣṭra poteva capirlo, e non ne fece nulla.',
     sigle: 'M 5.42–45',
+    esteso: 'sanatsujata',
   },
   {
     titolo: 'L’origine del bastone',
     testo:
       'Brahmā voleva sacrificare e non trovava un sacerdote degno. Portò allora un embrione nella testa per mille anni, starnutì, e nacque Kṣupa. Ma il dio, per il rito, aveva preso un aspetto mite, e in quel tempo il Bastone scomparve: gli uomini si mescolavano, i forti divoravano i deboli come cani intorno alla carne. Viṣṇu pregò Śiva, che trasse da sé la Pena, e con lei la dea Sarasvatī, scienza del castigo. Poi il Bastone passò di mano in mano, dagli dèi ai veggenti e da questi ai re. Ha occhi rossi e pelle scura, e veglia quando tutti dormono.',
     sigle: 'M 12.122',
+    esteso: 'bastone',
   },
   {
     titolo: 'L’origine della spada',
     testo:
       'Nakula, che amava le spade, domandò a Bhīṣma quale fosse la prima arma. I demoni avevano violato ogni legge, rispose, e Brahmā celebrò un sacrificio sull’Himālaya. Dal fuoco si levò un essere azzurro come il loto, magro, dai denti aguzzi, altissimo, e la terra tremò. È la Spada, disse il dio. L’essere lasciò quella forma e divenne una lama lucente. Rudra la prese, danzò, sembrava mille, e fece fuggire i demoni nel mare e sottoterra. Poi la diede a Viṣṇu, e di re in re arrivò a chi ora l’interrogava. Fra i suoi otto nomi vi è anche Vittoria.',
     sigle: 'M 12.160',
+    esteso: 'spada',
   },
   {
     titolo: 'L’origine della febbre',
     testo:
       'Escluso dal sacrificio di Dakṣa, Śiva lo inseguì in forma di cacciatore mentre fuggiva in forma di cervo, e una stilla di sudore gli scese dalla fronte. Ne uscì un uomo tozzo, con gli occhi rossi, la barba verde, i capelli ritti, che cominciò a bruciare ogni cosa. Era la Febbre. Se rimarrà intera, disse Brahmā, la terra non potrà sopportarla: dividila. Il dio la distribuì. È il mal di testa degli elefanti, il bitume delle montagne, l’alga nell’acqua, la muta dei serpenti, l’ulcera dei buoi, la stanchezza delle tigri. Soltanto fra gli uomini si chiama febbre, e li visita alla nascita e alla morte.',
     sigle: 'M 12.274; HM 35',
+    esteso: 'febbre',
   },
   {
     titolo: 'La nube Kuṇḍadhāra',
@@ -57,6 +63,7 @@ export const MITI = traduci([
     testo:
       'Kārtavīrya, dalle mille braccia, chiese alla volta del cielo chi gli fosse pari. Una voce senza corpo rispose: il brahmano. Il re ne dubitava, e venne a parlargli il Vento, che gli raccontò sette storie. Aṅgiras bevve tutte le acque come latte; Utathya, privato della moglie da Varuṇa, prosciugò l’oceano per riaverla; Agastya bruciò i demoni, Vasiṣṭha ne fece altrettanto, Atri fu luna e sole quando gli astri erano spenti, Cyavana costrinse Indra. E tu? ripeteva il Vento alla fine di ognuna: conosci un guerriero che valga tanto? Il re, ogni volta, taceva.',
     sigle: 'M 13.137–142',
+    esteso: 'kartavirya',
   },
   {
     titolo: 'Il giocatore',
@@ -77,6 +84,7 @@ export const MITI = traduci([
     testo:
       'Nimi, della stirpe di Atri, perse il figlio. Finito il lutto prescritto, continuava a pensarci; raccolse allora i cibi che al figlio piacevano, invitò sette brahmani, sparse l’erba e offrì, nominandolo. Subito se ne pentì: che cosa ho fatto, i veggenti non hanno mai insegnato un simile rito, mi bruceranno con una maledizione. Pensò al suo antenato, e Atri venne. Non temere, gli disse, Brahmā lo aveva istituito prima di te. Agli antenati però quel cibo rimase sullo stomaco, e chiesero aiuto ad Agni, che da allora mangia per primo. Così ebbe inizio l’offerta ai morti, da un padre che non si rassegnava.',
     sigle: 'M 13.91–92',
+    esteso: 'nimi',
   },
   {
     titolo: 'Bali chiede il merito dei fiori, dell’incenso e delle lampade',
@@ -96,6 +104,7 @@ export const MITI = traduci([
     testo:
       'Al re Senajit, che piangeva il figlio, un brahmano citò il canto di una cortigiana. Piṅgalā era andata al luogo dell’appuntamento, e l’amante non era venuto. Aspettò a lungo. Poi si fece calma: da tanto tempo, disse, il mio vero amante mi era accanto e non mi avvicinavo a lui; chiuderò la casa che ha una colonna sola e nove porte. Speranza e disperazione le parvero lo stesso legame. Quella notte dormì bene. Il verso finale, dove Piṅgalā dorme senza più speranza, è fra i più citati della letteratura sulla rinuncia, e gli asceti lo ripetevano volentieri.',
     sigle: 'M 12.168',
+    esteso: 'pingala',
   },
   {
     titolo: 'Śamyāka e la povertà',
@@ -108,6 +117,7 @@ export const MITI = traduci([
     testo:
       'Prahlāda incontrò un brahmano che vagava come un bambino, senza desideri e senza spavento, e gli chiese quale fosse la sua saggezza. Osservo il voto del pitone, rispose l’altro. Se il cibo viene mangio molto, se non viene digiuno per giorni; a volte riso e carne, a volte la pula; dormo in un letto o per terra, porto lino o pelle. Ho visto morire i grandi pesci e i piccoli, e cadere le stelle. Non chiedo e non rifiuto. Il pitone apre la bocca e aspetta. Un re dei demoni, noto per la propria virtù, ascoltò con invidia un uomo che ne aveva fatto a meno.',
     sigle: 'M 12.172',
+    esteso: 'pitone',
   },
   {
     titolo: 'Bhṛgu insegna a Bharadvāja l’origine degli elementi',
@@ -120,6 +130,7 @@ export const MITI = traduci([
     testo:
       'Il re Janadeva di Mithilā manteneva cento maestri che gli spiegavano ciascuno una cosa diversa sulla vita dopo la morte. Arrivò Pañcaśikha, che una brahmana aveva allevato con il proprio latte e che discendeva dalla scuola di Kapila, e con pochi argomenti li confuse tutti. Il re li congedò. Se il sé muore con il corpo, disse il nuovo maestro, ogni dono è inutile; se è soltanto un flusso di istanti, chi raccoglie non è chi ha seminato. Espose e scartò una per una le dottrine del tempo. Rimane, come per i fiumi, l’entrare nel mare perdendo il nome.',
     sigle: 'M 12.211–212',
+    esteso: 'pancasikha',
   },
   {
     titolo: 'Pañcaśikha, Janaka e la vecchiaia',
@@ -132,30 +143,35 @@ export const MITI = traduci([
     testo:
       'Il re Vicakhnu vide in un recinto un toro con il corpo spezzato e udì lamentarsi le vacche. Bene a tutte le vacche del mondo, disse, e la benedizione cadde nel mezzo del sacrificio. Poi parlò: sono stati uomini incerti, senza fede, desiderosi di carne, a introdurre l’uccisione; Manu ha detto che in ogni atto la legge è non nuocere. Il vino, il pesce, il miele, la carne li hanno voluti gli scaltri, nei Veda non vi sono. Viṣṇu si adora con latte e fiori. Yudhiṣṭhira chiede allora come il corpo possa vivere senza fare del male a nulla. Bhīṣma risponde: agisci in modo che non si consumi.',
     sigle: 'M 12.257',
+    esteso: 'kapila-vacca',
   },
   {
     titolo: 'Dyumatsena, Satyavat e la pena di morte',
     testo:
       'Alcuni uomini andavano al supplizio per ordine del re Dyumatsena, e suo figlio Satyavat disse una cosa mai udita prima: uccidere non può essere legge. Se non si uccidono i malfattori, rispose il padre, non vi sarà più differenza fra il giusto e l’ingiusto. Con uno, ribatté il figlio, uccidi anche la madre, la moglie, i figli, che non hanno colpa; e un ladro può divenire onesto, da un malvagio può nascere un buono. Lo si spaventi, lo si leghi, lo si privi dei beni. Il re concesse che un tempo bastava la parola, poi la confisca. Discutevano come due giuristi, e i condannati aspettavano.',
     sigle: 'M 12.259',
+    esteso: 'satyavat',
   },
   {
     titolo: 'Kapila e la vacca del sacrificio',
     testo:
       'Una vacca attendeva di essere uccisa in onore di Tvaṣṭṛ, ospite del re Nahuṣa. Kapila la vide, e gli sfuggì un sospiro: o Veda! Il veggente Syūmaraśmi entrò allora nella vacca e dal suo corpo lo interrogò. Se i Veda sono autorevoli, disse, lo è anche il sacrificio; gli animali e le piante desiderano il cielo, e non vi arrivano altrimenti. Kapila rispose di non condannare i Veda, e di preferire chi non nuoce. Il dialogo dura tre capitoli, e la parte della tradizione è sostenuta dalla vittima. Alla fine le due vie sono dichiarate buone, l’una un poco più dell’altra.',
     sigle: 'M 12.260–262',
+    esteso: 'kapila-vacca',
   },
   {
     titolo: 'Satya, la spigolatura e il cervo che voleva morire',
     testo:
       'Satya sacrificava con erbe e radici, e la moglie, vestita di penne cadute ai pavoni, lo assisteva controvoglia. Un cervo del bosco gli disse: il tuo rito è incompleto, gettami nel fuoco. La dea Sāvitrī in persona lo consigliò di farlo. Satya rifiutò, e abbracciò l’animale. Quello si allontanò di otto passi e tornò, e gli mostrò i carri del cielo. Egli guardò, e per un istante pensò di uccidere. Tanto bastò a consumare gran parte della sua ascesi. Il cervo era Dharma. Un sacrificio, conclude la storia, si può contaminare con un pensiero, senza toccare la vittima.',
     sigle: 'M 12.264',
+    esteso: 'cervo-satya',
   },
   {
     titolo: 'Māṇḍavya e Janaka: Mithilā in fiamme',
     testo:
       'Vivo molto felice, disse il re di Mithilā al veggente Māṇḍavya, e non possiedo nulla; se Mithilā brucia, nulla di mio va in fiamme. Le corna di una vacca crescono con la vacca, e così la sete cresce con la ricchezza. I piaceri del mondo e quelli del cielo non valgono un sedicesimo della gioia che viene quando la sete finisce. Il verso sulla città che brucia è uno dei più ripetuti dell’India: lo dicono re brahmanici, buddhisti e jaina, sempre a proposito di Mithilā. Della città, del fuoco e di chi vi abitava nessuno di quei testi domanda.',
     sigle: 'M 12.268',
+    esteso: 'mithila-fiamme',
   },
   {
     titolo: 'Vasiṣṭha e Karāla Janaka',
@@ -174,6 +190,7 @@ export const MITI = traduci([
     testo:
       'Kāpavya era figlio di un guerriero e di una donna della foresta, cacciatore abilissimo, devoto ai vecchi genitori, che nutriva di miele e radici. Migliaia di banditi lo pregarono di essere il loro capo. Accettò, a certe condizioni. Non si uccida una donna, né un bambino, né chi ha paura, né un asceta, né chi non combatte. Non si rapiscano ragazze. Il castigo serve a frenare i malvagi, e non a farci ingrassare come vermi su un cadavere. I banditi obbedirono, e a poco a poco smisero di fare del male. Bhīṣma lo racconta come esempio di chi, fuori dalla legge, la conserva.',
     sigle: 'M 12.133',
+    esteso: 'kapavya',
   },
   {
     titolo: 'Kaṇiṅka e l’arte della diffidenza',
@@ -234,12 +251,14 @@ export const MITI = traduci([
     testo:
       'Un asceta vide un capro asperso per il sacrificio e disse al sacerdote: questa è violenza. Il capro non perirà, rispose l’altro; la sua parte di terra andrà nella terra, l’occhio nel sole, il respiro nel cielo, ed esso ne avrà bene. Se il sacrificio è per il bene del capro, osservò l’asceta, tu a che cosa servi? Chiedi licenza a suo padre, a sua madre, ai suoi fratelli. Tu mangi, bevi, respiri, ribatté il sacerdote, e tutto ciò che respira toglie vita: credi di non uccidere? L’asceta tacque, e il sacerdote continuò. Il testo dà ragione a entrambi, e il capro non è interpellato.',
     sigle: 'M 14.28',
+    esteso: 'capro',
   },
   {
     titolo: 'Alarka volge le frecce contro i propri sensi',
     testo:
       'Il re Alarka aveva conquistato la terra con l’arco, e seduto sotto un albero pensò a un nemico più sottile. Tirerò contro la mente, disse. Le tue frecce, rispose la mente, non mi attraverseranno, colpiranno te, e ne morirai; cercane altre. Provò con il naso, la lingua, la pelle, l’orecchio, l’occhio, l’intelletto, e ciascuno gli diede la stessa risposta. Non trovava una freccia adatta. Allora si raccolse in un punto solo, immobile, e lo yoga li abbatté tutti con un colpo. Peccato, cantò, avere passato la vita a occuparmi del regno, e non avere saputo che questo era il piacere più grande.',
     sigle: 'M 14.30',
+    esteso: 'alarka',
   },
   {
     titolo: 'Ambarīṣa e l’ultimo nemico',
@@ -252,12 +271,14 @@ export const MITI = traduci([
     testo:
       'Non abiterai nel mio regno, disse Janaka a un brahmano colpevole. Volentieri, rispose questi, dimmi fin dove arriva il tuo regno, così saprò dove andare. Il re sospirò, e per un poco sembrò che un eclissi lo avesse preso. Poi parlò. Ho cercato nella terra ereditata dai padri, e non ho trovato nulla di mio; ho cercato a Mithilā, poi fra i miei figli, e nemmeno lì. Allora ho capito che il mio regno non è in nessun luogo, oppure è ovunque; che nemmeno questo corpo è mio, oppure lo è tutta la terra. Rimani dove vuoi. Il brahmano rise: era Dharma, venuto a metterlo alla prova.',
     sigle: 'M 14.32',
+    esteso: 'janaka-regno',
   },
   {
     titolo: 'Il canto di Kāma, che nessuno può uccidere',
     testo:
       'Il Desiderio in persona, dice Kṛṣṇa, ha cantato queste strofe. Nessuno può uccidermi senza un’arma adatta. Se qualcuno confida nella recitazione, divento la recitazione; se mi combatte con i sacrifici, mi ritrova in essi, come l’anima in ciò che si muove; se con i Veda, sono nei Veda; con la fermezza, sono la fermezza, e non mi riconosce; con l’ascesi, rinasco ascesi. Se un saggio cerca di uccidermi con la liberazione, io danzo e rido davanti a lui, che ama la liberazione. Sono l’unico eterno. Dunque sacrifica, conclude Kṛṣṇa a Yudhiṣṭhira, e volgi il desiderio verso la legge.',
     sigle: 'M 14.13',
+    esteso: 'canto-kama',
   },
   {
     titolo: 'Manu e i Siddha',
@@ -276,6 +297,7 @@ export const MITI = traduci([
     testo:
       'Sono chiamato signore, disse Kṛṣṇa a Nārada, e servo i miei parenti. Mio fratello ha la forza, Gada la dolcezza, mio figlio la bellezza, e io sono solo. Due cugini si odiano: se si è amici di entrambi, che cosa vi è di peggio, e se non lo si è di nessuno? Sono come la madre di due giocatori, che vuole la vittoria dell’uno e non la sconfitta dell’altro. Nārada gli consigliò un’arma non di ferro, che entra nel cuore: donare, sopportare, parlare con dolcezza. Il dio che regge il mondo si lamentava della famiglia. È uno dei rari dialoghi nei quali chiede lui.',
     sigle: 'M 12.82',
+    esteso: 'krsna-narada',
   },
   {
     titolo: 'Vyāsa istruisce il figlio Śuka',
@@ -366,24 +388,28 @@ export const MITI = traduci([
     testo:
       'Kāśyapa cercò un brahmano che andava e veniva dalla vista degli uomini, e questi, contento di lui, gli raccontò ciò che ricordava. Sono morto molte volte. Ho mangiato cibi di ogni specie, ho succhiato molti seni, ho avuto padri e madri diversi; sono stato separato da chi amavo e unito a chi non amavo; fui povero, incatenato, insultato dai re, gettato all’inferno. Un giorno mi stancai del mondo, e trovai questa via. Spiegò poi come il respiro lascia il corpo e come entra in un altro. Era il passato di tutti, narrato in prima persona da uno che si era trattenuto dal dimenticarlo.',
     sigle: 'M 14.16–19',
+    esteso: 'anugita',
   },
   {
     titolo: 'Il maestro, il discepolo e la domanda sulla liberazione',
     testo:
       'Dopo la guerra Arjuna confessò a Kṛṣṇa di avere dimenticato ciò che gli era stato detto fra i due eserciti. Mi dispiace, rispose l’altro, non saprei ripeterlo; ti racconterò altro. Fra le storie vi è quella di un discepolo che domandò al maestro da dove venga lui stesso, da dove vengano gli esseri, che cosa siano la verità e la via. Il maestro citò un antico dialogo di Brahmā con i veggenti, sulle tre qualità, i fuochi, l’albero che ha per seme l’immanifesto e va abbattuto con la spada della conoscenza. Chi erano quei due, chiese Arjuna. Io il maestro, disse Kṛṣṇa, il discepolo la mente.',
     sigle: 'M 14.35–50',
+    esteso: 'anugita',
   },
   {
     titolo: 'Varuṇa afferra le creature con il laccio',
     testo:
       'Appena create, le creature mangiarono l’orzo di Varuṇa, e il dio le prese con il laccio. Si gonfiarono, e rimasero a terra, respirando a fatica. Prajāpati le guarì con un rito di mezza estate, fatto di figure d’orzo: un montone e una pecora coperti di lana, e tanti piccoli piatti quante erano le persone della casa, più uno, per chi non era ancora nato. In quel giorno la moglie del sacrificante doveva dichiarare quanti amanti avesse, poiché una colpa detta diventa minore. Il laccio di Varuṇa stringe ciò che è nascosto. L’idropisia, per i ritualisti, era la forma visibile di un silenzio.',
     sigle: 'A IV',
+    esteso: 'orzo-varuna',
   },
   {
     titolo: 'L’uomo legato al palo e liberato',
     testo:
       'Nel sacrificio dell’uomo, che segue nei testi quello del cavallo, centosessantasei persone di ogni mestiere e di ogni aspetto erano legate a undici pali: un brahmano, un guerriero, un cantore, un eunuco, un calvo, un insonne. Un sacerdote recitava loro l’inno in cui l’Uomo primordiale è smembrato. I fuochi passavano intorno. A quel punto una voce diceva: Uomo, non portarlo a termine; se lo compissi, l’uomo mangerebbe l’uomo. Tutti erano sciolti, e si offriva burro. Non si sa se il rito sia mai stato celebrato, né se la voce sia sempre arrivata. Il testo la registra come parte del cerimoniale.',
     sigle: 'A XIV',
+    esteso: 'uomo-palo',
   },
   {
     titolo: 'Il debito con cui ogni uomo nasce',
@@ -396,5 +422,6 @@ export const MITI = traduci([
     testo:
       'Nel Kerala del Nord, nelle notti d’inverno, uomini delle caste più basse si dipingono il volto, indossano corone altissime e divengono dèi: davanti a loro si inchinano anche i brahmani. La leggenda attribuisce trentanove di quelle divinità a un solo maestro, Maṇakkāṭan Gurukkaḷ, un lavandaio intoccabile famoso come mago. Il re lo convocò, gli pose sul cammino ogni sorta di prova, ed egli le superò; per ultima gli chiese di impersonare trentanove dèi diversi in una notte. All’alba li aveva danzati tutti. Il re ordinò che fossero venerati nel suo regno, e lo sono ancora.',
     sigle: 'C 14',
+    esteso: 'teyyam',
   },
 ]);
