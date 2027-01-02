@@ -615,4 +615,554 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Mahābhārata, XII, 30', 'debroy'), passo('Liṅga Purāṇa; Śiva Purāṇa', 'asceta', 'cap. VI')],
   },
+
+  'muni-capelli': {
+    racconto: [
+      'Keśin vuol dire colui che ha i capelli lunghi. Di lui il poeta afferma che porta il fuoco, il veleno, il cielo e la terra; porta il sole perché tutti lo vedano, e lui stesso si chiama luce. Altri come lui hanno per cintura il vento e addosso stracci color fango. Quando gli dèi sono entrati in loro, seguono le raffiche.',
+      'A un certo punto sono loro a parlare. L’ascesi ci ha resi ebbri, dicono, e siamo saliti sui venti; voi che morirete, di noi vedete i corpi e nient’altro. Chi li incontrava per strada doveva scorgere dei vagabondi con gli occhi aperti su qualcosa. La frase è forse la prima, in India, nella quale qualcuno distingua sé stesso da ciò che gli altri guardano.',
+      'Il muni attraversa l’aria e dall’alto osserva ogni forma. È il cavallo del vento, il compagno di Vāyu, e ha dimora in entrambi i mari, quello dove il sole sorge e quello dove tramonta. Va dove vanno le ninfe, i musici celesti, gli animali selvatici. Ne conosce le intenzioni, ed è per loro un amico dolce e inebriante: parole che di solito i poeti riservano al soma.',
+      'L’ultimo verso scende in cucina. Vāyu ha agitato per lui la bevanda, Kunannamā, di cui si ignora tutto tranne il nome, l’ha pestata, ed egli ha bevuto il veleno da una coppa, insieme con Rudra. Che cosa fosse quel veleno si discute da più di un secolo. L’inno comincia con il veleno, finisce con il veleno, e chi lo ha ingerito racconta di avere volato.',
+    ],
+    personaggi: [
+      ['Keśin', 'l’asceta dai lunghi capelli'],
+      ['Vāyu', 'il Vento, che prepara la bevanda'],
+      ['Kunannamā', 'figura di cui nulla si conosce'],
+      ['Rudra', 'che beve con lui'],
+    ],
+    versioni: [
+      'La tradizione assegna ogni verso a un veggente diverso; l’ultimo è di Ṛśyaśṛṅga, il ragazzo con il corno che non aveva mai veduto una donna. Secondo Jamison e Brereton il rito vi è presentato come l’immagine allo specchio del sacrificio del soma.',
+      'Erodoto (IV, 14–15) narra di Aristea di Proconneso, che morì nella bottega di un lavandaio, non vi fu più trovato, riapparve dopo sette anni, e disse di avere seguito Apollo nella forma di un corvo.',
+    ],
+    luoghi: [passo('Ṛgveda, X, 136', 'rigveda')],
+  },
+
+  'nato-vaso': {
+    racconto: [
+      'Mitra e Varuṇa sedevano a un lungo sacrificio, consacrati, in mezzo ai canti. Passò l’apsaras Urvaśī. Il seme sfuggì a entrambi nello stesso istante, e cadde in un vaso. Dal centro del vaso si levò Agastya; dopo di lui, dice la tradizione, nacque Vasiṣṭha. Urvaśī era forse già altrove.',
+      'I discendenti di Vasiṣṭha cantano quella nascita parlando direttamente a lui. Ti videro, dicono, mentre ti addensavi come luce uscita dalla folgore. Sei figlio di Mitra e di Varuṇa, e sei nato dalla mente di Urvaśī. Una goccia era caduta, e tutti gli dèi, pronunciando una formula, ti accolsero in un loto. Hai avuto due nascite: questa, e il giorno in cui Agastya ti condusse alla tribù.',
+      'I traduttori più recenti hanno scritto che definire oscuri quei versi è ancora poco, e hanno rinunciato a spiegarli. La folgore, il loto, il vaso, la mente della ninfa si sovrappongono come immagini riflesse in un’acqua mossa. Una sola cosa è chiara. Agastya presenta il fratello ai guerrieri che lo attendono, vestiti di bianco, con i capelli annodati a destra: avvicinatevi a lui con rispetto, dice, viene verso di voi Vasiṣṭha.',
+      'Da allora Agastya ebbe il soprannome di Nato dal vaso, e quando divenne il più piccolo e il più potente degli asceti, capace di bere l’oceano, qualcuno ricordò che era venuto al mondo in una brocca. Vasiṣṭha ebbe una famiglia di poeti, e due padri ai quali rivolgersi. Con uno di loro, Varuṇa, avrebbe litigato.',
+    ],
+    personaggi: [
+      ['Mitra', 'dio dell’alleanza'],
+      ['Varuṇa', 'dio sovrano'],
+      ['Urvaśī', 'l’apsaras che passò'],
+      ['Agastya', 'il primo nato'],
+      ['Vasiṣṭha', 'il secondo, capostipite di poeti'],
+    ],
+    versioni: [
+      'Nei Purāṇa la stessa nascita pone rimedio a una maledizione: Vasiṣṭha aveva perduto il corpo in una lite con il re Nimi, e lo riebbe entrando nel seme dei due dèi. Anche Droṇa, il maestro d’armi del Mahābhārata, nacque da un recipiente, e ne porta il nome.',
+      'Ad Atene il primo re, Erittonio, nacque dal seme che Efesto sparse inseguendo Atena. Ella lo deterse con un fiocco di lana e lo gettò a terra, e la terra partorì (Apollodoro, III, 14, 6).',
+    ],
+    luoghi: [passo('Ṛgveda, VII, 33', 'rigveda')],
+  },
+
+  'dieci-re': {
+    racconto: [
+      'Sudās, re dei Bharata, era circondato. Dieci sovrani si erano alleati contro di lui, e fra loro alcuni erano stati suoi amici. Il poeta elenca i popoli con il gusto di storpiarne i nomi: i Matsya sono pesci affamati, altri sono offerte già cotte, altri ancora millantatori. Gli uomini di Sudās guardavano verso l’alto come si guarda il cielo quando non piove.',
+      'I nemici ebbero un’idea: deviare la Paruṣṇī. Forse volevano attraversarla all’asciutto, forse lasciare l’avversario senza riparo. Il fiume cambiò letto e si riversò su di loro. Correvano verso una meta che era la loro fine. Andavano come le vacche quando il pastore è assente, ognuna per conto suo, e l’acqua ne prese a migliaia.',
+      'Indra aveva combattuto per Sudās con mezzi da ridere. Ha abbattuto dei pali con uno spillo, dice l’inno, e ha ucciso la leonessa servendosi di un montone. Perché lo aveva fatto? Era atteso altrove, da un altro re che gli offriva soma in abbondanza, e si era già seduto sull’erba del sacrificio. Si alzò. Aveva udito Vasiṣṭha.',
+      'Gli storici hanno cercato il guado sulla carta, e hanno assegnato alla battaglia un secolo. Il poeta conosce un’altra geografia. Prima che Vasiṣṭha camminasse davanti a loro, ricorda, i Bharata erano pochi e corti come i bastoni con i quali si spingono i buoi. Venne lui, e si estesero. Alla fine enumera il compenso, duecento vacche, due carri con le ragazze a bordo, quattro cavalli coperti di perle, e lo trova giusto.',
+    ],
+    personaggi: [
+      ['Sudās', 'il re assediato'],
+      ['Vasiṣṭha', 'il poeta che fece alzare Indra'],
+      ['Indra', 'che vinse con uno spillo'],
+      ['Paruṣṇī', 'il fiume, oggi la Ravi'],
+    ],
+    versioni: [
+      'L’altro grande veggente, Viśvāmitra, aveva un proprio inno per i Bharata: con i versi aveva persuaso due fiumi ad abbassarsi perché il loro carro potesse passare (Ṛgveda, III, 33). I fiumi, in questa guerra, ascoltano i poeti.',
+      'Anche nel canto di Debora, uno dei testi più antichi della Bibbia, una coalizione di re viene travolta da un torrente, il Kison, mentre le stelle combattono dal cielo (Giudici, 5, 19–21).',
+    ],
+    luoghi: [passo('Ṛgveda, VII, 18; VII, 33; VII, 83', 'rigveda')],
+  },
+
+  vitahavya: {
+    racconto: [
+      'I figli di Vītahavya erano cento, e odiavano i re di Benares. Uccisero in battaglia il nonno di Divodāsa, poi il padre. Contro Divodāsa combatterono per mille giorni, finché non gli rimasero né cavalli né denaro. Egli riparò da Bharadvāja. Sono l’ultimo, gli disse; non ho più nessuno. Il veggente accese un fuoco per dargli un figlio.',
+      'Nacque Pratardana, e nel nascere aveva già l’aspetto di un ragazzo di tredici anni. Imparò subito i Veda e l’arte dell’arco. Bharadvāja raccolse con lo yoga la forza sparsa nei mondi, e la fece entrare in lui. Il padre lo vide avanzare con l’armatura, scuro come una nube di pioggia, e fu felice: considerava già morti i figli dell’altro. Lo erano poco dopo. Caddero come alberi dai fiori rossi, tagliati alla base.',
+      'Vītahavya, rimasto solo, lasciò la città e corse da Bhṛgu, che gli diede asilo. Pratardana arrivò sulle sue tracce. Il veggente uscì ad accoglierlo, lo onorò, gli chiese che cosa desiderasse. Vītahavya, rispose: ha sterminato la mia famiglia, e quando avrò ucciso lui avrò pagato il mio debito verso i padri. Bhṛgu ebbe pietà dell’uomo che si nascondeva. Qui non vi sono guerrieri, disse; tutti quelli che vedi sono brahmani.',
+      'Bhṛgu non poteva mentire, e il mondo si adeguò. In quell’istante, dietro la porta, un re divenne un brahmano, senza ascesi, senza rito, senza averlo chiesto. Pratardana toccò i piedi del veggente, e rise. Allora ho ottenuto ciò che volevo, disse: lo costringo a lasciare la stirpe nella quale era nato. Ripartì come un serpente che ha deposto il veleno. Vītahavya studiò, generò dei poeti, e fra i suoi discendenti vi fu Ruru, che avrebbe dato metà della propria vita a una ragazza morsa da una serpe.',
+    ],
+    personaggi: [
+      ['Vītahavya', 'il re che divenne brahmano'],
+      ['Pratardana', 'il vendicatore nato tredicenne'],
+      ['Divodāsa', 'suo padre, re di Benares'],
+      ['Bhṛgu', 'che disse la frase'],
+    ],
+    versioni: [
+      'Il racconto segue quello di Mataṅga, che per secoli di ascesi non riuscì a ottenere la stessa condizione. Yudhiṣṭhira li ode l’uno dopo l’altro, e non fa commenti.',
+      'Anche la benedizione che Isacco pronuncia su Giacobbe, credendolo Esaù, non può più essere ritirata (Genesi, 27, 33). La parola di un padre cieco pone rimedio all’ordine delle nascite, o lo rovina, secondo il figlio che la ascolta.',
+    ],
+    luoghi: [passo('Mahābhārata, XIII, 31', 'debroy')],
+  },
+
+  'acqua-uttanka': {
+    racconto: [
+      'Dopo la guerra Kṛṣṇa tornava a casa, e incontrò Uttaṅka in un luogo arido. L’asceta gli domandò notizie dei cugini, i Kaurava e i Pāṇḍava, che certo si erano riconciliati. Sono morti, rispose Kṛṣṇa, con i figli e con gli alleati; ne rimangono cinque. Uttaṅka si infuriò: tu potevi impedirlo, e ora ti maledico. Kṛṣṇa lo calmò, gli mostrò la propria forma immensa, e gli chiese quale dono volesse. Questo è un deserto, disse l’asceta. Vorrei che ci fosse acqua, quando ne avrò bisogno. Pensa a me, rispose, e ripartì.',
+      'Un giorno Uttaṅka ebbe sete, e pensò a lui. Vide venire un cacciatore nudo, incrostato di fango, feroce nell’aspetto, con la spada, l’arco, e una muta di cani. Dal basso ventre gli scorreva un getto abbondante. Bevi, Uttaṅka, gli disse il cacciatore sorridendo; hai sete, e mi fai pena. L’asceta rifiutò. L’altro insisteva. Uttaṅka gridava, tremava di collera, insultava Kṛṣṇa che gli mandava una cosa simile. Il cacciatore e i cani scomparvero.',
+      'Arrivò Kṛṣṇa, con la conchiglia e il disco. Non si offre l’urina di un fuoricasta a un brahmano, gli disse Uttaṅka. Te l’ho offerta come andava offerta, rispose il dio. Avevo chiesto a Indra di portarti l’amṛta, che toglie la morte. Un mortale non deve berla, diceva lui: dagli altro. Ho insistito. Allora ha posto una condizione. Andrò da lui in forma di cacciatore, e se la accetterà da quelle mani l’avrà; se la rifiuta, me ne vado. Tu l’hai rifiutata.',
+      'Uttaṅka rimase in silenzio. Da giovane, per obbedire a uno sconosciuto seduto su un toro enorme, aveva mangiato lo sterco dell’animale, e anche quello, gli era stato spiegato più tardi, era amṛta. Allora si era fidato, e ora sapeva troppe cose. Avrai comunque la tua acqua, concluse Kṛṣṇa. Quando la desidererai verranno delle nuvole, e si chiameranno con il tuo nome. Nel deserto, ogni tanto, piove ancora da una nuvola di Uttaṅka.',
+    ],
+    personaggi: [
+      ['Uttaṅka', 'l’asceta che rifiutò'],
+      ['Kṛṣṇa', 'che promise l’acqua'],
+      ['Indra', 'il cacciatore'],
+    ],
+    versioni: [
+      'Il passo è fra quelli nei quali il poema guarda con più ironia alle regole di purezza: a non riconoscere il dio è un maestro, nel momento stesso in cui applica la regola alla lettera.',
+      'Nell’Odissea (XVII, 485–487) uno dei pretendenti rimprovera Antinoo, che ha colpito un mendicante: gli dèi prendono l’aspetto di stranieri di ogni sorta, e girano per le città a osservare la giustizia degli uomini.',
+    ],
+    luoghi: [passo('Mahābhārata, XIV, 52–54', 'debroy')],
+  },
+
+  mudgala: {
+    racconto: [
+      'Mudgala viveva a Kurukṣetra come i piccioni, raccogliendo i chicchi caduti dopo la mietitura. In quindici giorni ne metteva insieme un vaso. Nei giorni di luna nuova e di luna piena li offriva agli dèi e agli ospiti, e con ciò che avanzava mangiava la famiglia. Più ospiti venivano, più il riso cresceva. Ne parlavano in molti, e la voce arrivò a Durvāsas.',
+      'Si presentò nudo, rasato, con l’aria di un pazzo e la bocca piena di insulti. Ho fame, disse. Mangiò tutto il riso, ne chiese ancora, si spalmò gli avanzi sul corpo, e se ne andò. Quindici giorni dopo tornò. Lo fece sei volte. Mudgala ricominciava ogni volta a raccogliere, digiuno, e Durvāsas lo scrutava in cerca di un moto d’ira. Non ne vide. La fame scaccia ogni virtù, ammise l’ospite peggiore del mondo, e in te non ha scacciato nulla. Andrai in cielo con il tuo corpo.',
+      'Parlava ancora quando scese un carro tirato da cigni e da gru, tintinnante di campanelli. Sali, disse il messaggero degli dèi. Chi fa sette passi insieme è già amico, rispose Mudgala, e in nome dell’amicizia ti domando che cosa vi si trovi, di buono e di cattivo. L’altro si stupì: ti viene offerto il cielo, ed esiti? Descrisse i giardini, le ghirlande che non appassiscono, i corpi senza sudore, la polvere che non si posa sulle vesti.',
+      'Poi, poiché era un messaggero onesto, passò ai difetti. Lassù si consumano i meriti, e non se ne possono fare di nuovi. Un giorno finiscono. Le ghirlande avvizziscono, entra la paura, e si cade; cadendo si vedono gli altri ancora seduti nella luce. Così è in tutti i mondi, fino a quello di Brahmā. Mudgala rifletté. Ti ringrazio, disse, torna pure indietro. Con un cielo simile non ho nulla da spartire. Cercherò un luogo dove, una volta arrivati, non si soffra più e non ci si muova. Riprese a spigolare, e oro e sassi gli parvero uguali.',
+    ],
+    personaggi: [
+      ['Mudgala', 'lo spigolatore'],
+      ['Durvāsas', 'l’ospite peggiore del mondo'],
+    ],
+    versioni: [
+      'La Muṇḍaka Upaniṣad (I, 2, 10) aveva già emesso lo stesso giudizio: chi ripone ogni bene nei sacrifici gode il frutto delle proprie opere sulla sommità del cielo, poi rientra in questo mondo, o in uno peggiore.',
+      'Achille, che la sorte dei morti la conosce dall’interno, dà a Odisseo un’informazione altrettanto sobria: preferirebbe lavorare a giornata per un contadino povero che regnare su tutte le ombre (Odissea, XI, 489–491).',
+    ],
+    luoghi: [passo('Mahābhārata, III, 245–247', 'debroy')],
+  },
+
+  mudgalani: {
+    racconto: [
+      'Di questa corsa non possediamo il racconto: abbiamo le grida di chi vi assisteva. Il vento le solleva la veste, urla uno, mentre vince mille vacche e un carro. È lei l’auriga, Mudgalānī, la freccia di Indra. Il marito si chiama Mudgala. È vecchio, o impotente, o entrambe le cose, e qualcuno gli ha portato via il bestiame. Gli è rimasto un toro.',
+      'Un carro vuole due animali. Mudgala guardò ciò che aveva in casa, prese una mazza di legno, e la legò al giogo al posto del secondo. Si partì. Il toro bevve un lago intero, si eccitò, mandò avanti le zampe. Lo fecero muggire, lo fecero orinare in mezzo alla pista. Correva e lasciava cadere lo sterco, che colpiva in pieno la donna alle redini, ed ella guidava.',
+      'Guardala, grida un altro, guarda la compagna del toro, la mazza, distesa in mezzo al campo di gara! Chi ha mai veduto una cosa simile? Quella che aggiogano la fanno anche montare; non le portano erba né acqua, ed è lei a tirare. Indra intanto aiutava il signore delle vacche, e il toro con la gobba andava a grandi balzi.',
+      'Vinsero. Mille e cento vacche, ben nutrite. L’ultima scena si svolge lontano dalla pista. La sposa che era stata messa da parte ha ritrovato il marito, e ora è gonfia come una fonte, e lui stilla come la ruota di un pozzo. Possiamo vincere anche noi, conclude il poeta, con un’auriga così. Chi sia la mazza, in questa storia, e chi il toro, gli interpreti lo discutono ancora con un certo imbarazzo.',
+    ],
+    personaggi: [
+      ['Mudgalānī', 'la sposa trascurata, auriga'],
+      ['Mudgala', 'il marito'],
+      ['Indra', 'che aiutò il toro'],
+    ],
+    versioni: [
+      'S. Jamison vi legge la difesa di una novità rituale, l’ingresso della moglie come compagna del sacrificante; J. Brereton un rito nel quale un altro uomo dà figli alla sposa di chi non può averne. I due traduttori hanno pubblicato entrambe le opinioni, l’una accanto all’altra.',
+      'Già Yāska, nel più antico commento superstite ai Veda (Nirukta, IX, 23), sentiva il bisogno di riassumere l’antefatto: il veggente Mudgala aggiogò un toro e una mazza di legno, andò in guerra, e vinse la corsa.',
+    ],
+    luoghi: [passo('Ṛgveda, X, 102', 'rigveda')],
+  },
+
+  devapi: {
+    racconto: [
+      'Devāpi e Śaṃtanu erano fratelli, della stirpe dei Kuru. Regnò il minore. Il maggiore andò nella foresta e si diede all’ascesi; una tradizione aggiunge che aveva la pelle malata, e che i sudditi non avevano voluto un re simile. Per dodici anni, sul regno di Śaṃtanu, il dio non fece piovere.',
+      'I brahmani gli spiegarono la causa. Hai scavalcato il fratello maggiore e ti sei fatto consacrare: per questo il cielo è chiuso. Śaṃtanu andò da Devāpi e gli offrì la corona. Il trono no, rispose l’altro. Sarò il tuo sacerdote, e chiederò io la pioggia per te. Si sedette presso il fuoco, al posto dell’officiante.',
+      'L’inno comincia a questo punto, e conserva le voci. Bṛhaspati, dice Devāpi, va’ tu dal dio che occorre, sia Mitra, Varuṇa o Pūṣan, e ottieni che la nube piova per Śaṃtanu. Un messaggero veloce è già venuto da te a me, risponde il dio, ed è il fuoco. Voltati verso di me. Ti metto in bocca una parola luminosa. Devāpi la ricevette, e sentì entrare in sé una goccia di miele scesa dal cielo.',
+      'Nell’oceano superiore le acque erano ferme, trattenute dagli dèi. Devāpi, che conosceva il modo di piacere loro, le fece scendere nell’oceano inferiore. Corsero in rivoli sottili, come i segni lasciati da una striglia. Chi recitò l’inno in seguito, per un’altra siccità, ebbe cura di nominarlo: o Agni, tu che Devāpi accese, fa’ per noi quello che facesti per lui. Il suo nome era divenuto parte della formula.',
+    ],
+    personaggi: [
+      ['Devāpi', 'il fratello maggiore, che non volle regnare'],
+      ['Śaṃtanu', 'il fratello minore, re'],
+      ['Bṛhaspati', 'che gli mise in bocca la parola'],
+      ['Agni', 'il messaggero'],
+    ],
+    versioni: [
+      'L’inno non parla della colpa. Il legame fra la siccità e la successione si trova per la prima volta in Yāska (Nirukta, II, 10), e la malattia della pelle nel Mahābhārata (V, 147). Śaṃtanu è il re che sposerà il fiume Gaṅgā, e poi una ragazza che odorava di pesce.',
+      'Anche la terra di Tebe, all’inizio dell’Edipo re, non dà più frutti, e le donne partoriscono figli morti. Il re manda a chiedere la causa a Delfi, e la causa è lui.',
+    ],
+    luoghi: [passo('Ṛgveda, X, 98', 'rigveda'), passo('Mahābhārata, V, 147', 'debroy')],
+  },
+
+  verme: {
+    racconto: [
+      'Vyāsa camminava lungo una strada battuta dai carri. Vide un verme che la attraversava in gran fretta. Conosceva le lingue di tutte le creature, e gli parlò. Sembri spaventato, gli disse; dove corri? Ho sentito un carro, rispose il verme. È ancora lontano, e sento già il respiro dei buoi sotto il pungolo e le voci degli uomini che li incitano. Per chi è nato come me sono suoni tremendi. Corro per questo.',
+      'Che felicità può avere un verme? domandò il saggio. Non conosci i suoni, i sapori, i profumi, le cose che rendono bella la vita. Per te la morte sarebbe un bene. In qualunque stato si trovi, rispose il verme, un essere vivente ama quello. Io credo di essere felice, e voglio vivere. Sono stato un uomo, prima. Ero ricco, duro, geloso della fortuna altrui, e mangiavo da solo le cose buone. Due volte feci del bene: ebbi cura della mia vecchia madre, e un giorno, per caso, accolsi un ospite. Per questo ricordo.',
+      'Hai incontrato me, disse Vyāsa, e posso portarti fino alla condizione di brahmano. Il verme lo ascoltò, e si fermò sulla strada. Il carro passò. Rinacque porcospino, iguana, cinghiale, uccello, poi uomo di bassa casta, mercante, e infine principe. Allora andò a cercare il saggio, e gli posò la testa sui piedi. Ho elefanti con le gualdrappe d’oro, raccontò, e cavalli, e di notte i cantori vegliano accanto a me per lodarmi. Ero un verme, e lo ricordo.',
+      'Vyāsa gli ordinò di proteggere i sudditi, perché questo è il voto dei re, e il principe, che avrebbe preferito la foresta, obbedì. Dopo poco tempo morì, e nacque brahmano. Il saggio venne un’ultima volta. O verme, gli disse, chiamandolo con il primo nome, non avere più paura della morte; si deve temere una sola cosa, che il dharma vada perduto. Bhīṣma racconta la storia a Yudhiṣṭhira, che gli aveva chiesto perché tanti uomini, in guerra, abbiano lasciato la vita così difficilmente.',
+    ],
+    personaggi: [
+      ['Il verme', 'che ricordava di essere stato un uomo'],
+      ['Vyāsa', 'che conosceva tutte le lingue'],
+    ],
+    versioni: [
+      'In Ka (cap. XII) R. Calasso attribuisce la nascita come verme a Nārada, e Kṛṣṇa, che si annoia, se la fa raccontare di nuovo per divertirsi.',
+      'Un dialogo di Plutarco (Moralia, 985d–992e) dà la parola a Grillo, uno dei compagni di Odisseo mutati in porci da Circe. Gli viene offerto di tornare uomo, e rifiuta con argomenti eccellenti.',
+    ],
+    luoghi: [passo('Mahābhārata, XIII, 118–120', 'debroy')],
+  },
+
+  'testa-coscia': {
+    racconto: [
+      'Nella foresta Daṇḍaka Rāma combatteva contro i rākṣasa. A uno di loro, con una freccia affilata come un rasoio, staccò la testa, che volò oltre gli alberi. I poemi di solito non si occupano di dove cadano le teste. Questa scese in un altro bosco, dove il saggio Mahodara camminava senza pensare ad altro, gli forò la coscia fino all’osso, e vi rimase attaccata.',
+      'Non vi fu modo di toglierla. La piaga marciva. Con quel peso addosso Mahodara, che era dotto e molto paziente, partì per i luoghi santi. Si bagnò in tutti i fiumi, uno dopo l’altro, e nei mari. Camminava piano. A ogni acqua sperava, e ne usciva con la testa. Interrogò i veggenti, e ne ebbe molti consigli. Chi lo incontrava vedeva arrivare un vecchio con due volti, uno dei quali digrignava i denti all’altezza del ginocchio.',
+      'Gli parlarono infine di un guado sulla Sarasvatī, dove Uśanas, il maestro dei demoni, aveva meditato sulla politica. Mahodara vi andò, entrò nell’acqua, si sentì leggero. La testa si era staccata, e affondò. Tornò all’eremo a passo svelto, e raccontò tutto. I veggenti diedero al luogo il nome di Kapālamocana, la Liberazione dal cranio.',
+      'Un luogo con lo stesso nome si trova a Benares. Là si liberò Śiva, che aveva tagliato una delle teste di Brahmā e se l’era ritrovata incollata alla mano, per anni, come una ciotola. Śiva aveva ucciso un dio. Mahodara passeggiava. L’acqua non fece differenza fra i due.',
+    ],
+    personaggi: [
+      ['Mahodara', 'il vecchio con due volti'],
+      ['Rāma', 'che non seppe dove fosse caduta la testa'],
+      ['Sarasvatī', 'il fiume che la staccò'],
+    ],
+    versioni: [
+      'Il guado è una delle tappe di Balarāma, il fratello di Kṛṣṇa, che durante la guerra non volle schierarsi e risalì il fiume da un luogo sacro all’altro, facendosi narrare l’origine di ciascuno.',
+      'Sindbad, nel quinto viaggio, accetta di portare sulle spalle un vecchio che gli chiede di attraversare un ruscello, e quello gli stringe le gambe intorno al collo e per settimane non scende più.',
+    ],
+    luoghi: [passo('Mahābhārata, IX, 38', 'debroy')],
+  },
+
+  'baka-regno': {
+    racconto: [
+      'Gli abitanti della foresta Naimiṣa avevano celebrato un sacrificio di dodici anni, e ne avevano avuto in compenso ventuno vitelli. Prendeteli voi, disse il vecchio Baka Dālbhya ai compagni; io ne chiederò altri a un re. Andò da Dhṛtarāṣṭra. Alcune vacche, quel giorno, erano morte, e il re era di malumore. Vuoi del bestiame, sacerdote? gli disse davanti a tutti. Ti piacciono queste?',
+      'Baka rifletté un istante sulla frase, e le prese. Ne tagliò la carne, la portò sulla riva della Sarasvatī, accese un fuoco, e con quei pezzi cominciò a versare nel fuoco il regno. Il rito era impeccabile. A ogni offerta mancava qualcosa, da qualche parte: un raccolto, un villaggio, un tratto di confine. Il regno diminuiva come una foresta nella quale lavorino i boscaioli, e nessuno udiva le scuri.',
+      'Il re si preoccupò. Fece venire i brahmani, e i loro riti non ebbero effetto. Interrogò gli astrologi, i consiglieri. Uno di loro, infine, ricordò quel giorno. Hai risposto male a un asceta, a proposito di certe vacche. È lui che ti brucia, sul fiume, un boccone alla volta. Va’ a chiedere perdono.',
+      'Dhṛtarāṣṭra trovò il vecchio davanti al fuoco, e posò la testa a terra. Sono avido e stupido, disse, tu sei la mia sola via. Baka lo guardò piangere, e l’ira lo lasciò. Ricominciò a offrire, per rendergli il paese, con gli stessi gesti. Ne ebbe in cambio molti animali, questa volta vivi, e tornò contento nella foresta. Nello stesso guado, in un altro tempo, Bṛhaspati aveva offerto carne nel fuoco per consumare i demoni. Era un luogo adatto a far sparire le cose lentamente.',
+    ],
+    personaggi: [
+      ['Baka Dālbhya', 'il vecchio asceta'],
+      ['Dhṛtarāṣṭra', 'il re che rispose male'],
+    ],
+    versioni: [
+      'Lo stesso Baka, nella Chāndogya Upaniṣad (I, 12), si alza una mattina per studiare e vede alcuni cani radunarsi intorno a un cane bianco. Abbiamo fame, gli dicono, canta per noi. I cani si dispongono in cerchio, ognuno tiene la coda del precedente, e intonano: Oṃ, mangiamo; Oṃ, beviamo.',
+      'La vita di Meleagro dipendeva da un tizzone, che la madre aveva tolto dal focolare il giorno della sua nascita. Quando egli uccise gli zii ella lo rimise nel fuoco, e lontano, mentre il legno bruciava, il figlio morì (Apollodoro, I, 8, 2–3).',
+    ],
+    luoghi: [passo('Mahābhārata, IX, 40', 'debroy')],
+  },
+
+  'mani-recise': {
+    racconto: [
+      'Śaṅkha e Likhita erano fratelli e vivevano sullo stesso fiume, la Bāhudā, in due eremi vicini, con alberi sempre carichi. Un giorno Likhita andò a trovare Śaṅkha, che era uscito. Colse dei frutti maturi, e cominciò a mangiarli tranquillamente. Il fratello rientrò. Dove li hai presi? chiese. Qui, rispose Likhita, ridendo; e lo abbracciò.',
+      'Hai preso ciò che non ti era stato dato, disse Śaṅkha. Si chiama furto. Va’ dal re, confessa, e fatti punire. Likhita vi andò. Il re Sudyumna gli uscì incontro a piedi, con i ministri, onorato della visita. Dimmi che cosa desideri, e sarà fatto. Hai promesso, osservò Likhita. Sono un ladro: puniscimi. Chi ha il potere di punire ha quello di perdonare, disse il re. Ti perdono, chiedimi altro. Likhita non volle altro. Gli furono tagliate le mani.',
+      'Tornò dal fratello, e si scusò. Non sono in collera con te, rispose Śaṅkha, e non mi hai fatto alcun danno. Era stata violata la legge, e ora ha avuto il suo. Scendi al fiume, offri l’acqua agli dèi e agli antenati. Likhita scese, entrò nella corrente, e fece con i moncherini il gesto di raccoglierla. Le mani gli spuntarono, simili a due loti.',
+      'Risalì, e le mostrò, stupito. È opera della mia ascesi, disse Śaṅkha. Allora perché non mi hai purificato tu stesso, prima? domandò l’altro. Perché punire non tocca a me. Ora siete puri in due, tu e il re. Vyāsa racconta l’episodio a Yudhiṣṭhira, che dopo la guerra non voleva più saperne di regnare. Il dovere di un re è il bastone, conclude, e non la testa rasata.',
+    ],
+    personaggi: [
+      ['Likhita', 'che mangiò la frutta'],
+      ['Śaṅkha', 'il fratello intransigente'],
+      ['Sudyumna', 'il re che avrebbe perdonato'],
+    ],
+    versioni: [
+      'Ai due fratelli è attribuito un antico trattato di diritto, e i loro nomi, uniti, divennero in sanscrito il modo di designare una giustizia che non ammette eccezioni.',
+      'Nella fiaba dei Grimm (31) un padre taglia le mani alla figlia per salvarsi da un patto con il diavolo. Anche a lei ricrescono, dopo sette anni, mentre vive nel bosco.',
+    ],
+    luoghi: [passo('Mahābhārata, XII, 24', 'debroy')],
+  },
+
+  'corvo-ministri': {
+    racconto: [
+      'Kṣemadarśin era divenuto re di Kosala da poco. Arrivò nel paese un asceta, Kālakavṛkṣīya, con un corvo in gabbia. Conosco la scienza dei corvi, diceva; gli uccelli mi raccontano ciò che è accaduto, ciò che accade, e ciò che accadrà. La gente si affollava. Egli parlava, e intanto osservava i funzionari. Girò tutto il regno, più volte, e apprese ogni cosa.',
+      'Andò infine a corte, si avvicinò a un ministro coperto di gioielli, e gli disse: il giorno tale, nel luogo tale, hai sottratto questa somma dal tesoro. Me lo ha detto il corvo; conferma o smentisci. Si rivolse a un secondo, poi a un terzo. Non sbagliava. Quella notte, mentre dormiva, i ministri si trovarono d’accordo, e al mattino il corvo giaceva nella gabbia, trafitto da una freccia.',
+      'L’asceta chiese udienza. Il mio amico è stato ucciso al posto mio, disse al re. Con lui, come con un amo, ho attraversato un fiume pieno di coccodrilli. Ora sai chi ha paura. Nella tua casa vivo come chi dorme con un serpente. Me ne vado. Rimani, disse il re, e dimmi che cosa devo fare. Non accusarli insieme: togli loro il potere uno alla volta. Quelli che hanno la stessa colpa si difendono a vicenda, e in gruppo limano anche le spine.',
+      'Il re ascoltò, e regnò. Molto più tardi, quando aveva perduto il trono, tornò dallo stesso asceta, e non possedeva nulla. Kālakavṛkṣīya gli propose prima la rinuncia, poi un piano: presentati al nemico, servilo, diventa il suo favorito, e rovinalo con le donne, le dighe, i giardini, i sacerdoti. Il principe disse che non ne era capace: non voglio vivere di inganni. Ti mettevo alla prova, osservò l’asceta. Chiamò il nemico, che era un uomo onesto, e glielo presentò. Quello lo portò a casa con sé, e gli diede in moglie la figlia.',
+    ],
+    personaggi: [
+      ['Kālakavṛkṣīya', 'l’asceta con la gabbia'],
+      ['Kṣemadarśin', 'il re di Kosala'],
+    ],
+    versioni: [
+      'L’Arthaśāstra, il trattato sul governo attribuito a Kauṭilya, elenca quaranta modi di sottrarre denaro allo Stato (II, 8), e ammette che riconoscere un funzionario che ruba è difficile quanto sapere quando un pesce, nuotando, beva (II, 9).',
+      'Altri uccelli hanno testimoniato. Il poeta Ibico, ucciso dai briganti, aveva invocato uno stormo di gru; in teatro, vedendole passare, uno degli assassini mormorò: ecco le gru di Ibico, e fu udito (Plutarco, Moralia, 509e–510a).',
+    ],
+    luoghi: [passo('Mahābhārata, XII, 83; XII, 105–107', 'debroy')],
+  },
+
+  manki: {
+    racconto: [
+      'Maṅki aveva tentato molte volte di arricchirsi, e sempre qualcosa era andato storto. Con ciò che gli rimaneva comprò due vitelli e un giogo, li aggiogò, e li portò fuori per addestrarli. Un cammello dormiva in mezzo alla strada. I vitelli presero la corsa, passarono uno a destra e uno a sinistra, e il giogo cadde sul collo del cammello.',
+      'Il cammello si svegliò, si offese, si alzò, e partì al galoppo. I due vitelli, sollevati da terra, gli ballavano ai lati come un paio di orecchini. Maṅki li seguì con gli occhi finché poté. Anche il più abile, pensò, non ottiene la ricchezza, se non è destinata. Chiamano sforzo una cosa che, a guardarla bene, è destino anch’essa. I miei vitelli pendono da un cammello. È accaduto come quando una palma lascia cadere il frutto nel momento in cui un corvo vi si posa.',
+      'Allora si rivolse al Desiderio, come si parla a un socio con il quale si è deciso di rompere. Mi hai ingannato molte volte, gli disse, e ogni volta ho ricominciato. Devi avere il cuore di diamante, se cento disgrazie non lo hanno spezzato. So dove hai la radice: nasci quando ti penso. Non ti penserò, e non avrai dove nascere. Il denaro fa soffrire quando non c’è, fa soffrire quando c’è, e quando se ne va somiglia alla morte. Non sono più il tuo giocattolo.',
+      'Parlò a lungo, in mezzo alla strada, e quanto più parlava tanto più si sentiva leggero. Sono entrato nel brahman, concluse, come d’estate si entra in un lago fresco. Bhīṣma assicura che Maṅki, perduti due vitelli, divenne immortale. Che cosa sia stato del cammello, e di quelli che portava al collo, non si dice.',
+    ],
+    personaggi: [['Maṅki', 'l’uomo che perse due vitelli']],
+    versioni: [
+      'Alcuni studiosi hanno accostato Maṅki a Makkhali Gosāla, il maestro degli Ājīvika, contemporaneo del Buddha, per il quale nessuno sforzo muta ciò che è stabilito, e ogni vita si svolge come un gomitolo lanciato.',
+      'Zenone di Cizio, mercante di porpora, perse il carico in un naufragio, arrivò ad Atene, e divenne filosofo. Ho fatto un buon viaggio, diceva, il giorno in cui naufragai (Diogene Laerzio, VII, 4).',
+    ],
+    luoghi: [passo('Mahābhārata, XII, 171', 'debroy')],
+  },
+
+  recitatore: {
+    racconto: [
+      'Un brahmano mormorava la stessa formula da mille anni, sulle pendici dell’Himālaya. La formula era una dea, Sāvitrī, la madre dei Veda, e gli apparve. Egli continuò a recitare, e soltanto alla fine si alzò e le toccò i piedi. Che cosa desideri? gli chiese. Che mi cresca il desiderio di recitare, rispose. Le piacque. Verranno a trovarti, lo avvertì, il Dharma, il Tempo, la Morte e Yama, e discuterete.',
+      'Vennero. Lascia il corpo, disse il Dharma, e avrai tutti i cieli. Questo corpo mi ha dato gioie e dolori, rispose, e senza di esso in cielo non mi divertirei. Si presentarono gli altri tre, ognuno con il proprio nome. Siate i benvenuti, disse il brahmano, e offrì loro l’acqua per i piedi. In quel momento passò, pellegrino, il re Ikṣvāku. Che cosa posso darti? gli domandò l’ospite. Sono un re, rispose quello: do, e non so dire dammi. Se mai, chiedo battaglia.',
+      'Poi, per puntiglio, chiese qualcosa. Dammi il frutto della tua recitazione. È tuo, rispose il brahmano. E che cos’è? Non lo so, non ho mai recitato per avere un frutto. Allora non lo voglio, disse il re. Non si poteva più. L’uno aveva detto dammi, l’altro aveva detto prendi, e il mondo si regge sulla verità delle parole. Arrivarono due straccioni, tenendosi per la spalla. Gli devo il merito di una vacca, gridava il primo, e non lo accetta! Non mi deve nulla, gridava il secondo, gliel’avevo regalato! Giudicaci, o re. Colui che rifiuta ha torto, sentenziò Ikṣvāku. E si accorse di avere giudicato sé stesso.',
+      'Tese la mano, che si era aperta fino ad allora per dare. Accetto, disse, se tu accetti metà del mio. I due straccioni si fecero riconoscere: erano il Desiderio e l’Ira, e li avevano messi alla prova. Scesero gli dèi, i fiumi, i serpenti, per vedere la fine. Il brahmano e il re si sedettero uno accanto all’altro, chiusero gli occhi, raccolsero il respiro. Una luce alta quanto un uomo uscì dal capo del primo, e Brahmā si alzò per andarle incontro. Dietro, per la stessa via, venne il re.',
+    ],
+    personaggi: [
+      ['Il brahmano', 'che recitava senza uno scopo'],
+      ['Ikṣvāku', 'il re che non sapeva chiedere'],
+      ['Sāvitrī', 'la formula in persona'],
+      ['Yama', 'il re dei morti, in visita'],
+    ],
+    versioni: [
+      'Bhīṣma avverte che anche i cieli, per un recitatore, sono inferni: luoghi splendidi, con giardini e carri volanti, nei quali qualcosa finisce. Chi recita per ottenerli vi cade.',
+      'Nei Racconti di un pellegrino russo, apparsi nell’Ottocento, un contadino ripete una sola preghiera tremila volte al giorno, poi seimila, poi dodicimila, finché non continua da sola, al ritmo del cuore.',
+    ],
+    luoghi: [passo('Mahābhārata, XII, 189–193', 'debroy')],
+  },
+
+  'bocca-sole': {
+    racconto: [
+      'Yājñavalkya voleva formule nuove. Si rivolse al dio che arde, con un’ascesi lunghissima. Il Sole ne fu contento. È difficile ottenere il mio favore, disse; chiedi ciò che vuoi. Chiedo le formule del sacrificio che nessuno conosce. Te le darò. La Parola entrerà nel tuo corpo. Apri la bocca.',
+      'L’aprì, e Sarasvatī vi entrò. Il veggente si sentì bruciare, corse al fiume, vi si gettò; era in collera, perché non capiva che cosa il dio gli avesse fatto. Resisti un istante, gli disse la voce del Sole, il fuoco si raffredderà. Si raffreddò. Ora i Veda abitano in te, aggiunse il dio, con tutto ciò che li accompagna, e scriverai i Cento Sentieri. Poi tramontò.',
+      'Yājñavalkya tornò a casa contento, e pensò alla dea. Sarasvatī apparve subito, ornata di vocali e di consonanti, e davanti a sé recava la sillaba Oṃ. Il libro intero, con le parti segrete e le appendici, si dispose da solo nella sua mente. Lo insegnò a cento discepoli, e ne fu molto contrariato lo zio materno, che era il maestro della scuola antica. Si divisero gli onorari di un sacrificio a metà, e non si parlarono più volentieri.',
+      'Più tardi venne a trovarlo un gandharva, Viśvāvasu, e gli pose ventiquattro domande, poi un’altra. Che cos’è tutto? Che cosa non è tutto? Chi conosce, e chi è conosciuto? Chi divora il sole? Aspetta un momento, disse Yājñavalkya. Pensò di nuovo alla dea, agitò nella mente le Upaniṣad come si agita il latte, e la risposta venne a galla come il burro. Il sapere che aveva ricevuto era un fuoco, e quello che dava somigliava a un alimento.',
+    ],
+    personaggi: [
+      ['Yājñavalkya', 'il veggente che voleva formule nuove'],
+      ['Il Sole', 'il maestro'],
+      ['Sarasvatī', 'la Parola, che gli entrò in bocca'],
+      ['Viśvāvasu', 'il gandharva che pose venticinque domande'],
+    ],
+    versioni: [
+      'Il Viṣṇu Purāṇa (III, 5) narra l’antefatto. Il maestro, offeso, pretese indietro ciò che gli aveva insegnato, e Yājñavalkya vomitò i testi. I compagni presero la forma di pernici, tittiri, e li inghiottirono da terra: ne discende la scuola Taittirīya. Perciò andò a chiederne altri al Sole.',
+      'Anche a Ezechiele una voce ordina di aprire la bocca, e gli fa mangiare un rotolo scritto da entrambi i lati, pieno di lamenti; era dolce come il miele (Ezechiele, 2, 8 – 3, 3).',
+    ],
+    luoghi: [passo('Mahābhārata, XII, 306', 'debroy')],
+  },
+
+  're-che-rideva': {
+    racconto: [
+      'Sull’Himālaya vi era un eremo di brahmani, pieno di alberi in fiore e di voci che studiavano. Vi arrivò uno śūdra, un uomo della casta che serve, e chiese al maestro di essere iniziato alla rinuncia. Non è possibile, gli fu risposto; se vuoi, rimani a servire. L’uomo andò a riflettere poco lontano. Costruì una capanna, un altare, un recinto per gli dèi. Osservò i digiuni, offrì fiori, accolse gli ospiti. Nessuno glielo aveva permesso, e nessuno lo impedì.',
+      'Un veggente prese l’abitudine di andarlo a trovare. Conversavano. Vorrei celebrare un rito per i miei antenati, gli confidò un giorno lo śūdra: mi aiuti? L’altro acconsentì. Il seggio di erba è girato male, osservò; volgilo a oriente, e tu guarda verso nord. Gli indicò come disporre gli steli, come versare l’acqua, che cosa dire. Poi lo salutò. Fu tutto qui.',
+      'Morirono, ognuno a suo tempo. Lo śūdra rinacque in una famiglia di re, il veggente in una di sacerdoti. Crebbero, studiarono. L’uno salì al trono, e nominò l’altro suo cappellano. Ogni volta che questi alzava la mano per benedirlo, il re lo guardava e rideva. Sorrideva durante le offerte, rideva forte alle invocazioni di pace. Il sacerdote ne soffriva. Lo prese in disparte. Promettimi di dire la verità, gli chiese: che cosa c’è in me di ridicolo?',
+      'Nulla, rispose il re. Ricordo chi eravamo. Io ero uno śūdra che faceva penitenza, tu un grande asceta, e mi fosti amico. Mi insegnasti come si volge un seggio. Per quel consiglio tu sei sceso fino a servire me, e io sono salito fino a essere servito da te. Rido del tempo, non di te. Il sacerdote lasciò la corte, fece penitenza, e ridivenne un asceta. Bhīṣma ne conclude che non si deve insegnare nulla a chi è di nascita inferiore. Il re, che conosceva il fatto meglio di Bhīṣma, ne aveva tratto un’altra conclusione, e rideva.',
+    ],
+    personaggi: [
+      ['Il re', 'che era stato uno śūdra'],
+      ['Il sacerdote', 'che era stato suo amico'],
+      ['Bhīṣma', 'che ne trae una morale'],
+    ],
+    versioni: [
+      'Nell’ultimo libro del Rāmāyaṇa (VII, 67) Rāma trova uno śūdra, Śambūka, che pratica l’ascesi appeso a testa in giù, e gli taglia la testa: un bambino brahmano, in quell’istante, ritorna in vita. Il passo fu discusso e condannato da molti, in India, fino a oggi.',
+      'Pitagora, racconta Senofane, fermò un uomo che picchiava un cane, perché nei guaiti aveva riconosciuto la voce di un amico (Diogene Laerzio, VIII, 36). Anche quella volta qualcuno ricordava, e qualcuno rideva.',
+    ],
+    luoghi: [passo('Mahābhārata, XIII, 10', 'debroy')],
+  },
+
+  'sbaglio-yama': {
+    racconto: [
+      'Fra la Gaṅgā e la Yamunā, ai piedi di un monte, vi era un villaggio di brahmani sapienti. Yama, il re dei morti, chiamò un servo. Era vestito di nero, aveva gli occhi rossi, i capelli dritti, le zampe, lo sguardo e il naso di un corvo. Va’ in quel villaggio, gli ordinò, e portami Śarmin, della stirpe di Agastya, un maestro. Attento: il vicino è della stessa stirpe, ha la stessa età, la stessa dottrina, gli stessi figli. Quello lascialo dov’è.',
+      'Il servo andò, e portò il vicino. Yama si alzò in piedi, lo onorò come si conviene, e poi disse: riportatelo a casa, e prendete l’altro. Il brahmano si era guardato intorno. Sono stanco di studiare, osservò. Il tempo che mi resta potrei passarlo qui. Non posso, rispose Yama. So quello che gli uomini hanno fatto, e prima dell’ora stabilita non ricevo nessuno. Torna. Dimmi piuttosto che cosa posso fare per te.',
+      'Insegnami quali doni giovano di più, disse l’uomo; nessuno lo sa meglio di te. Il sesamo, rispose Yama, ogni giorno, se puoi. L’acqua: scavate pozzi, stagni, cisterne; offritene a chi ha appena mangiato. Una lampada per gli antenati, che laggiù hanno poca luce. Erano cose semplici. Il brahmano le mandò a memoria, e fu ricondotto al villaggio, dove nessuno si era accorto della sua assenza.',
+      'Il servo bussò alla porta accanto, e prese Śarmin. Yama onorò anche lui, gli diede gli stessi insegnamenti, e poi, inaspettatamente, fece riaccompagnare a casa pure quello. Bhīṣma lo racconta senza commentare. Vi furono dunque, in quel villaggio, due uomini identici che conoscevano la strada, e che la sera accendevano una lampada in più.',
+    ],
+    personaggi: [
+      ['Yama', 'il re dei morti'],
+      ['Śarmin', 'l’uomo che era atteso'],
+      ['Il brahmano', 'il vicino, preso per errore'],
+    ],
+    versioni: [
+      'L’errore del messaggero ebbe fortuna anche a occidente, e in tre versioni lo scambio avviene con un fabbro. In Luciano (L’amante della menzogna, 25) Plutone rimanda indietro Cleodemo: doveva morire Demilo, il fabbro.',
+      'Agostino conosceva il caso di due abitanti dei dintorni di Ippona che si chiamavano Curma, l’uno consigliere e l’altro fabbro (De cura pro mortuis gerenda, 15). Gregorio Magno ripeté la storia di un nobile Stefano e di uno Stefano fabbro (Dialoghi, IV, 37).',
+    ],
+    luoghi: [passo('Mahābhārata, XIII, 67', 'debroy')],
+  },
+
+  'bhrgu-mondo': {
+    racconto: [
+      'Bhṛgu, figlio di Varuṇa, era convinto di saperne più del padre. Varuṇa se ne accorse. Va’ verso oriente, figlio, gli disse, e guarda; poi a sud, a occidente, a nord, e infine nel quarto che si trova fra il nord e l’oriente. Torna a dirmi che cosa hai visto.',
+      'A oriente uomini facevano a pezzi altri uomini, e si dividevano le membra: questo a te, questo a me. Che orrore, disse Bhṛgu, perché? Così ci trattarono nell’altro mondo, risposero, e così li trattiamo in questo. Non vi è rimedio? C’è, e tuo padre lo conosce. A sud vide la stessa scena. A occidente uomini silenziosi erano mangiati da uomini silenziosi, tutti seduti. A nord gridavano quelli che mangiavano, e gridavano quelli che erano mangiati. Alla stessa domanda ebbe la stessa risposta.',
+      'Nell’ultimo quarto due donne sedevano, una bella, una bella oltre misura, e in mezzo a loro un uomo nero dagli occhi gialli, con un bastone in mano. Bhṛgu ebbe paura, e tornò a casa. Si mise seduto, e non parlava. Ripeti la lezione, gli disse Varuṇa, perché non studi? Che cosa dovrei studiare? rispose. Non c’è nulla. Il padre pensò: ha visto.',
+      'Gli uomini dell’oriente erano gli alberi, spiegò; quelli del sud il bestiame; quelli dell’occidente le erbe, che non hanno voce; quelli del nord le acque, che gridano sempre. Ogni cosa che tagliamo ci taglierà. Le due donne sono la Fiducia e la sua contraria, l’uomo nero è la Collera. Quando si getta un ceppo nel fuoco della sera e si versa il latte, due volte, con la mente attenta, si paga a ciascuno il suo. È poco, un cucchiaio di latte. Bhṛgu ricominciò a studiare.',
+    ],
+    personaggi: [
+      ['Bhṛgu', 'il figlio che credeva di sapere'],
+      ['Varuṇa', 'il padre'],
+      ['Collera', 'l’uomo nero dagli occhi gialli'],
+    ],
+    versioni: [
+      'Nel Jaiminīya Brāhmaṇa (I, 42–44) il viaggio avviene nell’altro mondo, dopo che Varuṇa ha tolto al figlio il respiro. R. Calasso ne fa il centro di un capitolo sugli animali: il mondo vi si divide in ciò che divora e ciò che è divorato, e le parti si scambiano.',
+      'Empedocle disse la stessa cosa in un frammento (B 137 Diels-Kranz): un padre solleva sull’altare il figlio, che ha mutato forma, e lo sgozza pregando, e non ode le sue grida.',
+    ],
+    luoghi: [
+      ['Śatapatha Brāhmaṇa, XI, 6, 1', 'https://sacred-texts.com/hin/sbr/sbe44/sbe44034.htm'],
+      passo('Śatapatha Brāhmaṇa, XI, 6, 1', 'ardore', 'cap. III'),
+    ],
+  },
+
+  'mille-vacche': {
+    racconto: [
+      'Il re Janaka celebrava un sacrificio con grandi onorari, e i brahmani erano accorsi da ogni parte. Chi di loro ne sapeva di più? Fece chiudere in un recinto mille vacche, e alle corna di ciascuna legò dieci pezzi d’oro. Signori, disse, il più addentro nel brahman se le porti a casa. Nessuno osò muoversi. Yājñavalkya si rivolse a uno scolaro: Sāmaśravas, caro, portale via.',
+      'Insorsero. Saresti tu il più sapiente? gli chiese il cappellano del re. Al più sapiente ci inchiniamo, rispose; io desidero le vacche. Cominciarono a interrogarlo. Ārtabhāga volle sapere che cosa rimanga di un uomo quando la voce va nel fuoco, il respiro nel vento, l’occhio nel sole, la mente nella luna. Dammi la mano, gli disse Yājñavalkya; di questo noi due dobbiamo parlare da soli. Uscirono. Parlarono degli atti, riferisce il testo, e lodarono gli atti; e Ārtabhāga, rientrato, tacque.',
+      'Gārgī, la figlia di Vacaknu, domandò su che cosa sia tessuta l’acqua, e su che cosa il vento, e su che cosa i mondi, uno sopra l’altro, fino a quello di Brahmā. E quello? Non domandare oltre, Gārgī, o ti scoppierà la testa. Più tardi si rialzò. Vengo a te come un guerriero che ha teso l’arco, con due frecce in mano: rispondimi. Egli rispose, e parlò di ciò che non è grosso né sottile, non ha ombra, non ha sapore, e tiene separati il sole e la luna. Signori, disse Gārgī ai brahmani, ritenetevi fortunati se ne uscite con un inchino.',
+      'Śākalya non si ritenne soddisfatto. Quanti sono gli dèi? Tremilatrecentosei. Sì, ma quanti? Trentatré. Sì, ma quanti? Sei; tre; due; uno e mezzo; uno. Continuò a chiedere, di regione in regione, finché l’altro gli rivolse una domanda a sua volta: dimmi chi è la persona di cui parlano le dottrine segrete. Śākalya non lo sapeva, e la testa gli si spezzò. Alcuni ladri rubarono le sue ossa, credendole qualcosa di valore. Se qualcuno vuole chiedere ancora, chieda, disse Yājñavalkya. Non chiese nessuno.',
+    ],
+    personaggi: [
+      ['Yājñavalkya', 'che desiderava le vacche'],
+      ['Janaka', 'il re che indisse la gara'],
+      ['Gārgī', 'l’unica che si alzò due volte'],
+      ['Ārtabhāga', 'che ebbe una risposta in privato'],
+      ['Śākalya', 'che chiese troppo'],
+    ],
+    versioni: [
+      'La minaccia della testa spezzata appartiene al genere. Nel canone buddhista (Dīghanikāya, 3) a un giovane brahmano che non vuole rispondere appare, sospeso sopra il capo, uno spirito con una mazza di ferro rovente: la terza domanda del Buddha non ammette silenzio.',
+      'Yājñavalkya non spiega perché l’ultimo interrogante muoia e Gārgī no. Ella si era fermata quando le fu detto di fermarsi, aveva riflettuto, e aveva cambiato la domanda.',
+    ],
+    luoghi: [passo('Bṛhadāraṇyaka Upaniṣad, III, 1–9', 'ardore', 'cap. II')],
+  },
+
+  'persona-occhio': {
+    racconto: [
+      'Janaka si alzò dal seggio, si avvicinò a Yājñavalkya e si inchinò: istruiscimi. Chi deve affrontare un lungo viaggio si procura un carro o una nave, disse il maestro, e tu ti sei fornito di dottrine. Hai ricchezze, hai onori, conosci i Veda. Quando sarai liberato da qui, dove andrai? Non lo so, signore. Allora te lo dirò.',
+      'Il re si aspettava forse un cielo, o una strada. La persona che si vede nell’occhio destro, cominciò Yājñavalkya, si chiama Indha, il Fiammeggiante. La gente lo chiama Indra, per nascondere il nome vero; gli dèi amano ciò che è nascosto, e detestano ciò che è evidente. La figura che si vede nell’occhio sinistro è la sua sposa, Virāj.',
+      'Si incontrano nella cavità del cuore. Là si congiungono, e il loro cibo è il grumo rosso che vi si trova; hanno per coperta una rete, e per strada un canale che sale verso l’alto. I canali sono sottili come un capello diviso in mille. Quando i due sono uniti l’uomo è sveglio, aggiunge un altro testo della stessa scuola, e quando l’unione giunge al termine si addormenta.',
+      'Poi il maestro tolse tutto. Di quello che cerchi, disse, si può dire soltanto: non così, non così. Nessuno lo afferra, non si consuma, non si attacca, non trema. Sei giunto dove non c’è paura, Janaka. Che l’assenza di paura venga anche a te, rispose il re, a te che ce l’hai fatta conoscere. Ecco i Videha, ecco me: siamo tuoi. Aveva chiesto dove sarebbe andato, e gli era stato mostrato chi, da sempre, lo guardava negli occhi degli altri.',
+    ],
+    personaggi: [
+      ['Janaka', 'il re che non sapeva dove sarebbe andato'],
+      ['Yājñavalkya', 'il maestro'],
+      ['Indha', 'il Fiammeggiante, nell’occhio destro'],
+      ['Virāj', 'la sposa, nell’occhio sinistro'],
+    ],
+    versioni: [
+      'Nella Chāndogya Upaniṣad (VIII, 7) Prajāpati dice a un dio e a un demone che il Sé è la persona che si vede nell’occhio. I due intendono la figura riflessa, e si guardano in una bacinella; uno solo torna a chiedere spiegazioni.',
+      'Socrate, nell’Alcibiade primo (132d–133c), osserva che chi guarda un altro negli occhi vede sé stesso nella pupilla, come una piccola figura, e che per conoscersi l’anima deve guardare in un’altra anima.',
+    ],
+    luoghi: [passo('Bṛhadāraṇyaka Upaniṣad, IV, 2', 'ardore', 'cap. II')],
+  },
+
+  'cinque-domande': {
+    racconto: [
+      'Śvetaketu aveva finito gli studi, e si presentò all’assemblea dei Pañcāla mentre il re, Pravāhaṇa, si faceva servire. Ragazzo, disse il re, tuo padre ti ha istruito? Sì. Allora sai come si separano, morendo, le strade degli uomini? No. Sai come ritornano? No. Sai perché quel mondo non si riempie, con tutti quelli che continuano ad andarvi? No. Sai a quale offerta le acque prendono voce umana, si alzano, e parlano? Sai come si giunge alla via degli dèi, e a quella dei padri? Non ne so nemmeno una, rispose. Il re lo invitò a fermarsi, e il ragazzo corse a casa.',
+      'E mi dicevi che avevo imparato tutto! gridò al padre, Gautama. Un guerriero qualunque mi ha fatto cinque domande. Gautama se le fece ripetere. Ti ho insegnato quello che so, disse, e queste non le so. Andiamo insieme, da scolari. Vacci tu. Il vecchio andò. Il re gli offrì un seggio, l’acqua, e un dono a scelta. Ho oro, vacche, cavalli, rispose Gautama; dimmi quello che hai detto a mio figlio.',
+      'Il re era turbato. Questa scienza, prima di te, non ha mai abitato in un brahmano, disse. Te la insegnerò, perché non saprei rifiutarla a chi la chiede così. Quel mondo è un fuoco, e vi si offre la fiducia: nasce la luna. La nube è un fuoco, e vi si offre la luna: nasce la pioggia. La terra è un fuoco, e dalla pioggia nasce il cibo. L’uomo è un fuoco, e dal cibo nasce il seme. La donna è un fuoco, e da quest’ultima offerta le acque hanno una voce. Vive quanto vive, e quando muore lo portano a un fuoco vero, dove il fumo è fumo e la brace è brace.',
+      'Da lì partono due strade. Chi conosce tutto questo entra nella fiamma, poi nel giorno, nei mesi in cui il sole sale, nel fulmine, e non torna. Chi ha offerto, donato, digiunato, entra nel fumo, poi nella notte, e arriva alla luna; gli dèi la bevono, la riempiono, la bevono ancora. Poi cade con la pioggia, diventa riso, e ricomincia. Quelli che ignorano entrambe le strade nascono insetti, e muoiono in fretta. Per questo il cielo non si riempie. Il brahmano ringraziò il guerriero, e tornò a casa a insegnare al figlio la trasmigrazione.',
+    ],
+    personaggi: [
+      ['Śvetaketu', 'lo studente'],
+      ['Gautama', 'il padre, che torna a scuola'],
+      ['Pravāhaṇa', 'il re che conosceva i cinque fuochi'],
+    ],
+    versioni: [
+      'Le due Upaniṣad più antiche narrano la scena quasi con le stesse parole. Nella Kauṣītaki (I, 2) è la luna a fare le domande: è la porta del cielo, e lascia passare chi sa rispondere; gli altri li rimanda sulla terra in forma di pioggia.',
+      'Anche per Plutarco (Il volto della luna, 942f–945d) le anime sostano sulla luna. Là muoiono una seconda volta: il corpo era rimasto alla terra, l’anima rimane alla luna, e l’intelletto torna al sole.',
+    ],
+    luoghi: [passo('Bṛhadāraṇyaka Upaniṣad, VI, 2; Chāndogya Upaniṣad, V, 3–10', 'ardore', 'cap. X')],
+  },
+
+  'airone-gru': {
+    racconto: [
+      'Vasiṣṭha uscì dalla Gaṅgā dopo avervi vissuto dodici anni, e chiese notizie. Gli dissero che Viśvāmitra aveva rovinato il re Hariścandra: gli aveva tolto il regno, lo aveva costretto a vendere la moglie e il bambino, e lo aveva ridotto a servire un uomo dei cimiteri. Quel re non aveva mai mentito, e amava Vasiṣṭha.',
+      'Viśvāmitra mi ha ucciso cento figli, disse il vecchio, e non mi adirai come oggi. Diventi un airone. La maledizione raggiunse l’altro, che rispose: e tu una gru. Si guardarono dall’alto. L’airone misurava in altezza più di tremila leghe, la gru duemila. Cominciarono.',
+      'L’airone colpiva con le ali, gli occhi iniettati di sangue; la gru, il collo teso, rispondeva con le zampe. Il vento che sollevavano fece cadere i monti, e i monti, cadendo, scossero la terra; la terra si inclinò da un lato, e i mari uscirono dalle rive. Ahimè, figlio, gridava la gente; corri, amore mio, la montagna si stacca. Di quale offesa si trattasse, fra quelli che morivano, non lo sapeva nessuno.',
+      'Brahmā venne con tutti gli dèi, e ordinò che smettessero. Lo udirono, e continuarono. Allora tolse loro le penne. Si ritrovarono in piedi uno di fronte all’altro, due vecchi con la barba. È stato un bene, spiegò Brahmā: Hariścandra è salito in cielo, e vi è salito per mezzo di Viśvāmitra. Voi avete bruciato la vostra ascesi. Si vergognarono, si chiesero perdono, si abbracciarono. Poi ciascuno tornò sulla propria riva.',
+    ],
+    personaggi: [
+      ['Vasiṣṭha', 'la gru'],
+      ['Viśvāmitra', 'l’airone'],
+      ['Hariścandra', 'il re per il quale litigarono'],
+      ['Brahmā', 'che li separò'],
+    ],
+    versioni: [
+      'R. Calasso (L’ardore, cap. V) fa risalire l’odio alla guerra dei dieci re, nella quale Vasiṣṭha prese il posto dell’altro come sacerdote dei Bharata. L’ascesi, in entrambi, aveva consumato ogni desiderio tranne uno.',
+      'In Irlanda due guardiani di porci, maestri di magia, si combatterono per anni in forma di uccelli da preda, poi di mostri marini, di cervi, di guerrieri, di fantasmi, di draghi, e infine di due vermi. Due vacche li inghiottirono, e nacquero i tori per i quali i popoli si sarebbero uccisi.',
+    ],
+    luoghi: [passo('Mārkaṇḍeya Purāṇa, 9', 'ardore', 'cap. V')],
+  },
+
+  'nave-varuna': {
+    racconto: [
+      'Quando salimmo sulla nave, Varuṇa e io, dice Vasiṣṭha, e la spingemmo in mezzo al mare, e correvamo sulla cresta delle onde, ci dondolavamo sull’altalena per la bellezza di farlo. Fu in un giorno più luminoso degli altri. Varuṇa lo mise a bordo e ne fece un veggente, per tutto il tempo in cui vi saranno cieli e aurore.',
+      'Dove sono finite quelle giornate? Entravo nella tua casa, che ha mille porte. Ora parlo con me stesso, e mi domando: quando potrò essere di nuovo dentro Varuṇa? Ho interrogato i sapienti, e tutti rispondono allo stesso modo: il dio è in collera con te. Quale fu la colpa, tanto grande che tu voglia colpire un amico che ti canta? Dimmelo, e correrò da te a inchinarmi.',
+      'Cerca, e non trova. Non l’ho voluto io, dice; fu un errore, il vino, l’ira, i dadi, la distrazione. Chi è più vecchio si trova coinvolto nella colpa del più giovane. Nemmeno il sonno ci tiene lontani dal male. Scioglici da ciò che fecero i padri, e da ciò che abbiamo fatto noi, come si scioglie un ladro di bestiame, come si slega dalla corda un vitello.',
+      'In un altro inno, vicino a questi, parla un uomo malato. Fa’ che io non entri ancora nella casa di argilla, re Varuṇa. Barcollo, sono gonfio come un otre pieno di vento. Il tuo cantore è in mezzo alle acque, e ha sete. Abbi pietà. Il dio non risponde. Negli inni a Indra si chiedono vacche e vittorie, e Indra, di solito, arriva. A Varuṇa si chiede di non essere guardati, e di essere guardati ancora.',
+    ],
+    personaggi: [
+      ['Vasiṣṭha', 'il cantore'],
+      ['Varuṇa', 'il dio che si è allontanato'],
+    ],
+    versioni: [
+      'Un altro inno dello stesso libro (VII, 104) conserva un giuramento. Qualcuno aveva chiamato Vasiṣṭha stregone, ed egli risponde: che io muoia oggi, se lo sono; e chi lo ha detto falsamente perda dieci dei suoi.',
+      'In Mesopotamia si recitava una preghiera rivolta a ogni dio, conosciuto o sconosciuto: la colpa che ho commesso non la conosco, vi si ripete, e il dio nel suo cuore è adirato con me.',
+    ],
+    luoghi: [passo('Ṛgveda, VII, 86; VII, 88; VII, 89', 'rigveda')],
+  },
+
+  syavasva: {
+    racconto: [
+      'Il re Rathavīti celebrava un sacrificio, e il sacerdote si era portato il figlio, Śyāvāśva. Durante i riti padre e figlio guardavano la stessa ragazza, la figlia del re. Il padre la chiese per il figlio. Rathavīti era d’accordo, e ne parlò alla regina. Nella nostra famiglia, rispose lei, nessuna è mai andata sposa a un uomo che non fosse un veggente. Questo ragazzo non ha visto nessun inno.',
+      'Śyāvāśva se ne andò, e pensava alla ragazza. Fece penitenza, visse di elemosina. Giunse presso una regina, Śaśīyasī, che lo ascoltò, lo presentò al marito, e gli donò cavalli, vacche, pecore a centinaia. Vi sono donne migliori di molti uomini, avrebbe detto poi il poeta: quelle che si accorgono di chi ha fame, di chi ha sete, di chi desidera.',
+      'Camminava di nuovo solo, in un bosco, quando si vide circondato da giovani a cavallo. Erano tutti della stessa età e dello stesso aspetto, splendidi, con ornamenti d’oro sul petto. Chi siete, signori, chiese, venuti uno a uno dalla lontananza più remota? Dove sono le briglie, come avete fatto ad arrivare? Poi comprese. Erano i Marut. Si era rivolto a degli dèi come a dei forestieri, e chiedendo scusa compose per loro un inno. Gli diedero l’oro che portavano.',
+      'Ora aveva visto. Notte, disse, porta tu questo canto a Rathavīti, come un’auriga, e digli che il mio desiderio non si è allontanato. Il re abitava sui monti, presso un fiume ricco di vacche. Uscì con la ragazza per mano, e si scusò. L’inno che conserviamo comincia con quella domanda a degli sconosciuti, e termina con un indirizzo.',
+    ],
+    personaggi: [
+      ['Śyāvāśva', 'il giovane che divenne poeta'],
+      ['Rathavīti', 'il re, padre della ragazza'],
+      ['Śaśīyasī', 'la regina generosa'],
+      ['Marut', 'i giovani a cavallo'],
+    ],
+    versioni: [
+      'L’inno non racconta: interroga i Marut, loda Śaśīyasī, affida alla Notte un messaggio. Il romanzo che lega queste strofe si trova nella Bṛhaddevatā e nei commentatori; Max Müller sospettava che lo avessero ricavato dalle allusioni del testo.',
+      'Secondo Esiodo (Teogonia, 22–34) le Muse apparvero a un pastore sull’Elicona, lo insultarono, gli diedero un ramo di alloro, e da quel momento fu un poeta. Anche là la condizione è un incontro.',
+    ],
+    luoghi: [
+      passo('Ṛgveda, V, 61', 'rigveda'),
+      [
+        'Ṛgveda, V, 61, con la storia narrata da Sāyaṇa, in F. Max Müller, 1891',
+        'https://sacred-texts.com/hin/sbe32/sbe3243.htm',
+      ],
+    ],
+  },
+
+  'chi-ti-divide': {
+    racconto: [
+      'Il cavallo era morto, e bisognava dividerlo. A chi lo faceva, compiuta l’opera, si tagliava la testa. Così si era sempre usato, di generazione in generazione. Il ragazzo scelto veniva adornato, fatto salire su un carro, e condotto verso l’animale. Piangeva, come piange chi va a morire, e piangevano i suoi.',
+      'Dīrghatamas, il veggente cieco, udì il rumore. Chi piange? domandò. Gli spiegarono. Si fece condurre accanto al ragazzo, e gli parlò all’orecchio. Segui con il coltello le linee sul corpo, senza premere. Intanto domanda al cavallo: chi ti taglia, chi è che ti divide? Qualcuno ti vedrà parlare da solo, e si avvicinerà.',
+      'Accadde come aveva detto. Ragazzo, che fai? disse un uomo; si fa così. Gli prese il coltello di mano e lo affondò. La testa che cadde, alla fine, fu la sua. Le strofe di quella domanda rimasero nel rito, e da allora le mormora ogni sacerdote che posa la lama sul cavallo. In sanscrito chi si dice Ka.',
+      'Ka è anche un nome di Prajāpati, il Padre delle creature, quello che nessuno riesce a nominare. Chi ti divide? domanda il sacerdote; e risponde: Ka ti divide. Sembra la stessa frase, e lo è. Nell’istante in cui la mano fa una cosa che non si può più disfare, l’uomo che sa chiede di chi sia la mano. Quello che non sa prende il coltello.',
+    ],
+    personaggi: [
+      ['Dīrghatamas', 'il veggente cieco'],
+      ['Il ragazzo', 'scelto per tagliare'],
+      ['Ka', 'Chi, nome segreto di Prajāpati'],
+    ],
+    versioni: [
+      'Le strofe sono dell’inno al cavallo che la tradizione attribuisce a Dīrghatamas stesso (Ṛgveda, I, 162). R. Calasso accosta il ragazzo ad Arjuna, fermo sul carro davanti ai parenti che deve uccidere, e il cieco a Kṛṣṇa, il suo auriga.',
+      'Un pronome salvò anche Odisseo. Il mio nome è Nessuno, aveva detto al Ciclope; e quando questi gridò che Nessuno lo uccideva, i vicini tornarono a dormire (Odissea, IX, 366–412).',
+    ],
+    luoghi: [passo('Vādhūla Sūtra, III, 94', 'ka', 'cap. VII'), passo('Ṛgveda, I, 162', 'rigveda')],
+  },
+
+  solstizio: {
+    racconto: [
+      'Era inverno, e si celebrava il grande voto. In quella festa tutto è fuori posto. Il sacerdote recita seduto su un’altalena; qualcuno suona un’arpa di cento corde; un uomo loda gli officianti, un altro li insulta; un ārya e uno śūdra si contendono una pelle rotonda, bianca, che è il sole. Un tamburo viene scavato nella terra, e battuto.',
+      'Viśvāmitra aveva cominciato da poco la recitazione più lunga, mille strofe. A un tratto si accorse di Indra, seduto accanto a lui. Lo credette un’illusione. Andò avanti, guardando dritto, poi sbirciò di nuovo: il dio c’era ancora. Fra una strofa e l’altra gli disse che era un onore vederlo in quel luogo, e che desiderava a sua volta giungere nel luogo amato da lui. Seguimi, disse Indra.',
+      'In cielo gli fu concesso di esprimere un desiderio. Vorrei conoscerti, disse Viśvāmitra. Rimasero a lungo uno di fronte all’altro. Io sono il soffio, disse infine Indra. Tu sei il soffio, e soffio sono tutti gli esseri; soffio è quello che arde lassù. Anche ciò che recitavi è il mio respiro. Gli spiegò che i soffi sono sette, e vanno in sette direzioni. Viśvāmitra, ascoltandolo, riconosceva i Sette Veggenti, e sé stesso fra loro.',
+      'Tornò, e il rito continuava. Ora sapeva perché le corde dell’arpa venissero toccate in sette modi, e perché l’altalena fosse spinta, con cautela, sette volte. Lo disse ai compagni. Fino a quel giorno avevano compiuto i gesti con esattezza, senza conoscerne la ragione. Viśvāmitra pensava che fosse giusto così: prima si prepara il posto, e poi, se viene, qualcuno vi si siede.',
+    ],
+    personaggi: [
+      ['Viśvāmitra', 'il sacerdote che recitava'],
+      ['Indra', 'che si sedette accanto a lui'],
+    ],
+    versioni: [
+      'Il dialogo si trova negli Āraṇyaka del Ṛgveda, libri che si dovevano studiare lontano dal villaggio. In uno di essi (Śāṅkhāyana, I, 6) Indra offre un dono per tre volte, e per tre volte il veggente risponde: conoscere te. Il dio dice allora di essere grande in forma maschile e in forma femminile, dio e dea.',
+      'Gli insulti, la lotta per il sole, il tamburo di terra sono descritti nel Pañcaviṃśa Brāhmaṇa (V, 5). Anche i Saturnali romani, intorno agli stessi giorni dell’anno, rovesciavano i ruoli: gli schiavi sedevano a tavola con i padroni.',
+    ],
+    luoghi: [passo('Aitareya Āraṇyaka, II, 2; Śāṅkhāyana Āraṇyaka, I', 'ka', 'cap. VIII')],
+  },
+
+  'parole-una-per-una': {
+    racconto: [
+      'Bṛhaspati insegnava, e Indra imparava. L’oggetto del corso erano le parole corrette, tutte, nominate a una a una. Bṛhaspati diceva una parola, Indra la ripeteva; poi ne diceva un’altra. Nessuno dei due si stancava, e il tempo non mancava. Trascorsero mille anni degli dèi, ognuno dei quali vale trecentosessanta dei nostri, e non giunsero in fondo.',
+      'Lo racconta Patañjali il grammatico, nelle prime pagine del suo Grande commento, a chi gli ha appena proposto di studiare la lingua recitandone l’elenco. Il maestro era Bṛhaspati, osserva, lo scolaro era Indra, la durata mille anni divini: e non bastò. Che cosa diremo di oggi? Chi vive a lungo, oggi, vive cento anni. Un quarto se ne va per imparare, un altro per ripassare, poi viene il tempo di insegnare, poi quello di usare ciò che si è appreso. Con un metodo simile la vita finirebbe al primo quarto.',
+      'Occorre un altro mezzo. Si formuli una regola generale, e accanto a essa le eccezioni; con un piccolo sforzo si possiederanno masse immense di parole. La regola è alle parole ciò che la legge di una successione è ai suoi termini: poche righe, dalle quali ogni termine si calcola. Pāṇini ne aveva scritte circa quattromila, brevissime, così serrate che ai grammatici, si diceva, risparmiare mezza sillaba dava la gioia che dà la nascita di un figlio.',
+      'In un elenco ciascuna parola occupa il proprio posto, e l’elenco è lungo quanto ciò che elenca. Una regola è più corta di ciò che dice, e può dire anche quello che nessuno ha ancora pronunciato. Quando l’insieme non ha fine, la differenza fra i due metodi non riguarda la fatica: il primo non arriva, nemmeno se a seguirlo sono due dèi. Il mito non aggiunge se Indra, dopo mille anni, abbia chiesto di smettere.',
+    ],
+    personaggi: [
+      ['Bṛhaspati', 'il maestro migliore'],
+      ['Indra', 'lo scolaro migliore'],
+      ['Patañjali', 'il grammatico che racconta'],
+      ['Pāṇini', 'l’autore delle regole'],
+    ],
+    versioni: [
+      'La Taittirīya Saṃhitā (VI, 4, 7) attribuisce a Indra un altro merito: la Parola, in origine, era un suono continuo, e gli dèi lo pregarono di dividerla. Egli entrò nel mezzo, e la separò; perciò oggi si pronuncia articolata.',
+      'Nel 1967 P. Z. Ingerman propose, in una lettera alle Communications of the ACM (10, 3, p. 137), di intitolare anche a Pāṇini la notazione con la quale Backus aveva descritto i linguaggi di programmazione. La proposta non ebbe seguito, e la somiglianza fra i due sistemi è discussa.',
+    ],
+    luoghi: [
+      [
+        'Patañjali, Mahābhāṣya, introduzione; F. Staal, The Science of Language, in The Blackwell Companion to Hinduism, 2003, cap. 16',
+        'https://doi.org/10.1002/9780470998694',
+      ],
+    ],
+  },
 });

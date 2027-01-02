@@ -7,19 +7,22 @@ export const MITI = traduci([
     testo:
       'Porta in sé il fuoco, il veleno e i due mondi. Ha i capelli lunghi, per vesti il vento o stracci color terra, e quando gli dèi entrano in lui segue la via del vento. «Ebbri della nostra condizione di muni, siamo saliti sui venti; di noi voi mortali vedete soltanto i corpi.» Vola nell’aria, conosce i pensieri degli animali selvatici, abita i due mari, quello d’oriente e quello d’occidente. Ha bevuto il veleno dalla coppa insieme con Rudra. È il primo ritratto indiano di un asceta, e i maestri dello yoga vi si riconobbero molti secoli dopo.',
     sigle: 'ṚV 10.136',
+    esteso: 'muni-capelli',
   },
   {
     titolo: 'La nascita di Vasiṣṭha e di Agastya',
     testo:
       'Mitra e Varuṇa videro l’apsaras Urvaśī durante un sacrificio, e il seme sfuggì a entrambi. Cadde in un vaso. Dal vaso si levò Agastya, e dopo di lui nacque Vasiṣṭha: una goccia, dice l’inno, che tutti gli dèi raccolsero in un loto, nato dalla mente di Urvaśī. Più volte quei versi ripetono «tu eri un lampo», e i traduttori confessano di non saperne ricomporre la vicenda. Vasiṣṭha è dunque figlio di due padri e di un desiderio, e la sua stirpe, vestita di bianco, porta i capelli annodati a destra.',
     sigle: 'ṚV 7.33; KA VIII',
+    esteso: 'nato-vaso',
   },
   {esteso: 'vasistha'},
   {
     titolo: 'Vasiṣṭha e la battaglia dei dieci re',
     testo:
-      'Dieci re si erano alleati contro Sudās, e lo avevano chiuso contro la Paruṣṇī. Provarono a deviarne le acque, e il fiume si riversò su di loro; fuggirono come vacche senza pastore, e molti annegarono. Aveva vinto Vasiṣṭha, il sacerdote, chiamando Indra, il quale con mezzi miseri compì una cosa straordinaria: uccise il leone servendosi di un montone. Gli storici hanno cercato in questi inni una battaglia vera, con un luogo e una data. Il poeta sapeva soltanto che un canto, ben fatto, aveva spostato un fiume.',
+      'Dieci re si erano alleati contro Sudās, e lo avevano chiuso contro la Paruṣṇī. Provarono a deviarne le acque, e il fiume si riversò su di loro; fuggirono come vacche senza pastore, e molti annegarono. Aveva vinto Vasiṣṭha, il sacerdote, chiamando Indra, il quale con mezzi miseri compì una cosa straordinaria: uccise la leonessa servendosi di un montone. Gli storici hanno cercato in questi inni una battaglia vera, con un luogo e una data. Il poeta sapeva soltanto che un canto, ben fatto, aveva spostato un fiume.',
     sigle: 'ṚV 7.18, 7.33, 7.83',
+    esteso: 'dieci-re',
   },
   {
     titolo: 'Agastya e Lopāmudrā',
@@ -245,6 +248,7 @@ export const MITI = traduci([
     testo:
       'I figli del re Vītahavya avevano sterminato la famiglia dei re di Benares. L’ultimo di questa, Divodāsa, ebbe un figlio, Pratardana, che nacque già grande come un ragazzo di tredici anni e li uccise tutti. Vītahavya si rifugiò nell’eremo di Bhṛgu. Pratardana giunse alla porta e chiese che gli fosse consegnato. Qui non vi sono guerrieri, rispose il veggente, siamo tutti brahmani. Bhṛgu non mente mai: la frase divenne vera, e il fuggiasco cambiò casta mentre la ascoltava. Pratardana si dichiarò contento. Lo aveva privato, disse, della sua stirpe.',
     sigle: 'M 13.31',
+    esteso: 'vitahavya',
   },
   {
     titolo: 'I discepoli di Dhaumya',
@@ -265,6 +269,7 @@ export const MITI = traduci([
     testo:
       'Kṛṣṇa aveva promesso a Uttaṅka che nel deserto avrebbe trovato l’acqua pensando a lui. Un giorno, assetato, lo invocò, e gli venne incontro un cacciatore nudo, coperto di fango, circondato dai cani, che gli offriva da bere l’acqua che gli scorreva fra le gambe. L’asceta la rifiutò con sdegno, più volte. Il cacciatore svanì. Era Indra, gli spiegò poi Kṛṣṇa; avevo ottenuto che ti portasse l’amṛta, ed egli aveva posto la condizione di offrirtela così. Da allora, in quel deserto, piove talvolta da nuvole che portano il nome di Uttaṅka.',
     sigle: 'M 14.52–54',
+    esteso: 'acqua-uttanka',
   },
   {
     titolo: 'Marutta, Saṃvarta e Bṛhaspati',
@@ -285,24 +290,28 @@ export const MITI = traduci([
     testo:
       'Mudgala viveva di spigolatura, un vaso di riso ogni quindici giorni, e ne dava agli ospiti. Durvāsas si presentò nudo, sei volte di seguito, e mangiò tutto spalmandosi gli avanzi sul corpo. Mudgala ricominciò a raccogliere senza turbarsi. Venne allora un messaggero con un carro di cigni per condurlo in cielo. Prima dimmi, chiese, quali difetti ha. Uno, rispose l’altro: vi si consumano i meriti, e poi si cade, e chi cade vede sopra di sé altri ancora felici. Mudgala lo ringraziò e rimandò il carro. Cercava un luogo dal quale non si torna.',
     sigle: 'M 3.245–247',
+    esteso: 'mudgala',
   },
   {
     titolo: 'Mudgala e la corsa col toro',
     testo:
       'Al vecchio Mudgala avevano rubato il bestiame, e gli restavano un toro e una moglie. Aggiogò il toro da una parte e dall’altra una mazza di legno, prese le redini Mudgalānī, la sposa trascurata, e il vento le alzava la veste mentre vinceva migliaia di vacche. Così un inno che nessuno ha compreso per intero. La squadra è ridicola, un animale e un pezzo di legno, un marito sterile e una donna auriga, e arriva prima. Secondo Jamison vi si narra un rito, nel quale la donna entra per la prima volta come compagna di sacrificio.',
     sigle: 'ṚV 10.102',
+    esteso: 'mudgalani',
   },
   {
     titolo: 'Devāpi e Śaṃtanu: la pioggia',
     testo:
       'Per il re Śaṃtanu la terra era asciutta. Devāpi, suo sacerdote, chiese a Bṛhaspati di mettergli in bocca una parola luminosa, e gli dèi, dall’oceano superiore, lasciarono scendere le acque trattenute. L’inno contiene la domanda, la risposta del dio e la pioggia. La tradizione vi aggiunse una colpa: Devāpi era il fratello maggiore, malato della pelle, e aveva ceduto il trono; non pioveva da dodici anni perché regnava il minore. Śaṃtanu gli offrì la corona. Devāpi rifiutò, e gli offrì in cambio di pregare per lui.',
     sigle: 'ṚV 10.98',
+    esteso: 'devapi',
   },
   {
     titolo: 'Il verme che divenne sapiente',
     testo:
       'Vyāsa vide un verme attraversare in fretta la strada e gli domandò perché corresse. Ho sentito un carro, rispose, e la vita mi è cara. Morire sarebbe meglio, osservò il saggio. Ogni essere ama il corpo che ha, disse il verme; da uomo fui ricco e avaro, e mi salvò l’avere onorato mia madre e, una volta, un ospite. Si lasciò travolgere. Rinacque riccio, iguana, cinghiale, uccello, poi su su fino a principe, e andò a ringraziare Vyāsa, che lo aspettava. L’ultima volta fu brahmano. A ogni nascita ricordava il rumore delle ruote.',
     sigle: 'M 13.118–120',
+    esteso: 'verme',
   },
   {esteso: 'marici'},
   {esteso: 'durvasas'},
@@ -339,6 +348,7 @@ export const MITI = traduci([
     testo:
       'Rāma, nella foresta Daṇḍaka, tagliò con una freccia la testa di un rākṣasa, che volò lontano e cadde su un asceta di passaggio, Mahodara, conficcandoglisi nella coscia. Non vi fu modo di toglierla. Il vecchio, con quella testa addosso e la piaga che marciva, visitò tutti i fiumi e gli oceani, e nessun bagno servì. Gli parlarono infine di un luogo sulla Sarasvatī, dove Uśanas aveva praticato l’ascesi. Vi entrò, la testa si staccò e scomparve nell’acqua. Il luogo si chiama Kapālamocana, la Liberazione dal cranio, come quello dove si liberò Śiva.',
     sigle: 'M 9.38',
+    esteso: 'testa-coscia',
   },
   {
     titolo: 'Ārṣṭiṣeṇa e la soglia dei brahmani',
@@ -351,6 +361,7 @@ export const MITI = traduci([
     testo:
       'L’asceta Baka Dālbhya chiese del bestiame al re Dhṛtarāṣṭra. Alcune vacche erano appena morte, e il re, irritato, gli disse di prendersi quelle. L’altro raccolse la carne, accese un fuoco sulla riva della Sarasvatī, e un pezzo dopo l’altro offrì il regno. Il regno cominciò a rimpicciolire, come una foresta abbattuta con la scure. Il re tentò ogni rimedio, si affliggeva, e gli fu infine spiegato che bruciava altrove. Andò a gettarsi ai piedi dell’asceta. Questi si calmò, e per rendergli il paese offrì di nuovo nel fuoco, a rovescio.',
     sigle: 'M 9.40',
+    esteso: 'baka-regno',
   },
   {
     titolo: 'Śrucāvatī brucia i propri piedi per cuocere le giuggiole',
@@ -364,12 +375,14 @@ export const MITI = traduci([
     testo:
       'Likhita andò a trovare il fratello Śaṅkha, che era uscito, e mangiò della frutta del suo albero. Hai commesso un furto, gli disse questi tornando; va’ dal re e fatti punire. Il re avrebbe voluto perdonarlo, e fu costretto dalla sua insistenza a fargli tagliare le mani. Likhita tornò dal fratello, che lo abbracciò: in me non vi fu ira, spiegò; la legge era stata violata, e andava risarcita; ora bagnati nel fiume. Le mani gli spuntarono dall’acqua, simili a due loti. Perché non mi hai purificato tu stesso, chiese. Punire, rispose Śaṅkha, tocca al re, e con te ha purificato anche sé.',
     sigle: 'M 12.24',
+    esteso: 'mani-recise',
   },
   {
     titolo: 'Kālakavṛkṣīya, il corvo e il principe spodestato',
     testo:
       'Un veggente girava il regno di Kosala con un corvo in gabbia, dicendo di intenderne la lingua. In realtà osservava. Andò poi da ciascun ministro e gli ripeté, a nome del corvo, quando e quanto avesse rubato. Di notte uccisero l’uccello con una freccia. Il re capì da che parte guardare. Anni dopo lo stesso re, perduto il trono, tornò a chiedere consiglio. L’asceta gli espose prima la rinuncia, poi, vedendolo insistere, un piano perfido per rovinare il nemico; il principe lo rifiutò per onestà. Fu quel rifiuto a procurargli un alleato, il nemico stesso.',
     sigle: 'M 12.83, 12.105–107',
+    esteso: 'corvo-ministri',
   },
   {
     titolo: 'Indrota e la colpa di Janamejaya',
@@ -382,18 +395,21 @@ export const MITI = traduci([
     testo:
       'Maṅki aveva speso le ultime monete per due vitelli da aratro, e li portava al giogo per addestrarli. Un cammello era sdraiato sulla strada. I vitelli passarono di corsa ai suoi due lati, il giogo gli cadde sul collo, il cammello si alzò indignato e fuggì con i due animali che gli pendevano ai fianchi come orecchini. Maṅki guardò i suoi vitelli morire. Rise della propria ostinazione, e cominciò a parlare al Desiderio: conosco la tua radice, nasci dal pensiero; non ti penserò più, e non esisterai. Aveva perduto due buoi, ed era libero.',
     sigle: 'M 12.171',
+    esteso: 'manki',
   },
   {
     titolo: 'Il recitatore, il re, il Tempo e la Morte',
     testo:
       'Un brahmano aveva mormorato la stessa formula per mille anni, e la dea Sāvitrī gli apparve. Chiese soltanto di poter continuare. Vennero a prenderlo Yama, il Tempo e la Morte, ed egli offrì loro da bere. Giunse anche il re Ikṣvāku, che si vantava di donare e mai di chiedere; per sfida domandò il frutto di quella recitazione, l’ottenne, e non lo volle, perché un guerriero non accetta doni. Nessuno dei due poteva ritirare la parola. Intervennero il Desiderio e l’Ira, travestiti da litiganti. Alla fine divisero il merito, chiusero gli occhi insieme, e una sola luce salì a Brahmā.',
     sigle: 'M 12.189–193',
+    esteso: 'recitatore',
   },
   {
     titolo: 'Yājñavalkya riceve le formule dal Sole',
     testo:
       'Yājñavalkya chiese al Sole le formule del sacrificio che nessuno possedeva. Apri la bocca, disse il dio, e in forma di fuoco vi entrò la Parola. Il veggente bruciava, e si gettò nell’acqua; sopporta un istante, udì, poi sarà fresco. Tornato a casa pensò a Sarasvatī, che gli apparve adorna di vocali e di consonanti con la sillaba Oṃ davanti a sé. Compose lo Śatapathabrāhmaṇa, dispiacendo allo zio. Un gandharva gli pose poi ventiquattro domande sulla natura e sull’anima, ed egli trasse la risposta agitando la mente come si agita il latte per avere il burro.',
     sigle: 'M 12.306',
+    esteso: 'bocca-sole',
   },
   {
     titolo: 'Jamadagni e l’Ira nel latte',
@@ -406,6 +422,7 @@ export const MITI = traduci([
     testo:
       'Uno śūdra chiese a un maestro di essere iniziato, e gli fu detto che per lui vi era soltanto il servizio. Si costruì allora una capanna in disparte, vi pose un altare, e visse da asceta. Un veggente lo visitava volentieri, e una volta gli insegnò come offrire agli antenati. Morirono entrambi. Lo śūdra rinacque re, il veggente suo sacerdote di corte, e ogni volta che questi benediceva, il re rideva. Obbligato a spiegarsi, disse che ricordava: per un consiglio dato a chi non poteva riceverlo, il maestro era disceso e l’allievo salito. Il testo difende la gerarchia, e ne mostra intanto l’arbitrio.',
     sigle: 'M 13.10',
+    esteso: 're-che-rideva',
   },
   {
     titolo: 'Vyāsa sorride nella casa di Maitreya',
@@ -418,6 +435,7 @@ export const MITI = traduci([
     testo:
       'Yama mandò un messaggero vestito di nero a prendere un brahmano di nome Śarmin in un villaggio fra la Gaṅgā e la Yamunā, e gli raccomandò di non confonderlo con il vicino, che aveva lo stesso nome e le stesse virtù. Il messaggero prese il vicino. Yama si alzò a onorarlo, e ordinò di riportarlo indietro. Sono stanco di studiare, disse il brahmano, lasciami passare qui il tempo che mi resta. Non posso accogliere nessuno prima dell’ora, rispose il re dei morti; chiedi altro. Chiese quale dono giovasse di più, e ne ebbe un elenco: sesamo, acqua, lampade.',
     sigle: 'M 13.67',
+    esteso: 'sbaglio-yama',
   },
   {
     titolo: 'Bhagīratha oltre il mondo degli dèi',
@@ -442,42 +460,49 @@ export const MITI = traduci([
     testo:
       'Con il sangue dei guerrieri uccisi Rāma, figlio di Jamadagni, riempì cinque laghi a Samantapañcaka, e vi celebrò l’offerta per i padri. Ṛcīka e gli altri antenati gli apparvero, contenti della sua devozione, e gli permisero di chiedere qualcosa. Egli chiese che gli fosse tolta la colpa di avere sterminato una casta, e che quei laghi divenissero luoghi santi, celebri nel mondo. Così fu. Nello stesso campo, più tardi, altri diciotto eserciti si sarebbero annientati, e chi vi si bagna, seguendo l’itinerario dei pellegrini, si purifica in una strage.',
     sigle: 'M 3.81, 3.117',
+    esteso: 'parasurama',
   },
   {
     titolo: 'Bhṛgu visita l’altro mondo',
     testo:
       'Bhṛgu si credeva superiore al padre, Varuṇa, che lo mandò a guardare il mondo. A oriente vide uomini che tagliavano a pezzi altri uomini; a sud, a occidente, lo stesso; a nord le vittime gridavano. In mezzo sedevano due donne, una bella e una anche troppo, e un uomo nero con gli occhi gialli e un bastone. Tornò muto. Il padre gli spiegò: erano gli alberi, il bestiame, le erbe, le acque, che nell’altro mondo rendono all’uomo quello che ne hanno avuto; l’uomo nero era la Collera. Si riscatta tutto, aggiunse, con l’offerta quotidiana di latte.',
     sigle: 'A III',
+    esteso: 'bhrgu-mondo',
   },
   {
     titolo: 'Yājñavalkya e le mille vacche',
     testo:
       'Il re Janaka aveva riunito i brahmani più dotti e fatto legare alle corna di mille vacche dieci monete d’oro ciascuna: le porti a casa il più sapiente di voi. Nessuno si mosse. Yājñavalkya disse al suo scolaro di condurle via. Gli altri, offesi, lo interrogarono uno dopo l’altro, sulla morte, sui respiri, sul filo che lega i mondi. Gārgī lo interrogò due volte. Interrogato sulla persona di cui parlano le Upaniṣad, Śākalya non seppe rispondere e la testa gli esplose; i ladri portarono via le sue ossa scambiandole per un tesoro.',
     sigle: 'A II; KA VIII',
+    esteso: 'mille-vacche',
   },
   {
     titolo: 'Yājñavalkya, Janaka e la persona nell’occhio',
     testo:
       'Janaka scese dal trono e chiese a Yājñavalkya di istruirlo. Sai dove andrai, domandò il maestro, quando sarai libero di qui? La persona che si vede nell’occhio destro si chiama Indha, il Fiammeggiante, e gli dèi la chiamano Indra, perché amano ciò che è nascosto. In quello sinistro abita la sua sposa. Si incontrano nella cavità del cuore, e scendono lungo un canale sottile come un capello diviso in mille. Il re gli offrì il regno e sé stesso. Tutta quella mitologia, regina compresa, avviene dietro uno sguardo.',
     sigle: 'A II',
+    esteso: 'persona-occhio',
   },
   {
     titolo: 'Śvetaketu, il padre e il re che conosceva le cinque oblazioni',
     testo:
       'Śvetaketu, fresco di studi, si presentò all’assemblea dei Pañcāla, e il re gli pose cinque domande: dove vanno gli uomini morendo, come ritornano, perché l’altro mondo non si riempie. A nessuna seppe rispondere. Corse dal padre, che non ne sapeva di più, e che prese la legna e andò dal re come scolaro. Il re ne fu turbato: questa scienza, disse, non è mai appartenuta ai brahmani. Cinque sono i fuochi: il cielo, la nube, la terra, l’uomo, la donna, e nell’ultimo l’acqua prende voce umana. Così un sacerdote imparò da un guerriero la trasmigrazione.',
     sigle: 'A X',
+    esteso: 'cinque-domande',
   },
   {
     titolo: 'Vasiṣṭha e Viśvāmitra si combattono in forma di uccelli',
     testo:
       'I due veggenti si odiavano da una riva all’altra della Sarasvatī. Vasiṣṭha maledisse il rivale a divenire un airone, Viśvāmitra maledisse l’altro a divenire una gru, e così continuarono per anni a combattersi in aria, a colpi di becco, più grandi dei monti, facendo tremare la terra. Brahmā dovette separarli. L’ascesi, che spegne i desideri degli uomini comuni, in loro aveva alimentato una sola passione, quella di avere ragione.',
     sigle: 'A V',
+    esteso: 'airone-gru',
   },
   {
     titolo: 'Vasiṣṭha sulla nave di Varuṇa',
     testo:
       'Quando Varuṇa e io salimmo sulla nave, ricorda Vasiṣṭha, e la spingemmo in mezzo all’oceano, ci dondolavamo sulla cresta delle onde, sull’altalena, per la bellezza. Quell’amicizia è finita, e il poeta non sa perché. Domanda ai saggi, e tutti gli dicono la stessa cosa, che il dio è adirato. Quale fu la colpa, chiede, tanto grande che tu voglia uccidere un amico? Barcollo come un otre gonfio; in mezzo all’acqua ho sete. Fu il vino, l’ira, i dadi, l’età, forse un sogno. In nessun altro luogo del Ṛgveda un uomo parla a un dio con questa voce.',
     sigle: 'ṚV 7.55, 7.86–89',
+    esteso: 'nave-varuna',
   },
   {
     titolo: 'Vasiṣṭha accusato di stregoneria',
@@ -496,6 +521,7 @@ export const MITI = traduci([
     testo:
       'Chi siete, signori, venuti uno a uno dalla lontananza più remota? Dove sono i vostri cavalli, dove le briglie? Śyāvāśva interroga i Marut come si interrogano dei forestieri. Più avanti loda una donna, Śaśīyasī, migliore di molti uomini avari, e chiede alla Notte di portare il suo canto lontano, come un carro, fino a Rathavīti. La tradizione vi ha costruito un romanzo: il poeta amava la figlia di un re e la madre non voleva per genero chi non avesse mai veduto un dio. Egli vide i Marut nel bosco, li riconobbe, e fu poeta.',
     sigle: 'ṚV 5.61',
+    esteso: 'syavasva',
   },
   {
     titolo: 'La nascita di Bhṛgu, Aṅgiras e Atri dal fuoco',
@@ -527,12 +553,14 @@ export const MITI = traduci([
     testo:
       'Kapota vide la regina Tārāvatī bagnarsi, e la volle. Ella gli ricordò che avrebbe distrutto la propria ascesi. Che vada distrutta, rispose, se tu non mi salvi da Kāma egli mi brucerà, e io brucerò te con una maledizione. La regina gli mandò la sorella, travestita con i suoi gioielli. Quando il saggio lo scoprì annunciò che un uomo deforme, vestito di ossa, l’avrebbe presa. Śiva venne in quella forma. Nacquero due figli dal volto di scimmia, Vetāla e Bhairava, e l’ascesi aveva preso, ancora una volta, la strada del desiderio.',
     sigle: 'Ś VI',
+    esteso: 'vetala-bhairava',
   },
   {
     titolo: 'Bṛhaspati enumera a Indra le parole una per una',
     testo:
       'Bṛhaspati, il maestro migliore, insegnò a Indra, lo scolaro migliore, tutte le parole corrette, nominandole a una a una. Vi lavorarono mille anni degli dèi, e non giunsero alla fine. Lo racconta Patañjali il grammatico, all’inizio del suo grande commento. Oggi un uomo, aggiunge, vive al più cento anni; occorre un altro mezzo, qualche regola generale e poche eccezioni. La grammatica nasce quindi da un calcolo sul tempo che manca. È, fra i miti dell’India, uno dei pochi nei quali la soluzione sia una tecnica.',
     sigle: 'C 16',
+    esteso: 'parole-una-per-una',
   },
   {
     titolo: 'La medicina discende dagli dèi agli uomini',
@@ -558,11 +586,13 @@ export const MITI = traduci([
     testo:
       'Al giovane che doveva fare a pezzi il cavallo del sacrificio veniva poi tagliata la testa; andava all’opera ornato e in lacrime. Il veggente Dīrghatamas udì il pianto e gli insegnò una formula. Segna con il coltello le linee, senza affondarlo, e chiedi: chi ti taglia, chi ti divide? Qualcuno, vedendo un ragazzo che parla da solo, vorrà mostrarti come si fa, e prenderà la lama. Prenderà così anche la colpa. La formula si trova ancora negli inni. Conoscere consiste, in quel racconto, nel domandare chi sia l’autore di un atto.',
     sigle: 'KA VII',
+    esteso: 'chi-ti-divide',
   },
   {
     titolo: 'Viśvāmitra e Indra seduto accanto a lui',
     testo:
       'Nel giorno più corto dell’anno Viśvāmitra recitava le mille strofe del grande canto, e si accorse che Indra gli sedeva accanto. Continuò, guardandolo con la coda dell’occhio. Poi il dio lo condusse in cielo e gli concesse una grazia. Vorrei conoscerti, disse il veggente. Io sono il soffio, rispose Indra; tu sei soffio, e tutti gli esseri, e il sole che arde. Tornato fra i compagni, Viśvāmitra spiegò finalmente la ragione del rito che stavano compiendo da sempre. Prima vengono i gesti, e il loro significato più tardi, in visione.',
     sigle: 'KA VIII',
+    esteso: 'solstizio',
   },
 ]);
