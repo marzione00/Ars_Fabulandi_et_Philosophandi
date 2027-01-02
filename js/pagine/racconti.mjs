@@ -18,7 +18,6 @@ const TESTI = {
   siva: () => import('../racconti/siva.mjs'),
   skanda: () => import('../racconti/skanda.mjs'),
   dea: () => import('../racconti/dea.mjs'),
-  indra: () => import('../racconti/indra.mjs'),
   astri: () => import('../racconti/astri.mjs'),
   visnu: () => import('../racconti/visnu.mjs'),
   re: () => import('../racconti/re.mjs'),
@@ -34,6 +33,11 @@ const TESTI = {
 };
 /** The tales divided into chapters, each with a file of its own in js/racconti/lunghi/. */
 const LUNGHI = {
+  ahalya: () => import('../racconti/lunghi/ahalya.mjs'),
+  'bali-stalla': () => import('../racconti/lunghi/bali-stalla.mjs'),
+  'elefante-gautama': () => import('../racconti/lunghi/elefante-gautama.mjs'),
+  namuci: () => import('../racconti/lunghi/namuci.mjs'),
+  'nascita-indra': () => import('../racconti/lunghi/nascita-indra.mjs'),
   vrtra: () => import('../racconti/lunghi/vrtra.mjs'),
 };
 async function testoDi(r) {

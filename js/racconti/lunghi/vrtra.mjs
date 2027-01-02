@@ -173,6 +173,16 @@ export const RACCONTO = traduci({
       ],
     },
     {
+      titolo: 'Sotto il mare',
+      testo: [
+        'Se la morte di Vṛtra rese fuggitivo il suo uccisore, rese orfani i suoi soldati. I Kāleya, gli asura dalle corazze d’oro, videro cadere il loro capo come una montagna; gli dèi, ritrovato il coraggio, li inseguivano e li abbattevano. Quelli che rimasero si gettarono nelle onde e scesero fino in fondo, dove abitano i grandi pesci e sono sepolte le gemme. Là, al buio, tennero consiglio.',
+        'Alcuni ridevano, di un riso nervoso. Altri, più istruiti, proposero piani, ciascuno secondo la propria inclinazione. Parlarono a lungo, e alla fine giunsero a una conclusione che non mancava di profondità. «I mondi» dissero «sono sostenuti dall’ascesi. Cominciamo di là. Chiunque sulla terra pratichi l’ascesi, chiunque conosca la legge, chiunque sappia qualcosa, sia ucciso per primo. Quando costoro saranno morti, il resto cadrà da solo». Avevano capito una cosa che gli dèi tendono a dimenticare, e cioè su che cosa poggi il loro cielo.',
+        'Cominciarono di notte. Nell’eremo di Vasiṣṭha divorarono centottantotto brahmani e altri nove asceti; in quello di Cyavana cento, che vivevano di radici e di frutti; da Bharadvāja venti studenti, che si nutrivano di aria e di acqua. All’alba rientravano nel mare. I vivi trovavano al mattino, sulla terra, corpi senza sangue e ossa sparse come conchiglie, e accanto ad esse i mestoli rotti, le giare rovesciate, la cenere dei fuochi. Nessuno sapeva chi fosse stato. Qualcuno si rifugiò nelle grotte, qualcuno dietro le cascate; qualcuno morì di paura, e altri, che erano arcieri, cercarono il nemico fino a cadere di stanchezza. Non si recitavano più i Veda. Nessuno gridava più le formule dell’offerta.',
+        'Gli dèi si radunarono, con Indra, e andarono da Viṣṇu. «Non sappiamo chi uccida i brahmani di notte» confessarono. «Se i brahmani finiscono, finisce la terra, e se finisce la terra finisce anche il cielo». Viṣṇu lo sapeva. «Sono i Kāleya, che erano con Vṛtra. Si sono nascosti nella casa di Varuṇa, fra i coccodrilli e gli squali, e finché il mare li copre non potete raggiungerli. Bisogna togliere il mare. Ma chi può farlo, se non Agastya?».',
+        'Agastya era un vecchio molto piccolo. Ascoltò gli dèi, andò sulla riva, e bevve l’oceano. Questa è un’altra storia, e il sito la racconta altrove. Qui importa notare come si somiglino le due fughe. Il vincitore si era immerso nelle acque per nascondere la propria colpa, e i vinti si erano immersi nelle acque per preparare la propria vendetta; per qualche tempo, a diverse profondità, abitarono tutti nello stesso luogo.',
+      ],
+    },
+    {
       titolo: 'La notte in cui abitarono insieme',
       testo: [
         'Di quella fuga i sacerdoti conservano un altro ricordo, domestico, quasi affettuoso. Quando gli dèi compresero che Vṛtra era morto e che Indra si era nascosto, mandarono a cercarlo in tre. Partì Agni; partì Hiraṇyastūpa, che era un veggente; e partì Bṛhatī, che è un metro poetico di trentasei sillabe, e anche i metri, in quel tempo, facevano commissioni. Lo trovò Agni. Era notte, e rimase con lui, e vi restò per tutto il giorno seguente.',
@@ -355,7 +365,7 @@ export const RACCONTO = traduci({
     ['Bhīma e Yudhiṣṭhira', 'discendenti di Nahuṣa'],
   ],
   versioni: [
-    'Il racconto segue il quinto libro del Mahābhārata, dove Śalya lo narra a Yudhiṣṭhira prima della guerra. Dal terzo libro vengono Dadhīca e l’incontro con il serpente, dal dodicesimo la donna uscita dal cadavere e il colloquio con Uśanas; dal Ṛgveda il duello sul monte; dallo Śatapatha Brāhmaṇa le tre bocche, l’accento sbagliato, la coppa del Vento, il latte del novilunio, la luna e il ventre. Le fonti non si accordano fra loro: in un passo l’arma è la folgore di ossa, in un altro la schiuma.',
+    'Il racconto segue il quinto libro del Mahābhārata, dove Śalya lo narra a Yudhiṣṭhira prima della guerra. Dal terzo libro vengono Dadhīca, i Kāleya e l’incontro con il serpente, dal dodicesimo la donna uscita dal cadavere e il colloquio con Uśanas; dal Ṛgveda il duello sul monte; dallo Śatapatha Brāhmaṇa le tre bocche, l’accento sbagliato, la coppa del Vento, il latte del novilunio, la luna e il ventre. Le fonti non si accordano fra loro: in un passo l’arma è la folgore di ossa, in un altro la schiuma.',
     'Nahuṣa cade anche nel tredicesimo libro, in modo un poco diverso: il veggente Bhṛgu si nasconde fra i capelli di Agastya, sicuro che il re non lo vedrà, ed è lui a pronunciare la maledizione quando il piede colpisce.',
     'L’esempio dell’accento è celebre fra i grammatici. Patañjali lo cita all’inizio del suo grande commento, per spiegare a che cosa serva lo studio della lingua: una parola difettosa nel tono o nel suono non esprime ciò che si intende, e uccide chi offre il sacrificio.',
     'A Babilonia Marduk combatte Tiamat, l’acqua salata, in un poema che si recitava a capodanno. Quando ella spalanca la bocca per inghiottirlo, egli vi getta il vento cattivo, ed ella non può più richiudere le labbra; poi la divide in due, come un pesce da seccare, e di una metà fa il cielo (Enūma eliš, IV, 97–138). La bocca che rimane aperta e il corpo tagliato in due metà appartengono dunque a un racconto più vecchio dei due popoli.',
@@ -363,7 +373,7 @@ export const RACCONTO = traduci({
     'In Iran il nome corrispondente, Verethragna, designa il dio della vittoria, e del serpente non vi è traccia; un drago lo affronta invece il suo omonimo armeno, Vahagn, nato da una canna in fiamme in mezzo al mare.',
   ],
   luoghi: [
-    passo('Mahābhārata, V, 8–18; III, 98–99 e 174–178; XII, 270–273', 'debroy'),
+    passo('Mahābhārata, V, 8–18; III, 98–101 e 174–178; XII, 270–273', 'debroy'),
     passo('Ṛgveda, I, 32; III, 33; IV, 18; VIII, 96; X, 54', 'rigveda'),
     [
       'Śatapatha Brāhmaṇa, I, 6, 3, traduzione di J. Eggeling',

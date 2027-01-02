@@ -4,12 +4,12 @@
 
 Mitologia e filosofia comparate, in italiano e in inglese. I miti sono narrati di nuovo a partire dalle fonti, ciascuno con le sue versioni e con i passi dai quali proviene. Le filosofie che ne discussero sono esposte accanto ai racconti.
 
-| Tradizione                                                                           | Contenuto                                                                                                                      |
-| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------ |
-| [Confronti](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/#confronti)  | Nove saggi che accostano un passo sanscrito o pāli a un problema delle scienze moderne                                         |
-| [India](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/#india)          | Mappa di 979 miti e storie, duecentonovantotto racconti estesi con le loro tavole, tredici saggi di filosofia, filologia, yoga |
-| [Grecia e Roma](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/#grecia) | Sette racconti, da Esiodo ai miti di Platone                                                                                   |
-| Vicino Oriente antico, Cina, Giappone, Nord                                          | In preparazione                                                                                                                |
+| Tradizione                                                                           | Contenuto                                                                                                                                                                                   |
+| ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Confronti](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/#confronti)  | Nove saggi che accostano un passo sanscrito o pāli a un problema delle scienze moderne                                                                                                      |
+| [India](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/#india)          | Mappa di 979 miti e storie, duecentottantadue racconti estesi con le loro tavole, sei dei quali in capitoli (da ottomila a tredicimila parole), tredici saggi di filosofia, filologia, yoga |
+| [Grecia e Roma](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/#grecia) | Sette racconti, da Esiodo ai miti di Platone                                                                                                                                                |
+| Vicino Oriente antico, Cina, Giappone, Nord                                          | In preparazione                                                                                                                                                                             |
 
 La sezione sullo yoga comprende un lessico di 222 voci, la cronologia di 213 nomi di āsana nelle fonti classificate e 30 casi di biomeccanica teorica, confrontati con la letteratura scientifica. Conserva soltanto valori aggregati e discute separatamente stime, misure e limiti. Il sito non fornisce istruzioni di pratica o valutazioni personali.
 
