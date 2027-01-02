@@ -300,7 +300,8 @@ def test_racconti(visita):
     expect(p.locator('main h1')).to_be_focused()
     expect(p.locator('.turn a')).to_have_count(2)
     p.locator('.cast a', has_text='Durvāsas').click()
-    expect(p.locator('main .dialogue-list a')).to_have_count(3)
+    expect(p.locator('main h1')).to_have_text('Durvāsas')
+    expect(p.locator('main .dialogue-list a')).to_have_count(4)
     # From the lexicon to the story and back, then in the other language.
     visita.vai('asana-garudasana')
     p.locator('main a[href="#mito-garuda"]').click()
