@@ -29,6 +29,11 @@ def tinta(canali):
     return f'var(--f-{TINTE[vicina]})'
 
 
+def lontani(a, b):
+    """Whether two boxes (left, top, right, bottom) have nothing in common."""
+    return a[2] < b[0] or b[2] < a[0] or a[3] < b[1] or b[3] < a[1]
+
+
 def num(v):
     s = f'{v:.1f}'
     return s[:-2] if s.endswith('.0') else s
@@ -122,11 +127,16 @@ def converti(pdf):
                 veste['stroke-dasharray'] = s['d']
         if s['o'] < 1:
             veste['opacity'] = f'{s["o"]:g}'
-        # Consecutive paths in the same dress become one, unless they let what is below show through.
-        if tratti and tratti[-1][0] == veste and 'opacity' not in veste:
+        v = [float(x) for x in re.findall(r'-?\d+\.?\d*', p)]
+        orlo = (min(v[::2]), min(v[1::2]), max(v[::2]), max(v[1::2]))
+        # Consecutive paths in the same dress become one, unless they let what is below show through; filled shapes
+        # that overlap stay apart, or a hole could open where they meet.
+        unibili = tratti and tratti[-1][0] == veste and 'opacity' not in veste
+        if unibili and (not pieno or all(lontani(orlo, c) for c in tratti[-1][2])):
             tratti[-1][1] += p
+            tratti[-1][2].append(orlo)
         else:
-            tratti.append([veste, p])
+            tratti.append([veste, p, [orlo]])
 
     for o in re.findall(r'/[^\s/\[\]<>()]+|\[[^\]]*\]|[-+]?\d*\.?\d+|[A-Za-z*]+|\((?:\\.|[^)])*\)', flusso):
         if re.fullmatch(r'[-+]?\d*\.?\d+', o):
@@ -178,7 +188,7 @@ def converti(pdf):
         a = []
     forme = ''.join(
         f'<path d="{d}" ' + ' '.join(f'{k}="{v}"' for k, v in veste.items()) + '/>'
-        for veste, d in ((v, corto(d)) for v, d in tratti)
+        for veste, d in ((v, corto(d)) for v, d, _ in tratti)
         if d
     )
     return w, h, f'<g stroke-linejoin="round" stroke-linecap="round">{forme}</g>'

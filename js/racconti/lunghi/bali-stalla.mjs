@@ -12,6 +12,16 @@ export const RACCONTO = traduci({
         'Yudhiṣṭhira, che aveva vinto, non osava avvicinarsi. Fu Kṛṣṇa a parlare per lui. «Ha fatto strage di coloro che avrebbe dovuto onorare, e teme che tu lo maledica» spiegò. «Che venga, e domandi» rispose Bhīṣma. Ma le ferite bruciavano come il veleno, la memoria gli sfuggiva, e si scusò di non poter parlare, perché non distingueva più il cielo dalla terra. Kṛṣṇa gli tolse il dolore, la febbre, la sete, e gli rese una vista così limpida che passato, presente e futuro gli apparvero, disse, come un frutto posato nel palmo della mano. È un’immagine da ricordare, perché in questa storia tornerà un’altra volta, sulla bocca di un dio, a proposito di un prigioniero.',
         'Il re gli toccò i piedi, sedette, e cominciò a domandare. Domandò per giorni, e di ogni cosa: come si riscuotano le imposte, come si riconosca una spia, che cosa avvenga dopo la morte, quale merito venga dal donare una lampada. Le risposte riempiono due libri del poema, e il primo dei due è il più lungo di tutti. Intorno sedevano i veggenti, venuti a vedere come muore un giusto. Fra loro era Nārada, che passa da un mondo all’altro, e che di alcune delle storie narrate da Bhīṣma era stato testimone. Ascoltava, e non correggeva.',
       ],
+      tavole: [
+        {
+          id: 'vinti-1',
+          dopo: 2,
+          misura: [2560, 2192],
+          titolo: 'L’acqua dal suolo',
+          testo:
+            'Bhīṣma giace sospeso sulle frecce; quella di Arjuna ha aperto il suolo all’acqua, e i veggenti in forma di cigni gli girano intorno.',
+        },
+      ],
     },
     {
       titolo: 'La domanda del vincitore',
@@ -377,6 +387,16 @@ export const RACCONTO = traduci({
         'Poi finì. Sul motivo i libri non si accordano. Un veggente di nome Utathya, che istruiva un re, diceva che Bali aveva preso a detestare i brahmani, e che la Fortuna, offesa, si era trasferita da Indra; egli la vide là, e ne soffrì. La Fortuna, aggiungeva, ha avuto dall’Ingiustizia un figlio, che si chiama Orgoglio, e questo bambino ha condotto alla rovina molti dèi e molti asura. Chi lo vince è re, e chi ne è vinto è un servo.',
         'Altri raccontano il contrario. Al sacrificio di Bali si presentò un giovane brahmano, un nano, e gli chiese la terra che avrebbe potuto coprire con tre passi. Uśanas, il precettore, riconobbe Viṣṇu sotto quell’aspetto, e ordinò al re di rifiutare. «Ho promesso» disse Bali. «L’inferno, la miseria, la perdita del trono, la morte non mi fanno tanta paura quanto ingannare un brahmano». Il maestro lo maledisse, e il nano coprì i mondi. Così in un libro Bali perde il regno perché offende i brahmani, e in un altro perché si rifiuta di offenderne uno. Anche a Prahlāda, una volta, si era presentato un giovane brahmano.',
       ],
+      tavole: [
+        {
+          id: 'vinti-2',
+          dopo: 2,
+          misura: [2560, 2120],
+          titolo: 'Il giro del mondo',
+          testo:
+            'Bali scaglia davanti a sé la śamyā; dove il piolo cade si accende un altare, e gli altari fanno il giro del mondo.',
+        },
+      ],
     },
     {
       titolo: 'La luna piena',
@@ -385,6 +405,16 @@ export const RACCONTO = traduci({
         'Mentre parlava arrivò suo nonno. Prahlāda avanzava, dice il testo, come la luna piena quando si alza: alto, scuro, vestito di giallo, con le braccia lunghe e gli occhi grandi come petali di loto. Ogni volta che lo aveva ricevuto Bali gli aveva reso gli onori che si devono agli anziani; adesso aveva le mani legate, e poté soltanto chinare la testa, con gli occhi pieni di lacrime, tenendo il viso basso per la vergogna. Il vecchio lo guardò. Non gli domandò se soffrisse; fu l’unico, fra i suoi visitatori.',
         'Si prosternò invece davanti a Viṣṇu. «Tu gli hai dato il trono di Indra,» gli disse «tu glielo hai tolto, e l’una cosa è bella quanto l’altra. Hai fatto una grazia a quest’uomo, io credo, portandogli via la Fortuna, che confonde anche chi sa». Parlava per esperienza. Intervenne Brahmā: «Ha donato ogni cosa, e alla fine sé stesso. Scioglilo». «Quando voglio bene a qualcuno» rispose Viṣṇu «gli tolgo le ricchezze, perché ne è ubriaco, e non rispetta più il mondo, e nemmeno me. Costui ha perduto i beni e il posto, i nemici lo hanno legato, i parenti lo hanno lasciato, il maestro lo ha maledetto, e non ha abbandonato la verità».',
         'Gli assegnò allora il mondo di Sutala, dove non entrano né malattia né stanchezza, e gli promise di custodirlo di persona, con la mazza in mano, come una guardia davanti a una fortezza. Bali vi discese con il nonno, sciolto dai cappi, contento. Il Mahābhārata non conosce né la grazia né quel palazzo. Conosce una stalla, e racconta che quando Indra volle rivedere il re che aveva sostituito dovette chiedere dove abitasse.',
+      ],
+      tavole: [
+        {
+          id: 'vinti-3',
+          dopo: 2,
+          misura: [2560, 2264],
+          titolo: 'La luna che si alza',
+          testo:
+            'Prahlāda, vestito di giallo, avanza come la luna piena; Bali, con le mani legate, può soltanto chinare la testa.',
+        },
       ],
     },
     {
@@ -461,6 +491,16 @@ export const RACCONTO = traduci({
         'Per sé non aveva trattenuto nulla, e non è sicuro che se ne fosse accorto. Voleva che la Fortuna rimanesse sempre con lui, ed ella vi rimaneva in questo modo: un quarto sotto i piedi di chiunque, un quarto nei fiumi, un quarto nei focolari, e l’ultimo in persone che non si conoscono fra loro. Il fuoco e le acque, poi, erano gli stessi che avevano accolto ciascuno un quarto della colpa. Chi accende un fuoco, chi scende al fiume con una brocca, tocca con le medesime dita un poco della fortuna e un poco del delitto del re degli dèi.',
         'I ritualisti conoscono una divisione più brusca. Prajāpati, sfinito dalla fatica di generare le creature, vide uscire da sé Śrī, che splendeva e tremava. Gli dèi la guardarono, e proposero di ucciderla e di prenderle ogni cosa. «È una donna» disse il Progenitore «e le donne non si uccidono. Prendete ciò che ha, e lasciatela viva». Agni le prese il cibo, Soma la regalità, Varuṇa la signoria universale, Indra la forza, e così gli altri, fino a dieci. Ella riebbe tutto più tardi, offrendo a ciascuno un sacrificio. In quel racconto la Fortuna è una persona derubata; in questo è lei che detta le condizioni.',
       ],
+      tavole: [
+        {
+          id: 'vinti-5',
+          dopo: 3,
+          misura: [2560, 2320],
+          titolo: 'La Fortuna divisa',
+          testo:
+            'Śrī si divide in quattro parti, e Indra trova un posto per ciascuna: la terra, le acque, il fuoco, gli uomini buoni.',
+        },
+      ],
     },
     {
       titolo: 'Mezzogiorno',
@@ -489,6 +529,16 @@ export const RACCONTO = traduci({
         'Bali lo ascoltò con calma. «Mi hai abbattuto: che bisogno hai di vantarti? Ti vedo davanti a me con la folgore alzata. Una volta non ne eri capace; adesso, non so come, lo sei diventato. Uomo è colui che tiene in mano un nemico valoroso, potrebbe ucciderlo, e ne ha compassione. Quando due combattono, uno vince e uno perde, e prima non lo sa nessuno. Io ero ciò che tu sei oggi. Tu sarai ciò che noi siamo».',
         '«Il dolore è uno solo, credere di essere l’autore» continuò. «Se l’autore lo fosse davvero, nessuno avrebbe fatto lui. Ma è stato fatto: dunque non è padrone nemmeno lui. Con l’aiuto del Tempo io ho vinto te, e con l’aiuto del Tempo tu hai vinto me. Hai un’alta opinione di te stesso, come se fossi Brahmā l’eterno, e dici della fortuna: è mia. Non è tua, non è nostra, non è di altri. Rimarrà da te per qualche tempo, la volubile; poi, come una vacca che lascia un abbeveratoio, se ne andrà da un altro».',
         'Cominciò allora a fare nomi. «Pṛthu, Aila, Maya, Naraka, Śambara, Aśvagrīva, Puloman, Prahlāda, Namuci, Vipracitti, Virocana, Madhu, Kaiṭabha, Hiraṇyakaśipu». L’elenco, per intero, occupa cinque strofe, e non risparmia né il nonno né il padre di chi parla. «Tutti hanno posseduto la terra, e non li vedo più. Tutti hanno sacrificato cento volte: non sei il solo dio dei cento riti. Tutti seguivano la legge, tutti volavano nel cielo, tutti avevano braccia simili a sbarre. Nessuno di loro fu superbo. Il Tempo li ha portati via». Dei cento riti Indra era molto fiero, e fra quei nomi riconobbe tre persone alle quali aveva fatto visita.',
+      ],
+      tavole: [
+        {
+          id: 'vinti-4',
+          dopo: 2,
+          misura: [2560, 2160],
+          titolo: 'Ai confini dell’oceano',
+          testo:
+            'Sull’elefante dalle quattro zanne Indra alza la folgore; Bali, stretto nei cappi di Varuṇa, lo guarda senza un tremito.',
+        },
       ],
     },
     {
@@ -576,6 +626,16 @@ export const RACCONTO = traduci({
         'Yudhiṣṭhira regnò per trentasei anni, con attenzione. Poi lasciò il trono da sé, prima che gli fosse tolto. Si vestì di corteccia, e partì a piedi, con i fratelli, con Draupadī e con un cane che li seguiva. Girarono intorno alla terra da oriente a occidente, come il sole, e alla fine si volsero a settentrione. Oltre l’Himālaya, in vista del monte Meru, caddero a uno a uno, e lui non si voltò. Era rimasto solo con il cane quando il cielo e la terra rimbombarono, e Indra arrivò sul suo carro. Andava a trovare, ancora una volta, un re senza regno.',
         'Di ciò che si dissero a proposito del cane, e di come il re invocasse la mitezza, che in una grotta sul mare Indra aveva chiamato la legge più alta, si narra altrove. Prima della disputa vi fu un altro momento. Yudhiṣṭhira pensava ai suoi che erano caduti, e il dolore lo bruciava; disse che senza di loro non desiderava il cielo. Il dio dei mille occhi lo guardò. Aveva visitato un asino, un prigioniero in catene, un uomo seduto in una casa vuota, e a ciascuno aveva domandato se soffrisse, sperando in un sì. Adesso l’aveva davanti, quel sì, e non fece la domanda. «Non soffrire» gli disse.',
         'Il resto continua. Il sole va sei mesi verso sud e sei mesi verso settentrione; gli Indra si succedono, e se ne conosce in anticipo almeno uno. Nessuno sa a quale cappio si sia arrivati. La sera, nelle case, qualcuno spazza il pavimento, raccoglie il grano caduto, porta l’acqua alle bestie legate, e prima di coricarsi cerca un coperchio per il latte. Lo fa perché lo faceva sua madre, e non pensa né a una grotta sul mare né a una donna che ha molti nomi. Ma il nodo, per quella notte, tiene, ed ella rimane dov’è.',
+      ],
+      tavole: [
+        {
+          id: 'vinti-6',
+          dopo: 3,
+          misura: [2560, 2400],
+          titolo: 'Un re senza regno',
+          testo:
+            'Yudhiṣṭhira, vestito di corteccia, è rimasto solo con il cane in vista del monte Meru, e Indra arriva sul suo carro.',
+        },
       ],
     },
   ],

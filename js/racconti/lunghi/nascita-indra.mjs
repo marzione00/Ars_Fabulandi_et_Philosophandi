@@ -153,6 +153,15 @@ export const RACCONTO = traduci({
         'Ci si chiederà che ne sia di Tvaṣṭṛ, al quale altri inni, con uguale sicurezza, attribuiscono la folgore. Il verbo, a dire il vero, è il medesimo. Takṣ è ciò che fa il carpentiere quando squadra il legno, e i veggenti lo usavano anche per sé: «Ho fabbricato per te queste parole» dicono «come un buon artigiano un carro». L’arma del re degli dèi ebbe dunque due fabbri, uno che lavorava il metallo e uno che lavorava la lingua. Non si può sapere quale delle due il nemico abbia sentito arrivare.',
         'Anche Uśanā ebbe un vantaggio. Una strofa del sesto libro, alla quale nessuno ha trovato un seguito, dice che Indra gli fece largo, e che al grande padre restituì il nipote, Navavāstva, che gli doveva essere reso. Chi lo avesse preso, e perché, è andato perduto con il resto.',
       ],
+      tavole: [
+        {
+          id: 'nascita-indra-12',
+          dopo: 3,
+          misura: [2560, 2136],
+          titolo: 'L’arma dalle mille punte',
+          testo: 'Uśanā porge l’arma ai due ospiti identici, giunti alla sua casa con i cavalli d’argento del Vento.',
+        },
+      ],
     },
     {
       titolo: 'La terra ha orecchi',
@@ -163,6 +172,24 @@ export const RACCONTO = traduci({
         'Indra andò da Uśanas, in mezzo agli asura. «Veggente,» gli domandò «quale gente fai prosperare? Tu sei nostro, oppure noi siamo tuoi. Vieni da questa parte». «E come?» chiese l’altro. «Con che cosa mi inviti?». «Con le vacche di Virocana, figlio di Prahlāda, quelle che danno ogni cosa che si desidera». «Va bene» disse Uśanas, che sapeva valutare un’offerta. Partirono di corsa, con le vacche davanti, e gli asura se ne accorsero e li inseguirono.',
         '«Veggente, ci raggiungono» disse Indra. «Fa’ in modo che non possano seguirci». Recitarono allora una strofa che si legge ancora nel nono libro del Ṛgveda, dove il soma è detto padre degli dèi, pilastro del cielo e sostegno della terra; e mentre la recitavano un pilastro si levò dalla terra al cielo, e gli asura non lo superarono. Gli dèi accolsero il fuggitivo con la strofa che segue a quella: saggio è Uśanā, vi si dice, che con l’arte dei poeti ha trovato ciò che delle vacche era nascosto, il nome segreto. Di quel nome si riparlerà. La guerra, con due sacerdoti da una parte sola, aveva ormai un esito.',
       ],
+      tavole: [
+        {
+          id: 'nascita-indra-10',
+          dopo: 3,
+          misura: [2560, 2192],
+          titolo: 'La città di navi',
+          testo:
+            'Indra, sanguisuga sul fianco della barca, ascolta il gandharva con tre teste, mentre un pappagallo si alza in volo.',
+        },
+        {
+          id: 'nascita-indra-11',
+          dopo: 5,
+          misura: [2560, 2320],
+          titolo: 'Il pilastro del cielo',
+          testo:
+            'Indra e Uśanas fuggono con le vacche di Virocana; alla loro strofa un pilastro sale dalla terra al cielo e ferma gli asura.',
+        },
+      ],
     },
     {
       titolo: 'L’Inaridimento',
@@ -172,6 +199,16 @@ export const RACCONTO = traduci({
         'Nei canti più antichi la battaglia si combatte all’alba, prima che il nemico abbia preso il primo pasto del giorno. Śuṣṇa aveva con sé le sue migliaia. Gli inganni gli erano annodati intorno al corpo, stretti come una cintura, e Indra li strappò; poi lo circondò con armi senza fine. Combattevano dal medesimo carro; l’uno scagliava, l’altro reggeva le briglie, e da lontano nessuno avrebbe saputo dire quale dei due facesse l’una cosa e quale l’altra.',
         'L’ultimo istante è descritto in un verso del decimo libro, uno dei più inquietanti. «Quando la terra, che non ha mani e non ha piedi, crebbe per la forza di ciò che sapeva,» gli dice il poeta «tu girasti intorno a Śuṣṇa tenendolo alla tua destra, e lo abbattesti». Camminare intorno a qualcuno offrendogli il fianco destro è un segno di rispetto. Lo si fa con il fuoco, con il maestro, e con l’animale del sacrificio prima di ucciderlo. Indra trattò l’Inaridimento secondo le regole.',
         'Del pasto che Śuṣṇa attendeva, aggiunge un altro inno, non gli rimase nulla. E un altro ancora: «Una grande menzogna, lunga quanto una vita, fu messa da parte il giorno in cui cadde». Perché la siccità sia una menzogna, nessuno lo spiega. Chi ha visto un cielo splendido sopra un campo spaccato può averne un’idea.',
+      ],
+      tavole: [
+        {
+          id: 'nascita-indra-13',
+          dopo: 2,
+          misura: [2560, 2280],
+          titolo: 'La sfera di miele',
+          testo:
+            'Śuṣṇa, che ha le corna e tiene in bocca l’amṛta, si china sulla strada verso una piccola sfera di miele, che è Indra.',
+        },
       ],
     },
     {
@@ -202,6 +239,16 @@ export const RACCONTO = traduci({
         '«Gli spargerò della polvere fra le spalle» disse Indra «e così lo riconoscerai». Gliela sparse; ed è la polvere che gli aurighi hanno sempre fra le spalle. Kutsa si coprì con un mantello, e tornò da lei. Furono sorpresi per la terza volta. «Non vi ho distinti» disse Śacī. «Si era coperto». Il narratore non rivela se Indra le credesse. Ogni segno inventato per separare l’uomo dal dio aveva prodotto un capo di abbigliamento, e l’uomo ne usciva sempre meglio vestito.',
         'Allora Indra mise le mani su Kutsa. «Sei un malla» gli disse, un lottatore, uno da scacciare. L’altro, sotto la stretta, chiese grazia con un argomento di famiglia. «Generoso, che non finiamo così! Dacci qualcosa di cui vivere. Da te siamo nati». Era vero, e il dio non trovò che cosa opporre. «Scuotiti la polvere dalle spalle» rispose. Kutsa la scosse, e dalla polvere si alzò un popolo, una grande nazione, i Rajas e i Rajīyas, che si potrebbe tradurre i Polverosi e i Più Polverosi. Kutsa fu il loro re.',
       ],
+      tavole: [
+        {
+          id: 'nascita-indra-14',
+          dopo: 2,
+          misura: [2560, 2120],
+          titolo: 'I due uguali',
+          testo:
+            'Śacī, fra Indra e Kutsa, dichiara di non averli distinti; l’auriga, che il dio ha reso calvo, porta il primo turbante.',
+        },
+      ],
     },
     {
       titolo: 'Il re che vietò i sacrifici',
@@ -221,6 +268,16 @@ export const RACCONTO = traduci({
         'Indra strappò le corregge e corse verso Luśa. «Indra, ecco il soma spremuto!» cantò Kutsa alle sue spalle, e il dio si voltò. Luśa ricominciò, più forte. Indra si fermò a metà strada fra i due. È la posizione nella quale bisogna immaginarlo durante ogni battaglia, poiché ogni volta lo invocano due eserciti, da una parte e dall’altra, e in entrambi qualcuno ha spremuto il soma.',
         '«Tirate a sorte» disse infine. «Presso uno di voi berrò con il mio corpo, presso l’altro con la mia grandezza». Tirarono a sorte. A Kutsa toccò il corpo, a Luśa la grandezza. Indra bevve così in due luoghi, e tanto l’uno quanto l’altro, assicura il testo, erano davvero lui. Era giusto che il corpo andasse a Kutsa, che ne possedeva già uno uguale.',
         'Gli inni stessi, del resto, non lo vogliono sempre amico. In tre passi Indra lo abbatte, insieme con Āyu e con Atithigva, e due volte lo consegna vinto a un re giovane, Tūrvayāṇa, mentre migliaia dei loro uomini finiscono a terra. Non si vede come questo si accordi con il carro, con il Vento, con la ruota. «Si stacca dagli amici di prima» scrive un poeta che lo aveva osservato a lungo «e procede con quelli che vengono dopo».',
+      ],
+      tavole: [
+        {
+          id: 'nascita-indra-15',
+          dopo: 3,
+          misura: [2560, 2048],
+          titolo: 'A metà strada',
+          testo:
+            'Indra, con le corregge spezzate ancora addosso, si ferma fra Kutsa e Luśa, che dai due recinti lo chiamano al soma.',
+        },
       ],
     },
     {
@@ -272,6 +329,16 @@ export const RACCONTO = traduci({
         'Nella strofa delle formiche vi sono anche un cieco, che afferrò un serpente e vide, e uno zoppo, spezzato in un punto che la parola non lascia identificare, che fece un passo fuori, e le sue giunture tornarono a combaciare. Non si sa se fossero tre uomini, o due, o uno soltanto e molto sfortunato. I poeti dicono il cieco e lo zoppo come si dice il sole e la luna. Altrove i medesimi soccorsi sono attribuiti agli Aśvin, i medici degli dèi, i quali ne avevano compiuti tanti da poterne cedere qualcuno.',
         'Perché Indra si occupasse di costoro, non è difficile immaginarlo. Il figlio della fanciulla era stato nascosto come una vergogna, e si era alzato da solo. L’inno delle formiche, nel quarto libro del Ṛgveda, viene subito dopo quello della nascita, e il poeta è lo stesso. Vāmadeva non fa notare la coincidenza. Ha appena finito di cantare i fiumi liberati, e senza cambiare tono passa a una buca, a un ragazzo, a qualche insetto.',
       ],
+      tavole: [
+        {
+          id: 'nascita-indra-16',
+          dopo: 2,
+          misura: [2560, 2240],
+          titolo: 'Il fiume trattenuto',
+          testo:
+            'Indra tiene ferma la corrente, alta come un muro, e Turvīti e Vayya passano il fiume in piena sul letto asciutto.',
+        },
+      ],
     },
     {
       titolo: 'Il sonno di Cumuri e Dhuni',
@@ -281,6 +348,16 @@ export const RACCONTO = traduci({
         'Sui due Dasyu racconta qualcosa di più la Bṛhaddevatā, un antico repertorio delle occasioni per le quali gli inni furono composti. Il veggente Gṛtsamada aveva accumulato tanto ardore ascetico che il suo corpo era divenuto grande come quello di Indra, e lo si vedeva nel medesimo istante in cielo, nell’aria e sulla terra. Cumuri e Dhuni lo scorsero, lo credettero il dio, e si gettarono su di lui con le armi alzate.',
         'Gṛtsamada comprese l’equivoco, e fece ciò che un poeta può fare. Recitò. «Colui che appena nato, primo fra tutti, con la volontà protesse gli dèi, e davanti al quale tremarono i due mondi: quello, uomini, è Indra». Ogni strofa finiva allo stesso modo. Colui che fermò la terra vacillante, colui che trovò Śambara al quarantesimo autunno, colui senza il quale nessuno vince: quello è Indra. Gli servirono quattordici strofe per dire che non era lui.',
         'L’inno è fra i più celebri della raccolta, e lo si legge, con ragione, come una professione di fede. Secondo la Bṛhaddevatā fu anche un documento d’identità. I due aggressori ascoltarono, ed ebbero paura; Indra, che aspettava l’occasione, li colpì. Poi offrì un dono al poeta, e quello chiese la sicurezza del corpo e la parola che arriva al cuore. Il dio lo prese per la mano destra, il veggente gli toccò la sua, e così, insieme, salirono alla casa di Indra. Per la seconda volta due uguali erano in cammino, e chi li avesse incontrati avrebbe potuto sbagliarsi.',
+      ],
+      tavole: [
+        {
+          id: 'nascita-indra-17',
+          dopo: 2,
+          misura: [2560, 2280],
+          titolo: 'Il sonno versato',
+          testo:
+            'Cumuri e Dhuni dormono con i loro uomini; le armi bruciano nel fuoco del sacrificio, accanto a Dabhīti e al suo bastone.',
+        },
       ],
     },
     {
