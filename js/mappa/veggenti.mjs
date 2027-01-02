@@ -33,6 +33,7 @@ export const MITI = traduci([
     testo:
       'Ilvala aveva chiesto un figlio a un brahmano e non l’aveva avuto. Da allora trasformava il fratello Vātāpi in un montone, lo cucinava, lo serviva agli ospiti, e poi lo chiamava per nome: Vātāpi usciva ridendo dal fianco del commensale. Agastya, in cerca di denaro per la moglie, sedette a quella tavola e mangiò tutto da solo. Ilvala chiamò. Dal veggente uscì soltanto un po’ d’aria. Come potrebbe venire, disse Agastya, l’ho già digerito. Il demone, triste e impaurito, consegnò l’oro.',
     sigle: 'M 3.94–97',
+    esteso: 'lopamudra',
   },
   {
     titolo: 'Viśvāmitra e la vacca di Vasiṣṭha',
@@ -46,30 +47,35 @@ export const MITI = traduci([
     testo:
       'Ṛcīka preparò per la moglie e per la suocera due scodelle di riso: una avrebbe dato un figlio brahmano, l’altra un guerriero. La madre persuase la figlia a scambiarle, e con esse scambiarono gli alberi da abbracciare. Così un re ebbe Viśvāmitra, che portava in sé tutta la natura dei sacerdoti. La sposa del veggente ottenne che il danno saltasse una generazione, e fu suo nipote Rāma, brahmano, a vivere con la scure in mano. Due destini scomposti, spiega il poema, dipendono da una colazione.',
     sigle: 'M 13.4',
+    esteso: 'due-scodelle',
   },
   {
     titolo: 'Viśvāmitra e la carne di cane',
     testo:
       'Non pioveva da dodici anni. Viśvāmitra, affamato, entrò di notte nella capanna di un caṇḍāla, l’ultimo degli uomini, per rubargli una coscia di cane. Il padrone si svegliò, lo riconobbe e tentò di dissuaderlo: il cane è impuro, la coscia ancora di più, e rubare a chi è come me è una vergogna. Discutono a lungo, e l’intoccabile difende la legge contro il veggente. Prima di tutto si vive, risponde Viśvāmitra, poi si torna alla virtù. Prese la carne e ne offrì una parte agli dèi. Indra fece piovere.',
     sigle: 'M 12.139',
+    esteso: 'coscia-cane',
   },
   {
     titolo: 'Śunaḥśepa legato al palo',
     testo:
       'Legato a tre pali, Śunaḥśepa si domandava a quale dio rivolgersi per rivedere il padre e la madre. Pregò Varuṇa, che conosce la via degli uccelli e delle navi, e i lacci si allentarono. Gli inni si fermano qui. L’Aitareyabrāhmaṇa racconta il prima: un re aveva promesso al dio il proprio figlio, e il figlio comprò al suo posto un ragazzo, il secondo di tre, poiché il padre teneva al primo e la madre all’ultimo. Quel padre, per altre cento vacche, si offrì di vibrare il coltello. Śunaḥśepa si scelse un altro padre, Viśvāmitra.',
     sigle: 'ṚV 1.24, 5.2',
+    esteso: 'sunahsepa',
   },
   {
     titolo: 'Dīrghatamas affidato al fiume',
     testo:
       'Dīrghatamas nacque cieco: ancora nel grembo aveva protestato contro lo zio Bṛhaspati che gli toglieva il posto, e questi gli augurò una lunga tenebra. Da vecchio la moglie, stanca di mantenerlo, lo fece legare a un pezzo di legno dai figli e gettare nella Gaṅgā. Galleggiò fino al regno di Bali, un re senza eredi, che lo pescò e gli chiese di generargliene. La regina mandò al proprio posto una nutrice, e poi vi andò lei. Nel Ṛgveda un verso ricorda il legno e l’acqua, e un inno sterminato porta la sua firma.',
     sigle: 'M 1.98; ṚV 1.158',
+    esteso: 'dirghatamas',
   },
   {
     titolo: 'Trita nel pozzo',
     testo:
       'Tre fratelli viaggiavano con le vacche avute in dono, e due di loro pensarono di tenersele. Trita, che camminava avanti, indietreggiò davanti a un lupo e cadde in un pozzo asciutto. Lo lasciarono là. In fondo al pozzo egli immaginò un sacrificio: una liana era il soma, i ciottoli lo zucchero, un filo d’acqua il burro. Recitò a voce alta. Gli dèi lo udirono e vennero a prendere la loro parte, e la Sarasvatī salì nel pozzo e lo riportò in superficie. Ai fratelli toccò di diventare lupi. L’inno conserva le domande di Trita, rimaste senza risposta: la luna corre, e chi si ricorda di me?',
     sigle: 'M 9.35; ṚV 1.105',
+    esteso: 'trita',
   },
   {
     titolo: 'Ṛśyaśṛṅga, l’asceta che ignorava le donne',
@@ -84,6 +90,7 @@ export const MITI = traduci([
     testo:
       'Per ottenere la donna che amava, Aṣṭāvakra dovette viaggiare oltre l’Himālaya e la casa di Kubera, fino a una foresta azzurra dove viveva una vecchia vestita di bianco. Di notte ella tremava di freddo e andò nel suo letto. Egli rimase come un pezzo di legno. La seconda notte la vecchia era divenuta giovane, e gli disse che le donne, nel desiderio, sono libere come il vento. Egli resistette ancora, a fatica. Allora ella si presentò: era il Nord in persona, mandato a insegnargli la natura femminile. Tornò a casa e sposò Suprabhā.',
     sigle: 'M 13.19–22',
+    esteso: 'signora-nord',
   },
   {esteso: 'bharadvaja'},
   {
@@ -98,30 +105,35 @@ export const MITI = traduci([
     testo:
       'I demoni avevano un maestro, Kāvya Uśanas, che resuscitava i loro caduti; gli dèi gli mandarono come scolaro il giovane Kaca. La figlia del maestro, Devayānī, se ne innamorò. I demoni lo uccisero e lo diedero ai lupi, poi lo macinarono e lo sciolsero nel mare, infine lo bruciarono e versarono le ceneri nel vino del maestro. Dal ventre di lui Kaca rispose al richiamo. Per farlo uscire occorreva insegnargli la formula, e morire. Così fu: il discepolo aprì il fianco del maestro, poi lo richiamò in vita. Uśanas maledisse il vino, e Devayānī, respinta, il discepolo.',
     sigle: 'M 1.71–72; HM 74',
+    esteso: 'kaca',
   },
   {
     titolo: 'La madre di Kāvya decapitata da Viṣṇu e la maledizione di Bhṛgu',
     testo:
       'Mentre il figlio era lontano a chiedere armi a Śiva, i demoni si rifugiarono presso la madre di Kāvya, che immobilizzò Indra e fece cadere gli dèi nel sonno. Viṣṇu fece entrare Indra nel proprio corpo; ella minacciò di bruciarli entrambi. Viṣṇu esitò, era una donna. Poi le tagliò la testa. Il marito, Bhṛgu, lo maledisse a nascere sette volte fra gli uomini, e riattaccò il capo alla moglie con acqua fresca e una parola di verità. Le discese di Viṣṇu, che altrove sono una grazia, qui sono una pena da scontare.',
     sigle: 'HM 75',
+    esteso: 'doppio-maestro',
   },
   {
     titolo: 'Bṛhaspati inganna i demoni',
     testo:
       'Kāvya beveva fumo a testa in giù da mille anni, per piacere a Śiva, quando Indra gli mandò la figlia a servirlo. Ottenuta la scienza, egli volle vivere con lei altri dieci anni, invisibile a tutti. Bṛhaspati, sacerdote degli dèi, approfittò dell’assenza, prese il suo aspetto e si mise a istruire i demoni. Quando il vero Kāvya tornò, i due si accusarono a vicenda. I demoni guardarono l’uno e l’altro, e scelsero quello che da dieci anni insegnava. Era il falso. Kāvya li maledisse, l’altro riprese il proprio volto e scomparve, e la guerra fu perduta.',
     sigle: 'HM 75',
+    esteso: 'doppio-maestro',
   },
   {
     titolo: 'Jaratkāru e gli antenati sospesi',
     testo:
       'In una grotta l’asceta Jaratkāru vide alcuni vecchi appesi a testa in giù, sopra un abisso, a un ciuffo d’erba che un topo rosicchiava. Il topo, gli spiegarono, è il Tempo, e l’ultimo filo è il nostro unico discendente, che rifiuta di sposarsi. Era lui. Promise di prendere moglie, purché avesse il suo stesso nome e non gli costasse nulla. Il re dei serpenti teneva pronta la sorella, Jaratkāru. Ella un giorno lo svegliò, perché non mancasse il rito della sera, ed egli la lasciò per questo. Era già incinta di Āstīka, che avrebbe salvato i serpenti.',
     sigle: 'M 1.13, 1.41–44',
+    esteso: 'jaratkaru',
   },
   {
     titolo: 'I Vālakhilya e il secondo Indra',
     testo:
       'I Vālakhilya sono veggenti grandi come un pollice. Portavano tutti insieme un fuscello al sacrificio di Kaśyapa quando caddero nell’acqua che riempiva l’orma di una vacca. Indra, che passava con una montagna di legna, rise e li scavalcò. Offesi, cominciarono un rito per creare un altro Indra. Kaśyapa propose un accordo: il nuovo Indra sarebbe stato signore degli uccelli. Nacque Garuḍa, che un giorno trovò quei minuscoli asceti appesi a un ramo, con la testa in giù, e volò a lungo tenendo il ramo nel becco, perché nessuno si facesse male.',
     sigle: 'M 1.26–27; KA I',
+    esteso: 'valakhilya',
   },
   {
     titolo: 'Māṇḍavya sul palo',
@@ -163,60 +175,70 @@ export const MITI = traduci([
     testo:
       'Il re Janaka sosteneva di essere libero pur portando la corona. La monaca Sulabhā volle verificarlo, prese un aspetto bellissimo, e davanti alla corte entrò con la mente nella sua mente. Il re, dall’interno, la rimproverò: chi sei, di chi sei moglie, come osi mescolare le caste e gli stati della vita? Ella rispose con un trattato sul modo di parlare, poi gli fece notare che, se fosse stato libero, non avrebbe chiesto di chi fosse un corpo. Io abito in te questa notte come un mendicante in una casa vuota, disse, e domani partirò. Janaka non trovò risposta.',
     sigle: 'M 12.308',
+    esteso: 'sulabha',
   },
   {
     titolo: 'Jaigīṣavya e Asita Devala',
     testo:
       'Un mendicante silenzioso viveva presso Asita Devala, che lo serviva da anni senza averne una parola. Un giorno Devala volò all’oceano ad attingere acqua, e lo trovò già là; tornò all’eremo, e lo vide seduto. Incuriosito salì di cielo in cielo, e in ciascuno Jaigīṣavya lo precedeva, finché scomparve nel mondo di Brahmā. Al ritorno era al suo posto, simile a un pezzo di legno. Devala volle diventare suo discepolo e lasciare la casa. Piansero le piante, gli antenati, i frutti: chi ci nutrirà? Esitò, poi scelse la liberazione.',
     sigle: 'M 9.49, 12.222',
+    esteso: 'jaigisavya',
   },
   {
     titolo: 'Sārasvata e i Veda dimenticati',
     testo:
       'Il seme dell’asceta Dadhīca cadde nella Sarasvatī, e il fiume partorì un figlio e lo portò al padre. Venne poi una siccità di dodici anni, e i veggenti si dispersero in cerca di cibo. Sārasvata voleva seguirli. Resta, gli disse la madre, ti darò sempre dei pesci. Egli rimase, mangiò, e continuò a recitare. Quando la pioggia tornò, nessuno ricordava più i Veda. Sessantamila vecchi andarono a impararli da quel ragazzo, che pretese di essere trattato da maestro. L’autorità, disse, non viene dagli anni né dai capelli bianchi.',
     sigle: 'M 9.50',
+    esteso: 'sarasvata',
   },
   {
     titolo: 'L’asceta che si sposò per una notte',
     testo:
       'Una donna nata dalla mente di un veggente era invecchiata nell’ascesi, senza volere marito. Quando non riuscì più a fare un passo decise di lasciare il corpo. Nārada la fermò: per una vergine non esistono mondi. Ella offrì metà dei propri meriti a chi l’avesse sposata, e Śṛṅgavat accettò, a patto di vivere con lei una sola notte. Quella notte ella fu giovane, adorna, splendente. Al mattino lo salutò e partì per il cielo. Chi passerà qui una notte, disse, avrà il merito di anni. Il marito, incapace di dimenticarla, la seguì poco dopo.',
     sigle: 'M 9.51',
+    esteso: 'sposa-notte',
   },
   {
     titolo: 'Arundhatī e i dodici anni di carestia',
     testo:
       'I Sette Veggenti erano partiti per l’Himālaya in cerca di radici, e una carestia li trattenne lassù dodici anni. Arundhatī era sola. Un brahmano le chiese l’elemosina; ella non aveva che semi di giuggiolo, ed egli le disse di cuocerli. Mise la pentola sul fuoco e ascoltò, mentre cuoceva, le storie che l’ospite raccontava. Il racconto durò dodici anni, e le parvero un giorno. Quando i veggenti tornarono, l’ospite si rivelò per Śiva, e disse loro che la sua ascesi superava la loro: aveva digiunato, cucinato e ascoltato.',
     sigle: 'M 9.47',
+    esteso: 'arundhati',
   },
   {
     titolo: 'Il furto dei fiori di loto',
     testo:
       'Durante una carestia i Sette Veggenti raccolsero steli di loto in uno stagno custodito da una strega, che chiedeva a ciascuno il significato del proprio nome. Glieli dissero tanto oscuri che non poté usarli. Posati i fasci sulla riva, andarono a bagnarsi, e tornando non li trovarono più. Ognuno giurò la propria innocenza augurando al ladro ogni vergogna: che mangi da solo, che vada a caccia con i cani, che viva dei parenti della moglie. Il loro compagno di viaggio, Amico-dei-cani, gli augurò ogni bene. Il ladro era lui, ed era Indra, che li metteva alla prova.',
     sigle: 'M 13.94–96',
+    esteso: 'steli-loto',
   },
   {
     titolo: 'Cyavana nella rete dei pescatori',
     testo:
       'Cyavana visse dodici anni sott’acqua, alla confluenza di due fiumi, e i pesci gli si affezionarono e lo annusavano senza timore. Un giorno i pescatori tirarono la rete e con i pesci trovarono un vecchio dalla barba verde, coperto di conchiglie. I pesci boccheggiavano. Il veggente disse che sarebbe morto con loro, o venduto con loro. Il re Nahuṣa offrì per lui mille monete, poi centomila, poi il regno. Non basta, ripeteva Cyavana. Un asceta trovò il prezzo giusto: una vacca. I pescatori e i pesci andarono in cielo insieme.',
     sigle: 'M 13.50–51',
+    esteso: 'cyavana-rete',
   },
   {
     titolo: 'Cyavana mette alla prova Kuśika',
     testo:
       'Cyavana sapeva che dalla famiglia del re Kuśika sarebbe venuto un miscuglio nella propria, e decise di distruggerla. Chiese ospitalità e dormì ventuno giorni su un fianco, mentre il re e la regina gli massaggiavano i piedi digiuni. Si svegliò, uscì senza una parola, tornò, bruciò il cibo e il letto. Li aggiogò a un carro da guerra e li spinse per la città, pungendoli fino al sangue. Non si adirarono. Allora mostrò loro un palazzo d’oro in un bosco, e lo fece svanire. Vinto dalla loro pazienza, promise al re un nipote brahmano, Viśvāmitra.',
     sigle: 'M 13.52–56',
+    esteso: 'kusika',
   },
   {
     titolo: 'Vipula protegge Ruci da Indra',
     testo:
       'Devaśarman doveva assentarsi, e affidò la moglie Ruci al discepolo Vipula: Indra la desidera, e sa prendere qualsiasi aspetto. Vipula pensò che nessuna porta sarebbe bastata, ed entrò con lo yoga nel corpo di lei, come in una casa provvisoria. Indra arrivò bellissimo. Ruci volle alzarsi per salutarlo, e non poté; volle dirgli chi sei, e dalla bocca le uscirono parole da maestro. Il dio fuggì, svergognato. In seguito Vipula udì alcuni sconosciuti nominarlo fra i colpevoli. Aveva taciuto al maestro come avesse protetto sua moglie, e i giocatori di dadi che lo sapevano erano le sei stagioni.',
     sigle: 'M 13.40–43',
+    esteso: 'vipula',
   },
   {
     titolo: 'Mataṅga e l’asina',
     testo:
       'Mataṅga, figlio di un brahmano, guidava un carro e pungeva sul naso un asinello che non obbediva. La madre dell’asino consolò il piccolo: non te la prendere, è un caṇḍāla che guida, un brahmano sarebbe più mite. Mataṅga scese e la costrinse a spiegarsi. Tua madre, disse l’asina, ti ha avuto da un barbiere. Egli lasciò la casa e per secoli si torturò, chiedendo a Indra di diventare brahmano. Il dio gli enumerava le nascite necessarie, sempre più numerose. Alla fine gli concesse di essere un signore dei metri, onorato dalle donne, libero di volare.',
     sigle: 'M 13.28–30',
+    esteso: 'matanga',
   },
   {
     titolo: 'Vītahavya diviene brahmano',
@@ -229,6 +251,7 @@ export const MITI = traduci([
     testo:
       'Il maestro Dhaumya mandò Āruṇi a chiudere una falla in un argine, e il ragazzo, non riuscendovi, si distese lui stesso nell’apertura. A Upamanyu, che pascolava le vacche, proibì via via le elemosine, il latte, la schiuma sul muso dei vitelli: il ragazzo mangiò foglie, divenne cieco e cadde in un pozzo, dove lodò gli Aśvin. Gli offrirono un dolce che lo avrebbe guarito, ed egli rifiutò di mangiarlo senza licenza. Veda, il terzo, tirava i carichi come un bue. A tutti e tre il maestro concesse di sapere ogni cosa, e furono sapienti senza avere studiato.',
     sigle: 'M 1.3',
+    esteso: 'dhaumya',
   },
   {
     titolo: 'Uttaṅka, gli orecchini e i serpenti',
@@ -248,12 +271,14 @@ export const MITI = traduci([
     testo:
       'Il re Marutta voleva Bṛhaspati come sacerdote, e questi, divenuto sacerdote degli dèi, disdegnava i mortali. Aveva però un fratello che detestava, Saṃvarta, il quale andava nudo per Benares e fingeva di essere pazzo. Per riconoscerlo bisognava deporre un cadavere alla porta della città: chi si fosse voltato era lui. Marutta lo seguì, sopportando sputi e fango. Saṃvarta accettò, e gli indicò l’oro di Śiva sulla montagna. Bṛhaspati dimagrì d’invidia. Indra mandò minacce, poi la folgore; l’altro lo fermò, e lo costrinse a servire il soma con le proprie mani.',
     sigle: 'M 14.4–10',
+    esteso: 'marutta',
   },
   {
     titolo: 'Nārada e il volto di scimmia',
     testo:
       'Nārada e suo nipote Parvata viaggiavano sulla terra con il patto di dirsi ogni desiderio. Ospiti di un re, Nārada si innamorò della figlia e lo tacque, per vergogna. Il nipote se ne accorse, e gli augurò che la sposa lo vedesse con il volto di una scimmia. Lo zio lo maledisse a sua volta. La ragazza sposò Nārada, lo vide scimmia, e lo amò ugualmente, senza guardare altri. Quando i due si riconciliarono e le maledizioni caddero, ella fuggì davanti a quello splendido sconosciuto, e fu necessario convincerla che era suo marito.',
     sigle: 'M 12.30; Ś VI',
+    esteso: 'narada-scimmia',
   },
   {
     titolo: 'Mudgala rifiuta il cielo',
@@ -332,6 +357,7 @@ export const MITI = traduci([
     testo:
       'Śrucāvatī, figlia di Bharadvāja, voleva Indra per marito e praticava per lui un’ascesi severa. Il dio venne travestito da Vasiṣṭha e le lasciò cinque giuggiole da cuocere. Ella le mise sul fuoco; il giorno passava, le giuggiole rimanevano dure, la legna finì. Spinse allora i piedi sotto la pentola, e li spingeva più avanti man mano che bruciavano, senza cambiare volto, attenta soltanto alla cottura. Indra si mostrò contento. Le promise che lasciato quel corpo sarebbe vissuta con lui, e le raccontò di un’altra pentola di giuggiole, quella di Arundhatī.',
     sigle: 'M 9.47',
+    esteso: 'piedi-fuoco',
   },
   {
     titolo: 'Śaṅkha, Likhita e le mani recise',

@@ -4,12 +4,12 @@
 
 Comparative mythology and philosophy, in Italian and in English. The myths are told anew from the sources, each with its versions and with the passages it comes from. The philosophies that debated them are set out beside the tales.
 
-| Tradition                                                                                 | Contents                                                                                                                  |
-| ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
-| [Comparisons](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/en/#confronti)  | Nine essays that set a Sanskrit or Pāli passage beside a problem of the modern sciences                                   |
-| [India](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/en/#india)            | Map of 979 myths and stories, two hundred and thirty-three extended tales, thirteen essays on philosophy, philology, yoga |
-| [Greece and Rome](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/en/#grecia) | Seven tales, from Hesiod to the myths of Plato                                                                            |
-| Ancient Near East, China, Japan, the North                                                | In preparation                                                                                                            |
+| Tradition                                                                                 | Contents                                                                                                               |
+| ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| [Comparisons](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/en/#confronti)  | Nine essays that set a Sanskrit or Pāli passage beside a problem of the modern sciences                                |
+| [India](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/en/#india)            | Map of 979 myths and stories, two hundred and fifty-six extended tales, thirteen essays on philosophy, philology, yoga |
+| [Greece and Rome](https://marzione00.github.io/Ars_Fabulandi_et_Philosophandi/en/#grecia) | Seven tales, from Hesiod to the myths of Plato                                                                         |
+| Ancient Near East, China, Japan, the North                                                | In preparation                                                                                                         |
 
 The section on yoga includes a lexicon of 222 entries, the chronology of 213 āsana names in the classified sources and 30 cases of theoretical biomechanics, compared with published research. It retains only aggregate values and discusses estimates, measurements and limitations separately. The site offers no practice instructions or individual assessments.
 

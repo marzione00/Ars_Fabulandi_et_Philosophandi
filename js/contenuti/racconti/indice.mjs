@@ -2211,7 +2211,7 @@ const VOCI = traduci([
     titolo: 'Il primo pasto dei morti',
     sommario:
       'Un padre inventa per il figlio il rito dei defunti, e teme di avere commesso una colpa; i morti, poi, soffrono di indigestione.',
-    vedi: ['capro', 'khandava', 'jantu'],
+    vedi: ['capro', 'khandava', 'jantu', 'jaratkaru'],
   },
   {
     id: 'orzo-varuna',
@@ -2552,7 +2552,7 @@ const VOCI = traduci([
     titolo: 'Arjuna ha dimenticato',
     sommario:
       'Finita la guerra, Arjuna chiede a Kṛṣṇa di ripetergli le parole del campo di battaglia; il dio risponde che non ne è capace.',
-    vedi: ['canto-kama', 'sogno-arjuna', 'naciketas'],
+    vedi: ['canto-kama', 'sogno-arjuna', 'naciketas', 'jaratkaru'],
   },
   {
     id: 'pozzo',
@@ -2575,6 +2575,259 @@ const VOCI = traduci([
     sommario:
       'Nel Kerala un lavandaio intoccabile deve essere, fra il tramonto e l’alba, tutti gli dèi del regno, uno dopo l’altro.',
     vedi: ['matsyendra', 'macellaio', 'danza-siva', 'automi'],
+  },
+  {
+    id: 'due-scodelle',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: ['visvamitra'],
+    altri: ['Ṛcīka', 'Satyavatī', 'Gādhi', 'Varuṇa', 'Jamadagni', 'Paraśurāma'],
+    titolo: 'Due scodelle di riso',
+    sommario:
+      'Una figlia scambia la propria scodella con quella della madre, e due caste si ritrovano ciascuna nella famiglia dell’altra.',
+    vedi: ['visvamitra', 'parasurama', 'kusika', 'galava'],
+  },
+  {
+    id: 'coscia-cane',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: ['visvamitra'],
+    altri: ['Mataṅga'],
+    titolo: 'La coscia del cane',
+    sommario:
+      'Durante una carestia un grande veggente entra di notte in casa di un intoccabile per rubargli la carne, e l’intoccabile si oppone.',
+    vedi: ['visvamitra', 'macellaio', 'steli-loto', 'sunahsepa'],
+  },
+  {
+    id: 'sunahsepa',
+    ciclo: 'veggenti',
+    raccolte: ['ved'],
+    presenti: ['visvamitra', 'indra', 'aurora'],
+    altri: ['Śunaḥśepa', 'Hariścandra', 'Rohita', 'Ajīgarta', 'Varuṇa'],
+    titolo: 'Trecento vacche',
+    sommario:
+      'Un re ha promesso il proprio figlio a un dio; un padre affamato vende il suo, poi si offre di legarlo, e infine di ucciderlo.',
+    vedi: ['jantu', 'orzo-varuna', 'uomo-palo', 'coscia-cane'],
+  },
+  {
+    id: 'dirghatamas',
+    ciclo: 'veggenti',
+    raccolte: ['mbh', 'ved'],
+    presenti: ['brhaspati'],
+    altri: ['Dīrghatamas', 'Utathya', 'Mamatā', 'Bali', 'Sudeṣṇā', 'Kakṣīvat', 'Aṅga'],
+    titolo: 'La lunga tenebra',
+    sommario:
+      'Un bambino parla dal ventre della madre e viene condannato alla cecità; da vecchio i figli lo affidano a un fiume.',
+    vedi: ['due-uccelli', 'trita', 'mandhatr', 'satyavati'],
+  },
+  {
+    id: 'trita',
+    ciclo: 'veggenti',
+    raccolte: ['mbh', 'ved'],
+    presenti: ['brhaspati'],
+    altri: ['Trita', 'Ekata', 'Dvita', 'Sarasvatī'],
+    titolo: 'Un sacrificio in fondo al pozzo',
+    sommario:
+      'Abbandonato dai fratelli in una buca asciutta, un veggente celebra il rito con ciò che trova, cioè con la mente.',
+    vedi: ['pozzo', 'agni-acque', 'uttanka', 'sarasvata'],
+  },
+  {
+    id: 'signora-nord',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: [],
+    altri: ['Aṣṭāvakra', 'Vadanya', 'Suprabhā', 'Kubera'],
+    titolo: 'La signora del Nord',
+    sommario:
+      'Per avere in moglie una ragazza un giovane asceta deve andare verso nord finché non incontri una vecchia, e guardarla.',
+    vedi: ['astavakra', 'sposa-notte', 'rsyasrnga', 'lopamudra'],
+  },
+  {
+    id: 'kaca',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: ['brhaspati'],
+    altri: ['Kaca', 'Devayānī', 'Kāvya Uśanas'],
+    titolo: 'Ucciso tre volte',
+    sommario:
+      'Un giovane si fa discepolo del maestro dei nemici per rubargli una formula; la figlia del maestro lo ama, e lo fa risorgere.',
+    vedi: ['yayati', 'usanas', 'doppio-maestro', 'ruru'],
+  },
+  {
+    id: 'doppio-maestro',
+    ciclo: 'veggenti',
+    raccolte: ['pur'],
+    presenti: ['siva', 'visnu', 'indra', 'brhaspati'],
+    altri: ['Kāvya Uśanas', 'Bhṛgu', 'Jayantī', 'Prahlāda'],
+    titolo: 'Due maestri identici',
+    sommario:
+      'Mentre il maestro dei demoni è lontano il suo rivale ne prende il volto e insegna al suo posto; al ritorno nessuno lo riconosce.',
+    vedi: ['kaca', 'usanas', 'tre-citta', 'uomo-leone'],
+  },
+  {
+    id: 'jaratkaru',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: [],
+    altri: ['Jaratkāru', 'Vāsuki', 'Āstīka'],
+    titolo: 'Una sposa con il suo stesso nome',
+    sommario:
+      'Un asceta che non vuole mogli ne cerca una a condizioni impossibili, e il re dei serpenti le ha previste tutte.',
+    vedi: ['sarpasattra', 'lopamudra', 'ananta', 'nimi'],
+  },
+  {
+    id: 'valakhilya',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: ['indra', 'kasyapa', 'garuda'],
+    altri: ['Vālakhilya', 'Vinatā'],
+    titolo: 'I veggenti grandi come un pollice',
+    sommario:
+      'Indra ride di alcuni asceti minuscoli che annegano nell’impronta di una vacca, ed essi cominciano a fabbricare un altro Indra.',
+    vedi: ['garuda', 'legge-eremiti', 'nascita-indra', 'trita'],
+  },
+  {
+    id: 'sulabha',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: [],
+    altri: ['Sulabhā', 'Janaka', 'Pañcaśikha'],
+    titolo: 'La mendicante che abitò in un re',
+    sommario:
+      'Un sovrano si vanta di essere libero pur sedendo sul trono; una monaca errante entra nella sua mente per verificarlo.',
+    vedi: ['janaka-regno', 'pancasikha', 'vipula', 'maitreyi'],
+  },
+  {
+    id: 'jaigisavya',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: [],
+    altri: ['Jaigīṣavya', 'Asita Devala'],
+    titolo: 'Il mendicante che non parlava',
+    sommario:
+      'Un asceta generoso ospita per anni un uomo che tace; un giorno vola fino all’oceano, e lo trova già lì, che si bagna.',
+    vedi: ['sulabha', 'jajali', 'suka', 'pitone'],
+  },
+  {
+    id: 'sarasvata',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: ['indra'],
+    altri: ['Sārasvata', 'Sarasvatī', 'Dadhīca'],
+    titolo: 'Il fanciullo che ricordava i Veda',
+    sommario:
+      'Dopo dodici anni di siccità i veggenti hanno dimenticato i testi; li possiede soltanto un ragazzo, che un fiume ha nutrito di pesci.',
+    vedi: ['folgore', 'trita', 'yavakri', 'bharadvaja'],
+  },
+  {
+    id: 'sposa-notte',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: ['narada'],
+    altri: ['Kuṇi', 'Śṛṅgavat'],
+    titolo: 'Sposa per una notte',
+    sommario:
+      'Una donna che non ha mai trovato un uomo alla sua altezza invecchia nell’ascesi; sul punto di morire scopre che le occorre un marito.',
+    vedi: ['signora-nord', 'savitri', 'lopamudra', 'sukanya'],
+  },
+  {
+    id: 'piedi-fuoco',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: ['indra', 'vasistha', 'arundhati'],
+    altri: ['Śrucāvatī', 'Bharadvāja'],
+    titolo: 'Cinque giuggiole',
+    sommario:
+      'Una ragazza che vuole Indra per marito deve cuocere una manciata di frutti, e quando la legna finisce usa sé stessa.',
+    vedi: ['arundhati', 'sibi', 'savitri', 'apala'],
+  },
+  {
+    id: 'steli-loto',
+    ciclo: 'veggenti',
+    raccolte: ['mbh', 'bud'],
+    presenti: ['indra', 'vasistha', 'visvamitra', 'kasyapa', 'arundhati'],
+    altri: ['Atri', 'Vṛṣādarbhi', 'Yātudhānī', 'Śunaḥsakha'],
+    titolo: 'Il furto degli steli di loto',
+    sommario:
+      'I Sette Veggenti, affamati, raccolgono un fascio di steli e se lo vedono sparire; ciascuno giura di non essere il ladro.',
+    vedi: ['coscia-cane', 'sibi', 'arundhati', 'piedi-fuoco'],
+  },
+  {
+    id: 'cyavana-rete',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: [],
+    altri: ['Cyavana', 'Nahuṣa'],
+    titolo: 'Il prezzo di un asceta',
+    sommario:
+      'I pescatori tirano la rete, e fra i pesci trovano un veggente coperto di alghe, che vuole essere venduto insieme agli altri.',
+    vedi: ['sukanya', 'kapila-vacca', 'kusika', 'vacche-sacre'],
+  },
+  {
+    id: 'kusika',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: [],
+    altri: ['Cyavana', 'Kuśika'],
+    titolo: 'Ventuno giorni di sonno',
+    sommario:
+      'Un veggente si stabilisce in casa di un re per distruggerlo; gli serve un pretesto, e il re e la regina non glielo danno.',
+    vedi: ['due-scodelle', 'cyavana-rete', 'visvamitra', 'parasurama'],
+  },
+  {
+    id: 'vipula',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: ['indra'],
+    altri: ['Vipula', 'Ruci', 'Devaśarman'],
+    titolo: 'Il discepolo negli occhi di Ruci',
+    sommario:
+      'Un maestro parte e affida la moglie all’allievo; Indra può assumere qualsiasi forma, e c’è un solo luogo dove non entrerebbe.',
+    vedi: ['ahalya', 'sulabha', 'uttanka', 'dhaumya'],
+  },
+  {
+    id: 'matanga',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: ['indra'],
+    altri: ['Mataṅga'],
+    titolo: 'Ciò che disse l’asina',
+    sommario:
+      'Un giovane brahmano pungola un asino recalcitrante, e dalla madre dell’animale viene a sapere chi fu suo padre.',
+    vedi: ['macellaio', 'due-scodelle', 'ekalavya', 'coscia-cane'],
+  },
+  {
+    id: 'dhaumya',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: [],
+    altri: ['Dhaumya', 'Āruṇi', 'Upamanyu', 'Veda', 'Aśvin'],
+    titolo: 'La diga, il pozzo e il giogo',
+    sommario:
+      'Tre allievi sono messi alla prova da un maestro che ordina, proibisce e tace; il terzo ne trae una conseguenza inattesa.',
+    vedi: ['uttanka', 'kaca', 'vipula', 'yavakri'],
+  },
+  {
+    id: 'marutta',
+    ciclo: 'veggenti',
+    raccolte: ['mbh'],
+    presenti: ['indra', 'brhaspati', 'agni', 'narada'],
+    altri: ['Marutta', 'Saṃvarta'],
+    titolo: 'Il fratello folle di Bṛhaspati',
+    sommario:
+      'Un re abbandonato dal proprio sacerdote ne cerca un altro alle porte di Benares, dove occorre deporre un cadavere per riconoscerlo.',
+    vedi: ['doppio-maestro', 'vrtra', 'mangusta', 'kartavirya'],
+  },
+  {
+    id: 'narada-scimmia',
+    ciclo: 'veggenti',
+    raccolte: ['mbh', 'pur'],
+    presenti: ['narada', 'visnu'],
+    altri: ['Parvata', 'Sṛñjaya', 'Sukumārī'],
+    titolo: 'Lo sposo con il volto di scimmia',
+    sommario:
+      'Due veggenti hanno giurato di dirsi ogni pensiero; uno si innamora, tace per pudore, e ne riceve un aspetto che la sposa non rimprovera.',
+    vedi: ['galava', 'radha', 'ratto-sita', 'signora-nord'],
   },
 ]);
 

@@ -158,4 +158,461 @@ export const RACCONTI = traduci({
     ],
     luoghi: [passo('Bṛhadāraṇyakopaniṣad, II, 4 e IV, 5; Ka, VIII', 'ka')],
   },
+
+  'due-scodelle': {
+    racconto: [
+      'Il veggente Ṛcīka, della stirpe di Bhṛgu, chiese in sposa Satyavatī, figlia del re Gādhi. Il re lo trovò troppo povero, e rifiutò. Quando l’altro era già sulla soglia ci ripensò. Portami mille cavalli veloci come il vento, disse, bianchi come la luna, ciascuno con un orecchio nero. Ṛcīka andò da Varuṇa, il signore delle acque. Basterà che tu pensi a loro, promise il dio. Il veggente li pensò, sulla riva della Gaṅgā, e dal fiume ne uscirono mille. Gādhi si stupì, ebbe paura, e diede la figlia.',
+      'Ṛcīka fu contento di lei, e le offrì un dono. La giovane ne parlò alla madre, che di figli maschi non ne aveva. Chiedi qualcosa anche per me, disse la madre. Il veggente preparò due scodelle di riso, e su ciascuna recitò formule diverse. Questa è per te, questa per tua madre. Dopo il bagno tu abbraccerai un fico selvatico, ella un aśvattha; poi mangerete, e ognuna avrà il figlio che desidera.',
+      'La madre le annusò il capo, come si fa con i bambini. Un marito, osservò, mette il meglio nella scodella della propria moglie. Dammi la tua, e prendi la mia; scambieremo anche gli alberi. Non ti piacerebbe avere un fratello eccellente? La figlia ubbidì. Quando Ṛcīka la vide, ormai gravida, il suo volto si rabbuiò. Nella tua scodella avevo posto tutta la sapienza dei brahmani, le disse, e nell’altra tutta la forza dei guerrieri. Tua madre partorirà un brahmano. Tu darai alla luce un guerriero terribile.',
+      'Satyavatī cadde come una pianta recisa. Quando tornò in sé si inchinò fino a terra. Che non sia mio figlio, lo pregò; se deve accadere, che sia mio nipote. Ṛcīka lo concesse. Ella ebbe Jamadagni, un asceta; la regina ebbe Viśvāmitra, che nacque da un re e divenne veggente. Il dono del marito, rinviato di una generazione, raggiunse il figlio di Jamadagni: Paraśurāma, il brahmano che ventuno volte tolse i guerrieri dal mondo. Tutto era scritto in due scodelle di riso, e nessuno aveva voluto il male di nessuno.',
+    ],
+    personaggi: [
+      ['Satyavatī', 'la figlia che cedette la scodella'],
+      ['Ṛcīka', 'il veggente che preparò il riso'],
+      ['Gādhi', 'il re che volle mille cavalli'],
+      ['Jamadagni', 'il figlio risparmiato'],
+      ['Paraśurāma', 'il nipote al quale toccò la sorte'],
+    ],
+    versioni: [
+      'Nel terzo libro (III, 115) a offrire il dono è Bhṛgu, il suocero, e lo scambio è un errore: le due donne confondono gli alberi. Nel tredicesimo la madre sa quello che fa.',
+      'Anche Rāma e i suoi fratelli nascono da una scodella. Nel Rāmāyaṇa (I, 15–16) il re Daśaratha ne riceve una dal fuoco del sacrificio, e la divide fra tre mogli in parti diseguali; dalla misura di ogni porzione dipende il figlio.',
+    ],
+    luoghi: [passo('Mahābhārata, XIII, 4; III, 115', 'debroy')],
+  },
+
+  'coscia-cane': {
+    racconto: [
+      'Non pioveva da dodici anni. Non vi era più rugiada al termine della notte, i fiumi si erano ridotti a un filo, i mercati erano chiusi, le città vuote. Gli uomini temevano gli uomini. I veggenti avevano lasciato i fuochi e vagavano in cerca di cibo. Viśvāmitra, che era stato re, giunse in un villaggio di caṇḍāla, gli ultimi fra gli uomini. Vide vasi rotti, mucchi di ossa di asino e di cinghiale, ghirlande tolte ai morti, pelli di serpente appese alle capanne. Chiese l’elemosina a ogni porta, e nessuno aveva nulla. Cadde a terra.',
+      'Da lì scorse, in una capanna, la carne di un cane ucciso da poco, che pendeva da una corda. In tempo di sventura si può rubare, ragionò: prima a chi è inferiore, poi a un pari, infine a un uomo eccellente. Attese che tutti dormissero, ed entrò. Il padrone aveva gli occhi cisposi e la voce rotta. Chi tocca la corda? gridò dal letto. Sono sveglio, e ti uccido. Sono Viśvāmitra, fu la risposta. L’uomo balzò in piedi e giunse le mani; piangeva. Che cosa cerchi, a quest’ora? Ho fame, disse il veggente. Porterò via la coscia del cane.',
+      'Mataṅga, il caṇḍāla, cominciò a fargli lezione. Il cane è il più basso fra gli animali, e la coscia la parte più bassa del cane. Un brahmano può mangiare cinque bestie con cinque unghie, e questa non è fra loro. Non distruggere la tua ascesi per un pezzo di carne. Chi vive può praticare la legge, rispose Viśvāmitra, chi è morto no; poi mi purificherò. Chiedi altrove. Non ho altrove. Saremo macchiati entrambi, io che do e tu che prendi. Le vacche bevono anche quando gracidano le rane, disse il veggente, irritato. Discussero a lungo, nel buio, e le ragioni migliori non erano sempre del brahmano.',
+      'Alla fine Mataṅga tacque. Viśvāmitra staccò la carne e la portò nella foresta, per dividerla con la moglie. In quel momento Indra fece piovere. L’erba tornò, gli uomini ripresero fiato, e il veggente, con il tempo, bruciò la colpa nell’ascesi. Bhīṣma conclude che un uomo saggio, nella sventura, deve salvare la propria vita con ogni mezzo, purché il suo animo non si avvilisca. Del caṇḍāla il testo non dice se, quella notte, abbia avuto altro da mangiare.',
+    ],
+    personaggi: [
+      ['Viśvāmitra', 'il veggente affamato'],
+      ['Mataṅga', 'il caṇḍāla che difende la legge'],
+    ],
+    versioni: [
+      'Le Leggi di Manu (X, 105–108) ne fecero un precedente. Chi si trova in pericolo di vita può mangiare presso chiunque senza macchiarsi; fra gli esempi sono Viśvāmitra, che prese la coscia del cane dalla mano di un caṇḍāla, e Ajīgarta, che per fame si accinse a uccidere il figlio.',
+      'Davide, in fuga e affamato, mangiò i pani consacrati che spettavano ai soli sacerdoti (1 Samuele, 21), e l’episodio fu ricordato nei Vangeli per mostrare che la legge ammette la fame. Il sacerdote che glieli diede pagò con la vita.',
+    ],
+    luoghi: [passo('Mahābhārata, XII, 139', 'debroy')],
+  },
+
+  sunahsepa: {
+    racconto: [
+      'Il re Hariścandra aveva cento mogli e nessun figlio. Concedimene uno, disse a Varuṇa, e te lo offrirò in sacrificio. Nacque Rohita. Dammelo, disse il dio. Una vittima è pura dopo dieci giorni, rispose il re. Dopo dieci giorni chiese che spuntassero i denti, poi che cadessero, poi che ricrescessero, poi che il ragazzo sapesse portare le armi. Le portò. Hariścandra gli spiegò ogni cosa. No, disse Rohita; prese l’arco, e se ne andò nella foresta. Varuṇa afferrò il re, e il ventre gli si gonfiò.',
+      'Ogni anno Rohita voleva tornare dal padre malato, e ogni anno Indra, in veste di brahmano, lo fermava sulla strada. Cammina, gli diceva: la fortuna di chi siede rimane seduta, e il sole non si stanca mai di andare. Al sesto anno incontrò Ajīgarta, un brahmano che moriva di fame con la moglie e tre ragazzi. Ti do cento vacche per uno di loro, propose Rohita, che prenda il mio posto. Il maggiore no, disse il padre, e lo tirò a sé. Il più piccolo no, disse la madre. Rimase Śunaḥśepa, quello di mezzo.',
+      'Varuṇa accettò lo scambio: un brahmano vale più di un guerriero. Tutto era pronto, e non si trovava chi volesse legare il ragazzo al palo. Datemi altre cento vacche, disse Ajīgarta, e lo lego io. Gli portarono intorno il fuoco, e non si trovava chi volesse ucciderlo. Altre cento, disse il padre, e cominciò ad affilare il coltello. Mi uccideranno come se non fossi un uomo, pensò Śunaḥśepa. Ricorrerò agli dèi. Recitò un inno a Prajāpati, che lo mandò da Agni, e Agni da un altro, e questi da un altro ancora.',
+      'L’ultima fu Uṣas, l’Aurora. A ogni strofa che le rivolgeva un nodo si allentava, e il ventre del re diminuiva. All’ultima strofa il laccio cadde, e Hariścandra fu guarito. Allora il ragazzo andò a sedere sulle ginocchia di Viśvāmitra, uno dei sacerdoti. Ridammi mio figlio, disse Ajīgarta. Ti hanno visto con il coltello in mano, gli rispose Śunaḥśepa; hai preferito a me trecento vacche. Viśvāmitra lo adottò come primogenito. Dei suoi cento figli cinquanta si opposero, e furono mandati a vivere ai confini del mondo. La storia si recita al re il giorno della consacrazione, e chi la racconta riceve mille vacche.',
+    ],
+    personaggi: [
+      ['Śunaḥśepa', 'il figlio di mezzo'],
+      ['Ajīgarta', 'il padre che lo vendette tre volte'],
+      ['Hariścandra', 'il re che rinviava'],
+      ['Rohita', 'il figlio promesso al dio'],
+      ['Viśvāmitra', 'il padre scelto'],
+    ],
+    versioni: [
+      'Negli inni del Ṛgveda (I, 24) Śunaḥśepa, legato a tre pali, prega Varuṇa di sciogliere il laccio in alto, quello in basso, quello di mezzo; del padre non si parla. Nel Rāmāyaṇa (I, 61–62) è Viśvāmitra a insegnargli le strofe che lo salvano.',
+      'Nelle strofe che Indra recita a Rohita ritorna una parola, caraiva, cammina, che in età moderna fu ripetuta come un invito a vivere. Il dio lo ripeteva per tenere un figlio lontano dal coltello del padre.',
+    ],
+    luoghi: [
+      ['Aitareya Brāhmaṇa, VII, 13–18', 'https://vishvasa.github.io/vedAH_Rk/shAkalam/aitareya-brAhmaNam/haug/07/03'],
+      passo('Ṛgveda, I, 24', 'rigveda'),
+    ],
+  },
+
+  dirghatamas: {
+    racconto: [
+      'Utathya era un veggente, e amava la moglie, Mamatā. Ella era gravida quando le si avvicinò il fratello minore del marito, Bṛhaspati, il sacerdote degli dèi. Lasciami, gli disse; porto un figlio di tuo fratello, e nel mio grembo ha già studiato i Veda. Bṛhaspati non seppe trattenersi, e le fece violenza. Allora dal ventre si udì una voce. Zio, diceva, qui non c’è posto per due, e io sono arrivato prima.',
+      'Il sacerdote degli dèi si infuriò. Mi hai parlato in un momento simile, disse, e perciò entrerai in una lunga tenebra. Il bambino nacque cieco, e si chiamò così, Dīrghatamas, lunga tenebra. Divenne grande quanto lo zio per sapienza, ebbe una moglie e dei figli, e invecchiò. È cieco e vecchio, si dissero i figli, perché dovremmo mantenerlo? Lo legarono a un tronco, lo spinsero nella Gaṅgā, e tornarono a casa.',
+      'La corrente lo portò attraverso molti regni, che egli non vide. Un re di nome Bali, che si bagnava, scorse il vecchio sul tronco, lo riconobbe per ciò che era, e lo tirò a riva. Non aveva eredi. Dammi dei figli, lo pregò, secondo l’usanza, dalla mia regina. Sudeṣṇā vide che l’uomo era cieco e decrepito, e mandò al proprio posto la nutrice. Nacquero undici ragazzi, il primo fu Kakṣīvat, e studiavano bene. Sono miei, disse il re, contento. Sono miei, lo corresse il veggente, e di una serva; la tua regina mi ha disprezzato.',
+      'Bali lo placò, e Sudeṣṇā andò da lui. Il cieco la riconobbe toccandole le membra. Avrai un figlio potente, le disse, che amerà la verità. Nacque Aṅga, e il suo nome rimase a un paese dell’Oriente. Bhīṣma racconta la storia a Satyavatī, in una casa dove sono morti tutti i maschi, per mostrarle che i veggenti possono dare figli alle regine. Ella se ne convincerà, e chiamerà il proprio. Anche quell’uomo sarà così brutto che una sposa chiuderà gli occhi, e ne nascerà un re cieco.',
+    ],
+    personaggi: [
+      ['Dīrghatamas', 'il veggente cieco'],
+      ['Mamatā', 'la madre che chiese di essere lasciata in pace'],
+      ['Bṛhaspati', 'lo zio che lo maledisse'],
+      ['Bali', 'il re che lo trasse dal fiume'],
+      ['Sudeṣṇā', 'la regina che mandò la nutrice'],
+      ['Kakṣīvat', 'il figlio della serva, poeta vedico'],
+    ],
+    versioni: [
+      'La tradizione gli attribuisce l’inno degli enigmi (Ṛgveda, I, 164), dove due uccelli siedono sullo stesso albero e il sole ha una ruota con dodici raggi: il poema più visionario dei Veda sarebbe opera di chi non aveva mai visto.',
+      'In un altro inno (I, 158) il figlio di Mamatā prega le acque di non inghiottirlo, ora che lo hanno legato; un servo, Traitana, gli aveva colpito la testa. Il fiume, nel Ṛgveda, è già il luogo del suo abbandono, e della sua salvezza.',
+    ],
+    luoghi: [passo('Mahābhārata, I, 98', 'debroy'), passo('Ṛgveda, I, 158', 'rigveda')],
+  },
+
+  trita: {
+    racconto: [
+      'Ekata, Dvita e Trita erano fratelli: Uno, Due e Tre. Il padre era stato il sacerdote di molti re, e dopo la sua morte i re continuarono a onorare i figli; fra loro il migliore era Trita. Ai primi due venne il desiderio di celebrare un grande sacrificio. Presero con sé il terzo, visitarono le case dei committenti, e ne ebbero in dono una mandria. Poi si avviarono verso oriente. Trita camminava davanti, allegro. Gli altri due seguivano, e spingevano le vacche.',
+      'Erano molte. Trita è bravo, disse l’uno all’altro; ne avrà altre quando vorrà. Andiamocene con queste. Scese la notte, e sulla strada apparve un lupo. Trita corse, e cadde in una buca profonda presso la Sarasvatī. Gridò. I fratelli lo udirono, ebbero paura del lupo, guardarono la mandria, e proseguirono. Il pozzo era asciutto, pieno di polvere e di rampicanti. Trita pensò alla morte, e un solo rimpianto lo tormentava: non aveva ancora bevuto il soma.',
+      'Una pianta pendeva dalla parete. Decise che era soma. Nella polvere immaginò l’acqua, e nell’acqua il burro; i sassolini furono lo zucchero; accese nella mente i fuochi, nominò sé stesso sacerdote, recitò in silenzio le strofe, le formule, i canti. Spremette, divise le porzioni, bevve. Il suono salì fino al cielo, e il cielo tremò. Trita celebra un sacrificio, disse Bṛhaspati agli dèi: bisogna andare. Se si adira, è capace di farne altri al vostro posto.',
+      'Gli dèi si affacciarono all’orlo. Siamo venuti per la nostra parte. Guardate dove mi trovo, rispose Trita, e diede a ciascuno il suo, con la formula prescritta. Ne furono contenti. Domandò di uscire, e che chiunque si bagnasse in quel luogo avesse il merito di chi beve il soma. La Sarasvatī entrò nella buca con le sue onde e lo sollevò. Tornato a casa, parlò ai fratelli. Avete voluto gli animali, disse: andate con loro. E quelli, mentre ancora ascoltavano, ebbero le zanne, e corsero via; da loro discendono i leopardi, gli orsi e le scimmie.',
+    ],
+    personaggi: [
+      ['Trita', 'il terzo fratello'],
+      ['Ekata', 'il primo'],
+      ['Dvita', 'il secondo'],
+      ['Bṛhaspati', 'che avverte gli dèi'],
+      ['Sarasvatī', 'il fiume che lo solleva'],
+    ],
+    versioni: [
+      'Nel Ṛgveda (I, 105) Trita grida dal pozzo, le costole gli dolgono come mogli gelose, e sopra di lui passa la luna; Bṛhaspati lo ode. Ogni strofa termina con lo stesso verso: conoscete questa mia pena, cielo e terra.',
+      'Il nome è più antico dell’India. Nell’Avesta Thrita è il terzo uomo che spremette l’haoma, la pianta che i Veda chiamano soma, e il primo medico (Yasna, 9, 10; Vendidad, 20). Lo Śatapatha Brāhmaṇa (I, 2, 3) fa nascere i tre fratelli dall’acqua nella quale Agni si era nascosto.',
+    ],
+    luoghi: [passo('Mahābhārata, IX, 35', 'debroy'), passo('Ṛgveda, I, 105', 'rigveda')],
+  },
+
+  'signora-nord': {
+    racconto: [
+      'Aṣṭāvakra, il giovane dalle otto storture, amava Suprabhā, figlia del veggente Vadanya. Te la darò, disse il padre. Prima va’ verso nord. Oltrepassa le terre del signore delle ricchezze e i pianori dove danzano i compagni di Rudra. Troverai una foresta azzurra, del colore delle nuvole, e in quella una donna molto vecchia, che pratica l’ascesi. Guardala, onorala, e torna indietro. Aṣṭāvakra partì.',
+      'Kubera gli venne incontro, lo fece sedere, gli lavò i piedi. Se lo desideri, disse, le ninfe danzeranno per te. Danzino, rispose l’asceta. Danzarono, i gandharva suonavano, ed egli ne fu lieto. Mi dispiace disturbarti, osservò Kubera dopo qualche tempo: è trascorso un anno, un anno degli dèi. Vuoi che continuino? Aṣṭāvakra si alzò, lo ringraziò, superò altri monti tutti d’oro. Vide infine una casa coperta di gioielli, e domandò ospitalità.',
+      'Uscirono sette fanciulle, e quella che guardava gli pareva ogni volta la più bella. Dentro, su un letto, vestita di bianco, era distesa una vecchia carica di ornamenti. Mandale via tutte, disse Aṣṭāvakra; rimanga la più saggia. Rimase lei. Si coricarono in due letti. Di notte ella finse di avere freddo, e venne nel suo. Egli la accolse con cortesia, e rimase come un pezzo di legno. Ti desidero, disse la vecchia; tutto ciò che vedi sarà tuo. La moglie di un altro, rispose, io non la tocco. Ella lo lavò, lo unse, gli diede da mangiare, e tanto era il piacere dell’acqua tiepida che la notte passò senza che se ne accorgesse. Non ho marito, gli disse la seconda sera, sono padrona di me. Nessuna donna lo è, ribatté Aṣṭāvakra, e cominciò a citare i testi. Mentre parlava alzò gli occhi, e vide una ragazza.',
+      'Come hai mutato aspetto? le domandò. Dimmi il vero. Sono il Nord, rispose. Non vi è luogo, in cielo o in terra, dove non si trovi il desiderio; Vadanya ti ha mandato da me perché ti istruissi, e perché sapesse chi avrebbe sposato sua figlia. Tornerai senza stancarti. Aṣṭāvakra giunse le mani, e rifece il cammino. Che cosa hai visto? chiese il padre. Una grande divinità, disse il giovane, oltre il Gandhamādana. Vadanya ne fu soddisfatto, cercò nel cielo una congiunzione favorevole, e gli diede Suprabhā. Nessuno, in tutto questo, le aveva domandato che cosa ne pensasse.',
+    ],
+    personaggi: [
+      ['Aṣṭāvakra', 'il giovane asceta'],
+      ['Vadanya', 'il padre che impone il viaggio'],
+      ['Suprabhā', 'la ragazza promessa'],
+      ['Kubera', 'il signore delle ricchezze, ospite troppo cortese'],
+    ],
+    versioni: [
+      'Yudhiṣṭhira aveva domandato perché si dica che marito e moglie praticano il dharma insieme, se ciascuno muore per conto proprio. Bhīṣma risponde con questa storia, e lascia all’ascoltatore il compito di trovarvi la risposta.',
+      'L’anno trascorso a guardare le danzatrici appartiene a una famiglia diffusa: il giapponese Urashima rimane tre anni nel palazzo in fondo al mare, e al ritorno ne sono passati trecento; i compagni dell’irlandese Bran tornano dopo un anno, e sulla costa il loro nome è ormai una vecchia storia.',
+    ],
+    luoghi: [passo('Mahābhārata, XIII, 19–22', 'debroy')],
+  },
+
+  kaca: {
+    racconto: [
+      'Nella guerra fra gli dèi e i demoni, i morti dei demoni si rialzavano. Il loro maestro, Kāvya Uśanas, conosceva la formula che rende la vita, e Bṛhaspati, il maestro degli dèi, la ignorava. Gli dèi si rivolsero a suo figlio, Kaca. Sei giovane, dissero, e Uśanas ha una figlia. Kaca si presentò. Sono figlio del tuo rivale, confessò; accettami come discepolo per mille anni. Benvenuto, rispose Uśanas: onorando te onorerò lui. Il ragazzo portava a Devayānī fiori e frutti, cantava, danzava, suonava per lei. Trascorsero cinquecento anni.',
+      'I demoni scoprirono chi fosse. Lo trovarono nel bosco con le vacche del maestro, lo fecero a pezzi, e lo diedero agli sciacalli. Padre, disse Devayānī, il sole è tramontato, le vacche sono tornate sole: Kaca è morto, e io senza di lui non vivo. Uśanas pronunciò la formula. Vieni, disse, e Kaca venne, dalle viscere degli sciacalli. Mi avevano ucciso, spiegò. Lo macinarono e lo sparsero nell’oceano, e la parola lo ricompose. La terza volta era andato a cogliere fiori. Lo bruciarono, pestarono le ceneri, le sciolsero nel vino, e offrirono la coppa al maestro. Uśanas bevve.',
+      'Non piangere, figlia, disse: lo richiamo, e lo uccidono di nuovo. Devayānī piangeva. Uśanas pronunciò la formula, e una voce sommessa gli rispose dal ventre. Maestro, per tua grazia non ho perduto la memoria. Sono qui. Il vecchio comprese. Se esce lui, muoio io, disse alla figlia: che cosa devo fare? L’una e l’altra morte mi bruciano, rispose. Allora Uśanas insegnò la formula a ciò che aveva nello stomaco. Kaca gli aprì il fianco destro e uscì, bello come la luna piena; vide il maestro a terra, e disse la parola. Uśanas si rialzò, e proibì per sempre il vino ai brahmani.',
+      'Compiuti i mille anni, Kaca si congedò. Sposami, disse Devayānī; ricordati di quando ti uccidevano. Sei la figlia del mio maestro, rispose, e ho abitato nel suo ventre, dove hai abitato tu: sei mia sorella. Ho vissuto bene qui. Augurami buon viaggio. Allora la formula non ti servirà, disse lei. Mi maledici per desiderio, e non per giustizia, osservò Kaca; servirà a quelli ai quali la insegnerò, e nessun figlio di veggente ti prenderà per mano. Andò dagli dèi, che gli fecero festa. Devayānī rimase nella casa del padre. Fu un re, qualche tempo dopo, a prenderla per mano, tirandola fuori da un pozzo.',
+    ],
+    personaggi: [
+      ['Kaca', 'il discepolo ucciso'],
+      ['Devayānī', 'la figlia del maestro'],
+      ['Kāvya Uśanas', 'il maestro dei demoni'],
+      ['Bṛhaspati', 'il maestro degli dèi'],
+    ],
+    versioni: [
+      'Nella Kāṭhaka Saṃhitā l’ambrosia è nella bocca del demone Śuṣṇa, che alita sui morti e li risveglia. Indra si muta in un grano di miele, si fa inghiottire, e vola via con la bevanda, in forma di falco. W. Doniger vi riconosce lo schema di questo racconto.',
+      'Nel Galles il ragazzo Gwion ruba per caso la sapienza alla strega Ceridwen, che lo insegue di forma in forma, lo inghiotte in un chicco di grano, e dopo nove mesi lo partorisce: è il poeta Taliesin.',
+    ],
+    luoghi: [passo('Mahābhārata, I, 71–72', 'debroy'), passo('Mahābhārata, I, 71–72', 'hindu', 'n. 74')],
+  },
+
+  'doppio-maestro': {
+    racconto: [
+      'I demoni perdevano la guerra. Deponete le armi, disse il loro maestro, Kāvya Uśanas, vestitevi di corteccia, e aspettatemi in casa di mio padre. Andò da Śiva e gli chiese formule che Bṛhaspati non possedesse. Il dio gli impose di respirare fumo per mille anni, appeso a testa in giù. Accettò. Quando gli dèi lo seppero attaccarono i demoni disarmati, e questi si rifugiarono presso la madre di Uśanas. Non temete, disse ella. Recitò, e gli dèi caddero nel sonno; Indra rimase immobile, in piedi.',
+      'Entra in me, gli disse Viṣṇu, e lo portò via. Vi brucerò entrambi, gridò la donna. Uccidila, supplicò Indra, prima che cominci. Viṣṇu sapeva che cosa significhi uccidere una donna. Ebbe paura, pensò al disco, e le tagliò la testa. Bhṛgu, il marito, arrivò subito dopo. Nascerai sette volte fra gli uomini, disse al dio. Poi riprese la testa, la riaccostò al collo, la spruzzò di acqua fresca: se ho detto sempre la verità, vivi. Ella si alzò come da un sonno. Delle discese di Viṣṇu sulla terra, che altri attribuiscono alla sua misericordia, questa è una delle spiegazioni.',
+      'Indra non dormiva più. Mandò dall’asceta la figlia, Jayantī, perché lo servisse. Ella gli massaggiò le membra, in silenzio, finché i mille anni non furono trascorsi. Uśanas ottenne le formule, si voltò, e la vide. Chi sei, tu che hai sofferto quanto me? Lo sai già, rispose. Vissero insieme cento anni, invisibili a tutti. In quei cento anni Bṛhaspati prese l’aspetto di Uśanas, entrò dai demoni, e insegnò. Un giorno, nell’assemblea, i maestri furono due.',
+      'Quello è Bṛhaspati, disse il nuovo venuto: cacciatelo. L’altro sorrise. Ho visto ladri di oro, osservò, e mai uno che rubasse un volto. I demoni guardarono l’uno e l’altro. Prahlāda doveva decidere. Rimanga il primo, conclusero, chiunque egli sia: ci istruisce da cento anni. Uśanas li maledisse, e se ne andò. Il falso maestro li istruì ancora. Disse che i Veda portano dolore, che l’uccisione non apre il cielo, che bisogna radersi il capo e mendicare. Erano cose che molti, in India, credevano vere. I demoni deposero ogni ambizione, e gli dèi si ripresero i tre mondi.',
+    ],
+    personaggi: [
+      ['Kāvya Uśanas', 'il vero maestro dei demoni'],
+      ['Bṛhaspati', 'che ne prende il volto'],
+      ['Jayantī', 'la figlia di Indra'],
+      ['Bhṛgu', 'che maledice Viṣṇu'],
+      ['Prahlāda', 'il re dei demoni, che deve scegliere'],
+    ],
+    versioni: [
+      'Il racconto è del Padma Purāṇa, e serve a spiegare l’esistenza di jaina e buddhisti come effetto di un inganno. L’idea è più antica: la Maitrī Upaniṣad (7, 9) dice che Bṛhaspati, divenuto Uśanas, creò la falsa dottrina per la sicurezza di Indra e la rovina dei demoni.',
+      'Due uomini con lo stesso viso, e una casa che sceglie il falso: nell’Anfitrione di Plauto il servo Sosia, trovando alla porta un dio che ha i suoi lineamenti, finisce con il dubitare di essere stato sé stesso.',
+    ],
+    luoghi: [passo('Padma Purāṇa', 'hindu', 'n. 75')],
+  },
+
+  jaratkaru: {
+    racconto: [
+      'Jaratkāru dormiva dove lo coglieva la sera. In una caverna vide alcuni vecchi appesi a testa in giù, sopra un abisso, a un ciuffo d’erba, e un topo che ne rosicchiava la radice. Chi siete? domandò, e pianse. Siamo asceti dai voti severi, risposero. Cadremo, perché la nostra famiglia finisce. Ne rimane uno, un certo Jaratkāru, e a quello sciocco interessa soltanto l’ascesi. Il topo è il Tempo. Se lo incontri, riferisciglielo. Jaratkāru sono io, disse l’asceta.',
+      'Promise di prendere moglie, e pose le condizioni: che avesse il suo stesso nome, che gli fosse offerta in elemosina, e che non toccasse a lui mantenerla. Invecchiò, e una donna simile non si trovava. Un giorno, in un bosco, disse ad alta voce la propria richiesta a chiunque potesse udirla, visibile o invisibile. I serpenti erano di guardia. Corsero dal loro re, Vāsuki, che da anni teneva in casa una sorella e le aveva dato quel nome. Sapeva che soltanto un figlio di quell’uomo avrebbe salvato la sua gente da un rogo futuro.',
+      'Il giorno in cui farai qualcosa che non mi piace, avvertì lo sposo, me ne andrò. Ella lo serviva con attenzioni da uccello selvatico, sempre all’erta. Una sera si addormentò con la testa sulle sue ginocchia. Il sole toccava i monti, e l’ora della preghiera passava. Se lo sveglio si adira, pensava la donna; se non lo sveglio manca al dovere. Scelse il male che le parve minore. Il sole tramonta, disse piano. Jaratkāru aprì gli occhi, e le labbra gli tremavano. Il sole non ha il potere di tramontare mentre io dormo, rispose. Mi hai offeso. Me ne vado.',
+      'Ella lo seguì fino alla porta, con la bocca asciutta. Mio fratello mi ha dato a te per avere un figlio, e non lo vedo ancora. Asti, disse l’asceta: c’è. Non aggiunse altro, e non tornò. Ha detto proprio questo? domandò Vāsuki, che non osava chiedere di più. Non l’ho mai udito mentire, nemmeno per scherzo, rispose la sorella. Nacque un bambino, e lo chiamarono con quella parola, Āstīka, colui del quale fu detto che c’è. Molti anni dopo, quando i serpenti cadevano a migliaia in un fuoco, entrò un ragazzo che sapeva parlare, e il fuoco fu spento.',
+    ],
+    personaggi: [
+      ['Jaratkāru', 'l’asceta, e la sua sposa'],
+      ['Vāsuki', 'il re dei serpenti, fratello di lei'],
+      ['Āstīka', 'il figlio atteso dai serpenti'],
+    ],
+    versioni: [
+      'La caverna degli antenati appesi ritorna nella storia di Agastya, che per salvarli compone una donna con le parti migliori di ogni creatura. I figli, per i padri indiani, sono un filo d’erba.',
+      'Giosuè fermò il sole per vincere una battaglia (Giosuè, 10). Jaratkāru è certo che il sole lo avrebbe atteso, e rompe il matrimonio perché la moglie, per amore della regola, ne ha dubitato.',
+    ],
+    luoghi: [passo('Mahābhārata, I, 13; I, 41–44', 'debroy')],
+  },
+
+  valakhilya: {
+    racconto: [
+      'Kaśyapa voleva un figlio, e preparava un sacrificio. Chiese a tutti di portare la legna. Indra prese una catasta grande come un monte, e non gli pesava. Lungo la strada vide i Vālakhilya. Sono veggenti grandi quanto la giuntura di un pollice, e si nutrono di raggi di sole. Erano molti, magri, e portavano tutti insieme una sola foglia. Una vacca aveva lasciato un’impronta nel fango, la pioggia l’aveva riempita, ed essi vi si dibattevano come in un lago.',
+      'Il re degli dèi si meravigliò, rise, e li scavalcò passando sopra le loro teste. I Vālakhilya non dissero nulla. Uscirono dall’impronta, accesero un fuoco, vi versarono il burro, e recitarono correttamente. Nasca un altro Indra, dicevano le formule, che vada dove vuole e sia forte quanto vuole, cento volte più coraggioso di questo, veloce come il pensiero; e metta paura al re degli dèi. Indra lo venne a sapere. Il monte di legna, d’un tratto, gli parve pesante.',
+      'Corse da Kaśyapa. Il vecchio andò a parlare con i piccoli asceti. L’opera è riuscita? domandò. È riuscita, risposero. Questo Indra lo ha nominato Brahmā, disse Kaśyapa, e la sua parola non può divenire falsa; né può divenire falsa la vostra. Che l’altro sia dunque Indra degli uccelli. I Vālakhilya si inchinarono. Volevamo un Indra, e tu volevi un figlio: prendi il nostro sacrificio, e fanne ciò che ti sembra meglio.',
+      'La moglie Vinatā ebbe allora due figli, e uno era Garuḍa. Non ridere più di chi conosce le formule, disse Kaśyapa a Indra, che tornò nel suo cielo. Passarono gli anni. L’uccello, in cerca di un luogo dove mangiare, si posò sul ramo di un albero immenso, e il ramo si spezzò. Appesi a quello, a testa in giù, vi erano i Vālakhilya, in meditazione. Garuḍa li vide, prese il ramo nel becco, e volò a lungo sopra i monti, senza osare posarlo. Portava in aria, per non farli cadere, quelli che lo avevano creato.',
+    ],
+    personaggi: [
+      ['Vālakhilya', 'i veggenti minuscoli'],
+      ['Indra', 'che rise di loro'],
+      ['Kaśyapa', 'il mediatore'],
+      ['Garuḍa', 'l’altro Indra, quello degli uccelli'],
+      ['Vinatā', 'la madre di Garuḍa'],
+    ],
+    versioni: [
+      'Il Ṛgveda contiene undici inni, nell’ottavo libro, che portano il loro nome e che alcuni antichi redattori tennero separati dagli altri: un supplemento minuscolo, come i suoi autori.',
+      'Anche i Greci ebbero un popolo in miniatura, i Pigmei, che secondo Omero (Iliade, III, 6) combattevano contro le gru. Di loro si rideva senza conseguenze.',
+    ],
+    luoghi: [passo('Mahābhārata, I, 26–27', 'debroy')],
+  },
+
+  sulabha: {
+    racconto: [
+      'Si diceva, fra i mendicanti, che il re Janaka fosse giunto alla liberazione senza lasciare il regno. Sulabhā, che viaggiava sola per la terra, lo udì e volle accertarsene. Con la forza dello yoga depose il proprio aspetto, ne prese uno bellissimo, e in un batter d’occhio fu a Mithilā. Si presentò a palazzo per l’elemosina. Il re si stupì di tanta grazia in una mendicante, le offrì il seggio, l’acqua, il pasto. Ella mangiò. Poi, davanti ai ministri, fissò gli occhi nei suoi, ed entrò.',
+      'Janaka si accorse di avere un ospite nella mente, e sorrise. Chi sei, domandò, di chi sei, da dove vieni? Il mio maestro fu Pañcaśikha, e da lui appresi a regnare senza attaccamento. Se uno mi unge di sandalo la mano destra e un altro mi ferisce la sinistra, li considero uguali. La veste rossa, il capo rasato, i tre bastoni sono segni esteriori. Tu, invece, sei giovane, bella, delicata, e non ti credo padrona dei tuoi sensi. Sei entrata in me senza permesso. Sei una brahmana, e mescoli le caste; sei una monaca, e mescoli gli stati di vita; forse hai un marito. Vuoi vincere me e tutta la mia corte.',
+      'Sulabhā non si turbò, e cominciò dalla grammatica, spiegando che cosa renda buona una frase. Poi rispose. Mi chiedi chi sono e di chi. Il corpo è fatto di trenta parti, che si radunano come la polvere e l’acqua; muta a ogni istante, e non si vede, come non si vede mutare la fiamma di una lampada. Chi viene, allora, e da dove? Se hai superato l’io e il tu, perché hai posto quella domanda? Quanto al tuo regno, un solo ombrello ne fa ombra, e sotto l’ombrello una città, nella città una casa, nella casa una stanza, nella stanza un letto, e metà del letto è della regina. Il resto appartiene ad altri. Non dormi quando vuoi, non mangi quando vuoi; i saggi e i valorosi ti fanno paura.',
+      'Non ti ho toccato con le mani né con i piedi, proseguì. Sono in te come l’acqua sulla foglia del loto. Se fossi libero non te ne saresti accorto, e non ne avresti parlato davanti a tutti. Porti un vaso, nel vaso è il latte, nel latte una mosca: si toccano, e nessuno dei tre diviene l’altro. Sono di stirpe regale, come te; non si trovò uno sposo adatto, e cammino sola. Una mendicante passa una notte in una casa vuota. Dormirò in te, che mi hai ospitata con onore, e domani partirò. Il re non trovò nulla da rispondere. Il testo, che lo aveva lasciato parlare a lungo, termina qui.',
+    ],
+    personaggi: [
+      ['Sulabhā', 'la monaca errante'],
+      ['Janaka', 'il re che si credeva libero'],
+      ['Pañcaśikha', 'il maestro di lui'],
+    ],
+    versioni: [
+      'I rituali domestici (Āśvalāyana, III, 4; Śāṅkhāyana, IV, 10) includono una Sulabhā fra i maestri ai quali ogni giorno si offre l’acqua, accanto a Gārgī: una delle poche donne ricordate fra i trasmettitori dei Veda.',
+      'La stessa domanda apre le Domande del re Milinda. Il sovrano greco chiede il nome al monaco Nāgasena, che risponde: mi chiamano così, e sotto il nome non vi è nessuno. Poi lo interroga sul carro con il quale è venuto, e gli fa cercare quale pezzo sia il carro.',
+    ],
+    luoghi: [passo('Mahābhārata, XII, 308', 'debroy')],
+  },
+
+  jaigisavya: {
+    racconto: [
+      'Asita Devala viveva in un eremo sulla Sarasvatī con la mitezza di chi ha una casa e vi accoglie tutti. Oro e sassi erano per lui la stessa cosa. Un giorno arrivò un mendicante, Jaigīṣavya, che si fermò, e non disse nulla. Devala lo servì per anni. Lo vedeva soltanto all’ora del pasto. Non mi ha mai rivolto una parola, si trovò a pensare, questo ozioso; e per la prima volta fu quasi offeso.',
+      'Prese la brocca e volò all’oceano, per attingere l’acqua. Jaigīṣavya era già là, immerso, che si bagnava. Devala si meravigliò, recitò le preghiere, riempì la brocca, tornò. Jaigīṣavya sedeva nell’eremo, fermo come un tronco, e non parlava. Allora Devala volle sapere chi fosse, e si alzò in volo verso l’alto.',
+      'Lo vide salire nel mondo dei padri, poi in quello di Yama, poi in quello della luna. Lo vide attraversare uno dopo l’altro i cieli assegnati a ogni specie di sacrificio, quelli del fuoco quotidiano, della luna nuova, del cavallo, dell’uomo; i cieli di Mitra e di Varuṇa, degli Āditya, dei Rudra, il mondo delle vacche, quello delle spose fedeli. Ovunque gli esseri perfetti gli rendevano onore. Poi non lo vide più. È entrato nel brahman, gli spiegarono, e tu non puoi seguirlo. Devala tentò, e cadde. Discese di cielo in cielo, come un insetto, fino al proprio eremo. Jaigīṣavya vi sedeva.',
+      'Devala si inchinò, e gli chiese la liberazione. Il mendicante, per la prima volta, aprì la bocca, e gli insegnò lo yoga. Ma quando fu noto che Devala avrebbe lasciato la casa e il fuoco, si levò un lamento. Chi ci darà da mangiare? dicevano gli antenati e gli animali. Anche le radici, i frutti e le erbe piangevano: ci aveva promesso che non ci avrebbe più strappate, e ora chi sa che cosa farà. Devala rimase a lungo fra le due voci. Poi scelse. Il poema non nasconde che qualcuno, quel giorno, ne ebbe un danno.',
+    ],
+    personaggi: [
+      ['Jaigīṣavya', 'il mendicante silenzioso'],
+      ['Asita Devala', 'l’ospite che volle sapere chi fosse'],
+    ],
+    versioni: [
+      'Nel commento agli Yogasūtra (III, 18) Jaigīṣavya ricorda le proprie nascite durante dieci creazioni del mondo. Gli domandano se in tanto tempo abbia trovato più piacere o più dolore. Dolore, risponde; e quando gli chiedono della beatitudine che viene dalla quiete, dice che è felicità soltanto al confronto.',
+      'Aśvaghoṣa, nella Vita del Buddha (XII, 67), pone Jaigīṣavya accanto a Janaka fra coloro che si liberarono per la via che il maestro Arāḍa insegna al giovane principe; questi la trova incompleta, e se ne va.',
+    ],
+    luoghi: [passo('Mahābhārata, IX, 49', 'debroy')],
+  },
+
+  sarasvata: {
+    racconto: [
+      'Indra temeva l’asceta Dadhīca, e gli mandò una ninfa mentre offriva l’acqua agli dèi sulla riva della Sarasvatī. L’asceta la vide, e il seme gli cadde nel fiume. La Sarasvatī lo raccolse, perché non andasse perduto, e lo custodì. Quando fu il tempo portò il bambino all’assemblea dei veggenti. È tuo figlio, disse a Dadhīca, e l’ho partorito per devozione verso di te. Egli lo prese in braccio, gli annusò il capo a lungo, e lo chiamò Sārasvata, con il nome della madre. In un’epoca di siccità, promise, insegnerà i Veda ai migliori.',
+      'Poi gli dèi vennero a chiedere a Dadhīca le ossa, per farne armi contro i demoni, ed egli lasciò il corpo senza discutere. Con quelle ossa Indra fabbricò la folgore. Passò molto tempo, e non piovve per dodici anni. I veggenti, affamati, si dispersero in ogni direzione. Anche Sārasvata si alzò per partire. Dove vai, figlio? gli domandò il fiume. Ti darò io da mangiare, ogni giorno, grossi pesci. Rimani.',
+      'Rimase, e fra un pasto e l’altro recitava. Gli altri correvano da un paese all’altro in cerca di cibo, e chi corre non recita. Quando tornò la pioggia i veggenti si ritrovarono, e si domandarono a vicenda come cominciasse un certo inno. Nessuno lo sapeva. I Veda non erano scritti in alcun luogo, e non vi era più una bocca che li contenesse. Uno di loro, passando presso la Sarasvatī, udì da un luogo solitario una voce che non sbagliava un accento.',
+      'Vennero tutti. Insegnaci, dissero. Divenite miei discepoli secondo la regola, rispose Sārasvata. Sei un ragazzo, obiettarono. Il dharma non deve soffrirne, disse: chi insegna senza regola e chi impara senza regola si rovinano entrambi. I capelli bianchi, le ricchezze, i parenti non fanno il maestro; è grande fra noi chi sa recitare. Sessantamila veggenti, alcuni vecchissimi, raccolsero allora ciascuno un pugno d’erba, come usano gli scolari, e prepararono il seggio a un bambino.',
+    ],
+    personaggi: [
+      ['Sārasvata', 'il fanciullo che recitava'],
+      ['Sarasvatī', 'il fiume, sua madre'],
+      ['Dadhīca', 'il padre che donò le ossa'],
+    ],
+    versioni: [
+      'Le Leggi di Manu (II, 151–154) narrano di un altro ragazzo, figlio di Aṅgiras, che istruiva gli zii e li chiamava figlioli. Offesi, si appellarono agli dèi, che diedero ragione al ragazzo: è un bambino chi non sa, ed è padre chi insegna.',
+      'Durante la siccità annunciata al re Acab anche il profeta Elia fu nutrito presso un torrente, e a portargli pane e carne erano i corvi (1 Re, 17). Il torrente, a un certo punto, si seccò.',
+    ],
+    luoghi: [passo('Mahābhārata, IX, 50', 'debroy')],
+  },
+
+  'sposa-notte': {
+    racconto: [
+      'Il veggente Kuṇi generò una figlia con la sola mente. Ne fu felice, e poco dopo lasciò il corpo e andò in cielo. Il padre avrebbe voluto darle uno sposo. Ella si guardò intorno, e non ne vide uno che le fosse pari. Costruì un eremo in un bosco deserto, e cominciò a onorare gli dèi e gli antenati con digiuni sempre più lunghi.',
+      'Trascorse così la giovinezza, poi la maturità. La pelle le si raggrinzì, e non si accorse di essere stanca. Un giorno volle fare un passo, e non vi riuscì. Allora decise di andare nell’altro mondo. Si presentò Nārada, che conosce le usanze del cielo. Una donna senza marito, le disse, in quali mondi pensa di essere accolta? Hai praticato un’ascesi immensa, e non hai guadagnato un solo luogo dove andare.',
+      'La vecchia si fece portare nell’assemblea dei veggenti. Metà dei miei meriti, annunciò, a chi prende la mia mano. Si fece avanti Śṛṅgavat, figlio di Gālava. Accetto, disse, a un patto: vivrai con me una notte sola. Accesero il fuoco e recitarono le formule. Quando scese la sera entrò nella stanza una donna giovane, con ghirlande e gioielli che nessuno le aveva donato, bella come una dea. Śṛṅgavat ne fu abbagliato.',
+      'All’alba ella si alzò. Ho rispettato il patto, disse; ora vado, e tu vivi in pace. Chi passerà qui una notte, offrendo l’acqua agli dèi, avrà il frutto di sessantaquattro anni di castità. Lasciò il corpo e salì in cielo. L’asceta rimase con metà dei meriti di una vita. Li accettò a fatica, perché così si era convenuto. Pensava a lei, e non pensava ad altro. Il patto lo aveva voluto lui. Dopo qualche tempo lasciò anch’egli il corpo, e la seguì.',
+    ],
+    personaggi: [
+      ['La figlia di Kuṇi', 'di cui il poema non dice il nome'],
+      ['Śṛṅgavat', 'lo sposo che pose il patto'],
+      ['Nārada', 'che conosce le usanze del cielo'],
+    ],
+    versioni: [
+      'La figlia di Kuṇi vive presso uno dei luoghi sacri della Sarasvatī che Balarāma visita durante la guerra, e la sua storia ne spiega il nome, Il guado della vecchia fanciulla.',
+      'Nel racconto della donna di Bath, in Chaucer, un cavaliere è costretto a sposare una vecchia, e la prima notte, quando le lascia la libertà di scegliere, la trova giovane e bella. Rimarrà così, e vivranno insieme a lungo.',
+    ],
+    luoghi: [passo('Mahābhārata, IX, 51', 'debroy')],
+  },
+
+  'piedi-fuoco': {
+    racconto: [
+      'Bharadvāja, il veggente, vide una ninfa, e raccolse il proprio seme in una coppa di foglie; ne nacque una bambina. La chiamò Śrucāvatī, la lasciò nell’eremo, e tornò sull’Himālaya. Ella crebbe sola, e decise che avrebbe avuto per marito il re degli dèi. Lo disse a tutti. Praticò voti che una donna, si credeva, non avrebbe potuto sopportare, e passarono molti anni.',
+      'Un giorno Indra venne a vederla con l’aspetto di Vasiṣṭha. Ti darò tutto quello che posso, disse la ragazza all’ospite, tranne la mano, perché appartiene a Indra. Il dio la guardò e sorrise. Con l’ascesi si ottiene ogni cosa, osservò; intanto, cuocimi queste cinque giuggiole. Si allontanò di poco, in un luogo che ancora porta il suo nome, e si mise a recitare. Aveva disposto che non cuocessero.',
+      'Śrucāvatī accese il fuoco. Il sole salì e discese, e i frutti rimanevano duri. La legna raccolta per molti giorni si consumò tutta. Vide la fiamma abbassarsi, e non aveva altro. Allora stese un piede nel fuoco, poi l’altro. Man mano che bruciavano li spingeva avanti. Il viso non le mutò; pensava soltanto che l’ospite aspettava. Ciò che la legna non aveva fatto lo fecero i piedi, oppure nemmeno quelli: il testo dice che Indra guardava.',
+      'Le si mostrò. Sono contento di te, le disse, e avrai ciò che desideri: quando lascerai questo corpo vivrai con me. Poi le raccontò, perché non si credesse la sola, che in quello stesso luogo Arundhatī aveva cotto le stesse bacche per dodici anni, durante una carestia, ascoltando le storie di un mendicante che era Śiva. Sul luogo cadde una pioggia di fiori. Śrucāvatī morì, e divenne la sposa di Indra. Presso gli dèi, a quanto si sa, egli ne aveva già una.',
+    ],
+    personaggi: [
+      ['Śrucāvatī', 'la figlia di Bharadvāja'],
+      ['Indra', 'l’ospite che la mise alla prova'],
+      ['Arundhatī', 'che l’aveva preceduta'],
+    ],
+    versioni: [
+      'Il luogo si chiama Badarapācana, La cottura delle giuggiole, e ha due leggende, l’una dentro l’altra: quella di Śrucāvatī, e quella di Arundhatī che Indra le racconta.',
+      'Muzio Scevola, secondo Livio (II, 12), tenne la destra sul braciere di Porsenna, e il re lo lasciò andare. Era la prova di un nemico. Qui il fuoco è quello della cucina.',
+    ],
+    luoghi: [passo('Mahābhārata, IX, 47', 'debroy')],
+  },
+
+  'steli-loto': {
+    racconto: [
+      'Durante una lunga siccità i Sette Veggenti, con Arundhatī, una serva e il marito di lei, vagavano per la terra. Trovarono il corpo di un figlio di re, morto da poco, e lo misero sul fuoco. Passò il re Vṛṣādarbhi e inorridì. Vi darò muli, vacche, villaggi, disse, e non mangiate questo. Un dono di re è miele e veleno, risposero i veggenti, e si allontanarono lasciando la pentola. Il re fece riempire d’oro alcuni fichi e li fece portare nel bosco. Atri ne sollevò uno. Pesa, disse. Non siamo stolti. E lo posò.',
+      'Offeso, Vṛṣādarbhi accese un fuoco, e ne uscì una strega, Yātudhānī. Impara i loro nomi, le ordinò, poi uccidili. Ella si mise a guardia di uno stagno. I veggenti arrivarono con un mendicante che avevano incontrato, Śunaḥsakha, l’unico ben nutrito fra loro, e chiesero di cogliere gli steli di loto. Prima ditemi come vi chiamate. Ognuno glielo disse, e spiegò il proprio nome con una tale ricchezza di etimologie che la strega non riusciva a trattenerlo. Non capisco, ripeteva; entra nell’acqua. Śunaḥsakha pronunciò il suo una sola volta. Ripeti, disse lei. Egli la colpì con il bastone, e di Yātudhānī rimase la cenere.',
+      'Raccolsero fasci di steli, li posarono sulla riva, e tornarono nell’acqua per le offerte. Quando uscirono gli steli non c’erano più. Si guardarono. Giuriamo, propose uno. Chi li ha rubati, disse Atri, prenda a calci le vacche. Studi nei giorni proibiti, disse Vasiṣṭha, e viva della vendita della figlia. Dica il falso in tribunale, disse Kaśyapa. Abbia molti figli e viva a spese altrui, disse Viśvāmitra. Litighi con la suocera, disse Arundhatī, e mangi da sola le cose buone. Chi li ha rubati, disse Śunaḥsakha, dia la figlia a un brahmano casto e dotto, e finisca di studiare i Veda.',
+      'Questa è una benedizione, osservarono i veggenti. Li hai rubati tu. Sono stato io, rispose il mendicante, ed era Indra. Ero venuto a proteggervi dalla strega, e volevo vedere come vi sareste comportati. Avete avuto fame, e avete rifiutato l’oro. Saliamo. Andarono in cielo con lui, tutti, anche la serva. Gli steli non vengono più nominati. Erano il solo pasto che in tanti giorni avessero trovato, e sul poema rimane il sospetto che nessuno abbia mangiato.',
+    ],
+    personaggi: [
+      ['Atri', 'che riconobbe i fichi pieni d’oro'],
+      ['Arundhatī', 'l’unica sposa fra i Sette'],
+      ['Vṛṣādarbhi', 'il re respinto'],
+      ['Yātudhānī', 'la strega che doveva imparare i nomi'],
+      ['Śunaḥsakha', 'il mendicante ben nutrito'],
+    ],
+    versioni: [
+      'Nel Jātaka 488 gli asceti giurano al contrario. Chi ha preso gli steli, dicono, abbia cavalli, oro, una moglie amata, molti figli; e i compagni si tappano le orecchie, perché per loro quelle sono maledizioni. Anche là il ladro è il re degli dèi.',
+      'Chi conosce il nome di un altro lo ha in suo potere: nella fiaba dei Grimm (55) è una regina a doversi procurare quello di Tremotino. I veggenti si salvano dicendo la verità in modo che risulti incomprensibile.',
+    ],
+    luoghi: [passo('Mahābhārata, XIII, 94–96', 'debroy'), ['Jātaka, 488', 'https://sacred-texts.com/bud/j4/j4052.htm']],
+  },
+
+  'cyavana-rete': {
+    racconto: [
+      'Cyavana fece voto di vivere nell’acqua per dodici anni. Scelse la confluenza della Gaṅgā con la Yamunā, dove la corrente ruggisce, e vi si immerse. I fiumi gli passavano intorno senza urtarlo. A volte dormiva disteso, a volte rimaneva in piedi. I pesci presero ad amarlo, gli nuotavano fra i capelli, gli annusavano le labbra. Le conchiglie gli crebbero addosso, e le alghe. Era divenuto qualcosa che apparteneva al fondo.',
+      'Vennero dei pescatori, gente robusta che non temeva l’acqua, con una rete nuova e larghissima. La stesero, tirarono tutti insieme, e sulla riva si rovesciò un mucchio di pesci che si dibattevano, e in mezzo un uomo con la barba verde. Si gettarono a terra. Perdonaci, dissero, non sapevamo. Cyavana guardava i pesci che morivano, e sospirava. Ho abitato con loro, rispose. O muoio insieme a loro, o insieme a loro mi vendete.',
+      'Fu chiamato il re Nahuṣa, che accorse con i ministri. Questa gente ha lavorato, disse il veggente: paga loro il prezzo mio e dei pesci. Mille monete, ordinò il re. Valgo mille monete? Centomila. Consulta i tuoi ministri. Dieci milioni. Consulta i brahmani. Metà del regno; il regno intero. Cyavana scuoteva il capo. Nahuṣa fu preso dall’angoscia: l’ira di un simile uomo può bruciare tre mondi, ed egli aveva soltanto le braccia. Si presentò allora un eremita che viveva di radici, e che era nato da una vacca. Un brahmano non ha prezzo, disse. Nemmeno una vacca ne ha. Offri una vacca.',
+      'Alzati, veggente, disse il re: ti ho comprato con una vacca. Mi alzo, rispose Cyavana; questa volta il prezzo è giusto. Non conosco ricchezza che le sia uguale. Dove le vacche respirano senza paura, quel paese è felice. I pescatori lo pregarono di accettare da loro l’animale che avevano appena ricevuto. Egli lo accettò, e disse: andate in cielo, voi e i pesci. Salirono, gli uomini con la pelle bruciata dal sole e le creature che avevano catturato, tutti insieme, come erano usciti dalla rete; e il re rimase a guardare.',
+    ],
+    personaggi: [
+      ['Cyavana', 'il veggente che visse sott’acqua'],
+      ['Nahuṣa', 'il re che offrì il regno'],
+    ],
+    versioni: [
+      'Nahuṣa, che qui compra un veggente con una vacca, è lo stesso re che in un altro capitolo ne destina una al coltello per onorare un ospite, e suscita la protesta di Kapila.',
+      'Diogene, catturato dai pirati e messo in vendita, indicò un compratore fra la folla e disse: vendimi a costui, ha bisogno di un padrone (Diogene Laerzio, VI, 74). Del prezzo non si hanno notizie.',
+    ],
+    luoghi: [passo('Mahābhārata, XIII, 50–51', 'debroy')],
+  },
+
+  kusika: {
+    racconto: [
+      'Cyavana previde che dalla famiglia dei re Kuśika sarebbe entrato nella propria il sangue dei guerrieri, e decise di estinguerla prima. Andò a palazzo. Desidero abitare con te, disse. Kuśika gli offrì il regno, il tesoro, sé stesso. Non mi occorrono. Devo osservare un voto, e tu e la regina mi servirete. Mangiò, si coricò, e diede istruzioni: non svegliatemi, e massaggiatemi i piedi. Dormì ventuno giorni su un fianco. Il re e la regina, digiuni, gli tenevano i piedi.',
+      'Si alzò senza una parola, uscì, e sparì davanti ai loro occhi. Il re cadde, si rialzò, lo cercò ovunque. Quando tornarono, vergognosi, Cyavana era nel letto, e dormiva sull’altro fianco. Altri ventuno giorni. Poi volle un bagno, e mentre lo ungevano sparì. Volle un pranzo: gli portarono carni, dolci, frutti di bosco, radici da eremita, ed egli vi diede fuoco. Li osservava. Aspettava una ruga sulla fronte, un sospiro. Non vennero.',
+      'Attaccate voi stessi a un carro, ordinò allora, e portatemi in giro. Da passeggio o da guerra? domandò Kuśika. Da guerra, con le lance e i campanelli. Il re prese il giogo a destra, la regina a sinistra. Andate piano, disse Cyavana, e li pungeva con un aguzzone a tre punte. Attraversarono la città, e a ogni passo il veggente gettava alla folla l’oro del tesoro. Il sangue scorreva sulle loro schiene, e parevano due alberi in fiore. La gente piangeva, e nessuno parlava, per timore.',
+      'Cyavana scese, e li toccò con le mani. Le ferite si chiusero, e furono giovani. Il giorno seguente, sulla Gaṅgā, videro un palazzo d’oro, giardini dove fiorivano tutte le stagioni, uccelli che conversavano; poi più nulla, l’erba e i formicai. Era un poco di cielo, spiegò il veggente. Venni per distruggerti, e cercavo un motivo. Dormii perché mi svegliassi, sparii perché ti lamentassi, bruciai il pranzo perché ti adirassi. Non hai avuto nemmeno un pensiero. Chiedi un dono. Che un mio nipote sia brahmano, disse Kuśika. Nacque Viśvāmitra. I due sangui si mescolarono, come era previsto, e nessuno era stato ucciso per impedirlo.',
+    ],
+    personaggi: [
+      ['Kuśika', 'il re che non si adirò'],
+      ['Cyavana', 'il veggente in cerca di un pretesto'],
+    ],
+    versioni: [
+      'Il modo in cui i due sangui si mescolarono è raccontato altrove nello stesso libro (XIII, 4): uno scambio di scodelle fra la figlia e la moglie del re Gādhi, discendente di Kuśika, fece nascere un brahmano fra i guerrieri e un guerriero fra i brahmani.',
+      'L’ultima novella del Decameron narra di Griselda, che il marchese di Saluzzo umilia per anni, togliendole i figli, la casa, le vesti, in attesa di un lamento. Boccaccio fa dire al narratore che si trattò di una matta bestialità.',
+    ],
+    luoghi: [passo('Mahābhārata, XIII, 52–56', 'debroy')],
+  },
+
+  vipula: {
+    racconto: [
+      'Devaśarman doveva recarsi a celebrare un sacrificio, e chiamò il discepolo Vipula. Indra desidera mia moglie Ruci da molto tempo, gli disse: custodiscila. Che aspetto ha, quando viene? domandò Vipula. Ogni aspetto, rispose il maestro. Ha la corona e la folgore, oppure stracci; è giovane, vecchio, bello, deforme, è brahmano e servo, pappagallo, leone, mosca, zanzara; può ridursi a vento. Nemmeno chi ha creato il mondo saprebbe riconoscerlo. E partì.',
+      'Nessuna porta ferma il vento, pensò Vipula. Si sedette davanti a lei, le parlò a lungo, e mentre ella lo ascoltava le entrò negli occhi con lo sguardo. Lì abitò, senza toccare nulla, come un viandante in una casa vuota. Il suo corpo rimase fuori, seduto, con gli occhi spenti, simile a una figura dipinta. Arrivò Indra, bellissimo. Ruci volle alzarsi, e non poté; volle dire: vieni, sii il benvenuto. Le uscì dalle labbra una frase in perfetto sanscrito: signore, qual è il motivo della tua visita?',
+      'Il dio si turbò. La guardò con la vista divina, e in lei, come in uno specchio, vide un asceta. Vipula rientrò nel proprio corpo e si alzò. Hai dimenticato Gautama, gli disse, e i segni che ti lasciò addosso? Vattene. Il dio non rispose, e scomparve. Al ritorno il maestro fu contento, e Vipula riferì che il dio era venuto ed era stato respinto. Come l’avesse fatto, non lo disse.',
+      'Tempo dopo camminava in un bosco con dei fiori caduti dal cielo. Vide un uomo e una donna che giravano in cerchio tenendosi per mano, e litigavano: sei andato troppo in fretta. Chi mente, gridarono, abbia la sorte di Vipula. Più avanti sei giocatori lanciavano dadi d’oro e d’argento, e chi bara, dicevano, abbia la sorte di Vipula. Egli cercò nella propria vita, giorno per giorno, e trovò quella cosa taciuta. Erano il giorno e la notte, gli spiegò Devaśarman, e le sei stagioni. Vedono tutto. Aspettavo che me lo dicessi; l’hai protetta, e ti perdono. Salirono in cielo tutti e tre, il maestro, la moglie e il discepolo.',
+    ],
+    personaggi: [
+      ['Vipula', 'il discepolo'],
+      ['Ruci', 'la moglie del maestro'],
+      ['Devaśarman', 'il maestro che attese la confessione'],
+      ['Indra', 'che sa prendere ogni aspetto'],
+    ],
+    versioni: [
+      'Entrare nel corpo di un altro è uno dei poteri elencati negli Yogasūtra (III, 38). Una leggenda lo attribuisce a Śaṅkara, che abitò per qualche tempo nel corpo di un re morto, Amaru, per apprendere l’amore e vincere una disputa.',
+      'La coppia che gira in cerchio e i sei giocatori sono un enigma del tempo, come le tessitrici con i fili bianchi e neri che un altro discepolo, Uttaṅka, vede nel mondo dei serpenti.',
+    ],
+    luoghi: [passo('Mahābhārata, XIII, 40–43', 'debroy')],
+  },
+
+  matanga: {
+    racconto: [
+      'Mataṅga era il figlio virtuoso di un brahmano. Il padre, che preparava un sacrificio, lo mandò a prendere l’occorrente su un carro tirato da un asino giovane. L’animale, invece di seguire la strada, andò verso sua madre. Mataṅga lo colpì più volte sul naso con il pungolo. L’asina guardò le ferite del piccolo. Non affliggerti, figlio, disse. Ti guida un caṇḍāla. Un brahmano è amico di tutte le creature, e non sa colpire; costui mostra da chi è nato.',
+      'Mataṅga scese dal carro. Come sai che sono un caṇḍāla? domandò. Dimmi tutto. Tua madre era ebbra di desiderio, rispose l’asina, e ti concepì da un barbiere. Il giovane tornò a casa con il carro vuoto. Ti è accaduto qualcosa? chiese il padre. Sono nato, rispose, e da un barbiere. Me l’ha detto un’asina, e non era un’asina qualunque. Lo salutò, e andò nella foresta, per diventare con l’ascesi ciò che aveva creduto di essere.',
+      'Indra venne presto. Chiedi un dono, disse. Essere brahmano. Chiedine un altro. Mataṅga rimase su un piede per cento anni. Indra tornò con i numeri. Per passare da caṇḍāla a servo occorrono mille vite, da servo a contadino altre migliaia, da contadino a guerriero di più, e così di seguito. Scegli altro. Mataṅga rimase cento anni su un solo dito del piede. Si ridusse a pelle e vene, e cadde. Indra lo sorresse al volo.',
+      'Perché mi tormenti? disse Mataṅga. Colpisci uno che è già morto. Vi sono uomini che possiedono ciò che io non posso avere, e lo gettano via ogni giorno. Io non faccio male ad alcuno, mi domino, sono contento di tutto: perché non sono un brahmano? Il re degli dèi non rispose alla domanda. Mataṅga allora chiese di poter andare dove volesse, come gli uccelli, e di essere onorato. Ti venereranno le donne, promise Indra, e sarai il signore di un metro poetico. Così fu. Il testo conclude che la condizione di brahmano è la più difficile da ottenere, e non si accorge di avere appena mostrato il contrario.',
+    ],
+    personaggi: [
+      ['Mataṅga', 'il giovane che perse la propria casta'],
+      ['Indra', 'che gli offre altri doni'],
+    ],
+    versioni: [
+      'Nel Jātaka 497 Mātaṅga, caṇḍāla per nascita, ottiene con l’ascesi che i brahmani più orgogliosi debbano inghiottire i suoi avanzi per tornare a muoversi. È il futuro Buddha. La stessa figura, trattata da chi non credeva alle caste, vince.',
+      'Anche l’asina di Balaam, percossa tre volte, apre la bocca e domanda che cosa abbia fatto di male (Numeri, 22). Vedeva un angelo che il padrone non vedeva.',
+    ],
+    luoghi: [passo('Mahābhārata, XIII, 28–30', 'debroy')],
+  },
+
+  dhaumya: {
+    racconto: [
+      'Dhaumya aveva tre discepoli. Disse a Āruṇi di andare a chiudere una falla nell’argine del campo. Il ragazzo provò in ogni modo, e l’acqua passava. Allora si distese nell’apertura, e l’acqua si fermò. A sera il maestro chiese di lui. L’hai mandato tu all’argine, risposero gli altri. Andarono, e Dhaumya chiamò: Āruṇi, figlio, dove sei? Il ragazzo si alzò, e con lui si alzò l’acqua. Ero la diga, disse. Da oggi ti chiamerai Uddālaka, colui che si leva e libera le acque, stabilì il maestro; e tutti i Veda ti saranno chiari.',
+      'A Upamanyu affidò le vacche. Il ragazzo tornava ogni sera, e ogni sera era florido. Di che vivi? gli domandò Dhaumya. Di elemosina. Dalla a me prima di toccarla. Upamanyu gliela diede, e rimase florido. Ora di che vivi? Faccio un secondo giro. Non si fa, togli il cibo ad altri. Passò qualche giorno. Bevo il latte delle vacche. Te ne ho dato il permesso? Lecco la schiuma che cade dal muso dei vitelli. I vitelli sono buoni, e ne lasciano cadere di più per compassione: li affami. Upamanyu disse di sì a tutto.',
+      'Non gli rimaneva nulla. Un giorno, per la fame, mangiò foglie di arka, amare e brucianti, che lo accecarono. Camminò a tentoni e cadde in un pozzo. Gli ho proibito ogni cosa, disse Dhaumya la sera; si sarà offeso. Andò a chiamarlo nel bosco. Sono qui, maestro, nel pozzo, rispose una voce: sono cieco. Prega gli Aśvin, i medici degli dèi, consigliò il maestro dall’orlo. Il ragazzo li celebrò, ed essi gli offrirono una focaccia. Non posso, disse, se prima non la offro al maestro. Una volta la demmo anche a lui, ed egli la mangiò subito. Perdonatemi, non posso. Il tuo maestro ha i denti di ferro nero, dissero gli Aśvin; i tuoi saranno d’oro. E gli resero la vista.',
+      'Il terzo si chiamava Veda. Rimani in casa mia e servimi, gli disse Dhaumya. Rimase molti anni, come un bue sempre sotto il giogo, con il caldo e con il freddo, e non si lamentò. Il maestro infine fu contento, e lo congedò sapiente. Veda divenne a sua volta un maestro, ed ebbe tre allievi. Non ordinò mai loro nulla. Ricordava che cosa significhi abitare nella casa di un altro. Dei tre discepoli di Dhaumya, di lui solo non si racconta alcun prodigio.',
+    ],
+    personaggi: [
+      ['Dhaumya', 'il maestro dai denti di ferro'],
+      ['Āruṇi', 'che fu una diga'],
+      ['Upamanyu', 'che non mangiò la focaccia'],
+      ['Veda', 'che non comandò mai'],
+    ],
+    versioni: [
+      'Uddālaka Āruṇi è il filosofo che nella Chāndogya Upaniṣad (VI) fa sciogliere il sale nell’acqua e insegna al figlio: questo sei tu. Il poema gli assegna un’infanzia nella quale egli trattiene l’acqua con il corpo.',
+      'Il bambino olandese che tappa con un dito la falla della diga è un’invenzione letteraria, diffusa dal romanzo di M. Mapes Dodge, Pattini d’argento (1865). Veda ebbe fra i suoi allievi Uttaṅka, quello degli orecchini.',
+    ],
+    luoghi: [passo('Mahābhārata, I, 3', 'debroy')],
+  },
+
+  marutta: {
+    racconto: [
+      'Aṅgiras aveva due figli, Bṛhaspati e Saṃvarta, che si odiavano. Il maggiore tolse al minore la casa, le ricchezze, gli dèi da servire; il minore se ne andò nudo per il mondo. Bṛhaspati divenne il sacerdote di Indra. Vi era in quel tempo un re, Marutta, che Indra non riusciva a superare. Non celebrerai più per un mortale, ordinò il dio al suo sacerdote. Marutta venne con tutto pronto. Ho servito gli immortali, gli rispose Bṛhaspati; cercati un altro.',
+      'Il re incontrò Nārada, e gli disse che non desiderava più vivere. Aṅgiras ha un altro figlio, osservò il veggente. Abita a Benares, e sembra pazzo. Deponi un cadavere presso la porta della città: l’uomo che vedendolo tornerà indietro è lui. Seguilo. Se ti domanda chi ti ha mandato, di’ che sono stato io, e che poi sono entrato nel fuoco. Marutta depose il cadavere. Un uomo nudo arrivò, lo vide, e si voltò. Il re gli andò dietro fino a un luogo deserto, e quello lo coprì di polvere, di fango e di sputi. Marutta teneva le mani giunte. Infine l’altro si stancò, e sedette sotto un fico.',
+      'Soffro di vento, disse Saṃvarta, e faccio quello che mi passa per la mente; perché vuoi un sacerdote simile? Va’ da mio fratello, chiedi il suo permesso. È lui che mi ha respinto. Allora Saṃvarta accettò: sarebbe stato un dispiacere per il fratello e per Indra insieme. Lo mandò su un monte dell’Himālaya dove l’oro di Śiva giace all’aperto, e si cominciarono a fondere vasi, piatti, sedili. Bṛhaspati lo seppe, e dimagrì. Hai tutto, gli disse Indra, che cosa ti manca? Che mio fratello non abbia nulla, rispose.',
+      'Indra mandò Agni a offrire Bṛhaspati al re. Il sacerdote di un dio non si addice a un mortale, disse Marutta; ho Saṃvarta. Torna un’altra volta con questa proposta, aggiunse Saṃvarta al Fuoco, e ti brucio. Agni tremò come una foglia, e non volle tornarvi. Indra venne allora con la folgore, e il cielo ruggì. Saṃvarta recitò: la folgore rimase sospesa, e gli dèi scesero uno dopo l’altro, senza averlo deciso, e presero posto intorno all’altare. Bevi, disse il folle a Indra. Indra bevve. Poiché era lì, si mise a dirigere il rito, e i Marut servirono a tavola. L’oro avanzato fu tanto che Marutta lo lasciò sul posto. Dopo secoli Yudhiṣṭhira, che aveva vinto una guerra e non possedeva più nulla, andò a dissotterrarlo.',
+    ],
+    personaggi: [
+      ['Saṃvarta', 'il fratello minore, nudo e sapiente'],
+      ['Marutta', 'il re che lo cercò'],
+      ['Bṛhaspati', 'il fratello maggiore'],
+      ['Indra', 'costretto a presiedere il rito'],
+      ['Agni', 'il messaggero spaventato'],
+    ],
+    versioni: [
+      'L’Aitareya Brāhmaṇa (VIII, 21) conosce già Marutta, consacrato da Saṃvarta, e cita una strofa antica: i Marut servivano nella sua casa, e tutti gli dèi sedevano alla sua assemblea.',
+      'La Jābāla Upaniṣad (6) nomina Saṃvarta, con Āruṇi, Śvetaketu, Durvāsas e altri, fra gli asceti perfetti che si comportavano da folli senza esserlo, e nascondevano i propri segni.',
+    ],
+    luoghi: [passo('Mahābhārata, XIV, 4–10', 'debroy')],
+  },
+
+  'narada-scimmia': {
+    racconto: [
+      'Nārada e Parvata, zio e nipote, scesero dal cielo per divertimento, e vagarono fra gli uomini mangiando il loro cibo. Avevano un patto: qualunque desiderio, buono o cattivo, lo confideremo l’uno all’altro. Furono ospiti del re Sṛñjaya. Ho una figlia sola, disse il re, e si occuperà di voi. Si chiamava Sukumārī, e aveva la carnagione del loto.',
+      'In Nārada l’amore crebbe come la luna nella quindicina chiara. Si vergognava, e non ne parlò. Parvata lo capì da solo. Hai mancato al patto, gridò, tu che sei mio zio, un asceta, un maestro. Sposerai Sukumārī; e dal momento delle nozze ella, e chiunque altro, ti vedrà con la faccia di una scimmia. E tu, rispose Nārada, non entrerai più in cielo. Si separarono, furiosi come due elefanti.',
+      'Il re concesse la figlia. Accesero il fuoco, pronunciarono le formule, e quando Sukumārī alzò gli occhi vide accanto a sé una scimmia. Non disse nulla. Lo servì, gli volle bene, e non pensò ad altri, né uomini né dèi. Parvata intanto girava per la terra. Un giorno incontrò lo zio in un bosco. Lasciami tornare in cielo, lo pregò. Hai cominciato tu, rispose Nārada, e avresti dovuto essermi come un figlio. Erano stanchi entrambi. Ritirarono le maledizioni.',
+      'Sukumārī vide venire verso di sé un uomo splendente, simile a un dio, e fuggì. Era certa che fosse il marito di un’altra. Fu Parvata a rincorrerla e a fermarla. È Nārada, le disse, è tuo marito, e il suo cuore ti appartiene. Dovette insistere a lungo. Quando ella ebbe udito tutta la storia si calmò. Parvata tornò in cielo, e Nārada a casa. Kṛṣṇa racconta l’episodio in presenza dello stesso Nārada, che ascolta, e non smentisce.',
+    ],
+    personaggi: [
+      ['Nārada', 'il veggente innamorato'],
+      ['Parvata', 'il nipote offeso'],
+      ['Sukumārī', 'la sposa che non disse nulla'],
+      ['Sṛñjaya', 'il re che ospitò i due veggenti'],
+    ],
+    versioni: [
+      'Nei Purāṇa la storia diviene una commedia. Nārada e Parvata amano la stessa principessa, Śrīmatī, e ciascuno prega in segreto Viṣṇu di dare all’altro un muso di scimmia. Ella, spaventata da entrambi, sceglie il giovane che si trova in mezzo a loro, ed è Viṣṇu.',
+      'In un’altra versione Nārada, beffato, maledice il dio: nascerà uomo, soffrirà per una donna, e avrà per amico una scimmia. Così si spiegano Rāma, Sītā e Hanumān (W. Doniger, Śiva, cap. VI).',
+    ],
+    luoghi: [passo('Mahābhārata, XII, 30', 'debroy'), passo('Liṅga Purāṇa; Śiva Purāṇa', 'asceta', 'cap. VI')],
+  },
 });
